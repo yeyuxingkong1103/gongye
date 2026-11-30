@@ -1,0 +1,38 @@
+{
+  "type": "flow",
+  "title": "工业文档多模态解析流程图（任务1+任务2）",
+  "filename": "multimodal_parse_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "n1", "label": "GitHub仓库8大目录17+份文档", "kind": "start"},
+    {"id": "n2", "label": "资产盘点：文件名/格式/大小/分类/Commit SHA", "kind": "process"},
+    {"id": "n3", "label": "计算来源哈希+分配唯一资产ID", "kind": "data"},
+    {"id": "n4", "label": "MinerU异步解析(asyncio+ThreadPoolExecutor)", "kind": "tool"},
+    {"id": "n5", "label": "超时120s / 重试≤3指数退避?", "kind": "decision"},
+    {"id": "n6", "label": "parse_errors.jsonl 异常落盘", "kind": "safety"},
+    {"id": "n7", "label": "Markdown+结构化JSON+图片切片(保留页码/章节/表号)", "kind": "data"},
+    {"id": "n8", "label": "Qwen-VL图纸表格多模态识别", "kind": "tool"},
+    {"id": "n9", "label": "元器件QF/KM/FR/U1/PLC+连接关系+跨页表头重建", "kind": "data"},
+    {"id": "n10", "label": "识别置信度达标?", "kind": "decision"},
+    {"id": "n11", "label": "人工复核队列(Human-in-the-loop)", "kind": "safety"},
+    {"id": "n12", "label": "生成图纸文字摘要", "kind": "process"},
+    {"id": "n13", "label": "分层存储MySQL台账/MongoDB产物/Redis快照", "kind": "data"},
+    {"id": "n14", "label": "可溯源知识资产入库", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n2"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n4", "to": "n5"},
+    {"from": "n5", "to": "n6", "label": "仍失败"},
+    {"from": "n5", "to": "n7", "label": "成功"},
+    {"from": "n7", "to": "n8"},
+    {"from": "n8", "to": "n9"},
+    {"from": "n9", "to": "n10"},
+    {"from": "n10", "to": "n11", "label": "否"},
+    {"from": "n10", "to": "n12", "label": "是"},
+    {"from": "n11", "to": "n12"},
+    {"from": "n12", "to": "n13"},
+    {"from": "n13", "to": "n14"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "mindmap",
+  "title": "工单03-1 工业多模态知识工程全景",
+  "filename": "knowledge_engineering_mind",
+  "root": "工业知识工程",
+  "branches": [
+    {"name": "①文档解析资产盘点", "children": ["MinerU异步解析", "分层存储与溯源"]},
+    {"name": "②多模态识别", "children": ["Qwen-VL电气符号", "跨页表头与复核"]},
+    {"name": "③知识抽取标准化", "children": ["14字段+Pandas清洗", "needs_review队列"]},
+    {"name": "④语义分块向量库", "children": ["锚点+Parent-Child", "Hit@3三方案对比"]},
+    {"name": "⑤故障知识图谱", "children": ["五元组+MERGE Cypher", "来源证据校验"]},
+    {"name": "⑥工程化与验收", "children": ["Git≥15次提交", "manifest+Tag"]}
+  ]
+}

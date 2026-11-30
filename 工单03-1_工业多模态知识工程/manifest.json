@@ -1,0 +1,224 @@
+{
+  "workorder_id": "03-1",
+  "name": "工业多模态知识工程与产业知识资产构建",
+  "version": "v0.1-03-1",
+  "data_source": "MOCK",
+  "generated_at": "2026-11-27T20:54:34",
+  "git": {
+    "branch": "main",
+    "commit_count": 24,
+    "tag": "v0.1-03-1",
+    "convention": "Conventional Commits",
+    "pr": {
+      "number": 1,
+      "source": "feature/03-1-knowledge-engineering",
+      "target": "main",
+      "merged": true,
+      "note": "本地合并模拟PR，无远程仓库"
+    }
+  },
+  "deliverables": {
+    "设计": [
+      "00_工单说明.md",
+      "01_设计/技术组件清单.md",
+      "01_设计/技术架构设计.md",
+      "01_设计/接口文档.md",
+      "01_设计/流程图",
+      "01_设计/思维导图"
+    ],
+    "研发": [
+      "02_研发/README.md",
+      "02_研发/document_parser.py",
+      "02_研发/multimodal_recognizer.py",
+      "02_研发/knowledge_extractor.py",
+      "02_研发/semantic_chunker.py",
+      "02_研发/knowledge_graph_builder.py",
+      "02_研发/parse_errors.jsonl",
+      "02_研发/chunks_sample.json",
+      "02_研发/cypher_sample.cypher"
+    ],
+    "测试": [
+      "03_测试/人工测试方案.md",
+      "03_测试/test_gongdan03_1.py",
+      "03_测试/jmeter/parse_api.jmx",
+      "03_测试/性能测试报告.md",
+      "03_测试/截图"
+    ],
+    "优化": [
+      "04_优化/优化方案.md"
+    ],
+    "部署": [
+      "05_部署/install.sh",
+      "05_部署/start.sh",
+      "05_部署/stop.sh",
+      "05_部署/部署说明.md"
+    ]
+  },
+  "file_count": 41,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "cdea425c96ba9b6f"
+    },
+    {
+      "path": "00_工单说明.md",
+      "sha256": "5f09dbc43604d5a0"
+    },
+    {
+      "path": "01_设计/思维导图/knowledge_engineering_mind.json",
+      "sha256": "54b82970e80a8ab6"
+    },
+    {
+      "path": "01_设计/思维导图/knowledge_engineering_mind.mmd",
+      "sha256": "2715f95f80d8be9b"
+    },
+    {
+      "path": "01_设计/思维导图/knowledge_engineering_mind.png",
+      "sha256": "80af9bbd46cd6b12"
+    },
+    {
+      "path": "01_设计/技术架构设计.md",
+      "sha256": "f9779653d8324a7b"
+    },
+    {
+      "path": "01_设计/技术组件清单.md",
+      "sha256": "19306dfad0afc46a"
+    },
+    {
+      "path": "01_设计/接口文档.md",
+      "sha256": "228556383b8b0066"
+    },
+    {
+      "path": "01_设计/流程图/knowledge_extract_flow.json",
+      "sha256": "fa220ff56882d758"
+    },
+    {
+      "path": "01_设计/流程图/knowledge_extract_flow.mmd",
+      "sha256": "a79ade3e9c16f084"
+    },
+    {
+      "path": "01_设计/流程图/knowledge_extract_flow.png",
+      "sha256": "0e7bc9534226b11f"
+    },
+    {
+      "path": "01_设计/流程图/multimodal_parse_flow.json",
+      "sha256": "6caf8c84a27f9a0d"
+    },
+    {
+      "path": "01_设计/流程图/multimodal_parse_flow.mmd",
+      "sha256": "8d75be0963272fe2"
+    },
+    {
+      "path": "01_设计/流程图/multimodal_parse_flow.png",
+      "sha256": "dc79fb4f0ef47c45"
+    },
+    {
+      "path": "02_研发/README.md",
+      "sha256": "ef81e85d1b1945b8"
+    },
+    {
+      "path": "02_研发/chunks_sample.json",
+      "sha256": "4534567b1002a34f"
+    },
+    {
+      "path": "02_研发/cypher_sample.cypher",
+      "sha256": "84ac33eb7357ba49"
+    },
+    {
+      "path": "02_研发/document_parser.py",
+      "sha256": "b668e99fa4e43c04"
+    },
+    {
+      "path": "02_研发/knowledge_extractor.py",
+      "sha256": "ae72b44116d936cc"
+    },
+    {
+      "path": "02_研发/knowledge_graph_builder.py",
+      "sha256": "0818323a1f80c3f9"
+    },
+    {
+      "path": "02_研发/multimodal_recognizer.py",
+      "sha256": "6d3b47e64e763d8f"
+    },
+    {
+      "path": "02_研发/parse_errors.jsonl",
+      "sha256": "94561424aaf2dd04"
+    },
+    {
+      "path": "02_研发/semantic_chunker.py",
+      "sha256": "5f13d703222592f7"
+    },
+    {
+      "path": "03_测试/jmeter/parse_api.jmx",
+      "sha256": "30f65dfff2a1101b"
+    },
+    {
+      "path": "03_测试/test_gongdan03_1.py",
+      "sha256": "b884bca69c0c43e3"
+    },
+    {
+      "path": "03_测试/人工测试方案.md",
+      "sha256": "ac932cdf03a9e9b2"
+    },
+    {
+      "path": "03_测试/性能测试报告.md",
+      "sha256": "e3c9f01cda81ce60"
+    },
+    {
+      "path": "03_测试/截图/01_parse_dashboard.png",
+      "sha256": "15052c2ff28fd2c0"
+    },
+    {
+      "path": "03_测试/截图/02_multimodal_recognition.png",
+      "sha256": "f3be871911f79be6"
+    },
+    {
+      "path": "03_测试/截图/03_extract_fields.png",
+      "sha256": "595c034ad8cf9a61"
+    },
+    {
+      "path": "03_测试/截图/04_chunk_hit3.png",
+      "sha256": "e630ec7d5537878d"
+    },
+    {
+      "path": "03_测试/截图/05_graph_cypher.png",
+      "sha256": "8eb98d071ab9e6c8"
+    },
+    {
+      "path": "03_测试/截图/06_error_log.png",
+      "sha256": "53da449b2fa24f2f"
+    },
+    {
+      "path": "03_测试/截图/07_git_log_oneline.png",
+      "sha256": "3b49071c466b4885"
+    },
+    {
+      "path": "03_测试/截图/08_git_log_graph.png",
+      "sha256": "5c0f23a24277ab03"
+    },
+    {
+      "path": "03_测试/截图/generate_screenshots.py",
+      "sha256": "31d929a4d3fc398e"
+    },
+    {
+      "path": "04_优化/优化方案.md",
+      "sha256": "1037aa66516bf362"
+    },
+    {
+      "path": "05_部署/install.sh",
+      "sha256": "97ca083185ad841f"
+    },
+    {
+      "path": "05_部署/start.sh",
+      "sha256": "61050c46bd85f03f"
+    },
+    {
+      "path": "05_部署/stop.sh",
+      "sha256": "4514c77e6c50ef67"
+    },
+    {
+      "path": "05_部署/部署说明.md",
+      "sha256": "36924e9e67130629"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# 工单03-1 Git 忽略规则：禁止密钥/权重/原始数据/日志入库
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 模型权重与大数据文件（一票否决项）
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.onnx
+
+# 环境与密钥
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# 运行时日志与缓存
+05_部署/logs/
+02_研发/data/cache/
+*.log
+.install_done
+
+# 外部服务数据目录（生产）
+milvus_data/
+qdrant_data/
+neo4j_data/

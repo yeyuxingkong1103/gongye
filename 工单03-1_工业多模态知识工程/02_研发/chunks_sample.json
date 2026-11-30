@@ -1,0 +1,161 @@
+{
+  "data_source": "MOCK",
+  "child_chunks": [
+    {
+      "chunk_id": "CHK-217a0514640b",
+      "text": "设备编号：DEV-ERR04-01 型号U1 所属系统主起升变频，该设备用于主起升机构，额定功率55kW，额定电压380V，安装在A区。",
+      "anchor": "设备",
+      "level": "child",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "50个故障案例库.md",
+      "source_section": "设备",
+      "source_page": 18,
+      "data_source": "MOCK",
+      "loto_intact": false,
+      "header_inherited": false
+    },
+    {
+      "chunk_id": "CHK-9080833594bc",
+      "text": "故障现象：ERR04过流报警，表现为变频器输出电流异常升高，系统自动停机保护，需记录报警代码和发生时间。\n\n根本原因：IGBT模块击穿，由于散热不良导致模块过热损坏，备件SP-INV-IGBT-03需要更换，同时检查散热风扇。",
+      "anchor": "故障案例",
+      "level": "child",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "50个故障案例库.md",
+      "source_section": "故障案例",
+      "source_page": 18,
+      "data_source": "MOCK",
+      "loto_intact": false,
+      "header_inherited": false
+    },
+    {
+      "chunk_id": "CHK-5cd4df71078e",
+      "text": "【LOTO安全警告】必须断电、挂牌上锁、验电后方可作业，未执行LOTO不得开始维修，违者按安全红线处理【/LOTO安全警告】",
+      "anchor": "安全规程",
+      "level": "child",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "50个故障案例库.md",
+      "source_section": "安全规程",
+      "source_page": 18,
+      "data_source": "MOCK",
+      "loto_intact": true,
+      "header_inherited": false
+    },
+    {
+      "chunk_id": "CHK-56942db8a1cd",
+      "text": "维修步骤：断开QF1断路器，验电确认无电压后更换IGBT模块，恢复送电前检查接线端子。",
+      "anchor": "故障案例",
+      "level": "child",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "50个故障案例库.md",
+      "source_section": "故障案例",
+      "source_page": 18,
+      "data_source": "MOCK",
+      "loto_intact": false,
+      "header_inherited": false
+    }
+  ],
+  "parent_chunks": [
+    {
+      "chunk_id": "CHK-decd0d700b25",
+      "text": "设备编号：DEV-ERR04-01 型号U1 所属系统主起升变频，该设备用于主起升机构，额定功率55kW，额定电压380V，安装在A区。",
+      "anchor": "设备",
+      "level": "parent",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "UNKNOWN",
+      "source_section": "设备",
+      "source_page": 1,
+      "data_source": "MOCK",
+      "loto_intact": false,
+      "header_inherited": false,
+      "children_ids": [
+        "CHK-217a0514640b"
+      ]
+    },
+    {
+      "chunk_id": "CHK-6d386a202644",
+      "text": "故障现象：ERR04过流报警，表现为变频器输出电流异常升高，系统自动停机保护，需记录报警代码和发生时间。\n\n根本原因：IGBT模块击穿，由于散热不良导致模块过热损坏，备件SP-INV-IGBT-03需要更换，同时检查散热风扇。\n维修步骤：断开QF1断路器，验电确认无电压后更换IGBT模块，恢复送电前检查接线端子。",
+      "anchor": "故障案例",
+      "level": "parent",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "UNKNOWN",
+      "source_section": "故障案例",
+      "source_page": 1,
+      "data_source": "MOCK",
+      "loto_intact": false,
+      "header_inherited": false,
+      "children_ids": [
+        "CHK-9080833594bc",
+        "CHK-56942db8a1cd"
+      ]
+    },
+    {
+      "chunk_id": "CHK-cea6e36092c5",
+      "text": "【LOTO安全警告】必须断电、挂牌上锁、验电后方可作业，未执行LOTO不得开始维修，违者按安全红线处理【/LOTO安全警告】",
+      "anchor": "安全规程",
+      "level": "parent",
+      "version": "v1.0",
+      "memory_type": "long_term",
+      "entity_id": "DEV-ERR04-01",
+      "device_id": "DEV-ERR04-01",
+      "fault_code": "ERR04",
+      "source_document": "UNKNOWN",
+      "source_section": "安全规程",
+      "source_page": 1,
+      "data_source": "MOCK",
+      "loto_intact": false,
+      "header_inherited": false,
+      "children_ids": [
+        "CHK-5cd4df71078e"
+      ]
+    }
+  ],
+  "hit_at_3": [
+    {
+      "方案": "固定切块",
+      "问题数": 4,
+      "命中数": 3,
+      "Hit@3": 0.75
+    },
+    {
+      "方案": "语义锚点",
+      "问题数": 4,
+      "命中数": 4,
+      "Hit@3": 1.0
+    },
+    {
+      "方案": "Parent-Child",
+      "问题数": 4,
+      "命中数": 4,
+      "Hit@3": 1.0
+    }
+  ],
+  "dedup": {
+    "total_written": 4,
+    "new_added": 4,
+    "duplicate_skipped": 0
+  }
+}

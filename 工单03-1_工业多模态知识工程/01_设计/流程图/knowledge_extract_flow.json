@@ -1,0 +1,38 @@
+{
+  "type": "flow",
+  "title": "知识抽取·锚点分块·图谱构建流程图（任务3+4+5）",
+  "filename": "knowledge_extract_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "n1", "label": "解析产物(含表格/图片/结构)", "kind": "start"},
+    {"id": "n2", "label": "领域实体识别(DeepSeek-R1/Qwen-72B)", "kind": "tool"},
+    {"id": "n3", "label": "14字段Schema标准化(缺失填null/UNKNOWN)", "kind": "process"},
+    {"id": "n4", "label": "Pandas+正则清洗(空值/异常字符/重复行)", "kind": "process"},
+    {"id": "n5", "label": "清洗前后对照P1-P10留痕", "kind": "data"},
+    {"id": "n6", "label": "字段置信度≥阈值?", "kind": "decision"},
+    {"id": "n7", "label": "needs_review=true 人工复核队列", "kind": "safety"},
+    {"id": "n8", "label": "MongoDB写入+设备/故障码/元器件复合索引", "kind": "data"},
+    {"id": "n9", "label": "语义锚点分块(设备/系统/部件/故障/安全)", "kind": "process"},
+    {"id": "n10", "label": "跨页表头保留+LOTO安全框不切开", "kind": "safety"},
+    {"id": "n11", "label": "Parent-Child分层切块(Child召回/Parent补全)", "kind": "process"},
+    {"id": "n12", "label": "ChunkID+版本去重写入向量库(Milvus)", "kind": "data"},
+    {"id": "n13", "label": "五元组抽取+Neo4j MERGE Cypher", "kind": "tool"},
+    {"id": "n14", "label": "三方案Hit@3对比+图谱查询验证", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n2"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n4", "to": "n5"},
+    {"from": "n5", "to": "n6"},
+    {"from": "n6", "to": "n7", "label": "否"},
+    {"from": "n6", "to": "n8", "label": "是"},
+    {"from": "n7", "to": "n8"},
+    {"from": "n8", "to": "n9"},
+    {"from": "n9", "to": "n10"},
+    {"from": "n10", "to": "n11"},
+    {"from": "n11", "to": "n12"},
+    {"from": "n12", "to": "n13"},
+    {"from": "n13", "to": "n14"}
+  ]
+}

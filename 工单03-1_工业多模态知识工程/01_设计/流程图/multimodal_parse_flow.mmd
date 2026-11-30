@@ -1,0 +1,29 @@
+flowchart TB
+  n1([GitHub仓库8大目录17+份文档])
+  n2[资产盘点：文件名/格式/大小/分类/Commit SHA]
+  n3[(计算来源哈希+分配唯一资产ID)]
+  n4[/MinerU异步解析(asyncio+ThreadPoolExecutor)/]
+  n5{超时120s / 重试≤3指数退避?}
+  n6[[parse_errors.jsonl 异常落盘]]
+  n7[(Markdown+结构化JSON+图片切片(保留页码/章节/表号))]
+  n8[/Qwen-VL图纸表格多模态识别/]
+  n9[(元器件QF/KM/FR/U1/PLC+连接关系+跨页表头重建)]
+  n10{识别置信度达标?}
+  n11[[人工复核队列(Human-in-the-loop)]]
+  n12[生成图纸文字摘要]
+  n13[(分层存储MySQL台账/MongoDB产物/Redis快照)]
+  n14([可溯源知识资产入库])
+  n1 --> n2
+  n2 --> n3
+  n3 --> n4
+  n4 --> n5
+  n5 -->|仍失败| n6
+  n5 -->|成功| n7
+  n7 --> n8
+  n8 --> n9
+  n9 --> n10
+  n10 -->|否| n11
+  n10 -->|是| n12
+  n11 --> n12
+  n12 --> n13
+  n13 --> n14

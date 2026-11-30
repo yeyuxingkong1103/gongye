@@ -1,0 +1,1 @@
+{"file_name": "corrupt_broken_file.pdf", "error_type": "ParseFailure", "error_message": "ValueError: MinerU 解析失败：文件头损坏(MOCK异常注入)", "retries": 3, "timeout_seconds": 120.0, "timestamp": "2026-11-27T20:50:08.179267", "asset_id": "ASSET-4c713d28ce2b", "data_source": "MOCK"}
