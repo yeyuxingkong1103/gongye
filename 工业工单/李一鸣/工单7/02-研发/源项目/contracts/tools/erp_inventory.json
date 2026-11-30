@@ -1,0 +1,7 @@
+{
+  "name": "erp_query_inventory",
+  "description": "只读查询指定基地备件库存、安全库存、库位和跨仓库存；接口失败返回UNKNOWN并阻断派工。",
+  "requiresApproval": false,
+  "inputSchema": {"type": "object", "required": ["part_no", "site_id"], "properties": {"part_no": {"type": "string"}, "site_id": {"enum": ["East_China", "South_China", "Southwest_China"]}}},
+  "outputSchema": {"type": "object", "required": ["part_no", "local_stock", "safety_stock", "is_shortage", "stock_data_status"]}
+}

@@ -1,0 +1,24 @@
+test_budget_exhaustion_stops_workflow (test_closed_loop.ClosedLoopTests.test_budget_exhaustion_stops_workflow) ... ok
+test_concurrent_draft_is_idempotent (test_closed_loop.ClosedLoopTests.test_concurrent_draft_is_idempotent) ... ok
+test_corrupt_jsonl_does_not_silently_disappear (test_closed_loop.ClosedLoopTests.test_corrupt_jsonl_does_not_silently_disappear) ... ok
+test_cross_site_and_cancellation_controls (test_closed_loop.ClosedLoopTests.test_cross_site_and_cancellation_controls) ... ok
+test_memory_expiry_scope_dedupe_and_provenance (test_closed_loop.ClosedLoopTests.test_memory_expiry_scope_dedupe_and_provenance) ... ok
+test_real_stdio_dynamic_discovery_and_invalid_json (test_closed_loop.ClosedLoopTests.test_real_stdio_dynamic_discovery_and_invalid_json) ... ok
+test_schema_and_feedback_expert_cycle (test_closed_loop.ClosedLoopTests.test_schema_and_feedback_expert_cycle) ... ok
+test_unknown_codes_and_evidence_flag_tampering (test_closed_loop.ClosedLoopTests.test_unknown_codes_and_evidence_flag_tampering) ... ok
+test_bounded_retry_exits_with_unavailable (test_safety_and_workflow.SafetyTests.test_bounded_retry_exits_with_unavailable) ... ok
+test_checkpoint_survives_new_graph_process (test_safety_and_workflow.SafetyTests.test_checkpoint_survives_new_graph_process) ... ok
+test_draft_idempotency_and_tamper_block (test_safety_and_workflow.SafetyTests.test_draft_idempotency_and_tamper_block) ... ok
+test_err04_unsubstantiated_case_is_not_diagnosed (test_safety_and_workflow.SafetyTests.test_err04_unsubstantiated_case_is_not_diagnosed) ... ok
+test_five_injection_surfaces_are_quarantined (test_safety_and_workflow.SafetyTests.test_five_injection_surfaces_are_quarantined) ... ok
+test_inventory_unknown_does_not_become_in_stock (test_safety_and_workflow.SafetyTests.test_inventory_unknown_does_not_become_in_stock) ... ok
+test_loto_is_first_and_all_five_elements_exist (test_safety_and_workflow.SafetyTests.test_loto_is_first_and_all_five_elements_exist) ... ok
+test_mcp_discovery_and_unauthorized_write (test_safety_and_workflow.SafetyTests.test_mcp_discovery_and_unauthorized_write) ... ok
+test_no_evidence_blocks_creation (test_safety_and_workflow.SafetyTests.test_no_evidence_blocks_creation) ... ok
+test_supervisor_decision_has_audit_record (test_safety_and_workflow.SafetyTests.test_supervisor_decision_has_audit_record) ... ok
+test_technician_cannot_approve (test_safety_and_workflow.SafetyTests.test_technician_cannot_approve) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.909s
+
+OK

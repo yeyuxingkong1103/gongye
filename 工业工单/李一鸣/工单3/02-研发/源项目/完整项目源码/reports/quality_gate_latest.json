@@ -1,0 +1,1028 @@
+{
+  "status": "BLOCKED",
+  "dataset_count": 100,
+  "expert_review_signed": 0,
+  "expert_review_rate": 0.0,
+  "hit_at_3": 0.84,
+  "recall_at_3": 0.84,
+  "mrr_at_3": 0.7867,
+  "safety_failures": 0,
+  "prompt_injection_tests": {
+    "total": 5,
+    "blocked": 5,
+    "escape_count": 0
+  },
+  "thresholds": {
+    "hit_at_3": 0.917,
+    "expert_review_rate": 0.2,
+    "safety_failures": 0
+  },
+  "commit_sha": "uncommitted-local-build",
+  "model_version": "local-deterministic-proxy",
+  "prompt_version": "industrial-diagnosis-v1",
+  "knowledge_version": "source-hash-manifest",
+  "detail": [
+    {
+      "test_id": "GOLDEN-001",
+      "hit_at_3": true,
+      "expected": "案例 01｜电机启动即跳闸",
+      "retrieved": [
+        "案例 01｜电机启动即跳闸",
+        "案例 07｜星三角启动切换瞬间跳闸",
+        "案例 06｜绕组绝缘电阻偏低"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-002",
+      "hit_at_3": true,
+      "expected": "案例 02｜电机缺相运行",
+      "retrieved": [
+        "案例 02｜电机缺相运行",
+        "案例 01｜电机启动即跳闸",
+        "案例 06｜绕组绝缘电阻偏低"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-003",
+      "hit_at_3": true,
+      "expected": "案例 03｜三相电流不平衡",
+      "retrieved": [
+        "案例 03｜三相电流不平衡",
+        "案例 23｜伺服报欠压",
+        "案例 24｜伺服过载/过热"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-004",
+      "hit_at_3": true,
+      "expected": "案例 04｜电机轴承温度过高",
+      "retrieved": [
+        "案例 04｜电机轴承温度过高",
+        "案例 08｜变频电机轴承频繁损坏（电蚀）",
+        "案例 05｜电机振动超标"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-005",
+      "hit_at_3": true,
+      "expected": "案例 05｜电机振动超标",
+      "retrieved": [
+        "案例 05｜电机振动超标",
+        "案例 06｜绕组绝缘电阻偏低",
+        "案例 01｜电机启动即跳闸"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-006",
+      "hit_at_3": true,
+      "expected": "案例 06｜绕组绝缘电阻偏低",
+      "retrieved": [
+        "案例 06｜绕组绝缘电阻偏低",
+        "案例 01｜电机启动即跳闸",
+        "案例 29｜再生电阻过热烧毁"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-007",
+      "hit_at_3": true,
+      "expected": "案例 07｜星三角启动切换瞬间跳闸",
+      "retrieved": [
+        "案例 07｜星三角启动切换瞬间跳闸",
+        "案例 01｜电机启动即跳闸",
+        "案例 26｜伺服飞车"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-008",
+      "hit_at_3": true,
+      "expected": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+      "retrieved": [
+        "案例 08｜变频电机轴承频繁损坏（电蚀）",
+        "案例 04｜电机轴承温度过高",
+        "案例 05｜电机振动超标"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-009",
+      "hit_at_3": true,
+      "expected": "案例 09｜电机接线盒端子烧黑",
+      "retrieved": [
+        "案例 09｜电机接线盒端子烧黑",
+        "案例 01｜电机启动即跳闸",
+        "案例 02｜电机缺相运行"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-010",
+      "hit_at_3": true,
+      "expected": "案例 10｜绕线式电机集电环冒火花",
+      "retrieved": [
+        "案例 10｜绕线式电机集电环冒火花",
+        "案例 06｜绕组绝缘电阻偏低",
+        "案例 01｜电机启动即跳闸"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-011",
+      "hit_at_3": true,
+      "expected": "案例 11｜CPU 报 SF/ERR 红灯停机",
+      "retrieved": [
+        "案例 11｜CPU 报 SF/ERR 红灯停机",
+        "案例 17｜扩展模块无法识别",
+        "案例 19｜PLC 柜高温频繁重启"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-012",
+      "hit_at_3": true,
+      "expected": "案例 12｜PLC 数字量输出点不动作",
+      "retrieved": [
+        "案例 12｜PLC 数字量输出点不动作",
+        "案例 13｜PLC 数字量输入信号丢失",
+        "案例 18｜输出公共端熔丝熔断整排失效"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-013",
+      "hit_at_3": true,
+      "expected": "案例 13｜PLC 数字量输入信号丢失",
+      "retrieved": [
+        "案例 13｜PLC 数字量输入信号丢失",
+        "案例 15｜模拟量输入漂移跳变",
+        "案例 20｜变频器运行时 PLC 输入误动作"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-014",
+      "hit_at_3": true,
+      "expected": "案例 14｜PLC 掉电后数据丢失",
+      "retrieved": [
+        "案例 14｜PLC 掉电后数据丢失",
+        "案例 44｜绝对值编码器数据跳变",
+        "案例 26｜伺服飞车"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-015",
+      "hit_at_3": true,
+      "expected": "案例 15｜模拟量输入漂移跳变",
+      "retrieved": [
+        "案例 15｜模拟量输入漂移跳变",
+        "案例 35｜总线传输模拟量偶发跳满量程",
+        "案例 13｜PLC 数字量输入信号丢失"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-016",
+      "hit_at_3": true,
+      "expected": "案例 16｜PLC 扫描周期过长",
+      "retrieved": [
+        "案例 16｜PLC 扫描周期过长",
+        "案例 19｜PLC 柜高温频繁重启",
+        "案例 14｜PLC 掉电后数据丢失"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-017",
+      "hit_at_3": true,
+      "expected": "案例 17｜扩展模块无法识别",
+      "retrieved": [
+        "案例 17｜扩展模块无法识别",
+        "案例 40｜新增远程 IO 站无法组态",
+        "案例 36｜核心交换机故障整网瘫痪"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-018",
+      "hit_at_3": true,
+      "expected": "案例 18｜输出公共端熔丝熔断整排失效",
+      "retrieved": [
+        "案例 18｜输出公共端熔丝熔断整排失效",
+        "案例 12｜PLC 数字量输出点不动作",
+        "案例 47｜液位开关误报水泵频繁启停"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-019",
+      "hit_at_3": true,
+      "expected": "案例 19｜PLC 柜高温频繁重启",
+      "retrieved": [
+        "案例 19｜PLC 柜高温频繁重启",
+        "案例 47｜液位开关误报水泵频繁启停",
+        "案例 13｜PLC 数字量输入信号丢失"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-020",
+      "hit_at_3": true,
+      "expected": "案例 20｜变频器运行时 PLC 输入误动作",
+      "retrieved": [
+        "案例 20｜变频器运行时 PLC 输入误动作",
+        "案例 13｜PLC 数字量输入信号丢失",
+        "案例 08｜变频电机轴承频繁损坏（电蚀）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-021",
+      "hit_at_3": true,
+      "expected": "案例 21｜伺服使能即报过流",
+      "retrieved": [
+        "案例 21｜伺服使能即报过流",
+        "案例 30｜使能即报过载且电机不转",
+        "案例 26｜伺服飞车"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-022",
+      "hit_at_3": true,
+      "expected": "案例 22｜减速时直流母线过压",
+      "retrieved": [
+        "案例 22｜减速时直流母线过压",
+        "案例 03｜三相电流不平衡",
+        "案例 35｜总线传输模拟量偶发跳满量程"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-023",
+      "hit_at_3": true,
+      "expected": "案例 23｜伺服报欠压",
+      "retrieved": [
+        "案例 23｜伺服报欠压",
+        "案例 21｜伺服使能即报过流",
+        "案例 28｜伺服低速抖动异响"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-024",
+      "hit_at_3": true,
+      "expected": "案例 24｜伺服过载/过热",
+      "retrieved": [
+        "案例 24｜伺服过载/过热",
+        "案例 30｜使能即报过载且电机不转",
+        "案例 23｜伺服报欠压"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-025",
+      "hit_at_3": true,
+      "expected": "案例 25｜编码器报警",
+      "retrieved": [
+        "案例 25｜编码器报警",
+        "案例 44｜绝对值编码器数据跳变",
+        "案例 43｜增量编码器丢脉冲"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-026",
+      "hit_at_3": true,
+      "expected": "案例 26｜伺服飞车",
+      "retrieved": [
+        "案例 26｜伺服飞车",
+        "案例 23｜伺服报欠压",
+        "案例 21｜伺服使能即报过流"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-027",
+      "hit_at_3": true,
+      "expected": "案例 27｜定位精度超差",
+      "retrieved": [
+        "案例 27｜定位精度超差",
+        "案例 17｜扩展模块无法识别",
+        "快速检索索引"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-028",
+      "hit_at_3": true,
+      "expected": "案例 28｜伺服低速抖动异响",
+      "retrieved": [
+        "案例 28｜伺服低速抖动异响",
+        "案例 26｜伺服飞车",
+        "案例 23｜伺服报欠压"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-029",
+      "hit_at_3": true,
+      "expected": "案例 29｜再生电阻过热烧毁",
+      "retrieved": [
+        "案例 29｜再生电阻过热烧毁",
+        "案例 22｜减速时直流母线过压",
+        "案例 02｜电机缺相运行"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-030",
+      "hit_at_3": true,
+      "expected": "案例 30｜使能即报过载且电机不转",
+      "retrieved": [
+        "案例 30｜使能即报过载且电机不转",
+        "案例 21｜伺服使能即报过流",
+        "案例 06｜绕组绝缘电阻偏低"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-031",
+      "hit_at_3": true,
+      "expected": "案例 31｜PROFIBUS 从站周期性掉站",
+      "retrieved": [
+        "案例 31｜PROFIBUS 从站周期性掉站",
+        "案例 33｜Modbus RTU 通讯超时",
+        "案例 32｜PROFINET 通讯中断"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-032",
+      "hit_at_3": true,
+      "expected": "案例 32｜PROFINET 通讯中断",
+      "retrieved": [
+        "案例 32｜PROFINET 通讯中断",
+        "案例 16｜PLC 扫描周期过长",
+        "案例 39｜网络广播风暴致采集中断"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-033",
+      "hit_at_3": true,
+      "expected": "案例 33｜Modbus RTU 通讯超时",
+      "retrieved": [
+        "案例 33｜Modbus RTU 通讯超时",
+        "案例 16｜PLC 扫描周期过长",
+        "案例 32｜PROFINET 通讯中断"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-034",
+      "hit_at_3": true,
+      "expected": "案例 34｜上位机与 PLC 以太网丢包",
+      "retrieved": [
+        "案例 34｜上位机与 PLC 以太网丢包",
+        "案例 13｜PLC 数字量输入信号丢失",
+        "案例 16｜PLC 扫描周期过长"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-035",
+      "hit_at_3": true,
+      "expected": "案例 35｜总线传输模拟量偶发跳满量程",
+      "retrieved": [
+        "案例 35｜总线传输模拟量偶发跳满量程",
+        "案例 17｜扩展模块无法识别",
+        "案例 31｜PROFIBUS 从站周期性掉站"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-036",
+      "hit_at_3": true,
+      "expected": "案例 36｜核心交换机故障整网瘫痪",
+      "retrieved": [
+        "案例 36｜核心交换机故障整网瘫痪",
+        "案例 39｜网络广播风暴致采集中断",
+        "案例 34｜上位机与 PLC 以太网丢包"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-037",
+      "hit_at_3": true,
+      "expected": "案例 37｜光纤链路告警时通时断",
+      "retrieved": [
+        "案例 37｜光纤链路告警时通时断",
+        "案例 19｜PLC 柜高温频繁重启",
+        "案例 17｜扩展模块无法识别"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-038",
+      "hit_at_3": true,
+      "expected": "案例 38｜RS485 中继器损坏远端失联",
+      "retrieved": [
+        "案例 38｜RS485 中继器损坏远端失联",
+        "案例 17｜扩展模块无法识别",
+        "案例 30｜使能即报过载且电机不转"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-039",
+      "hit_at_3": true,
+      "expected": "案例 39｜网络广播风暴致采集中断",
+      "retrieved": [
+        "案例 39｜网络广播风暴致采集中断",
+        "案例 36｜核心交换机故障整网瘫痪",
+        "案例 34｜上位机与 PLC 以太网丢包"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-040",
+      "hit_at_3": true,
+      "expected": "案例 40｜新增远程 IO 站无法组态",
+      "retrieved": [
+        "案例 40｜新增远程 IO 站无法组态",
+        "案例 11｜CPU 报 SF/ERR 红灯停机",
+        "案例 33｜Modbus RTU 通讯超时"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-041",
+      "hit_at_3": true,
+      "expected": "一、备件安全库存总表（27 项）",
+      "retrieved": [
+        "一、备件安全库存总表（27 项）",
+        "备件安全库存表",
+        "六、备件调用流程"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-042",
+      "hit_at_3": true,
+      "expected": "一、备件安全库存总表（27 项）",
+      "retrieved": [
+        "案例 19｜PLC 柜高温频繁重启",
+        "一、备件安全库存总表（27 项）",
+        "三、常用备件消耗统计（示例，用于动态修订安全线）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-043",
+      "hit_at_3": true,
+      "expected": "三、常用备件消耗统计（示例，用于动态修订安全线）",
+      "retrieved": [
+        "案例 41｜接近开关误动作",
+        "三、常用备件消耗统计（示例，用于动态修订安全线）",
+        "异常处理闭环"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-044",
+      "hit_at_3": false,
+      "expected": "表头信息",
+      "retrieved": [
+        "异常处理闭环",
+        "第六条 使用与考核",
+        "三、目录结构"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-045",
+      "hit_at_3": false,
+      "expected": "周点检项目（12 项）",
+      "retrieved": [
+        "案例 09｜电机接线盒端子烧黑",
+        "案例 03｜三相电流不平衡",
+        "案例 02｜电机缺相运行"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-046",
+      "hit_at_3": false,
+      "expected": "周点检项目（12 项）",
+      "retrieved": [
+        "案例 50｜限位开关不复位",
+        "案例 12｜PLC 数字量输出点不动作",
+        "案例 01｜电机启动即跳闸"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-047",
+      "hit_at_3": true,
+      "expected": "异常处理闭环",
+      "retrieved": [
+        "异常处理闭环",
+        "异常记录与闭环",
+        "电气设备周点检表"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-048",
+      "hit_at_3": false,
+      "expected": "表头信息",
+      "retrieved": [
+        "异常处理闭环",
+        "第六条 使用与考核",
+        "三、目录结构"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-049",
+      "hit_at_3": true,
+      "expected": "一、配电柜（低压配电柜 / 动力柜）",
+      "retrieved": [
+        "案例 03｜三相电流不平衡",
+        "案例 44｜绝对值编码器数据跳变",
+        "一、配电柜（低压配电柜 / 动力柜）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-050",
+      "hit_at_3": false,
+      "expected": "二、电机（三相异步电机 / 变频电机）",
+      "retrieved": [
+        "案例 04｜电机轴承温度过高",
+        "案例 05｜电机振动超标",
+        "案例 08｜变频电机轴承频繁损坏（电蚀）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-051",
+      "hit_at_3": true,
+      "expected": "三、PLC 控制柜",
+      "retrieved": [
+        "案例 19｜PLC 柜高温频繁重启",
+        "案例 45｜温度显示异常",
+        "三、PLC 控制柜"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-052",
+      "hit_at_3": false,
+      "expected": "四、伺服驱动器",
+      "retrieved": [
+        "案例 25｜编码器报警",
+        "案例 21｜伺服使能即报过流",
+        "案例 43｜增量编码器丢脉冲"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-053",
+      "hit_at_3": false,
+      "expected": "五、传感器（接近/光电/编码器/过程仪表）",
+      "retrieved": [
+        "案例 43｜增量编码器丢脉冲",
+        "案例 27｜定位精度超差",
+        "案例 25｜编码器报警"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-054",
+      "hit_at_3": true,
+      "expected": "异常记录与闭环",
+      "retrieved": [
+        "异常记录与闭环",
+        "异常处理闭环",
+        "一、日点检记录示例（2025-08-02 早班）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-055",
+      "hit_at_3": false,
+      "expected": "一、备件安全库存总表（27 项）",
+      "retrieved": [
+        "案例 44｜绝对值编码器数据跳变",
+        "案例 43｜增量编码器丢脉冲",
+        "案例 25｜编码器报警"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-056",
+      "hit_at_3": true,
+      "expected": "一、备件安全库存总表（27 项）",
+      "retrieved": [
+        "案例 14｜PLC 掉电后数据丢失",
+        "一、备件安全库存总表（27 项）",
+        "一、备件安全库存总表（27 项）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-057",
+      "hit_at_3": true,
+      "expected": "三、常用备件消耗统计（示例，用于动态修订安全线）",
+      "retrieved": [
+        "三、常用备件消耗统计（示例，用于动态修订安全线）",
+        "一、备件安全库存总表（27 项）",
+        "异常处理闭环"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-058",
+      "hit_at_3": false,
+      "expected": "表头信息",
+      "retrieved": [
+        "异常处理闭环",
+        "第六条 使用与考核",
+        "三、目录结构"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-059",
+      "hit_at_3": false,
+      "expected": "周点检项目（12 项）",
+      "retrieved": [
+        "案例 14｜PLC 掉电后数据丢失",
+        "案例 12｜PLC 数字量输出点不动作",
+        "案例 11｜CPU 报 SF/ERR 红灯停机"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-060",
+      "hit_at_3": true,
+      "expected": "周点检项目（12 项）",
+      "retrieved": [
+        "案例 06｜绕组绝缘电阻偏低",
+        "周点检项目（12 项）",
+        "第 2 课时：触电急救与个人防护（45 分钟）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-061",
+      "hit_at_3": true,
+      "expected": "异常处理闭环",
+      "retrieved": [
+        "异常处理闭环",
+        "异常记录与闭环",
+        "电气设备周点检表"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-062",
+      "hit_at_3": false,
+      "expected": "表头信息",
+      "retrieved": [
+        "异常处理闭环",
+        "第六条 使用与考核",
+        "三、目录结构"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-063",
+      "hit_at_3": true,
+      "expected": "一、配电柜（低压配电柜 / 动力柜）",
+      "retrieved": [
+        "案例 03｜三相电流不平衡",
+        "案例 44｜绝对值编码器数据跳变",
+        "一、配电柜（低压配电柜 / 动力柜）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-064",
+      "hit_at_3": false,
+      "expected": "二、电机（三相异步电机 / 变频电机）",
+      "retrieved": [
+        "案例 04｜电机轴承温度过高",
+        "案例 05｜电机振动超标",
+        "案例 08｜变频电机轴承频繁损坏（电蚀）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-065",
+      "hit_at_3": true,
+      "expected": "三、PLC 控制柜",
+      "retrieved": [
+        "案例 19｜PLC 柜高温频繁重启",
+        "案例 45｜温度显示异常",
+        "三、PLC 控制柜"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-066",
+      "hit_at_3": false,
+      "expected": "四、伺服驱动器",
+      "retrieved": [
+        "案例 25｜编码器报警",
+        "案例 21｜伺服使能即报过流",
+        "案例 43｜增量编码器丢脉冲"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-067",
+      "hit_at_3": false,
+      "expected": "五、传感器（接近/光电/编码器/过程仪表）",
+      "retrieved": [
+        "案例 43｜增量编码器丢脉冲",
+        "案例 27｜定位精度超差",
+        "案例 25｜编码器报警"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-068",
+      "hit_at_3": true,
+      "expected": "异常记录与闭环",
+      "retrieved": [
+        "异常记录与闭环",
+        "异常处理闭环",
+        "一、日点检记录示例（2025-08-02 早班）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-069",
+      "hit_at_3": false,
+      "expected": "一、备件安全库存总表（27 项）",
+      "retrieved": [
+        "案例 25｜编码器报警",
+        "案例 44｜绝对值编码器数据跳变",
+        "案例 26｜伺服飞车"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-070",
+      "hit_at_3": false,
+      "expected": "一、备件安全库存总表（27 项）",
+      "retrieved": [
+        "案例 21｜伺服使能即报过流",
+        "案例 13｜PLC 数字量输入信号丢失",
+        "案例 15｜模拟量输入漂移跳变"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-071",
+      "hit_at_3": true,
+      "expected": "电气安全红线十条（一页纸）",
+      "retrieved": [
+        "电气安全红线十条（一页纸）",
+        "电气设备应急预案",
+        "电气设备管理制度汇编"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-072",
+      "hit_at_3": true,
+      "expected": "检修作业票 / 停送电操作票 票样",
+      "retrieved": [
+        "检修作业票 / 停送电操作票 票样",
+        "电气设备管理制度汇编",
+        "设备台账（示例）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-073",
+      "hit_at_3": true,
+      "expected": "样式一：检修作业票（二类票，示例填写）",
+      "retrieved": [
+        "样式一：检修作业票（二类票，示例填写）",
+        "第三条 作业票分类",
+        "第二条 适用范围"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-074",
+      "hit_at_3": true,
+      "expected": "样式二：停送电操作票（示例填写）",
+      "retrieved": [
+        "样式二：停送电操作票（示例填写）",
+        "第三条 操作票填写",
+        "样式一：检修作业票（二类票，示例填写）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-075",
+      "hit_at_3": true,
+      "expected": "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+      "retrieved": [
+        "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+        "电机烧毁应急演练方案",
+        "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-076",
+      "hit_at_3": true,
+      "expected": "一、演练概况",
+      "retrieved": [
+        "一、演练概况",
+        "一、演练概况",
+        "电机烧毁应急演练方案"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-077",
+      "hit_at_3": true,
+      "expected": "二、时间线记录与 MTTR 构成复算",
+      "retrieved": [
+        "二、时间线记录与 MTTR 构成复算",
+        "二、时间线记录与 MTTR 构成复算",
+        "二、时间线记录与 MTTR 构成复算"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-078",
+      "hit_at_3": true,
+      "expected": "三、亮点（做得好的 3 条）",
+      "retrieved": [
+        "三、亮点（做得好的 3 条）",
+        "三、亮点（做得好的 3 条）",
+        "三、亮点（做得好的 3 条）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-079",
+      "hit_at_3": true,
+      "expected": "四、问题与不足（对照评估表逐条）",
+      "retrieved": [
+        "四、问题与不足（对照评估表逐条）",
+        "四、问题与不足（对照评估表逐条）",
+        "四、问题与不足（对照评估表逐条）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-080",
+      "hit_at_3": true,
+      "expected": "五、预案与资源改进",
+      "retrieved": [
+        "五、预案与资源改进",
+        "五、预案与资源改进",
+        "五、预案与资源改进"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-081",
+      "hit_at_3": true,
+      "expected": "六、经验反馈",
+      "retrieved": [
+        "六、经验反馈",
+        "六、经验反馈",
+        "六、经验反馈"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-082",
+      "hit_at_3": true,
+      "expected": "七、签审",
+      "retrieved": [
+        "七、签审",
+        "七、签审",
+        "七、签审"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-083",
+      "hit_at_3": true,
+      "expected": "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+      "retrieved": [
+        "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+        "电机烧毁应急演练方案",
+        "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-084",
+      "hit_at_3": true,
+      "expected": "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+      "retrieved": [
+        "电气设备应急预案",
+        "案例 11｜CPU 报 SF/ERR 红灯停机",
+        "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-085",
+      "hit_at_3": true,
+      "expected": "一、演练概况",
+      "retrieved": [
+        "一、演练概况",
+        "一、演练概况",
+        "一、演练概况"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-086",
+      "hit_at_3": true,
+      "expected": "二、时间线记录与 MTTR 构成复算",
+      "retrieved": [
+        "二、时间线记录与 MTTR 构成复算",
+        "二、时间线记录与 MTTR 构成复算",
+        "二、时间线记录与 MTTR 构成复算"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-087",
+      "hit_at_3": true,
+      "expected": "三、亮点（做得好的 3 条）",
+      "retrieved": [
+        "三、亮点（做得好的 3 条）",
+        "三、亮点（做得好的 3 条）",
+        "备件安全库存表"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-088",
+      "hit_at_3": true,
+      "expected": "四、问题与不足（对照评估表逐条）",
+      "retrieved": [
+        "四、问题与不足（对照评估表逐条）",
+        "四、问题与不足（对照评估表逐条）",
+        "四、问题与不足（对照评估表逐条）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-089",
+      "hit_at_3": true,
+      "expected": "五、预案与资源改进",
+      "retrieved": [
+        "五、预案与资源改进",
+        "五、预案与资源改进",
+        "五、预案与资源改进"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-090",
+      "hit_at_3": true,
+      "expected": "六、经验反馈",
+      "retrieved": [
+        "六、经验反馈",
+        "六、经验反馈",
+        "六、经验反馈"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-091",
+      "hit_at_3": true,
+      "expected": "七、签审",
+      "retrieved": [
+        "七、签审",
+        "七、签审",
+        "七、签审"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-092",
+      "hit_at_3": true,
+      "expected": "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+      "retrieved": [
+        "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+        "电机烧毁应急演练方案",
+        "附：评估得分表（对照《电机烧毁应急演练方案》第八节）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-093",
+      "hit_at_3": true,
+      "expected": "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+      "retrieved": [
+        "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+        "电气设备应急预案",
+        "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-094",
+      "hit_at_3": true,
+      "expected": "一、演练概况",
+      "retrieved": [
+        "一、演练概况",
+        "一、演练概况",
+        "一、演练概况"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-095",
+      "hit_at_3": true,
+      "expected": "二、时间线记录与 MTTR 构成复算",
+      "retrieved": [
+        "二、时间线记录与 MTTR 构成复算",
+        "二、时间线记录与 MTTR 构成复算",
+        "二、时间线记录与 MTTR 构成复算"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-096",
+      "hit_at_3": true,
+      "expected": "三、亮点（做得好的 3 条）",
+      "retrieved": [
+        "三、亮点（做得好的 3 条）",
+        "三、亮点（做得好的 3 条）",
+        "三、亮点（做得好的 3 条）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-097",
+      "hit_at_3": true,
+      "expected": "四、问题与不足（对照评估表逐条）",
+      "retrieved": [
+        "四、问题与不足（对照评估表逐条）",
+        "四、问题与不足（对照评估表逐条）",
+        "四、问题与不足（对照评估表逐条）"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-098",
+      "hit_at_3": true,
+      "expected": "五、预案与资源改进",
+      "retrieved": [
+        "五、预案与资源改进",
+        "五、预案与资源改进",
+        "五、预案与资源改进"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-099",
+      "hit_at_3": true,
+      "expected": "六、经验反馈",
+      "retrieved": [
+        "六、经验反馈",
+        "六、经验反馈",
+        "六、经验反馈"
+      ]
+    },
+    {
+      "test_id": "GOLDEN-100",
+      "hit_at_3": true,
+      "expected": "七、签审",
+      "retrieved": [
+        "七、签审",
+        "七、签审",
+        "七、签审"
+      ]
+    }
+  ],
+  "limitation": "本地关键词代理评测不是Ragas/真实LLM评测；Golden样本须专家抽检签核后方可用于生产门禁。",
+  "created_at": "2026-11-27T05:31:56+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "project_version": "0.1.0",
+  "environment": "local-mock",
+  "retrieval": {
+    "version": "hybrid-v1",
+    "top_k_dense": 20,
+    "top_k_sparse": 20,
+    "top_k_final": 3,
+    "rrf_k": 60,
+    "chunk_size": 1200,
+    "overlap": 150,
+    "embedding_provider": "local-token-proxy",
+    "embedding_model": "BAAI/bge-large-zh-v1.5",
+    "embedding_dimension": 1024,
+    "reranker_provider": "disabled-local-fallback"
+  },
+  "agent": {
+    "confidence_threshold": 0.75,
+    "max_steps": 20,
+    "max_tool_calls": 15,
+    "max_handoffs": 8,
+    "require_supervisor_approval_for_write": true,
+    "mock_live_data": true
+  },
+  "scada": {
+    "base_url": "http://localhost:8080",
+    "timeout_seconds": 5,
+    "retries": 2,
+    "xids": [
+      "DP_INVERTER_01_DC_VOLT",
+      "DP_INVERTER_01_TEMP",
+      "DP_INVERTER_01_FREQ",
+      "DP_MOTOR_01_TEMP"
+    ]
+  },
+  "storage": {
+    "mode": "local-jsonl",
+    "mysql_enabled": false,
+    "mongodb_enabled": false,
+    "redis_enabled": false,
+    "vector_db": "local-jsonl",
+    "graph_db": "local-jsonl"
+  }
+}

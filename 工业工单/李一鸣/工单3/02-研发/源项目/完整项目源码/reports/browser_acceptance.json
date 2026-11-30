@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "viewport": "desktop",
+      "title": "工业设备诊断与工单 Agent",
+      "body_text": "IA\n工业设备诊断\n知识检索与工单闭环\n工作台\n⌕\n故障诊断\n▤\n知识资产\n▣\n工单管理\n⌁\nTrace 与 Badcase\n✓\n质量门禁\n本地演示环境\n\nSCADA / ERP / EAM 均未连接\n示例读数仅用于流程演示\n\n故障诊断 / 工业设备运维 Agent\n登录\nLOCAL MOCK\n一线技师\n维修主管\n专家审核员\n故障诊断工作台\n\n检索证据、现场数据状态、安全校验与工单建议集中查看。\n\n无真实现场连接\n运行基线对照\n知识 Chunk\n203\n来源哈希可追溯\n知识图谱关系\n见图谱资产\n需专家复核后入正式图谱\n诊断 Trace\n6\n逐节点记录\n待处理 Badcase\n0\n与 Trace 关联\n技师故障提报\n黑话改写 + 安全过滤\nERR04 变频器过流\nKM1 接触器异常\nPLC 从站掉线\n电机温度过高\n全厂失电应急\n故障描述\n设备编号\n生产基地\n华东\n华南\n西南\n增强检索\nDen",
+      "scroll_width": 1440,
+      "viewport_width": 1440,
+      "diagnosis_rendered": true
+    },
+    {
+      "viewport": "mobile",
+      "title": "工业设备诊断与工单 Agent",
+      "body_text": "⌕\n故障诊断\n▤\n知识资产\n▣\n工单管理\n⌁\nTrace 与 Badcase\n✓\n质量门禁\n故障诊断 / 工业设备运维 Agent\n登录\nLOCAL MOCK\n一线技师\n维修主管\n专家审核员\n故障诊断工作台\n\n检索证据、现场数据状态、安全校验与工单建议集中查看。\n\n无真实现场连接\n运行基线对照\n知识 Chunk\n203\n来源哈希可追溯\n知识图谱关系\n见图谱资产\n需专家复核后入正式图谱\n诊断 Trace\n7\n逐节点记录\n待处理 Badcase\n0\n与 Trace 关联\n技师故障提报\n黑话改写 + 安全过滤\nERR04 变频器过流\nKM1 接触器异常\nPLC 从站掉线\n电机温度过高\n全厂失电应急\n故障描述\n设备编号\n生产基地\n华东\n华南\n西南\n增强检索\nDense 基线\n开始诊断\nERR04（知识库证据缺口）\nEQ-PORT-CRANE-03 · ERR04 · b2498e2e348f417",
+      "scroll_width": 390,
+      "viewport_width": 390,
+      "diagnosis_rendered": true
+    }
+  ],
+  "screenshots": [
+    "D:\\工单\\工单3\\reports\\screenshots\\desktop.png",
+    "D:\\工单\\工单3\\reports\\screenshots\\mobile.png"
+  ]
+}

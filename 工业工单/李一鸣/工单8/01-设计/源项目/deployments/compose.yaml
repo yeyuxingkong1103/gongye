@@ -1,0 +1,59 @@
+name: industrial-agent
+services:
+  agent:
+    image: industrial-agent:${RELEASE_TAG:?Set RELEASE_TAG}-g${GIT_SHORT_SHA:?Set GIT_SHORT_SHA}
+    build:
+      context: ..
+      dockerfile: deployments/docker/Dockerfile
+      args:
+        GIT_COMMIT: ${GIT_COMMIT:?Set GIT_COMMIT}
+    environment:
+      AGENT_BIND_HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - ../data/derived:/opt/industrial-agent/data/derived:ro
+      - ../data/runtime:/opt/industrial-agent/data/runtime
+    restart: unless-stopped
+    networks: [backend]
+  mysql:
+    image: mysql:8.4.3
+    profiles: [stores]
+    environment:
+      MYSQL_DATABASE: industrial_agent
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Provide a secret via env}
+    volumes:
+      - ../data/mysql:/var/lib/mysql
+      - ./migrations:/docker-entrypoint-initdb.d:ro
+    networks: [backend]
+  mongo:
+    image: mongo:7.0.16
+    profiles: [stores]
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:?Provide MONGO_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:?Provide a secret via env}
+    volumes: ["../data/mongo:/data/db"]
+    networks: [backend]
+  redis:
+    image: redis:7.4.1
+    profiles: [stores]
+    command: ["redis-server","--appendonly","yes","--requirepass","${REDIS_PASSWORD:?Provide REDIS_PASSWORD}"]
+    volumes: ["../data/redis:/data"]
+    networks: [backend]
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    profiles: [stores]
+    environment:
+      QDRANT__SERVICE__API_KEY: ${QDRANT_API_KEY:?Provide a secret via env}
+    volumes: ["../data/qdrant:/qdrant/storage"]
+    networks: [backend]
+  neo4j:
+    image: neo4j:5.26.0
+    profiles: [stores]
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Provide NEO4J_PASSWORD}
+    volumes: ["../data/neo4j:/data"]
+    networks: [backend]
+networks:
+  backend:
+    internal: true

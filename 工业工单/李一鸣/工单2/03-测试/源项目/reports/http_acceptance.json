@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "name": "ERR04 evidence gap",
+      "passed": true
+    },
+    {
+      "name": "unauthenticated forged role blocked",
+      "passed": true
+    },
+    {
+      "name": "authenticated draft",
+      "passed": true
+    },
+    {
+      "name": "technician forged supervisor body blocked",
+      "passed": true
+    },
+    {
+      "name": "evidence gap cannot dispatch",
+      "passed": true
+    },
+    {
+      "name": "simulated dispatch with approval",
+      "passed": true
+    },
+    {
+      "name": "start",
+      "passed": true
+    },
+    {
+      "name": "feedback redaction",
+      "passed": true
+    },
+    {
+      "name": "expert role review simulation",
+      "passed": true
+    }
+  ],
+  "check_count": 9,
+  "status": "PASS",
+  "load_test": {
+    "environment": "local proxy search only, no LLM",
+    "requests": 40,
+    "concurrency": 8,
+    "success": 40,
+    "elapsed_seconds": 4.288092299946584,
+    "requests_per_second": 9.32815741874266,
+    "p50_ms": 822.4512500455603,
+    "p95_ms": 1192.18999997247,
+    "production_concurrency_gain": null
+  },
+  "at": 1795756002.447889
+}

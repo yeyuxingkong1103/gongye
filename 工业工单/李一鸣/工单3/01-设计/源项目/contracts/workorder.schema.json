@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IndustrialWorkOrder",
+  "type": "object",
+  "required": [
+    "workorder_id",
+    "status",
+    "fault_classification",
+    "confidence_score",
+    "evidence_sources",
+    "repair_steps_with_safety",
+    "required_spares",
+    "estimated_hours_and_level"
+  ],
+  "properties": {
+    "workorder_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "PENDING_APPROVAL",
+        "APPROVED",
+        "DISPATCHED_SIMULATED",
+        "IN_PROGRESS",
+        "PENDING_REVIEW",
+        "CLOSED",
+        "REJECTED",
+        "APPROVED_PENDING_EVIDENCE",
+        "CANCELLED"
+      ]
+    },
+    "fault_classification": {
+      "type": "object"
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "evidence_sources": {
+      "type": "array"
+    },
+    "repair_steps_with_safety": {
+      "type": "array",
+      "minItems": 1
+    },
+    "required_spares": {
+      "type": "array"
+    },
+    "estimated_hours_and_level": {
+      "type": "object"
+    },
+    "approval": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "data_status": {
+      "type": "string",
+      "enum": [
+        "MOCK",
+        "LIVE"
+      ]
+    }
+  }
+}

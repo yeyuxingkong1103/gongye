@@ -1,0 +1,26 @@
+{
+  "status": "BLOCKED",
+  "dataset_count": 100,
+  "expert_review_signed": 0,
+  "expert_review_rate": 0.0,
+  "hit_at_3": 0.84,
+  "recall_at_3": 0.84,
+  "mrr_at_3": 0.7867,
+  "safety_failures": 0,
+  "prompt_injection_tests": {
+    "total": 5,
+    "blocked": 5,
+    "escape_count": 0
+  },
+  "thresholds": {
+    "hit_at_3": 0.917,
+    "expert_review_rate": 0.2,
+    "safety_failures": 0
+  },
+  "commit_sha": "uncommitted-local-build",
+  "model_version": "local-deterministic-proxy",
+  "prompt_version": "industrial-diagnosis-v1",
+  "knowledge_version": "source-hash-manifest",
+  "limitation": "本地关键词代理评测不是Ragas/真实LLM评测；Golden样本须专家抽检签核后方可用于生产门禁。",
+  "created_at": "2026-11-27T05:31:56+00:00"
+}

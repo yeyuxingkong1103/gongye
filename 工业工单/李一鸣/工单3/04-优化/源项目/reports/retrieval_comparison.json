@@ -1,0 +1,3031 @@
+{
+  "dataset_count": 100,
+  "metrics": {
+    "baseline": {
+      "hit_at_3": 0.41,
+      "mrr_at_3": 0.3466666666666666,
+      "p50_ms": 95.63,
+      "p95_ms": 144.54
+    },
+    "hybrid": {
+      "hit_at_3": 0.84,
+      "mrr_at_3": 0.7866666666666667,
+      "p50_ms": 95.28,
+      "p95_ms": 132.73
+    },
+    "cache": {
+      "hit_rate": 1.0,
+      "average_elapsed_ms": 0.0822,
+      "token_savings": null,
+      "note": "本地确定性代理未调用LLM；无真实Token账单，不能报告Token成本下降15%。"
+    }
+  },
+  "badcase_count": 59,
+  "limitations": [
+    "本地词项代理，不是BGE模型结果。",
+    "基线固定500字符/重叠50，增强使用锚点块；两者均非真实BGE，不能作为工单02生产基线证明。",
+    "测试集为来源摘录生成，存在检索容易度偏高，待专家校订。"
+  ],
+  "detail": [
+    {
+      "test_id": "GOLDEN-001",
+      "query": "現場报修：电机启动即跳闸，涉及案例 01｜电机启动即跳闸，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 01｜电机启动即跳闸",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 57.05,
+        "retrieved": [
+          "快速检索索引",
+          "50 个工厂常见电气故障案例库",
+          "案例 06｜绕组绝缘电阻偏低"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 29.05,
+        "retrieved": [
+          "案例 01｜电机启动即跳闸",
+          "案例 07｜星三角启动切换瞬间跳闸",
+          "案例 06｜绕组绝缘电阻偏低"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-002",
+      "query": "現場报修：电机缺相运行，涉及案例 02｜电机缺相运行，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 02｜电机缺相运行",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.18,
+        "retrieved": [
+          "快速检索索引",
+          "50 个工厂常见电气故障案例库",
+          "案例 01｜电机启动即跳闸"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.07,
+        "retrieved": [
+          "案例 02｜电机缺相运行",
+          "案例 01｜电机启动即跳闸",
+          "案例 06｜绕组绝缘电阻偏低"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-003",
+      "query": "現場报修：三相电流不平衡，涉及案例 03｜三相电流不平衡，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 03｜三相电流不平衡",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.71,
+        "retrieved": [
+          "案例 01｜电机启动即跳闸",
+          "表头信息",
+          "50 个工厂常见电气故障案例库"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.91,
+        "retrieved": [
+          "案例 03｜三相电流不平衡",
+          "案例 23｜伺服报欠压",
+          "案例 24｜伺服过载/过热"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-004",
+      "query": "現場报修：电机轴承温度过高，涉及案例 04｜电机轴承温度过高，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 04｜电机轴承温度过高",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.07,
+        "retrieved": [
+          "案例 03｜三相电流不平衡",
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.03,
+        "retrieved": [
+          "案例 04｜电机轴承温度过高",
+          "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "案例 05｜电机振动超标"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-005",
+      "query": "現場报修：电机振动超标，涉及案例 05｜电机振动超标，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 05｜电机振动超标",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 31.67,
+        "retrieved": [
+          "案例 04｜电机轴承温度过高",
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 25.88,
+        "retrieved": [
+          "案例 05｜电机振动超标",
+          "案例 06｜绕组绝缘电阻偏低",
+          "案例 01｜电机启动即跳闸"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-006",
+      "query": "現場报修：绕组绝缘电阻偏低，涉及案例 06｜绕组绝缘电阻偏低，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 06｜绕组绝缘电阻偏低",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 31.02,
+        "retrieved": [
+          "案例 04｜电机轴承温度过高",
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.6,
+        "retrieved": [
+          "案例 06｜绕组绝缘电阻偏低",
+          "案例 01｜电机启动即跳闸",
+          "案例 29｜再生电阻过热烧毁"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-007",
+      "query": "現場报修：星三角启动切换瞬间跳闸，涉及案例 07｜星三角启动切换瞬间跳闸，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 07｜星三角启动切换瞬间跳闸",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 30.39,
+        "retrieved": [
+          "案例 06｜绕组绝缘电阻偏低",
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.26,
+        "retrieved": [
+          "案例 07｜星三角启动切换瞬间跳闸",
+          "案例 01｜电机启动即跳闸",
+          "案例 26｜伺服飞车"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-008",
+      "query": "現場报修：变频电机轴承频繁损坏（电蚀），涉及案例 08｜变频电机轴承频繁损坏（电蚀），请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 29.96,
+        "retrieved": [
+          "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "案例 06｜绕组绝缘电阻偏低",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.0,
+        "retrieved": [
+          "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "案例 04｜电机轴承温度过高",
+          "案例 05｜电机振动超标"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-009",
+      "query": "現場报修：电机接线盒端子烧黑，涉及案例 09｜电机接线盒端子烧黑，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 09｜电机接线盒端子烧黑",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 33.84,
+        "retrieved": [
+          "快速检索索引",
+          "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "案例 01｜电机启动即跳闸"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.93,
+        "retrieved": [
+          "案例 09｜电机接线盒端子烧黑",
+          "案例 01｜电机启动即跳闸",
+          "案例 02｜电机缺相运行"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.05,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-010",
+      "query": "現場报修：绕线式电机集电环冒火花，涉及Ra1，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 10｜绕线式电机集电环冒火花",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 33.0,
+        "retrieved": [
+          "案例 09｜电机接线盒端子烧黑",
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 25.84,
+        "retrieved": [
+          "案例 10｜绕线式电机集电环冒火花",
+          "案例 06｜绕组绝缘电阻偏低",
+          "案例 01｜电机启动即跳闸"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-011",
+      "query": "現場报修：CPU 报 SF/ERR 红灯停机，涉及ET200，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 11｜CPU 报 SF/ERR 红灯停机",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 30.8,
+        "retrieved": [
+          "案例 11｜CPU 报 SF/ERR 红灯停机",
+          "50 个工厂常见电气故障案例库",
+          "案例 09｜电机接线盒端子烧黑"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.41,
+        "retrieved": [
+          "案例 11｜CPU 报 SF/ERR 红灯停机",
+          "案例 17｜扩展模块无法识别",
+          "案例 19｜PLC 柜高温频繁重启"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-012",
+      "query": "現場报修：PLC 数字量输出点不动作，涉及案例 12｜PLC 数字量输出点不动作，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 12｜PLC 数字量输出点不动作",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 31.95,
+        "retrieved": [
+          "案例 12｜PLC 数字量输出点不动作",
+          "案例 11｜CPU 报 SF/ERR 红灯停机",
+          "50 个工厂常见电气故障案例库"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 30.13,
+        "retrieved": [
+          "案例 12｜PLC 数字量输出点不动作",
+          "案例 13｜PLC 数字量输入信号丢失",
+          "案例 18｜输出公共端熔丝熔断整排失效"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-013",
+      "query": "現場报修：PLC 数字量输入信号丢失，涉及案例 13｜PLC 数字量输入信号丢失，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 13｜PLC 数字量输入信号丢失",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 28.99,
+        "retrieved": [
+          "案例 12｜PLC 数字量输出点不动作",
+          "50 个工厂常见电气故障案例库",
+          "案例 13｜PLC 数字量输入信号丢失"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.86,
+        "retrieved": [
+          "案例 13｜PLC 数字量输入信号丢失",
+          "案例 15｜模拟量输入漂移跳变",
+          "案例 20｜变频器运行时 PLC 输入误动作"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-014",
+      "query": "現場报修：PLC 掉电后数据丢失，涉及S7，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 14｜PLC 掉电后数据丢失",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.39,
+        "retrieved": [
+          "案例 13｜PLC 数字量输入信号丢失",
+          "50 个工厂常见电气故障案例库",
+          "案例 12｜PLC 数字量输出点不动作"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 25.96,
+        "retrieved": [
+          "案例 14｜PLC 掉电后数据丢失",
+          "案例 44｜绝对值编码器数据跳变",
+          "案例 26｜伺服飞车"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-015",
+      "query": "現場报修：模拟量输入漂移跳变，涉及案例 15｜模拟量输入漂移跳变，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 15｜模拟量输入漂移跳变",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 30.73,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引",
+          "案例 13｜PLC 数字量输入信号丢失"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.62,
+        "retrieved": [
+          "案例 15｜模拟量输入漂移跳变",
+          "案例 35｜总线传输模拟量偶发跳满量程",
+          "案例 13｜PLC 数字量输入信号丢失"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-016",
+      "query": "現場报修：PLC 扫描周期过长，涉及案例 16｜PLC 扫描周期过长，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 16｜PLC 扫描周期过长",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 29.91,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 15｜模拟量输入漂移跳变",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.63,
+        "retrieved": [
+          "案例 16｜PLC 扫描周期过长",
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 14｜PLC 掉电后数据丢失"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-017",
+      "query": "現場报修：扩展模块无法识别，涉及IP54，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 17｜扩展模块无法识别",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 29.66,
+        "retrieved": [
+          "案例 16｜PLC 扫描周期过长",
+          "50 个工厂常见电气故障案例库",
+          "案例 39｜网络广播风暴致采集中断"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.47,
+        "retrieved": [
+          "案例 17｜扩展模块无法识别",
+          "案例 40｜新增远程 IO 站无法组态",
+          "案例 36｜核心交换机故障整网瘫痪"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-018",
+      "query": "現場报修：输出公共端熔丝熔断整排失效，涉及案例 18｜输出公共端熔丝熔断整排失效，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 18｜输出公共端熔丝熔断整排失效",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 29.77,
+        "retrieved": [
+          "案例 16｜PLC 扫描周期过长",
+          "50 个工厂常见电气故障案例库",
+          "案例 11｜CPU 报 SF/ERR 红灯停机"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 30.27,
+        "retrieved": [
+          "案例 18｜输出公共端熔丝熔断整排失效",
+          "案例 12｜PLC 数字量输出点不动作",
+          "案例 47｜液位开关误报水泵频繁启停"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-019",
+      "query": "現場报修：PLC 柜高温频繁重启，涉及案例 19｜PLC 柜高温频繁重启，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 19｜PLC 柜高温频繁重启",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 29.49,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 18｜输出公共端熔丝熔断整排失效",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.25,
+        "retrieved": [
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 47｜液位开关误报水泵频繁启停",
+          "案例 13｜PLC 数字量输入信号丢失"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-020",
+      "query": "現場报修：变频器运行时 PLC 输入误动作，涉及案例 20｜变频器运行时 PLC 输入误动作，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 20｜变频器运行时 PLC 输入误动作",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 33.88,
+        "retrieved": [
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 18｜输出公共端熔丝熔断整排失效",
+          "50 个工厂常见电气故障案例库"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.03,
+        "retrieved": [
+          "案例 20｜变频器运行时 PLC 输入误动作",
+          "案例 13｜PLC 数字量输入信号丢失",
+          "案例 08｜变频电机轴承频繁损坏（电蚀）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-021",
+      "query": "現場报修：伺服使能即报过流，涉及案例 21｜伺服使能即报过流，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 21｜伺服使能即报过流",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 30.82,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 29｜再生电阻过热烧毁"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.46,
+        "retrieved": [
+          "案例 21｜伺服使能即报过流",
+          "案例 30｜使能即报过载且电机不转",
+          "案例 26｜伺服飞车"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-022",
+      "query": "現場报修：减速时直流母线过压，涉及案例 22｜减速时直流母线过压，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 22｜减速时直流母线过压",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 31.45,
+        "retrieved": [
+          "案例 21｜伺服使能即报过流",
+          "50 个工厂常见电气故障案例库",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.11,
+        "retrieved": [
+          "案例 22｜减速时直流母线过压",
+          "案例 03｜三相电流不平衡",
+          "案例 35｜总线传输模拟量偶发跳满量程"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-023",
+      "query": "現場报修：伺服报欠压，涉及案例 23｜伺服报欠压，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 23｜伺服报欠压",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 34.24,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 22｜减速时直流母线过压",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.11,
+        "retrieved": [
+          "案例 23｜伺服报欠压",
+          "案例 21｜伺服使能即报过流",
+          "案例 28｜伺服低速抖动异响"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-024",
+      "query": "現場报修：伺服过载/过热，涉及案例 24｜伺服过载/过热，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 24｜伺服过载/过热",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 33.09,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 22｜减速时直流母线过压",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.04,
+        "retrieved": [
+          "案例 24｜伺服过载/过热",
+          "案例 30｜使能即报过载且电机不转",
+          "案例 23｜伺服报欠压"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-025",
+      "query": "現場报修：编码器报警，涉及案例 25｜编码器报警，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 25｜编码器报警",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 35.74,
+        "retrieved": [
+          "案例 24｜伺服过载/过热",
+          "案例 42｜光电开关漏检",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.16,
+        "retrieved": [
+          "案例 25｜编码器报警",
+          "案例 44｜绝对值编码器数据跳变",
+          "案例 43｜增量编码器丢脉冲"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-026",
+      "query": "現場报修：伺服飞车，涉及案例 26｜伺服飞车，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 26｜伺服飞车",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 33.21,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "二、示例月度统计表（2025 年 8 月，示例）",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.28,
+        "retrieved": [
+          "案例 26｜伺服飞车",
+          "案例 23｜伺服报欠压",
+          "案例 21｜伺服使能即报过流"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-027",
+      "query": "現場报修：定位精度超差，涉及案例 27｜定位精度超差，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 27｜定位精度超差",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 33.6,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 26｜伺服飞车",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.07,
+        "retrieved": [
+          "案例 27｜定位精度超差",
+          "案例 17｜扩展模块无法识别",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-028",
+      "query": "現場报修：伺服低速抖动异响，涉及案例 28｜伺服低速抖动异响，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 28｜伺服低速抖动异响",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.45,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 27｜定位精度超差",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.45,
+        "retrieved": [
+          "案例 28｜伺服低速抖动异响",
+          "案例 26｜伺服飞车",
+          "案例 23｜伺服报欠压"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-029",
+      "query": "現場报修：再生电阻过热烧毁，涉及案例 29｜再生电阻过热烧毁，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 29｜再生电阻过热烧毁",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 29.66,
+        "retrieved": [
+          "案例 27｜定位精度超差",
+          "50 个工厂常见电气故障案例库",
+          "案例 29｜再生电阻过热烧毁"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 31.03,
+        "retrieved": [
+          "案例 29｜再生电阻过热烧毁",
+          "案例 22｜减速时直流母线过压",
+          "案例 02｜电机缺相运行"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-030",
+      "query": "現場报修：使能即报过载且电机不转，涉及案例 30｜使能即报过载且电机不转，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 30｜使能即报过载且电机不转",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.49,
+        "retrieved": [
+          "案例 29｜再生电阻过热烧毁",
+          "50 个工厂常见电气故障案例库",
+          "快速检索索引"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 31.08,
+        "retrieved": [
+          "案例 30｜使能即报过载且电机不转",
+          "案例 21｜伺服使能即报过流",
+          "案例 06｜绕组绝缘电阻偏低"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-031",
+      "query": "現場报修：PROFIBUS 从站周期性掉站，涉及OB86，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 31｜PROFIBUS 从站周期性掉站",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 30.84,
+        "retrieved": [
+          "案例 30｜使能即报过载且电机不转",
+          "50 个工厂常见电气故障案例库",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.52,
+        "retrieved": [
+          "案例 31｜PROFIBUS 从站周期性掉站",
+          "案例 33｜Modbus RTU 通讯超时",
+          "案例 32｜PROFINET 通讯中断"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-032",
+      "query": "現場报修：PROFINET 通讯中断，涉及RJ45，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 32｜PROFINET 通讯中断",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 29.53,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 30｜使能即报过载且电机不转",
+          "案例 32｜PROFINET 通讯中断"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.66,
+        "retrieved": [
+          "案例 32｜PROFINET 通讯中断",
+          "案例 16｜PLC 扫描周期过长",
+          "案例 39｜网络广播风暴致采集中断"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-033",
+      "query": "現場报修：Modbus RTU 通讯超时，涉及案例 33｜Modbus RTU 通讯超时，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 33｜Modbus RTU 通讯超时",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 31.36,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 32｜PROFINET 通讯中断",
+          "案例 30｜使能即报过载且电机不转"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.28,
+        "retrieved": [
+          "案例 33｜Modbus RTU 通讯超时",
+          "案例 16｜PLC 扫描周期过长",
+          "案例 32｜PROFINET 通讯中断"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-034",
+      "query": "現場报修：上位机与 PLC 以太网丢包，涉及案例 34｜上位机与 PLC 以太网丢包，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 34｜上位机与 PLC 以太网丢包",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 29.56,
+        "retrieved": [
+          "50 个工厂常见电气故障案例库",
+          "案例 33｜Modbus RTU 通讯超时",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.33,
+        "retrieved": [
+          "案例 34｜上位机与 PLC 以太网丢包",
+          "案例 13｜PLC 数字量输入信号丢失",
+          "案例 16｜PLC 扫描周期过长"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-035",
+      "query": "現場报修：总线传输模拟量偶发跳满量程，涉及案例 35｜总线传输模拟量偶发跳满量程，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 35｜总线传输模拟量偶发跳满量程",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 31.9,
+        "retrieved": [
+          "案例 33｜Modbus RTU 通讯超时",
+          "50 个工厂常见电气故障案例库",
+          "案例 35｜总线传输模拟量偶发跳满量程"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 30.02,
+        "retrieved": [
+          "案例 35｜总线传输模拟量偶发跳满量程",
+          "案例 17｜扩展模块无法识别",
+          "案例 31｜PROFIBUS 从站周期性掉站"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-036",
+      "query": "現場报修：核心交换机故障整网瘫痪，涉及案例 36｜核心交换机故障整网瘫痪，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 36｜核心交换机故障整网瘫痪",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 35.4,
+        "retrieved": [
+          "案例 35｜总线传输模拟量偶发跳满量程",
+          "50 个工厂常见电气故障案例库",
+          "案例 38｜RS485 中继器损坏远端失联"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 27.4,
+        "retrieved": [
+          "案例 36｜核心交换机故障整网瘫痪",
+          "案例 39｜网络广播风暴致采集中断",
+          "案例 34｜上位机与 PLC 以太网丢包"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.04,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-037",
+      "query": "現場报修：光纤链路告警时通时断，涉及案例 37｜光纤链路告警时通时断，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 37｜光纤链路告警时通时断",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 31.08,
+        "retrieved": [
+          "案例 36｜核心交换机故障整网瘫痪",
+          "50 个工厂常见电气故障案例库",
+          "二、示例月度统计表（2025 年 8 月，示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 31.08,
+        "retrieved": [
+          "案例 37｜光纤链路告警时通时断",
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 17｜扩展模块无法识别"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.03,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-038",
+      "query": "現場报修：RS485 中继器损坏远端失联，涉及RS485，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 38｜RS485 中继器损坏远端失联",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 29.44,
+        "retrieved": [
+          "案例 36｜核心交换机故障整网瘫痪",
+          "案例 38｜RS485 中继器损坏远端失联",
+          "50 个工厂常见电气故障案例库"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 26.98,
+        "retrieved": [
+          "案例 38｜RS485 中继器损坏远端失联",
+          "案例 17｜扩展模块无法识别",
+          "案例 30｜使能即报过载且电机不转"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-039",
+      "query": "現場报修：网络广播风暴致采集中断，涉及案例 39｜网络广播风暴致采集中断，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 39｜网络广播风暴致采集中断",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 32.43,
+        "retrieved": [
+          "案例 38｜RS485 中继器损坏远端失联",
+          "50 个工厂常见电气故障案例库",
+          "案例 35｜总线传输模拟量偶发跳满量程"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.73,
+        "retrieved": [
+          "案例 39｜网络广播风暴致采集中断",
+          "案例 36｜核心交换机故障整网瘫痪",
+          "案例 34｜上位机与 PLC 以太网丢包"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.04,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-040",
+      "query": "現場报修：新增远程 IO 站无法组态，涉及ET200，请按案例证据说明排查原因和处理依据。",
+      "expected": "案例 40｜新增远程 IO 站无法组态",
+      "category": "precision_code_or_component",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 31.83,
+        "retrieved": [
+          "案例 39｜网络广播风暴致采集中断",
+          "50 个工厂常见电气故障案例库",
+          "案例 33｜Modbus RTU 通讯超时"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 28.21,
+        "retrieved": [
+          "案例 40｜新增远程 IO 站无法组态",
+          "案例 11｜CPU 报 SF/ERR 红灯停机",
+          "案例 33｜Modbus RTU 通讯超时"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.02,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-041",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供应商 | ABC |",
+      "expected": "一、备件安全库存总表（27 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 89.84,
+        "retrieved": [
+          "备件安全库存表",
+          "一、备件安全库存总表（27 项）",
+          "核心业务流程"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 117.28,
+        "retrieved": [
+          "一、备件安全库存总表（27 项）",
+          "备件安全库存表",
+          "六、备件调用流程"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.1,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-042",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 21 | 柜顶轴流风扇 | 380V Φ120 带滤网整套 | 通用 | 套 | 6 | 3 | 7 | 柜体配套商 | C |",
+      "expected": "一、备件安全库存总表（27 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 120.31,
+        "retrieved": [
+          "一、备件安全库存总表（27 项）",
+          "五、保养工时测算示例（模拟测算）",
+          "点检记录台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 94.45,
+        "retrieved": [
+          "案例 19｜PLC 柜高温频繁重启",
+          "一、备件安全库存总表（27 项）",
+          "三、常用备件消耗统计（示例，用于动态修订安全线）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-043",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 接近开关 E2E-X5ME1 | 11 个 | 0.92 | 建议上调至 4 个 |",
+      "expected": "三、常用备件消耗统计（示例，用于动态修订安全线）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 126.05,
+        "retrieved": [
+          "二、库存管理规则",
+          "点检记录台账（示例）",
+          "四、关键维保指标（KPI）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 103.08,
+        "retrieved": [
+          "案例 41｜接近开关误动作",
+          "三、常用备件消耗统计（示例，用于动态修订安全线）",
+          "异常处理闭环"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.1,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-044",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：|  |  |  |  |  |  |",
+      "expected": "表头信息",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 96.2,
+        "retrieved": [
+          "四、关键维保指标（KPI）",
+          "点检记录台账（示例）",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 99.01,
+        "retrieved": [
+          "异常处理闭环",
+          "第六条 使用与考核",
+          "三、目录结构"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.09,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-045",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 4 | **端子与紧固件检查** | 停电验电挂牌后，用力矩扳手按力矩表复紧主回路端子（8.8 级钢制螺栓参考：M8≈20～25N·m、M10≈40～48N·m、M12≈70～80N·m，性能等级按 GB/T 3098.1；黄铜/小规格接线端子及元器件自带端子以柜内力矩标签或厂商说明书为准，通常低于上述值）；检查有无氧化发黑 | 力矩达标；端子无氧化变色、无烧蚀痕迹；弹簧垫圈压平 | 每周抽检 30% 柜，轮换覆盖 |  | √/×",
+      "expected": "周点检项目（12 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 145.38,
+        "retrieved": [
+          "周点检项目（12 项）",
+          "周点检项目（12 项）",
+          "案例 08｜变频电机轴承频繁损坏（电蚀）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 127.9,
+        "retrieved": [
+          "案例 09｜电机接线盒端子烧黑",
+          "案例 03｜三相电流不平衡",
+          "案例 02｜电机缺相运行"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-046",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 12 | **漏电保护器动作试验** | 按动漏保试验按钮，漏保应立即跳闸；再合闸恢复 | 每台漏保试验一次均可靠动作；拒动者立即更换 | 每周 |  | √/× |",
+      "expected": "周点检项目（12 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 117.93,
+        "retrieved": [
+          "周点检项目（12 项）",
+          "二、春检内容（4 月，雨汛前）",
+          "周点检项目（12 项）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 108.3,
+        "retrieved": [
+          "案例 50｜限位开关不复位",
+          "案例 12｜PLC 数字量输出点不动作",
+          "案例 01｜电机启动即跳闸"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.11,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-047",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 序号 | 项目号 | 异常描述 | 实测值 / 标准值 | 处理措施 | MES 工单号 | 处理人 | 验证人 |",
+      "expected": "异常处理闭环",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 97.1,
+        "retrieved": [
+          "周点检轮换说明",
+          "异常记录与闭环",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 63.54,
+        "retrieved": [
+          "异常处理闭环",
+          "异常记录与闭环",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.06,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-048",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：|  |  |  |  |  |  |  |",
+      "expected": "表头信息",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 101.31,
+        "retrieved": [
+          "四、关键维保指标（KPI）",
+          "点检记录台账（示例）",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 97.39,
+        "retrieved": [
+          "异常处理闭环",
+          "第六条 使用与考核",
+          "三、目录结构"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-049",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 1 | 三相电压 | 母线电压指示 | 380V 系统：342～418V（额定 ±10%）；三相不平衡度 ≤2% | 看柜面电压表 / 万用表测量 |",
+      "expected": "一、配电柜（低压配电柜 / 动力柜）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 87.59,
+        "retrieved": [
+          "表头信息",
+          "案例 01｜电机启动即跳闸",
+          "点检记录台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 118.25,
+        "retrieved": [
+          "案例 03｜三相电流不平衡",
+          "案例 44｜绝对值编码器数据跳变",
+          "一、配电柜（低压配电柜 / 动力柜）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.11,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-050",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |",
+      "expected": "二、电机（三相异步电机 / 变频电机）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 119.55,
+        "retrieved": [
+          "一、配电柜（低压配电柜 / 动力柜）",
+          "点检记录台账（示例）",
+          "案例 03｜三相电流不平衡"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 107.02,
+        "retrieved": [
+          "案例 04｜电机轴承温度过高",
+          "案例 05｜电机振动超标",
+          "案例 08｜变频电机轴承频繁损坏（电蚀）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-051",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 3 | 柜内温度 | 柜内温度与风扇 | 柜内 ≤40℃；柜顶风扇运转、滤网无明显积灰发黑 | 温度计 / 测温枪；目视滤网颜色 |",
+      "expected": "三、PLC 控制柜",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 120.2,
+        "retrieved": [
+          "三、PLC 控制柜",
+          "二、电机（三相异步电机 / 变频电机）",
+          "案例 18｜输出公共端熔丝熔断整排失效"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 109.94,
+        "retrieved": [
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 45｜温度显示异常",
+          "三、PLC 控制柜"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-052",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 4 | 动力与反馈电缆 | U/V/W 动力线、编码器线外观 | 无破损、无油污浸泡、插头无松动脱出 | 目视（重点拖链入口处） |",
+      "expected": "四、伺服驱动器",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 116.45,
+        "retrieved": [
+          "四、伺服驱动器",
+          "案例 24｜伺服过载/过热",
+          "案例 42｜光电开关漏检"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 113.06,
+        "retrieved": [
+          "案例 25｜编码器报警",
+          "案例 21｜伺服使能即报过流",
+          "案例 43｜增量编码器丢脉冲"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.11,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-053",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 5 | 编码器 | 联轴器/安装同心、电缆 | 联轴器无裂纹松动，数值无跳变、累计无丢步 | 目视 + 观察 HMI 计数 |",
+      "expected": "五、传感器（接近/光电/编码器/过程仪表）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 94.56,
+        "retrieved": [
+          "五、传感器（接近/光电/编码器/过程仪表）",
+          "案例 42｜光电开关漏检",
+          "案例 26｜伺服飞车"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 76.82,
+        "retrieved": [
+          "案例 43｜增量编码器丢脉冲",
+          "案例 27｜定位精度超差",
+          "案例 25｜编码器报警"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.1,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-054",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 1 |  |  |  | □现场处理 □开票检修 □继续观察 |  |  |  |",
+      "expected": "异常记录与闭环",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 135.53,
+        "retrieved": [
+          "异常记录与闭环",
+          "点检记录台账（示例）",
+          "周点检轮换说明"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 113.33,
+        "retrieved": [
+          "异常记录与闭环",
+          "异常处理闭环",
+          "一、日点检记录示例（2025-08-02 早班）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-055",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 14 | 增量编码器 | E6B2-CWZ6C 1024P/R NPN | 欧姆龙 | 个 | 2 | 1 | 21 | 欧姆龙代理 | B |",
+      "expected": "一、备件安全库存总表（27 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 66.59,
+        "retrieved": [
+          "一、备件安全库存总表（27 项）",
+          "一、备件安全库存总表（27 项）",
+          "点检记录台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 73.01,
+        "retrieved": [
+          "案例 44｜绝对值编码器数据跳变",
+          "案例 43｜增量编码器丢脉冲",
+          "案例 25｜编码器报警"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.07,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-056",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 27 | CPU 锂电池（S7-300 用） | 6ES7971-0BA00 | 西门子 | 只 | 3 | 1 | 14 | 西门子授权代理 | C |",
+      "expected": "一、备件安全库存总表（27 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 67.7,
+        "retrieved": [
+          "一、备件安全库存总表（27 项）",
+          "一、备件安全库存总表（27 项）",
+          "一、备件安全库存总表（27 项）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 51.2,
+        "retrieved": [
+          "案例 14｜PLC 掉电后数据丢失",
+          "一、备件安全库存总表（27 项）",
+          "一、备件安全库存总表（27 项）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.05,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-057",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 交流接触器 LC1D18M7 | 9 台 | 0.75 | 维持 3 台 |",
+      "expected": "三、常用备件消耗统计（示例，用于动态修订安全线）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 86.82,
+        "retrieved": [
+          "二、库存管理规则",
+          "四、预防性更换周期表",
+          "点检记录台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 90.11,
+        "retrieved": [
+          "三、常用备件消耗统计（示例，用于动态修订安全线）",
+          "一、备件安全库存总表（27 项）",
+          "异常处理闭环"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.07,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-058",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：|  |  |  |  |  |  |",
+      "expected": "表头信息",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 105.52,
+        "retrieved": [
+          "四、关键维保指标（KPI）",
+          "点检记录台账（示例）",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 101.57,
+        "retrieved": [
+          "异常处理闭环",
+          "第六条 使用与考核",
+          "三、目录结构"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.09,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-059",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 7 | **UPS / 直流电源检查** | 查看 UPS 面板自检数据：输入/输出电压、负载率、电池自检结果；记录旁路指示 | 输出 220V ±3%；负载率 ≤70%；电池自检通过、无更换告警 | 每周 |  | √/× |",
+      "expected": "周点检项目（12 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 127.83,
+        "retrieved": [
+          "周点检项目（12 项）",
+          "周点检项目（12 项）",
+          "案例 13｜PLC 数字量输入信号丢失"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 113.55,
+        "retrieved": [
+          "案例 14｜PLC 掉电后数据丢失",
+          "案例 12｜PLC 数字量输出点不动作",
+          "案例 11｜CPU 报 SF/ERR 红灯停机"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-060",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 11 | **应急照明 / 绝缘工具检查** | 按下试验按钮测试应急灯；清点绝缘手套、绝缘鞋、验电笔、绝缘垫等安全工器具外观与试验标签 | 应急灯点亮 ≥30 分钟；绝缘工具在定期试验有效期内（绝缘手套每 6 个月耐压试验）、外观无发粘破损 | 每周 |  | √/× |",
+      "expected": "周点检项目（12 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 134.97,
+        "retrieved": [
+          "周点检项目（12 项）",
+          "第 2 课时：触电急救与个人防护（45 分钟）",
+          "四、预防性更换周期表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 126.94,
+        "retrieved": [
+          "案例 06｜绕组绝缘电阻偏低",
+          "周点检项目（12 项）",
+          "第 2 课时：触电急救与个人防护（45 分钟）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-061",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 序号 | 项目号 | 异常描述 | 实测值 / 标准值 | 处理措施 | MES 工单号 | 处理人 | 验证人 |",
+      "expected": "异常处理闭环",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 112.13,
+        "retrieved": [
+          "周点检轮换说明",
+          "异常记录与闭环",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 67.33,
+        "retrieved": [
+          "异常处理闭环",
+          "异常记录与闭环",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.06,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-062",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：|  |  |  |  |  |  |  |",
+      "expected": "表头信息",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 108.69,
+        "retrieved": [
+          "四、关键维保指标（KPI）",
+          "点检记录台账（示例）",
+          "电气设备周点检表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 86.42,
+        "retrieved": [
+          "异常处理闭环",
+          "第六条 使用与考核",
+          "三、目录结构"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.08,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-063",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 1 | 三相电压 | 母线电压指示 | 380V 系统：342～418V（额定 ±10%）；三相不平衡度 ≤2% | 看柜面电压表 / 万用表测量 |",
+      "expected": "一、配电柜（低压配电柜 / 动力柜）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 120.14,
+        "retrieved": [
+          "表头信息",
+          "案例 01｜电机启动即跳闸",
+          "点检记录台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 118.65,
+        "retrieved": [
+          "案例 03｜三相电流不平衡",
+          "案例 44｜绝对值编码器数据跳变",
+          "一、配电柜（低压配电柜 / 动力柜）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.18,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-064",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |",
+      "expected": "二、电机（三相异步电机 / 变频电机）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 123.6,
+        "retrieved": [
+          "一、配电柜（低压配电柜 / 动力柜）",
+          "点检记录台账（示例）",
+          "案例 03｜三相电流不平衡"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 104.6,
+        "retrieved": [
+          "案例 04｜电机轴承温度过高",
+          "案例 05｜电机振动超标",
+          "案例 08｜变频电机轴承频繁损坏（电蚀）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-065",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 3 | 柜内温度 | 柜内温度与风扇 | 柜内 ≤40℃；柜顶风扇运转、滤网无明显积灰发黑 | 温度计 / 测温枪；目视滤网颜色 |",
+      "expected": "三、PLC 控制柜",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 130.14,
+        "retrieved": [
+          "三、PLC 控制柜",
+          "二、电机（三相异步电机 / 变频电机）",
+          "案例 18｜输出公共端熔丝熔断整排失效"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 110.7,
+        "retrieved": [
+          "案例 19｜PLC 柜高温频繁重启",
+          "案例 45｜温度显示异常",
+          "三、PLC 控制柜"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.09,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-066",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 4 | 动力与反馈电缆 | U/V/W 动力线、编码器线外观 | 无破损、无油污浸泡、插头无松动脱出 | 目视（重点拖链入口处） |",
+      "expected": "四、伺服驱动器",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 95.06,
+        "retrieved": [
+          "四、伺服驱动器",
+          "案例 24｜伺服过载/过热",
+          "案例 42｜光电开关漏检"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 94.59,
+        "retrieved": [
+          "案例 25｜编码器报警",
+          "案例 21｜伺服使能即报过流",
+          "案例 43｜增量编码器丢脉冲"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.09,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-067",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 5 | 编码器 | 联轴器/安装同心、电缆 | 联轴器无裂纹松动，数值无跳变、累计无丢步 | 目视 + 观察 HMI 计数 |",
+      "expected": "五、传感器（接近/光电/编码器/过程仪表）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 128.09,
+        "retrieved": [
+          "五、传感器（接近/光电/编码器/过程仪表）",
+          "案例 42｜光电开关漏检",
+          "案例 26｜伺服飞车"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 103.86,
+        "retrieved": [
+          "案例 43｜增量编码器丢脉冲",
+          "案例 27｜定位精度超差",
+          "案例 25｜编码器报警"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.1,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-068",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 1 |  |  |  | □现场处理 □开票检修 □继续观察 |  |  |  |",
+      "expected": "异常记录与闭环",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 100.68,
+        "retrieved": [
+          "异常记录与闭环",
+          "点检记录台账（示例）",
+          "周点检轮换说明"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 100.4,
+        "retrieved": [
+          "异常记录与闭环",
+          "异常处理闭环",
+          "一、日点检记录示例（2025-08-02 早班）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.1,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-069",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 7 | 伺服电机 | HG-KN43J-S100（含编码器） | 三菱 | 台 | 1 | 1 | 45 | 三菱授权代理 | A |",
+      "expected": "一、备件安全库存总表（27 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 117.46,
+        "retrieved": [
+          "一、备件安全库存总表（27 项）",
+          "一、备件安全库存总表（27 项）",
+          "一、备件安全库存总表（27 项）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 95.97,
+        "retrieved": [
+          "案例 25｜编码器报警",
+          "案例 44｜绝对值编码器数据跳变",
+          "案例 26｜伺服飞车"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.05,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-070",
+      "query": "请依据原始台账核验该点检/备件数据行的字段、标准值和单位：| 25 | 拖链动力电缆 | 4G2.5 PUR 高柔性 | 通用 | 米 | 100 | 50 | 10 | 电缆厂直购 | B |",
+      "expected": "一、备件安全库存总表（27 项）",
+      "category": "multi_parameter_verification",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 78.11,
+        "retrieved": [
+          "一、备件安全库存总表（27 项）",
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+          "点检记录台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 105.94,
+        "retrieved": [
+          "案例 21｜伺服使能即报过流",
+          "案例 13｜PLC 数字量输入信号丢失",
+          "案例 15｜模拟量输入漂移跳变"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.11,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-071",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：# 电气安全红线十条（一页纸） > **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条红线逐条解读\"）与现场安全看板使用的一页纸清单。 > **条款来源**：全部取自本包内文件——《电气设备应急预案》《电机烧毁应急演练方案》第七节与第五节、《电气设备管理制度汇编》；使用前请结合本厂实际与 GB 26860 等现行规程校核修订。",
+      "expected": "电气安全红线十条（一页纸）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 139.36,
+        "retrieved": [
+          "电气安全红线十条（一页纸）",
+          "五、使用方法",
+          "电气设备应急预案"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 128.92,
+        "retrieved": [
+          "电气安全红线十条（一页纸）",
+          "电气设备应急预案",
+          "电气设备管理制度汇编"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-072",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：# 检修作业票 / 停送电操作票 票样 > **用途**：配套《电气设备管理制度汇编》第二、三章使用，演示票面要素与填写方法；制度条款以制度汇编为准。 > **数据性质**：票样模板 + **示例填写（虚构）**；使用时按本厂编号规则与实际作业填写。 ---",
+      "expected": "检修作业票 / 停送电操作票 票样",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 132.05,
+        "retrieved": [
+          "检修作业票 / 停送电操作票 票样",
+          "电气安全红线十条（一页纸）",
+          "设备台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 104.36,
+        "retrieved": [
+          "检修作业票 / 停送电操作票 票样",
+          "电气设备管理制度汇编",
+          "设备台账（示例）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-073",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 样式一：检修作业票（二类票，示例填写） | 栏目 | 内容 | |---|---| | 票号 | JZ-2025-0418（示例） | | 票种分类 | □ 一类（高压设备检修/带电作业/动火，设备部长批准） ☑ 二类（低压配电柜停电检修/控制系统检修，设备工程师批准） □ 三类（不停电检查/清洁/润滑，班组长批准） | | 工作内容 | 3# 输送线",
+      "expected": "样式一：检修作业票（二类票，示例填写）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 138.2,
+        "retrieved": [
+          "检修作业票 / 停送电操作票 票样",
+          "第六条 使用与考核",
+          "样式二：停送电操作票（示例填写）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 118.15,
+        "retrieved": [
+          "样式一：检修作业票（二类票，示例填写）",
+          "第三条 作业票分类",
+          "第二条 适用范围"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-074",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 样式二：停送电操作票（示例填写） | 栏目 | 内容 | |---|---| | 票号 | CS-2025-0418（示例） | | 操作任务 | 3# 输送线主回路停电（配合 3# 电机检修更换） | | 操作设备（双重名称编号） | 2# 配电室低压柜「3# 输送线回路 403」（EJ2-A01-F-003 上级回路，示例） | | 操作人 | 张",
+      "expected": "样式二：停送电操作票（示例填写）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 127.66,
+        "retrieved": [
+          "样式二：停送电操作票（示例填写）",
+          "第六条 延期与终结",
+          "检修作业票 / 停送电操作票 票样"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 124.21,
+        "retrieved": [
+          "样式二：停送电操作票（示例填写）",
+          "第三条 操作票填写",
+          "样式一：检修作业票（二类票，示例填写）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-075",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：# 演练复盘报告样例 1：电机烧毁应急演练（现场实战） > **样例说明**：本报告为**样例模板**，演示《电机烧毁应急演练方案》第九节复盘模板的填写方法。文中日期、人名、编号、数据均为**虚构示例，非真实运行数据**；组织演练后请按实际记录替换填写。 > **对应场景**：3# 输送线主驱动电机（YE3-132M-4，7.5kW）运行中冒烟烧毁——与《电",
+      "expected": "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 147.7,
+        "retrieved": [
+          "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+          "电机烧毁应急演练方案"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 120.09,
+        "retrieved": [
+          "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+          "电机烧毁应急演练方案",
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-076",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 一、演练概况 | 项目 | 内容 | |---|---| | 演练形式 | 现场实战（真机停电操作、模拟烟雾与故障判定卡件，不真烧电机） | | 演练场景 | 3# 输送线主驱动电机冒烟、焦味并跳闸，确认绕组烧毁，紧急更换 | | 参演人数 | 13 人（分组与《电机烧毁应急演练方案》一致） | | 总历时 | 115 min（14:00—15:55，",
+      "expected": "一、演练概况",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 141.46,
+        "retrieved": [
+          "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+          "电机烧毁应急演练方案",
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 133.8,
+        "retrieved": [
+          "一、演练概况",
+          "一、演练概况",
+          "电机烧毁应急演练方案"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.07,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-077",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 二、时间线记录与 MTTR 构成复算 **时间线**：发现 14:05 → 上报 14:08 → 停电挂牌完成 14:20 → 判故 14:30 → 备件到场 14:40 → 更换完成 15:20 → 试车开始 15:20 → 验收 15:45 **MTTR 构成复算（可加法验证）**： | 阶段 | 区间 | 历时 | |---|---|---| |",
+      "expected": "二、时间线记录与 MTTR 构成复算",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 62.55,
+        "retrieved": [
+          "一、演练概况",
+          "二、时间线记录与 MTTR 构成复算",
+          "一、演练概况"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 59.15,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.08,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-078",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 三、亮点（做得好的 3 条） 1. 报警四要素齐全，操作工 1 分钟内完成急停与呼喊示警； 2. 停电隔离\"停电→验电→放电→挂接地线→挂牌上锁\"一步不缺，一人操作一人监护，票面零涂改； 3. 备件自判故确认起 10 分钟送达现场（恰达\"到位 ≤10 分钟\"标准），出库后库存归零当日触发采购补货，绿色通道手续 2 小时内补办完成。",
+      "expected": "三、亮点（做得好的 3 条）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 115.13,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+          "四、演练脚本（时间轴）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 136.1,
+        "retrieved": [
+          "三、亮点（做得好的 3 条）",
+          "三、亮点（做得好的 3 条）",
+          "三、亮点（做得好的 3 条）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-079",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 四、问题与不足（对照评估表逐条） | 序号 | 问题描述 | 原因分析 | 整改措施 | 责任人 | 完成期限 | |---|---|---|---|---|---| | 1 | 联轴器找正首测同轴度 0.08mm 超差（标准 ≤0.05mm），返工后复测 0.04mm 合格 | 千分表磁性表座吸附面未除漆膜 | 找正前标准作业增加\"吸附面除漆打磨\"步",
+      "expected": "四、问题与不足（对照评估表逐条）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 123.33,
+        "retrieved": [
+          "四、问题与不足（对照评估表逐条）",
+          "九、复盘报告模板",
+          "三、亮点（做得好的 3 条）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 128.74,
+        "retrieved": [
+          "四、问题与不足（对照评估表逐条）",
+          "四、问题与不足（对照评估表逐条）",
+          "四、问题与不足（对照评估表逐条）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.08,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-080",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 五、预案与资源改进 - ☑ 预案条款修订：无（本次未暴露预案缺陷）； - ☑ 备件调整：维持 7.5kW 电机安全线 1 台；出库归零已触发补货（采购单 PR-2025-0418，采购周期 30 天，示例）； - ☑ 工具/仪表补充：增配激光对中仪 1 套（对应问题 1 根因，缩短找正时间）； - ☑ 培训需求：联轴器激光找正实操专项训练 1 次（6 ",
+      "expected": "五、预案与资源改进",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 117.65,
+        "retrieved": [
+          "五、预案与资源改进",
+          "四、问题与不足（对照评估表逐条）",
+          "九、复盘报告模板"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 111.65,
+        "retrieved": [
+          "五、预案与资源改进",
+          "五、预案与资源改进",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-081",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 六、经验反馈 - 本次案例是否入库故障库：**否**——绕组短路口径见案例 01、端子过热见案例 09；本次\"烧毁应急更换流程\"要点已回填《电机烧毁应急演练方案》第五节作业要点； - 是否需要修订点检表/保养计划：**是**——建议《年度保养计划》5 月电机专项增加\"主输送线驱动电机每半年一次激光对中复测\"（已提交设备工程师评审）。",
+      "expected": "六、经验反馈",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 144.38,
+        "retrieved": [
+          "五、预案与资源改进",
+          "九、复盘报告模板",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 135.79,
+        "retrieved": [
+          "六、经验反馈",
+          "六、经验反馈",
+          "六、经验反馈"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.17,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-082",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 七、签审 编写：陈工（示例） 现场指挥：王工（示例） 安全员：刘工（示例） 总指挥批准：赵部长（示例） ======================================================",
+      "expected": "七、签审",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 112.39,
+        "retrieved": [
+          "五、预案与资源改进",
+          "五、预案与资源改进",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 120.24,
+        "retrieved": [
+          "七、签审",
+          "七、签审",
+          "七、签审"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-083",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 附：评估得分表（对照《电机烧毁应急演练方案》第八节） | 项目 | 满分 | 得分 | 扣分说明 | |---|---|---|---| | 报警上报 | 15 | 15 | 四要素齐全，急停呼喊 ≤1 分钟 | | 停电隔离 | 20 | 20 | 操作票规范、验电到位、挂牌上锁正确 | | 抢修质量 | 25 | 23 | 找正首测超差返工一次（-",
+      "expected": "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 100.32,
+        "retrieved": [
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+          "八、演练评估标准（100 分）",
+          "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 96.78,
+        "retrieved": [
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+          "电机烧毁应急演练方案",
+          "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-084",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：# 演练复盘报告样例 2：PLC 掉站应急演练（现场实战） > **样例说明**：本报告为**样例模板**，文中日期、人名、编号、数据均为**虚构示例，非真实运行数据**；组织演练后请按实际记录替换填写。 > **对应场景**：故障库案例 11（ET200 远程站 24V 开关电源失电致 PLC 掉站）——检验《电气设备应急预案》4.4 情景处置程序。 ==",
+      "expected": "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 130.73,
+        "retrieved": [
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+          "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+          "演练复盘报告样例 1：电机烧毁应急演练（现场实战）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 113.32,
+        "retrieved": [
+          "电气设备应急预案",
+          "案例 11｜CPU 报 SF/ERR 红灯停机",
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-085",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 一、演练概况 | 项目 | 内容 | |---|---| | 演练形式 | 现场实战（教员在 ET200 远程站注入\"开关电源失电\"模拟卡件） | | 判级 | II 级（紧急）：产线联锁停机（按《电气设备应急预案》响应分级） | | 参演人数 | 13 人 | | 总历时 | 96 min（08:55 宣布开始—10:31 宣布结束，复盘会另计） |",
+      "expected": "一、演练概况",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.3333333333333333,
+        "elapsed_ms": 116.18,
+        "retrieved": [
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+          "电机烧毁应急演练方案",
+          "一、演练概况"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 132.54,
+        "retrieved": [
+          "一、演练概况",
+          "一、演练概况",
+          "一、演练概况"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-086",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 二、时间线记录与 MTTR 构成复算 **时间线**：发现 09:00 → 上报 09:02 → 判故 09:14 → 备件到场 09:32 → 更换完成 09:52 → 试车开始 09:52 → 验收 10:23 **MTTR 构成复算（可加法验证）**： | 阶段 | 区间 | 历时 | |---|---|---| | 发现与上报 | 09:00—",
+      "expected": "二、时间线记录与 MTTR 构成复算",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 142.05,
+        "retrieved": [
+          "一、演练概况",
+          "一、演练概况",
+          "一、演练概况"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 109.59,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-087",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 三、亮点（做得好的 3 条） 1. 判故路径清晰：先读诊断缓冲区、再定位从站、后测电源输出，未走弯路； 2. 更换电源严格执行\"停电→验无压→挂牌上锁\"（整改补做到位后继续作业）； 3. 备件台账联动核对：DR-120-24 库存 4→3，未破安全线 2，不触发补货（口径与《备件安全库存表》一致）。",
+      "expected": "三、亮点（做得好的 3 条）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 132.25,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "三、KPI 复算（可加法验证）",
+          "备件安全库存表"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 126.5,
+        "retrieved": [
+          "三、亮点（做得好的 3 条）",
+          "三、亮点（做得好的 3 条）",
+          "备件安全库存表"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-088",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 四、问题与不足（对照评估表逐条） | 序号 | 问题描述 | 原因分析 | 整改措施 | 责任人 | 完成期限 | |---|---|---|---|---|---| | 1 | 口头报警未报\"是否伤人\"要素 | 报警要点未上墙 | 值班台张贴\"四要素\"提示卡，班前会抽问 | 班长 周工 | 2025-10-15 | | 2 | 备件送达 18 分钟（",
+      "expected": "四、问题与不足（对照评估表逐条）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 121.71,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算",
+          "九、复盘报告模板"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 116.91,
+        "retrieved": [
+          "四、问题与不足（对照评估表逐条）",
+          "四、问题与不足（对照评估表逐条）",
+          "四、问题与不足（对照评估表逐条）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-089",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 五、预案与资源改进 - ☑ 预案条款修订：4.4 情景增加\"更换电源类部件前必须验无压\"步骤； - ☑ 备件调整：DR-120-24 库存 3（安全线 2，维持）；评估二级库试点方案； - ☑ 工具/仪表补充：无； - ☑ 培训需求：报警四要素专项复训（结合培训大纲第 4 课时场景演练加考该要素）。",
+      "expected": "五、预案与资源改进",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 144.54,
+        "retrieved": [
+          "四、问题与不足（对照评估表逐条）",
+          "五、预案与资源改进",
+          "九、复盘报告模板"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 130.54,
+        "retrieved": [
+          "五、预案与资源改进",
+          "五、预案与资源改进",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.16,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-090",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 六、经验反馈 - 本次案例是否入库故障库：**是**——在案例 11 追加\"补充记录\"（验无压要点与二级库建议，见故障库维护记录示例）； - 是否需要修订点检表/保养计划：**是**——日点检表 PLC 第 2 项（DC24V ±5%）维持现状；将\"电源失电致掉站\"判故路径写入培训大纲第 4 课时场景 B 讲评要点。",
+      "expected": "六、经验反馈",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 127.72,
+        "retrieved": [
+          "五、预案与资源改进",
+          "九、复盘报告模板",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 104.07,
+        "retrieved": [
+          "六、经验反馈",
+          "六、经验反馈",
+          "六、经验反馈"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-091",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 七、签审 编写：陈工（示例） 现场指挥：王工（示例） 安全员：刘工（示例） 总指挥批准：赵部长（示例） ======================================================",
+      "expected": "七、签审",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 129.3,
+        "retrieved": [
+          "五、预案与资源改进",
+          "五、预案与资源改进",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 117.34,
+        "retrieved": [
+          "七、签审",
+          "七、签审",
+          "七、签审"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-092",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 附：评估得分表（对照《电机烧毁应急演练方案》第八节框架） | 项目 | 满分 | 得分 | 扣分说明 | |---|---|---|---| | 报警上报 | 15 | 13 | 四要素缺\"是否伤人\"（-2） | | 停电隔离 | 20 | 17 | 拆装前未验无压被叫停（-3） | | 抢修质量 | 25 | 25 | 判故准确、一次试车成功 | |",
+      "expected": "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 135.82,
+        "retrieved": [
+          "五、预案与资源改进",
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+          "八、演练评估标准（100 分）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 128.97,
+        "retrieved": [
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+          "电机烧毁应急演练方案",
+          "附：评估得分表（对照《电机烧毁应急演练方案》第八节）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.16,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-093",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：# 演练复盘报告样例 3：全厂失电应急演练（桌面推演） > **样例说明**：本报告为**样例模板**，文中日期、人名、编号、数据均为**虚构示例，非真实运行数据**；组织演练后请按实际记录替换填写。 > **对应场景**：《电气设备应急预案》4.5 全厂失电情景——对应《年度保养计划》秋检\"年度第二次应急演练（如全厂失电、变压器故障）\"，为桌面推演（沙盘+",
+      "expected": "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 158.05,
+        "retrieved": [
+          "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+          "演练复盘报告样例 1：电机烧毁应急演练（现场实战）"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 116.07,
+        "retrieved": [
+          "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+          "电气设备应急预案",
+          "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.14,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-094",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 一、演练概况 | 项目 | 内容 | |---|---| | 演练形式 | 桌面推演（沙盘图板 + 角色扮演；倒闸正确性按操作票逐项口述验证） | | 情景注入 | 雷雨夜 10kV I 段进线电缆头击穿接地，I 段进线开关跳闸；备自投（ATS）装置闭锁未动作（推演注入），全厂失电停产；UPS/EPS 正常切换保障应急照明与消防负荷 | | 判级 | ",
+      "expected": "一、演练概况",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 88.32,
+        "retrieved": [
+          "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+          "一、演练概况",
+          "二、时间线记录与 MTTR 构成复算"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 131.18,
+        "retrieved": [
+          "一、演练概况",
+          "一、演练概况",
+          "一、演练概况"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-095",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 二、时间线记录与 MTTR 构成复算 **时间线**：发现 20:10 → 判级与上报完成 20:12 → 故障隔离完成 20:25 → 倒闸送电完成 21:05 → 分批恢复负荷完成 21:25 → 复产确认 21:30 **MTTR 构成复算（可加法验证）**： | 阶段 | 区间 | 历时 | |---|---|---| | 发现与判级（集控告警",
+      "expected": "二、时间线记录与 MTTR 构成复算",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "elapsed_ms": 126.68,
+        "retrieved": [
+          "一、演练概况",
+          "二、时间线记录与 MTTR 构成复算",
+          "一、演练概况"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 129.08,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算",
+          "二、时间线记录与 MTTR 构成复算"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-096",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 三、亮点（做得好的 3 条） 1. \"严禁盲目强送\"执行到位：先查保护动作与故障指示，判明电缆头击穿并隔离后，方转入倒闸送电； 2. ATS 闭锁异常工况下按操作票手动切换，唱票—复诵—手指口述全程无缺项； 3. 分批恢复负荷顺序正确：应急照明/消防→关键工艺→一般负荷，与预案 4.5 一致。",
+      "expected": "三、亮点（做得好的 3 条）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 146.89,
+        "retrieved": [
+          "二、时间线记录与 MTTR 构成复算",
+          "4.5 全厂失电/变压器故障（秋检第二次演练情景，见复盘样例 3）",
+          "4.3 电气火灾"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 136.16,
+        "retrieved": [
+          "三、亮点（做得好的 3 条）",
+          "三、亮点（做得好的 3 条）",
+          "三、亮点（做得好的 3 条）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-097",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 四、问题与不足（对照评估表逐条） | 序号 | 问题描述 | 原因分析 | 整改措施 | 责任人 | 完成期限 | |---|---|---|---|---|---| | 1 | 倒闸操作票一处步骤顺序笔误（验电与放电顺序颠倒），推演中当场纠正并重走 | 操作票模板未按本情景固化 | 编制《全厂失电手动切换操作卡》并入预案附件（示例） | 现场指挥 王",
+      "expected": "四、问题与不足（对照评估表逐条）",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 138.78,
+        "retrieved": [
+          "三、亮点（做得好的 3 条）",
+          "第六条 延期与终结",
+          "九、复盘报告模板"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 132.73,
+        "retrieved": [
+          "四、问题与不足（对照评估表逐条）",
+          "四、问题与不足（对照评估表逐条）",
+          "四、问题与不足（对照评估表逐条）"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.13,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-098",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 五、预案与资源改进 - ☑ 预案条款修订：4.5 情景增补\"ATS 闭锁时手动切换操作卡\"（对应问题 1）； - ☑ 备件调整：无（本次不涉及备件消耗；应急物资 5 分钟清点到位）； - ☑ 工具/仪表补充：集控台增加电网报修信息卡； - ☑ 培训需求：全厂失电判故与隔离逻辑专项讲课 1 次（结合秋检执行）。",
+      "expected": "五、预案与资源改进",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 131.52,
+        "retrieved": [
+          "五、预案与资源改进",
+          "三、亮点（做得好的 3 条）",
+          "九、复盘报告模板"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 127.52,
+        "retrieved": [
+          "五、预案与资源改进",
+          "五、预案与资源改进",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.15,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-099",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 六、经验反馈 - 本次案例是否入库故障库：**否**——全厂失电属预案情景而非设备案例，处置经验直接回填《电气设备应急预案》4.5 与秋检计划； - 是否需要修订点检表/保养计划：**是**——建议秋检在\"备自投（ATS）切换试验\"基础上增加\"ATS 闭锁工况模拟试验\"项（已提交设备工程师评审）。",
+      "expected": "六、经验反馈",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 135.14,
+        "retrieved": [
+          "五、预案与资源改进",
+          "九、复盘报告模板",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 121.21,
+        "retrieved": [
+          "六、经验反馈",
+          "六、经验反馈",
+          "六、经验反馈"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.16,
+      "cache_hit": true
+    },
+    {
+      "test_id": "GOLDEN-100",
+      "query": "高风险停机/应急推演：请仅依据来源材料说明处置边界、必须的票证和安全隔离步骤。相关材料：## 七、签审 编写：陈工（示例） 现场指挥：王工（示例） 安全员：刘工（示例） 总指挥批准：赵部长（示例） ======================================================",
+      "expected": "七、签审",
+      "category": "high_risk_emergency",
+      "baseline": {
+        "hit_at_3": false,
+        "reciprocal_rank": 0,
+        "elapsed_ms": 131.24,
+        "retrieved": [
+          "五、预案与资源改进",
+          "五、预案与资源改进",
+          "五、预案与资源改进"
+        ],
+        "cache_hit": false
+      },
+      "hybrid": {
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "elapsed_ms": 104.5,
+        "retrieved": [
+          "七、签审",
+          "七、签审",
+          "七、签审"
+        ],
+        "cache_hit": false
+      },
+      "cached_elapsed_ms": 0.12,
+      "cache_hit": true
+    }
+  ]
+}

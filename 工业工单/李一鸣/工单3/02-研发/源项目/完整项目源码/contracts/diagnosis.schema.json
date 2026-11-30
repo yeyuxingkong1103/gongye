@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IndustrialDiagnosis",
+  "type": "object",
+  "required": ["fault_classification", "confidence_score", "evidence_sources", "repair_steps_with_safety", "required_spares", "estimated_hours_and_level"],
+  "properties": {
+    "fault_classification": {
+      "type": "object",
+      "required": ["device_id", "fault_type", "fault_code", "root_cause"],
+      "properties": {
+        "device_id": {"type": ["string", "null"]},
+        "fault_type": {"type": ["string", "null"]},
+        "fault_code": {"type": ["string", "null"]},
+        "root_cause": {"type": "array", "items": {"type": "object", "required": ["candidate", "status"], "properties": {"candidate": {"type": "string"}, "status": {"type": "string"}}}}
+      }
+    },
+    "confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "confidence_method": {"type": "string"},
+    "evidence_sources": {"type": "array", "items": {"type": "object"}},
+    "repair_steps_with_safety": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["step_order", "is_safety_warning", "action"]}},
+    "required_spares": {"type": "array", "items": {"type": "object"}},
+    "estimated_hours_and_level": {"type": "object", "required": ["estimated_hours", "urgency_level", "assignee_skill_required"]},
+    "human_review_required": {"type": "boolean"},
+    "data_status": {"type": "string", "enum": ["MOCK", "LIVE", "HISTORICAL_ONLY", "MIXED"]}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "restore_target": "D:\\工单\\工单3\\work\\restore\\20261127052823066367",
+  "file_count": 33,
+  "all_hashes_match": true,
+  "at": "2026-11-27T05:28:23.436711+00:00",
+  "snapshot": "D:\\工单\\工单3\\reports\\backups\\snapshot-20261127T052822321225Z.zip"
+}

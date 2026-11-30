@@ -1,0 +1,7 @@
+{
+  "name": "eam_create_and_dispatch",
+  "description": "在维修主管显式批准且诊断安全校验通过后，向EAM创建工单并派工；本地演示仅写入模拟工单库。",
+  "requiresApproval": true,
+  "inputSchema": {"type": "object", "required": ["workorder_id", "approval_id", "payload"], "properties": {"workorder_id": {"type": "string"}, "approval_id": {"type": "string"}, "payload": {"type": "object"}}},
+  "outputSchema": {"type": "object", "required": ["workorder_id", "status", "data_status"]}
+}

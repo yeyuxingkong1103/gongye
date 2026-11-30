@@ -1,0 +1,646 @@
+{
+  "session_id": "a2ae8b67dbd74665bdd52ce8895ff1e6",
+  "pending": true,
+  "state": {
+    "session_id": "a2ae8b67dbd74665bdd52ce8895ff1e6",
+    "device_id": "EQ-PORT-CRANE-03",
+    "query": "主起升汇川变频器跳红灯报04，设备启动不了，请核实依据。",
+    "normalized_query": "主起升汇川变频器变频器 ERR04 加速过电流故障，设备启动不了，请核实依据。",
+    "retrieved_evidence": [
+      {
+        "chunk": {
+          "chunk_id": "CHK-7177c5b4b3f6afde811c",
+          "parent_id": "PAR-89d1159981d08e16b28a",
+          "asset_id": "AST-376a5cfe1f179be4",
+          "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+          "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+          "source_version": "150d50c855ca",
+          "section": "案例 20｜变频器运行时 PLC 输入误动作",
+          "page": null,
+          "chunk_index": 0,
+          "chunking_method": "industrial-anchor-parent-child",
+          "memory_type": "long_term",
+          "entity_id": null,
+          "char_length": 358,
+          "text": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI 滤波器；③检查接地系统连接与接地电阻；④检查双线制传感器剩余电流；⑤临时停变频器验证相关性。\n- **根本原因**：变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。\n- **处理方案**：加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。\n- **预防措施**：变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。\n\n---\n\n<a id=\"cat-servo\"></a>",
+          "has_table": false,
+          "has_safety_warning": true,
+          "needs_review": false
+        },
+        "score": 0.062787,
+        "dense_score": 0.246448,
+        "bm25_score": 13.515232,
+        "exact_code_match": false,
+        "graph_related": true,
+        "graph_evidence": [
+          {
+            "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+            "relation": "CAUSES",
+            "object": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+            "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+            "entities": [
+              "案例 20｜变频器运行时 PLC 输入误动作"
+            ],
+            "needs_review": true
+          },
+          {
+            "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+            "relation": "RESOLVED_BY",
+            "object": "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+            "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+            "entities": [
+              "案例 20｜变频器运行时 PLC 输入误动作"
+            ],
+            "needs_review": true
+          }
+        ]
+      },
+      {
+        "chunk": {
+          "chunk_id": "CHK-ee582b15c671050235fb",
+          "parent_id": "PAR-29e826ee7a43e558ba8d",
+          "asset_id": "AST-376a5cfe1f179be4",
+          "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+          "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+          "source_version": "150d50c855ca",
+          "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "page": null,
+          "chunk_index": 0,
+          "chunking_method": "industrial-anchor-parent-child",
+          "memory_type": "long_term",
+          "entity_id": null,
+          "char_length": 296,
+          "text": "### 案例 08｜变频电机轴承频繁损坏（电蚀）\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n- **根本原因**：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n- **处理方案**：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n- **预防措施**：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+          "has_table": false,
+          "has_safety_warning": true,
+          "needs_review": false
+        },
+        "score": 0.061746,
+        "dense_score": 0.144138,
+        "bm25_score": 9.645728,
+        "exact_code_match": false,
+        "graph_related": true,
+        "graph_evidence": [
+          {
+            "subject": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+            "relation": "CAUSES",
+            "object": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-ee582b15c671050235fb",
+            "case_title": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+            "entities": [
+              "案例 08｜变频电机轴承频繁损坏（电蚀）"
+            ],
+            "needs_review": true
+          }
+        ]
+      },
+      {
+        "chunk": {
+          "chunk_id": "CHK-84c01dff9ed354531628",
+          "parent_id": "PAR-791acaf1b3533615f31f",
+          "asset_id": "AST-376a5cfe1f179be4",
+          "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+          "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+          "source_version": "150d50c855ca",
+          "section": "案例 31｜PROFIBUS 从站周期性掉站",
+          "page": null,
+          "chunk_index": 0,
+          "chunking_method": "industrial-anchor-parent-child",
+          "memory_type": "long_term",
+          "entity_id": null,
+          "char_length": 401,
+          "text": "### 案例 31｜PROFIBUS 从站周期性掉站\n- **现象**：某 DP 从站每天掉站 1～2 次，CPU 报 OB86 中断，复位后恢复。\n- **排查步骤**：①读 OB86/诊断缓冲区统计掉站时刻与从站号；②测总线 A/B 线对地直流电压（终端电阻 ON、总线空闲时参考：B 线约 +3V、A 线约 +1.5～2V，B 线电位高于 A 线；以现场实测与厂商手册为准）与终端电阻位置（只有首末端 ON）；③检查 DP 头屏蔽层压接；④排查同槽干扰源（变频电缆、焊接设备）；⑤逐段隔离定位故障段。\n- **根本原因**：DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。\n- **处理方案**：重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。\n- **预防措施**：通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。",
+          "has_table": false,
+          "has_safety_warning": false,
+          "needs_review": false
+        },
+        "score": 0.058577,
+        "dense_score": 0.082426,
+        "bm25_score": 7.211961,
+        "exact_code_match": false,
+        "graph_related": true,
+        "graph_evidence": [
+          {
+            "subject": "案例 31｜PROFIBUS 从站周期性掉站",
+            "relation": "CAUSES",
+            "object": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-84c01dff9ed354531628",
+            "case_title": "案例 31｜PROFIBUS 从站周期性掉站",
+            "entities": [
+              "案例 31｜PROFIBUS 从站周期性掉站"
+            ],
+            "needs_review": true
+          }
+        ]
+      }
+    ],
+    "graph_results": [
+      {
+        "subject": "案例 07｜星三角启动切换瞬间跳闸",
+        "relation": "CAUSES",
+        "object": "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。",
+        "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+        "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "evidence_chunk_id": "CHK-035e0bc5ba19f1aaffc1",
+        "case_title": "案例 07｜星三角启动切换瞬间跳闸",
+        "entities": [
+          "案例 07｜星三角启动切换瞬间跳闸"
+        ],
+        "needs_review": true
+      },
+      {
+        "subject": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+        "relation": "CAUSES",
+        "object": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+        "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+        "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "evidence_chunk_id": "CHK-ee582b15c671050235fb",
+        "case_title": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+        "entities": [
+          "案例 08｜变频电机轴承频繁损坏（电蚀）"
+        ],
+        "needs_review": true
+      },
+      {
+        "subject": "案例 15｜模拟量输入漂移跳变",
+        "relation": "CAUSES",
+        "object": "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。",
+        "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+        "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "evidence_chunk_id": "CHK-701f4c67818eac17f94b",
+        "case_title": "案例 15｜模拟量输入漂移跳变",
+        "entities": [
+          "案例 15｜模拟量输入漂移跳变"
+        ],
+        "needs_review": true
+      },
+      {
+        "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+        "relation": "CAUSES",
+        "object": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+        "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+        "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+        "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+        "entities": [
+          "案例 20｜变频器运行时 PLC 输入误动作"
+        ],
+        "needs_review": true
+      },
+      {
+        "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+        "relation": "RESOLVED_BY",
+        "object": "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。",
+        "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+        "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+        "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+        "entities": [
+          "案例 20｜变频器运行时 PLC 输入误动作"
+        ],
+        "needs_review": true
+      },
+      {
+        "subject": "案例 31｜PROFIBUS 从站周期性掉站",
+        "relation": "CAUSES",
+        "object": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+        "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+        "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "evidence_chunk_id": "CHK-84c01dff9ed354531628",
+        "case_title": "案例 31｜PROFIBUS 从站周期性掉站",
+        "entities": [
+          "案例 31｜PROFIBUS 从站周期性掉站"
+        ],
+        "needs_review": true
+      }
+    ],
+    "scada_data": [
+      {
+        "xid": "DP_INVERTER_01_DC_VOLT",
+        "value": 575,
+        "unit": "V",
+        "quality": "GOOD",
+        "timestamp": "2026-11-27T03:18:43+00:00",
+        "data_status": "MOCK",
+        "source": "local fixture; not a live measurement"
+      },
+      {
+        "xid": "DP_INVERTER_01_TEMP",
+        "value": 88,
+        "unit": "℃",
+        "quality": "GOOD",
+        "timestamp": "2026-11-27T03:18:43+00:00",
+        "data_status": "MOCK",
+        "source": "local fixture; not a live measurement"
+      },
+      {
+        "xid": "DP_INVERTER_01_FREQ",
+        "value": 0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "timestamp": "2026-11-27T03:18:43+00:00",
+        "data_status": "MOCK",
+        "source": "local fixture; not a live measurement"
+      },
+      {
+        "xid": "DP_MOTOR_01_TEMP",
+        "value": 72,
+        "unit": "℃",
+        "quality": "GOOD",
+        "timestamp": "2026-11-27T03:18:43+00:00",
+        "data_status": "MOCK",
+        "source": "local fixture; not a live measurement"
+      }
+    ],
+    "reasoning": {
+      "trace_id": "1bb51dd24b2e49e18b028384a2cc8223",
+      "fault_classification": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "fault_type": "ERR04（知识库证据缺口）",
+        "fault_code": "ERR04",
+        "root_cause": [
+          {
+            "candidate": "当前源故障案例库未检索到与ERR04精确匹配的案例；不得用相似案例推断根因。",
+            "status": "HYPOTHESIS"
+          }
+        ],
+        "observed_symptom": "变频器一启动，PLC 部分输入点误动作、高速计数乱跳。"
+      },
+      "confidence_score": 0.3,
+      "confidence_method": "未校准的确定性证据评分，仅用于路由；不是统计概率。Mock数据下封顶0.74。",
+      "evidence_sources": [
+        {
+          "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+          "section": "案例 20｜变频器运行时 PLC 输入误动作",
+          "chunk_id": "CHK-7177c5b4b3f6afde811c",
+          "score": 0.062787,
+          "evidence_type": "RELATED_BACKGROUND_NOT_MATCHED",
+          "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90"
+        },
+        {
+          "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+          "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "chunk_id": "CHK-ee582b15c671050235fb",
+          "score": 0.061746,
+          "evidence_type": "RELATED_BACKGROUND_NOT_MATCHED",
+          "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90"
+        },
+        {
+          "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+          "section": "案例 31｜PROFIBUS 从站周期性掉站",
+          "chunk_id": "CHK-84c01dff9ed354531628",
+          "score": 0.058577,
+          "evidence_type": "RELATED_BACKGROUND_NOT_MATCHED",
+          "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_DC_VOLT",
+          "value": 575,
+          "unit": "V",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "timestamp": "2026-11-27T03:18:43+00:00"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_TEMP",
+          "value": 88,
+          "unit": "℃",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "timestamp": "2026-11-27T03:18:43+00:00"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_FREQ",
+          "value": 0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "timestamp": "2026-11-27T03:18:43+00:00"
+        }
+      ],
+      "repair_steps_with_safety": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "action": "按适用作业票和现场规程完成停电隔离、挂牌上锁、验电、放电、接地；未经确认不得触碰设备。 变频器直流母线残压须按设备手册和现场规程实测确认后方可作业。",
+          "source": "制度文件/电气安全红线十条.md",
+          "status": "MANDATORY"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "action": "由持证维修人员按设备手册执行检测；证据不足时先补充检测，不据此直接更换部件。",
+          "source": null,
+          "status": "PENDING_VERIFICATION"
+        }
+      ],
+      "required_spares": [],
+      "estimated_hours_and_level": {
+        "estimated_hours": null,
+        "urgency_level": "P1",
+        "assignee_skill_required": "对应作业资质的电气维修人员"
+      },
+      "human_review_required": true,
+      "review_reason": "低于0.75证据阈值、包含注入内容，或仅有模拟现场数据",
+      "evidence_gap": true,
+      "data_status": "MOCK",
+      "retrieval": {
+        "query": "主起升汇川变频器跳红灯报04，设备启动不了，请核实依据。",
+        "normalized_query": "主起升汇川变频器变频器 ERR04 加速过电流故障，设备启动不了，请核实依据。",
+        "rewrite": {
+          "original_query": "主起升汇川变频器跳红灯报04，设备启动不了，请核实依据。",
+          "safe_query": "主起升汇川变频器跳红灯报04，设备启动不了，请核实依据。",
+          "normalized_query": "主起升汇川变频器变频器 ERR04 加速过电流故障，设备启动不了，请核实依据。",
+          "codes": [
+            "ERR04"
+          ],
+          "rewrites": [
+            "跳红灯报04"
+          ],
+          "injection_detected": false,
+          "injection_fragments": []
+        },
+        "mode": "hybrid",
+        "results": [
+          {
+            "chunk": {
+              "chunk_id": "CHK-7177c5b4b3f6afde811c",
+              "parent_id": "PAR-89d1159981d08e16b28a",
+              "asset_id": "AST-376a5cfe1f179be4",
+              "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+              "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+              "source_version": "150d50c855ca",
+              "section": "案例 20｜变频器运行时 PLC 输入误动作",
+              "page": null,
+              "chunk_index": 0,
+              "chunking_method": "industrial-anchor-parent-child",
+              "memory_type": "long_term",
+              "entity_id": null,
+              "char_length": 358,
+              "text": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI 滤波器；③检查接地系统连接与接地电阻；④检查双线制传感器剩余电流；⑤临时停变频器验证相关性。\n- **根本原因**：变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。\n- **处理方案**：加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。\n- **预防措施**：变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。\n\n---\n\n<a id=\"cat-servo\"></a>",
+              "has_table": false,
+              "has_safety_warning": true,
+              "needs_review": false
+            },
+            "score": 0.062787,
+            "dense_score": 0.246448,
+            "bm25_score": 13.515232,
+            "exact_code_match": false,
+            "graph_related": true,
+            "graph_evidence": [
+              {
+                "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+                "relation": "CAUSES",
+                "object": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+                "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+                "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+                "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+                "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+                "entities": [
+                  "案例 20｜变频器运行时 PLC 输入误动作"
+                ],
+                "needs_review": true
+              },
+              {
+                "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+                "relation": "RESOLVED_BY",
+                "object": "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。",
+                "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+                "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+                "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+                "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+                "entities": [
+                  "案例 20｜变频器运行时 PLC 输入误动作"
+                ],
+                "needs_review": true
+              }
+            ]
+          },
+          {
+            "chunk": {
+              "chunk_id": "CHK-ee582b15c671050235fb",
+              "parent_id": "PAR-29e826ee7a43e558ba8d",
+              "asset_id": "AST-376a5cfe1f179be4",
+              "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+              "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+              "source_version": "150d50c855ca",
+              "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+              "page": null,
+              "chunk_index": 0,
+              "chunking_method": "industrial-anchor-parent-child",
+              "memory_type": "long_term",
+              "entity_id": null,
+              "char_length": 296,
+              "text": "### 案例 08｜变频电机轴承频繁损坏（电蚀）\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n- **根本原因**：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n- **处理方案**：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n- **预防措施**：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+              "has_table": false,
+              "has_safety_warning": true,
+              "needs_review": false
+            },
+            "score": 0.061746,
+            "dense_score": 0.144138,
+            "bm25_score": 9.645728,
+            "exact_code_match": false,
+            "graph_related": true,
+            "graph_evidence": [
+              {
+                "subject": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+                "relation": "CAUSES",
+                "object": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+                "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+                "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+                "evidence_chunk_id": "CHK-ee582b15c671050235fb",
+                "case_title": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+                "entities": [
+                  "案例 08｜变频电机轴承频繁损坏（电蚀）"
+                ],
+                "needs_review": true
+              }
+            ]
+          },
+          {
+            "chunk": {
+              "chunk_id": "CHK-84c01dff9ed354531628",
+              "parent_id": "PAR-791acaf1b3533615f31f",
+              "asset_id": "AST-376a5cfe1f179be4",
+              "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+              "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+              "source_version": "150d50c855ca",
+              "section": "案例 31｜PROFIBUS 从站周期性掉站",
+              "page": null,
+              "chunk_index": 0,
+              "chunking_method": "industrial-anchor-parent-child",
+              "memory_type": "long_term",
+              "entity_id": null,
+              "char_length": 401,
+              "text": "### 案例 31｜PROFIBUS 从站周期性掉站\n- **现象**：某 DP 从站每天掉站 1～2 次，CPU 报 OB86 中断，复位后恢复。\n- **排查步骤**：①读 OB86/诊断缓冲区统计掉站时刻与从站号；②测总线 A/B 线对地直流电压（终端电阻 ON、总线空闲时参考：B 线约 +3V、A 线约 +1.5～2V，B 线电位高于 A 线；以现场实测与厂商手册为准）与终端电阻位置（只有首末端 ON）；③检查 DP 头屏蔽层压接；④排查同槽干扰源（变频电缆、焊接设备）；⑤逐段隔离定位故障段。\n- **根本原因**：DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。\n- **处理方案**：重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。\n- **预防措施**：通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。",
+              "has_table": false,
+              "has_safety_warning": false,
+              "needs_review": false
+            },
+            "score": 0.058577,
+            "dense_score": 0.082426,
+            "bm25_score": 7.211961,
+            "exact_code_match": false,
+            "graph_related": true,
+            "graph_evidence": [
+              {
+                "subject": "案例 31｜PROFIBUS 从站周期性掉站",
+                "relation": "CAUSES",
+                "object": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+                "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+                "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+                "evidence_chunk_id": "CHK-84c01dff9ed354531628",
+                "case_title": "案例 31｜PROFIBUS 从站周期性掉站",
+                "entities": [
+                  "案例 31｜PROFIBUS 从站周期性掉站"
+                ],
+                "needs_review": true
+              }
+            ]
+          }
+        ],
+        "graph_matches": [
+          {
+            "subject": "案例 07｜星三角启动切换瞬间跳闸",
+            "relation": "CAUSES",
+            "object": "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-035e0bc5ba19f1aaffc1",
+            "case_title": "案例 07｜星三角启动切换瞬间跳闸",
+            "entities": [
+              "案例 07｜星三角启动切换瞬间跳闸"
+            ],
+            "needs_review": true
+          },
+          {
+            "subject": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+            "relation": "CAUSES",
+            "object": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-ee582b15c671050235fb",
+            "case_title": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+            "entities": [
+              "案例 08｜变频电机轴承频繁损坏（电蚀）"
+            ],
+            "needs_review": true
+          },
+          {
+            "subject": "案例 15｜模拟量输入漂移跳变",
+            "relation": "CAUSES",
+            "object": "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-701f4c67818eac17f94b",
+            "case_title": "案例 15｜模拟量输入漂移跳变",
+            "entities": [
+              "案例 15｜模拟量输入漂移跳变"
+            ],
+            "needs_review": true
+          },
+          {
+            "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+            "relation": "CAUSES",
+            "object": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+            "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+            "entities": [
+              "案例 20｜变频器运行时 PLC 输入误动作"
+            ],
+            "needs_review": true
+          },
+          {
+            "subject": "案例 20｜变频器运行时 PLC 输入误动作",
+            "relation": "RESOLVED_BY",
+            "object": "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-7177c5b4b3f6afde811c",
+            "case_title": "案例 20｜变频器运行时 PLC 输入误动作",
+            "entities": [
+              "案例 20｜变频器运行时 PLC 输入误动作"
+            ],
+            "needs_review": true
+          },
+          {
+            "subject": "案例 31｜PROFIBUS 从站周期性掉站",
+            "relation": "CAUSES",
+            "object": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+            "source": "knowledge_base/source/Electrical-Equipment-Maintenance-System-main/故障库/50个故障案例库.md",
+            "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+            "evidence_chunk_id": "CHK-84c01dff9ed354531628",
+            "case_title": "案例 31｜PROFIBUS 从站周期性掉站",
+            "entities": [
+              "案例 31｜PROFIBUS 从站周期性掉站"
+            ],
+            "needs_review": true
+          }
+        ],
+        "reranker_status": "fallback",
+        "cache_hit": true,
+        "elapsed_ms": 0.03,
+        "token_estimate": 26,
+        "config_version": "hybrid-v1",
+        "embedding_note": "本地词项向量代理用于可重复离线对照，不等同于BAAI/bge-large-zh-v1.5的1024维Embedding。"
+      },
+      "scada": [
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 575,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T03:18:43+00:00",
+          "data_status": "MOCK",
+          "source": "local fixture; not a live measurement"
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 88,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T03:18:43+00:00",
+          "data_status": "MOCK",
+          "source": "local fixture; not a live measurement"
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T03:18:43+00:00",
+          "data_status": "MOCK",
+          "source": "local fixture; not a live measurement"
+        }
+      ],
+      "candidate_team_handoff": [
+        "diagnosis_agent",
+        "spares_agent",
+        "dispatch_agent"
+      ],
+      "handoff_count": 2,
+      "elapsed_ms": 0.58
+    },
+    "confidence": 0.3,
+    "safety_passed": true,
+    "current_node": "confidence",
+    "human_review_status": "REQUIRED",
+    "steps": 8,
+    "tool_calls": 3
+  }
+}

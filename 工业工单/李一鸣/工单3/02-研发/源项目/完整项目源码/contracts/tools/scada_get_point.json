@@ -1,0 +1,7 @@
+{
+  "name": "scada_get_point",
+  "description": "只读查询指定Scada-LTS测点最新值、时间戳和质量位；本地演示仅返回MOCK数据，不代表现场数据。",
+  "requiresApproval": false,
+  "inputSchema": {"type": "object", "required": ["xid"], "properties": {"xid": {"type": "string", "minLength": 1}}},
+  "outputSchema": {"type": "object", "required": ["xid", "value", "timestamp", "quality", "data_status"]}
+}

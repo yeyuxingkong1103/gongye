@@ -1,0 +1,196 @@
+{
+  "created_at": "2026-11-27T05:31:04.361007+00:00",
+  "source_root": "C:\\Users\\35663\\Desktop\\人工智能NLP-工业设备故障智能诊断与工单管理Agent",
+  "copy_root": "D:\\工单\\工单3\\原始资料",
+  "source_file_count": 21,
+  "source_bytes": 165479930,
+  "all_sha256_match": true,
+  "mismatches": [],
+  "sources": [
+    {
+      "path": "工单01：【产业认知型工单】母胎产品解构、数据盘点与架构规格书制定.pdf",
+      "bytes": 3247447,
+      "source_sha256": "386a57b9853896701dead889df3037811c4a1729768b33f44ab736e27c7fabbe",
+      "copied": true,
+      "copy_sha256": "386a57b9853896701dead889df3037811c4a1729768b33f44ab736e27c7fabbe",
+      "match": true
+    },
+    {
+      "path": "工单02：【MVP+验证型工单】最小运行闭环搭建与测试.pdf",
+      "bytes": 1733084,
+      "source_sha256": "bce5b17805e555c0aa98bcde7bd2f3d8c0cf83133677489c1a77a7636e1ef629",
+      "copied": true,
+      "copy_sha256": "bce5b17805e555c0aa98bcde7bd2f3d8c0cf83133677489c1a77a7636e1ef629",
+      "match": true
+    },
+    {
+      "path": "工单03-0：【智能化实现型工单】母胎智能化路径完整实现与精度_性能调优（4个工单）.pdf",
+      "bytes": 1667289,
+      "source_sha256": "ce43d53697dd00a0bab86a0d8a1ec1123ead11702795608f86f30aa02f0a51a6",
+      "copied": true,
+      "copy_sha256": "ce43d53697dd00a0bab86a0d8a1ec1123ead11702795608f86f30aa02f0a51a6",
+      "match": true
+    },
+    {
+      "path": "工单03-1：工业多模态知识工程与产业知识资产构建.pdf",
+      "bytes": 11615555,
+      "source_sha256": "b6842141380f7885e2f9a7d0b34491d409a65dfb8fa1706b01caca7f75438350",
+      "copied": true,
+      "copy_sha256": "b6842141380f7885e2f9a7d0b34491d409a65dfb8fa1706b01caca7f75438350",
+      "match": true
+    },
+    {
+      "path": "工单03-2：工业混合检索与知识图谱增强引擎研发.pdf",
+      "bytes": 2807975,
+      "source_sha256": "e6d91fab497c86b9e83ffda406113daa0b9e4f38ae7a5b89fc0c5fba8028cf7b",
+      "copied": true,
+      "copy_sha256": "e6d91fab497c86b9e83ffda406113daa0b9e4f38ae7a5b89fc0c5fba8028cf7b",
+      "match": true
+    },
+    {
+      "path": "工单03-3：工业设备故障智能诊断Agent研发.pdf",
+      "bytes": 3205163,
+      "source_sha256": "e4f05de3a446133343ff99bdfe10d6f21bd255a49643f5cc01ae7989c7736975",
+      "copied": true,
+      "copy_sha256": "e4f05de3a446133343ff99bdfe10d6f21bd255a49643f5cc01ae7989c7736975",
+      "match": true
+    },
+    {
+      "path": "工单03-4：智能工单生成、ERP_EAM集成与业务闭环.pdf",
+      "bytes": 3465935,
+      "source_sha256": "7da6eef422c2199e458742b1288ea0b24999ebb70a99a51bfd174e712e00b7a4",
+      "copied": true,
+      "copy_sha256": "7da6eef422c2199e458742b1288ea0b24999ebb70a99a51bfd174e712e00b7a4",
+      "match": true
+    },
+    {
+      "path": "工单04：【部署真实上线型】工业设备故障智能诊断Agent私有化部署、推理加速与多端交付.pdf",
+      "bytes": 3845033,
+      "source_sha256": "6ae847dec3b7a20ccd53e1b52b87fbb890c4e44dc6fbd3b3b43efa676bc6909d",
+      "copied": true,
+      "copy_sha256": "6ae847dec3b7a20ccd53e1b52b87fbb890c4e44dc6fbd3b3b43efa676bc6909d",
+      "match": true
+    },
+    {
+      "path": "工单05：【上线迭代型】工业设备故障智能诊断Agent全链路监控、Badcase治理与自动化质量评测.pdf",
+      "bytes": 1532013,
+      "source_sha256": "4ed6ee0beda4aee09a42309e51a24515471a0aca36e7c83dead391cdb6e430ef",
+      "copied": true,
+      "copy_sha256": "4ed6ee0beda4aee09a42309e51a24515471a0aca36e7c83dead391cdb6e430ef",
+      "match": true
+    },
+    {
+      "path": "附件/Scada-LTS-develop.zip",
+      "bytes": 116480455,
+      "source_sha256": "4ef230d8c9e4f4da888084d2c534c7154a7efe5f7ecb34bebd800240556243f3",
+      "copied": true,
+      "copy_sha256": "4ef230d8c9e4f4da888084d2c534c7154a7efe5f7ecb34bebd800240556243f3",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-1工业多模态识别平台界面.png",
+      "bytes": 1531091,
+      "source_sha256": "89415da108a2ef2d99d3df02b53536fa8a65dbac8b8ef60f61e6443c3e1e2c4a",
+      "copied": true,
+      "copy_sha256": "89415da108a2ef2d99d3df02b53536fa8a65dbac8b8ef60f61e6443c3e1e2c4a",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-1工业故障知识图谱平台界面.png",
+      "bytes": 1570916,
+      "source_sha256": "5455dd1cccfdb11799775225f2270959772023a43f0c79a95674a4fa0581375f",
+      "copied": true,
+      "copy_sha256": "5455dd1cccfdb11799775225f2270959772023a43f0c79a95674a4fa0581375f",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-1工业维护文档解析仪表盘.png",
+      "bytes": 1502452,
+      "source_sha256": "62c7f96183de169bddeb43cfb2e37c5c771dc7784e18eb8e1ed852f35878bc44",
+      "copied": true,
+      "copy_sha256": "62c7f96183de169bddeb43cfb2e37c5c771dc7784e18eb8e1ed852f35878bc44",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-1工业语义分块与向量知识库构建平台.png",
+      "bytes": 1575950,
+      "source_sha256": "621a9122c8ad51834d43dd28824692c7c728619f571e748bd725324d05d3f3fa",
+      "copied": true,
+      "copy_sha256": "621a9122c8ad51834d43dd28824692c7c728619f571e748bd725324d05d3f3fa",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-1智慧港口工业知识平台仪表盘.png",
+      "bytes": 1560440,
+      "source_sha256": "afa79fff0859a63ec9678480d06c034530ab0882ad119adc570c348d2e709795",
+      "copied": true,
+      "copy_sha256": "afa79fff0859a63ec9678480d06c034530ab0882ad119adc570c348d2e709795",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-1智慧港口工业知识抽取驾驶舱.png",
+      "bytes": 1557700,
+      "source_sha256": "dd051043e246716b292a1fd0abf5f2c4031979145c73b38e65b6b9cde9e89187",
+      "copied": true,
+      "copy_sha256": "dd051043e246716b292a1fd0abf5f2c4031979145c73b38e65b6b9cde9e89187",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-2工业设备智能检索诊断平台.png",
+      "bytes": 1575496,
+      "source_sha256": "503a24aa5e38190090cce50d22030b20ff470d6cd6ad4854dc5a7fc174a74ed2",
+      "copied": true,
+      "copy_sha256": "503a24aa5e38190090cce50d22030b20ff470d6cd6ad4854dc5a7fc174a74ed2",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-3港口设备智能诊断平台界面.png",
+      "bytes": 1502076,
+      "source_sha256": "d56e5d2668299505902b5a0df6b7c311654879a5fb5fa83fcbed4bd20c134046",
+      "copied": true,
+      "copy_sha256": "d56e5d2668299505902b5a0df6b7c311654879a5fb5fa83fcbed4bd20c134046",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/03-4智慧重工智能运维工单详情仪表板.png",
+      "bytes": 1520925,
+      "source_sha256": "ac8479e7d2c340eafce941836ba4ce78b4916630c9dbbba5d6ad897de31d2ea2",
+      "copied": true,
+      "copy_sha256": "ac8479e7d2c340eafce941836ba4ce78b4916630c9dbbba5d6ad897de31d2ea2",
+      "match": true
+    },
+    {
+      "path": "附件/原型界面/04-工业设备智能诊断部署架构图.png",
+      "bytes": 1664271,
+      "source_sha256": "8f00caa815faba0e6afb1906ae642355d12b0de278b62218e8e2b734aca3a6ea",
+      "copied": true,
+      "copy_sha256": "8f00caa815faba0e6afb1906ae642355d12b0de278b62218e8e2b734aca3a6ea",
+      "match": true
+    },
+    {
+      "path": "附件/知识库文件/Electrical-Equipment-Maintenance-System-main .zip",
+      "bytes": 318664,
+      "source_sha256": "5835b734c7e834e7f766e8c1a292301f974c0a34f80b7ba76a92c8855cda5c95",
+      "copied": true,
+      "copy_sha256": "5835b734c7e834e7f766e8c1a292301f974c0a34f80b7ba76a92c8855cda5c95",
+      "match": true
+    }
+  ],
+  "zip_inventory": [
+    {
+      "zip": "原始资料\\附件\\Scada-LTS-develop.zip",
+      "entries": 14660,
+      "sha256": "4ef230d8c9e4f4da888084d2c534c7154a7efe5f7ecb34bebd800240556243f3",
+      "note": "仅核对压缩包完整性清单；解压副本在 vendor/knowledge_base/source。"
+    },
+    {
+      "zip": "原始资料\\附件\\知识库文件\\Electrical-Equipment-Maintenance-System-main .zip",
+      "entries": 26,
+      "sha256": "5835b734c7e834e7f766e8c1a292301f974c0a34f80b7ba76a92c8855cda5c95",
+      "note": "仅核对压缩包完整性清单；解压副本在 vendor/knowledge_base/source。"
+    }
+  ],
+  "delivery_file_count_excluding_large_source_dirs": 1731,
+  "delivery_bytes_excluding_large_source_dirs": 104075209,
+  "scope_note": "排除 vendor、原始资料、work、.venv 的大文件目录统计；它们仍完整保留在 D 盘。"
+}

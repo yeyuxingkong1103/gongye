@@ -1,0 +1,14 @@
+{
+  "version": "hybrid-v1",
+  "dense_top_k": 20,
+  "bm25_top_k": 20,
+  "final_top_k": 3,
+  "rrf_k": 60,
+  "exact_code_boost": 4.0,
+  "graph_boost": 0.15,
+  "reranker_timeout_seconds": 3,
+  "reranker_retries": 2,
+  "reranker_fallback": "rrf",
+  "cache_ttl_seconds": 300,
+  "cache_version_in_key": true
+}

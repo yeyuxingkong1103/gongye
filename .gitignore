@@ -2,6 +2,12 @@
 __pycache__/
 *.pyc
 .env
+.env.*
+!.env.example
 *.log
 ~$*
 Thumbs.db
+.venv/
+work/
+*.sqlite*
+*.zip

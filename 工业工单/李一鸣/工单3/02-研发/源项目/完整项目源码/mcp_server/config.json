@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "industrial-tools": {
+      "command": "D:\\工单\\工单3\\.venv\\Scripts\\python.exe",
+      "args": ["D:\\工单\\工单3\\mcp_server\\server.py"]
+    }
+  }
+}
