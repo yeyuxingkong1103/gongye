@@ -1,0 +1,71 @@
+* e3bc3e1 merge: develop → main（v1.0.0 发布）
+|\  
+| * 9dc6fd3 merge: feature/05-monitor → develop（质量门禁验收通过）
+| |\  
+| | * e5363c2 test(05): 评测报告与黄金集全量归档
+| | * ad4fbb0 ci(gate): PR/Tag 门禁拦截流水线+评测方案文档
+| | * 79e28f0 test(gate): 统一质量门禁（RAG三指标+Agent+安全专项，实测PASS）
+| | * 48f0ae8 feat(badcase): 六类四级自动识别+治理闭环（发现→分析→修复→复测→关闭）
+| | * 734e861 feat(trace): OTel 兼容 Trace 查询+五类告警+成本报表
+| |/  
+| * a73fe38 merge: release/04-deploy → develop（容器化部署验收）
+| |\  
+| | * 598143a test(perf): 并发压测+量化对比脚本（3.2x 口径留证）
+| | * 0553a62 docs(deploy): 上线部署手册+运维手册（双手册）
+| | * 0001d08 docs(deploy): 模型选型矩阵/量化方案/网络拓扑/降级演练
+| | * 6043cd9 chore(ops): 一键启停/健康检查/备份恢复脚本
+| | * ced0b09 build(docker): 全栈 Compose 编排+HTTPS 网关+密钥管理
+| |/  
+| * 4dba664 merge: feature/03-4-workorder → develop（业务闭环验收通过）
+| |\  
+| | * a8d651c test(workorder): 业务闭环评测（MCP 100% vs 硬编码 16.7%）
+| | * 1961541 feat(api): 生产网关（诊断/工单/派工/追溯统一入口）
+| | * 6c8a7cd feat(mcp): 工具 MCP 化（name/description/inputSchema+审批分级）
+| | * 8843a1a feat(flywheel): 维修回填→专家审核→知识沉淀（快照回滚）
+| | * 6ec7d55 feat(erp-eam): 备件查询/调拨草稿/资质硬过滤派工
+| | * 91e9fa1 feat(workorder): 工单Schema/状态机/幂等存储（六要素）
+| |/  
+| * 0fd2c1e merge: feature/03-3-agent → develop（诊断 Agent 验收通过）
+| |\  
+| | * 538fb75 test(agent): 端到端评测（注入0泄漏/门禁/断点恢复/超限保护）
+| | * 3c08512 feat(agent): LangGraph 诊断 Agent（State/Checkpointer/置信度/强制JSON）
+| | * 71ae6b6 feat(safety): 安全红线规则库+LOTO 强制+输出门禁
+| | * b470aad feat(scada): SCADA 工具（5s超时/重试2/降级 MOCK 标记）
+| |/  
+| * 27a41ad merge: feature/03-2-retrieval → develop（检索引擎验收通过）
+| |\  
+| | * 4fb9998 test(retrieval): 混合检索评测（86%→97% Hit@3，Badcase 修复对照）
+| | * 1d76568 feat(api): 统一检索/问答 API（FastAPI，兼容前端）
+| | * e2caf7b feat(retrieval): Dense+BM25 并发召回+RRF+Reranker降级+图谱增强
+| | * 203a763 feat(query): 黑话改写+短码抽取+注入剥离（异步+缓存留证）
+| |/  
+| * 24c38e5 merge: feature/03-1-parser → develop（知识工程验收通过）
+|/| 
+| * c2dd35f docs(01): PRD/ROI/盘点清单交付物归档
+| * 7364b16 test(chunk): 三方案 Hit@3 对比评测（fixed 91/anchor 89/parent_child 94）
+| * d265f6b feat(kg): 五元组图谱（MERGE Cypher+本地执行图+证据溯源）
+| * f5e6834 feat(vector): 三策略向量库（幂等+快照+entity_id 记忆底座）
+| * 04d2672 feat(chunk): 语义锚点+Parent-Child 分层切块（表格/LOTO 保全）
+|/  
+* 76471f3 chore(repo): 初始化仓库（交付物基线）
+
+=== Tags ===
+v0.1-03-1
+v0.2-03-2
+v0.3-03-3
+v0.4-03-4
+v0.5-04-deploy
+v1.0.0
+
+=== 提交总数 ===
+37
+
+=== 分支 ===
+  develop
+  feature/03-1-parser
+  feature/03-2-retrieval
+  feature/03-3-agent
+  feature/03-4-workorder
+  feature/05-monitor
+* main
+  release/04-deploy

@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "strategy": "fixed",
+      "model": "BAAI/bge-large-zh-v1.5",
+      "n_chunks": 166,
+      "hit3_doc": 91,
+      "hit3_doc_rate": 90.1,
+      "hit3_chunk": 79,
+      "hit3_chunk_rate": 78.2,
+      "avg_ms": 51.7
+    },
+    {
+      "strategy": "anchor",
+      "model": "BAAI/bge-large-zh-v1.5",
+      "n_chunks": 204,
+      "hit3_doc": 89,
+      "hit3_doc_rate": 88.1,
+      "hit3_chunk": 84,
+      "hit3_chunk_rate": 83.2,
+      "avg_ms": 47.4
+    },
+    {
+      "strategy": "parent_child",
+      "model": "BAAI/bge-large-zh-v1.5",
+      "n_chunks": 621,
+      "hit3_doc": 94,
+      "hit3_doc_rate": 93.1,
+      "hit3_chunk": 76,
+      "hit3_chunk_rate": 75.2,
+      "avg_ms": 53.2
+    }
+  ],
+  "graph_stats": {
+    "cases": 50,
+    "spares": 27,
+    "rules": 10
+  }
+}

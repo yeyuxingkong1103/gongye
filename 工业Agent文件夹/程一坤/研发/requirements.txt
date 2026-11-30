@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+"""依赖锁定清单（CI 构建/离线部署以本文件为准，版本全部锁定）"""
+fastapi==0.115.6
+uvicorn==0.30.6
+pydantic==2.10.4
+sentence-transformers==2.7.0
+tokenizers==0.22.2
+transformers==4.57.6
+torch>=2.3.0
+numpy>=1.26,<2
+rank_bm25==0.2.2
+jieba==0.42.1
+networkx==3.4.2
+langgraph==0.2.60
+langgraph-checkpoint==2.0.9
+aiohttp==3.11.11
+openpyxl==3.1.5

@@ -1,0 +1,137 @@
+# =============================================================================
+# 工业设备故障智能诊断 Agent 全栈容器化编排（Docker Compose）
+# 服务分层：模型层(vllm-center/vllm-edge) → 数据层(mysql/redis/milvus/neo4j/mongo)
+# → 应用层(agent-diag/retrieval) → 网关层(nginx) → 现场层(scada-mock)
+# 红线：生产镜像 Tag 必须绑定 Commit SHA（由 CI 注入，禁用 latest）；密钥走 .env
+# （.env 入 .gitignore，仓库中只有 .env.example）；数据全部落持久化 Volume。
+# =============================================================================
+version: "3.9"
+
+x-logging: &default-logging # 统一日志：json-file 限容，防磁盘打满
+  driver: json-file
+  options: { max-size: "50m", max-file: "5" }
+
+services:
+  # ---------- 模型层：中心 72B（FP8 量化）+ 边缘 14B（弱网/低时延任务分流） ----------
+  vllm-center:
+    image: vllm/vllm-openai:v0.6.6 # OpenAI 兼容 API（工单硬性要求）
+    container_name: vllm-center
+    command: >
+      --model /models/qwen72b
+      --served-model-name qwen2.5-72b
+      --quantization fp8 # FP8 量化（显存减半，见量化方案文档）
+      --max-model-len 16384 --gpu-memory-utilization 0.92
+      --max-num-seqs 32 # 并发参数（压测后可调）
+    volumes: ["./models/qwen72b:/models/qwen72b"] # 权重不入 Git（.gitignore 强制项）
+    deploy: { resources: { reservations: { devices: [{ capabilities: [gpu] }] } } }
+    healthcheck: # 任务1-11：模型服务健康检查
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    restart: on-failure # 异常自动重启（任务1-11）
+    networks: [model-net]
+    logging: *default-logging
+
+  vllm-edge:
+    image: vllm/vllm-openai:v0.6.6
+    container_name: vllm-edge
+    command: >
+      --model /models/qwen14b
+      --served-model-name qwen2.5-14b
+      --max-model-len 8192 --gpu-memory-utilization 0.85 --max-num-seqs 16
+    volumes: ["./models/qwen14b:/models/qwen14b"]
+    deploy: { resources: { reservations: { devices: [{ capabilities: [gpu] }] } } }
+    healthcheck: { test: ["CMD", "curl", "-f", "http://localhost:8000/health"], interval: 30s, retries: 3 }
+    restart: on-failure
+    networks: [model-net]
+
+  # ---------- 数据层 ----------
+  mysql:
+    image: mysql:8.0 # 工单主数据 + 资产台账 + 长期记忆元数据
+    environment:
+      MYSQL_ROOT_PASSWORD_FILE: /run/secrets/mysql_root_pw # 密钥经 secrets 注入不入镜像
+      MYSQL_DATABASE: industrial_agent
+    secrets: [mysql_root_pw]
+    volumes: ["mysql-data:/var/lib/mysql"] # 持久化 Volume（备份恢复对象）
+    healthcheck: { test: ["CMD", "mysqladmin", "ping", "-h", "localhost"], interval: 10s, retries: 10 }
+    networks: [data-net]
+
+  redis:
+    image: redis:7-alpine # 缓存/会话/派工队列（共用）
+    command: redis-server --appendonly yes # AOF 持久化（队列不丢）
+    volumes: ["redis-data:/data"]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 10s, retries: 10 }
+    networks: [data-net]
+
+  milvus:
+    image: milvusdb/milvus:v2.4.9 # 向量知识库（锚点/父子块索引）
+    command: ["milvus", "run", "standalone"]
+    environment: { ETCD_USE_EMBED: "true", COMMON_STORAGETYPE: "local" }
+    volumes: ["milvus-data:/var/lib/milvus"]
+    healthcheck: { test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"], interval: 30s, retries: 5 }
+    networks: [data-net]
+
+  neo4j:
+    image: neo4j:5-community # 知识图谱（Cypher 导入脚本）
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD} # 密码经 .env 注入
+    volumes: ["neo4j-data:/data"]
+    healthcheck: { test: ["CMD", "cypher-shell", "-u", "neo4j", "-p", "${NEO4J_PASSWORD}", "RETURN 1"], interval: 30s, retries: 5 }
+    networks: [data-net]
+
+  mongo:
+    image: mongo:7 # 解析产物/评测明细/工单全文日志
+    volumes: ["mongo-data:/data/db"]
+    networks: [data-net]
+
+  # ---------- 应用层 ----------
+  agent-diag: # FastAPI 业务后端 + LangGraph Agent
+    build:
+      context: ../
+      dockerfile: 部署/Dockerfile.backend
+    image: agent-diag:v1.0.0-g${GIT_COMMIT} # 镜像 Tag 绑定 Commit（CI 注入，禁 latest）
+    environment:
+      LLM_BASE_URL: http://vllm-center:8000/v1 # 中心模型（内网互调，数据不出内网）
+      LLM_EDGE_URL: http://vllm-edge:8000/v1 # 边缘模型（改写/分类等轻任务分流）
+      SCADA_BASE_URL: http://scada-mock:8080/ScadaLTS
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+    depends_on: # 启动顺序 + 健康依赖（一键启停脚本对接）
+      vllm-center: { condition: service_healthy }
+      mysql: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    restart: on-failure
+    networks: [app-net, data-net, model-net]
+
+  # ---------- 网关层 ----------
+  nginx: # HTTPS 终结 + 反向代理 + 静态前端
+    image: nginx:1.27-alpine
+    ports: ["443:443", "80:8080"]
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx/certs:/etc/nginx/certs:ro # 企业内部证书（接口安全通信）
+      - ./frontend/dist:/usr/share/nginx/html:ro # PC/PAD/手机响应式前端（任务4）
+    depends_on: [agent-diag]
+    networks: [app-net]
+
+  # ---------- 现场层（无真实 SCADA 环境时的 Mock 服务，明确标注模拟） ----------
+  scada-mock:
+    image: python:3.11-alpine
+    command: python -c "import http.server,socketserver; http.server.test(HandlerClass=http.server.SimpleHTTPRequestHandler, port=8080)"
+    volumes: ["./scada_mock:/srv:ro"] # Mock 返回带 data_status=MOCK 字段
+    networks: [app-net]
+
+volumes:
+  mysql-data: {}
+  redis-data: {}
+  milvus-data: {}
+  neo4j-data: {}
+  mongo-data: {}
+
+networks: # 三区网络隔离（任务3：Agent/数据库/现场接入区）
+  model-net: {}
+  data-net: { internal: true } # 数据库区：无外网出口
+  app-net: {}
+
+secrets:
+  mysql_root_pw: { file: ./secrets/mysql_root_pw.txt } # 密钥文件不入 Git

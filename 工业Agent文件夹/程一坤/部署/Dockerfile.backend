@@ -1,0 +1,31 @@
+# =============================================================================
+# 工单04 任务2：业务后端镜像（agent-diag）
+# 构建由 CI 触发：docker build --build-arg GIT_COMMIT=<sha7> -f 部署/Dockerfile.backend ../
+# 镜像 Tag 规范：agent-diag:v1.0.0-g<commit前7位>（禁 latest，可反查 Commit）
+# =============================================================================
+FROM python:3.11-slim AS base
+
+# 依赖锁版本：requirements 先复制以利用层缓存（CI 中 pip-compile 锁定）
+WORKDIR /app
+COPY 研发/requirements.txt ./requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt \
+    && pip install --no-cache-dir uvicorn[standard]==0.30.6
+
+# 代码与知识工程产物分目录复制（权重/原始数据不入镜像，运行时挂载）
+COPY 研发/ ./研发/
+COPY 测试/黄金测试集.jsonl ./测试/黄金测试集.jsonl
+COPY _kb/ /app/kb/                            # 知识库文档（离线部署包组成部分）
+
+# 非root运行（最小权限原则）
+RUN useradd -u 10001 appuser && chown -R appuser /app
+USER appuser
+
+# 健康检查探针（Compose healthcheck 复用 /health）
+ENV GIT_COMMIT=unknown
+HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
+  CMD python -c "import urllib.request;urllib.request.urlopen('http://localhost:8010/health',timeout=3)" || exit 1
+
+EXPOSE 8010
+# 同时启动 检索API(8123) 与 Agent服务(8010)；生产也可拆双容器（见运维手册）
+CMD ["sh", "-c", "uvicorn 研发.rgr_service:app --host 0.0.0.0 --port 8123 & \
+     uvicorn 研发.api_gateway:app --host 0.0.0.0 --port 8010"]

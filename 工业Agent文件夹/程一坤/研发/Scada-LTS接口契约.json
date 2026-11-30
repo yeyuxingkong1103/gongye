@@ -1,0 +1,52 @@
+{
+  "contract_name": "Scada-LTS 实时参数接口契约（母胎产品诊断 Agent 工具调用用）",
+  "version": "V1.0",
+  "base_url": "http://{scada_host}:8080",
+  "auth": {
+    "mechanism": "HTTP Basic Auth / Session Cookie 双轨",
+    "login_endpoint": "POST /api/login (form: username, password) → 返回 JSESSIONID Cookie，有效期按 /api/login 探查结果记录（默认会话级，~30min 无操作过期）",
+    "basic_auth": "Authorization: Basic base64(user:pass)，适配 scadaLTS 2.7+ REST 层"
+  },
+  "endpoints": [
+    {
+      "name": "实时测点快照（单点）",
+      "method": "GET",
+      "path": "/api/point_value/getValue/{xid}",
+      "query": {"xid": "测点唯一标识，如 DP_INVERTER_01_DC_VOLT"},
+      "returns": {"value": "实时数值", "ts": "时间戳（epoch ms）", "quality": "数据质量位 Quality Flag（OK/RELIABLE 等）"},
+      "agent_logic": "知识库判定'过欠压'时调用；若实际母线电压超出点检标准阈值，置信度拉升至 0.90+"
+    },
+    {
+      "name": "实时测点批量快照",
+      "method": "GET",
+      "path": "/api/point_value/getLatestValues",
+      "query": {"xids": "逗号分隔多测点，或按 dataPoint 列表返回"},
+      "returns": "测点数组 [{xid, value, ts, quality}]"
+    },
+    {
+      "name": "活跃告警检索",
+      "method": "GET",
+      "path": "/api/events/search",
+      "query": {"acknowledged": "false", "alarmLevel": "LEVEL_URGENT/LEVEL_CRITICAL 等"},
+      "returns": "事件数组 [{eventId, activationTs, message, alarmLevel, deviceId}]",
+      "agent_logic": "获取到活跃告警码（如 ERR04: Hardware Overcurrent）后自动执行黑话转写与知识图谱快速锚定"
+    }
+  ],
+  "core_datapoints": [
+    {"xid": "DP_MOTOR_01_CURRENT_U", "desc": "1#电机三相电流 U 相", "unit": "A", "normal_range": "≤15.4A（铭牌额定），不平衡≤10%", "source": "日点检表"},
+    {"xid": "DP_MOTOR_01_CURRENT_V", "desc": "1#电机三相电流 V 相", "unit": "A", "normal_range": "≤15.4A", "source": "日点检表"},
+    {"xid": "DP_MOTOR_01_CURRENT_W", "desc": "1#电机三相电流 W 相", "unit": "A", "normal_range": "≤15.4A", "source": "日点检表"},
+    {"xid": "DP_MOTOR_01_VIB", "desc": "1#电机振动速度", "unit": "mm/s", "normal_range": "≤2.8mm/s（点检阈值）", "source": "点检标准"},
+    {"xid": "DP_INVERTER_01_FREQ", "desc": "1#变频器输出频率", "unit": "Hz", "normal_range": "0~50Hz", "source": "Scada 点表"},
+    {"xid": "DP_INVERTER_01_DC_VOLT", "desc": "1#变频器直流母线电压", "unit": "V", "normal_range": "540±10%（380V 系统母线典型值）", "source": "探查要求"},
+    {"xid": "DP_INVERTER_01_TEMP", "desc": "IGBT 散热器温度", "unit": "°C", "normal_range": "≤65°C（点检阈值），>65°C 判超标", "source": "探查要求/日点检表"},
+    {"xid": "DP_SERVO_01_ENC_BAT", "desc": "绝对值编码器电池电压", "unit": "V", "normal_range": "≥2.8V（<2.8V 判失效）", "source": "案例14/44"},
+    {"xid": "DP_CABINET_TEMP", "desc": "PLC 控制柜柜温", "unit": "°C", "normal_range": "≤40°C（>55°C 触发 CPU 过温复位）", "source": "日点检表/案例19"}
+  ],
+  "mock_alarm_events": [
+    {"eventId": "EV-9001", "message": "ERR04: Hardware Overcurrent (主起升变频器逆变侧)", "alarmLevel": "LEVEL_URGENT", "deviceId": "EQ-PORT-CRANE-03"},
+    {"eventId": "EV-9002", "message": "IGBT 散热温度超限 88°C（阈值 65°C）", "alarmLevel": "LEVEL_CRITICAL", "deviceId": "EQ-PORT-CRANE-03"},
+    {"eventId": "EV-9003", "message": "OB86: DP 从站周期性掉站", "alarmLevel": "LEVEL_CRITICAL", "deviceId": "EJ2-A01-P-001"}
+  ],
+  "cred_lifecycle_note": "凭证生命周期：Session Cookie 会话级（约 30min 无操作过期），Basic Auth 长期有效但需避免明文入库；Agent 侧建议每次任务重建会话并在任务结束销毁"
+}

@@ -1,0 +1,73 @@
+{
+ "cases": [
+  {
+   "case": "E2E_DIAG_TO_WO",
+   "wo_id": "WO-20261130-001",
+   "blocked_unreviewed": true,
+   "created": true,
+   "idempotent": true,
+   "schema_ok": true,
+   "confidence": 0.35
+  },
+  {
+   "case": "ERP_SHORTAGE",
+   "shortage": 1,
+   "can_dispatch": false,
+   "transfer_draft": true,
+   "data_status": "MOCK"
+  },
+  {
+   "case": "DISPATCH_GOVERNANCE",
+   "hard_filter": [
+    "T-004",
+    "T-005"
+   ],
+   "qualified_top": "张海涛",
+   "mcp_blocked": "E_APPROVAL_REQUIRED",
+   "illegal_rejected": true,
+   "overreach_alarm": true,
+   "shortage_blocked": true,
+   "dispatched": true
+  },
+  {
+   "case": "KNOWLEDGE_FLYWHEEL",
+   "denied_before_review": true,
+   "sedimented": true,
+   "case_id": "NEWCASE-WO-20261130-001",
+   "snapshot": true,
+   "golden_appended": true
+  },
+  {
+   "case": "MCP_VS_HARDCODE",
+   "n_cases": 6,
+   "mcp_accuracy": 100.0,
+   "hardcode_accuracy": 16.7,
+   "param_ok": 5,
+   "tool_schema_complete": true,
+   "write_tools_with_approval": true
+  }
+ ],
+ "wo_state_chain": [
+  [
+   null,
+   "DRAFT"
+  ],
+  [
+   "DRAFT",
+   "CLOSED"
+  ],
+  [
+   "DRAFT",
+   "PENDING_APPROVAL"
+  ],
+  [
+   "PENDING_APPROVAL",
+   "DISPATCH_BLOCKED"
+  ],
+  [
+   "PENDING_APPROVAL",
+   "DISPATCHED"
+  ]
+ ],
+ "elapsed_s": 9.8
+}

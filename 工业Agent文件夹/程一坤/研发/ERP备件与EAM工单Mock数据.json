@@ -1,0 +1,477 @@
+{
+ "mock_name": "ERP备件库存与EAM工单派发 Mock 数据包",
+ "version": "V1.0",
+ "desc": "对标《备件管理/备件安全库存表.md》与《台账与票样/作业票与操作票票样.md》，供母胎产品模块四联调用；part_no 编码规则 SP-{类别}-{型号简称}",
+ "erp_inventory_api": {
+  "endpoint": "GET /api/erp/v1/spare_parts/stock?part_no={part_no}&site_id={site_id}",
+  "site_id_enum": [
+   "East_China",
+   "South_China",
+   "Southwest"
+  ],
+  "items": [
+   {
+    "part_no": "SP-QF-NSX100F",
+    "name": "塑壳断路器 NSX100F TMD100 3P3D",
+    "local_stock": 2,
+    "safety_stock": 2,
+    "is_shortage": false,
+    "bin_location": "B-01-03",
+    "cross_warehouse": [
+     {
+      "site": "South_China",
+      "stock": 5,
+      "eta_days": 1.5
+     }
+    ]
+   },
+   {
+    "part_no": "SP-KM-LC1D18M7",
+    "name": "交流接触器 LC1D18M7 AC220V",
+    "local_stock": 8,
+    "safety_stock": 3,
+    "is_shortage": false,
+    "bin_location": "B-01-07",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-INV-G120-5K5",
+    "name": "变频器 SINAMICS G120 PM240-2 5.5kW",
+    "local_stock": 0,
+    "safety_stock": 1,
+    "is_shortage": true,
+    "bin_location": "A-02-08",
+    "cross_warehouse": [
+     {
+      "site": "East_China",
+      "stock": 2,
+      "eta_days": 2.0
+     }
+    ],
+    "shortage_alert": "备件缺失预警：已自动生成跨仓调拨申请草稿 TR-2026-1101（工程红线：local_stock<=0 且 is_shortage==true 时触发）"
+   },
+   {
+    "part_no": "SP-SERV-MRJE40A",
+    "name": "伺服驱动器 MR-JE-40A",
+    "local_stock": 1,
+    "safety_stock": 1,
+    "is_shortage": false,
+    "bin_location": "A-02-11",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-PLC-CPU1214C",
+    "name": "PLC CPU S7-1200 CPU1214C DC/DC/DC",
+    "local_stock": 1,
+    "safety_stock": 1,
+    "is_shortage": false,
+    "bin_location": "A-03-02",
+    "cross_warehouse": [
+     {
+      "site": "Southwest",
+      "stock": 1,
+      "eta_days": 3.0
+     }
+    ]
+   },
+   {
+    "part_no": "SP-PSU-DR12024",
+    "name": "开关电源 DR-120-24 24V/5A",
+    "local_stock": 4,
+    "safety_stock": 2,
+    "is_shortage": false,
+    "bin_location": "B-02-05",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-PROX-E2EX5ME1",
+    "name": "接近开关 E2E-X5ME1 M18 电感式",
+    "local_stock": 8,
+    "safety_stock": 4,
+    "is_shortage": false,
+    "bin_location": "C-01-12",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-ENC-E6B2CWZ6C",
+    "name": "增量编码器 E6B2-CWZ6C 1024P/R",
+    "local_stock": 2,
+    "safety_stock": 1,
+    "is_shortage": false,
+    "bin_location": "C-02-01",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-ENC-ABS-AVM58N",
+    "name": "多圈绝对值编码器 AVM58N（含电池组件）",
+    "local_stock": 0,
+    "safety_stock": 1,
+    "is_shortage": true,
+    "bin_location": "C-02-02",
+    "cross_warehouse": [
+     {
+      "site": "South_China",
+      "stock": 1,
+      "eta_days": 1.5
+     }
+    ],
+    "shortage_alert": "备件缺失预警：跨仓调拨申请草稿 TR-2026-1102"
+   },
+   {
+    "part_no": "SP-BRG-6208ZZ",
+    "name": "深沟球轴承 6208-2Z（132 机座）",
+    "local_stock": 4,
+    "safety_stock": 2,
+    "is_shortage": false,
+    "bin_location": "D-01-06",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-MOTOR-YE3132M4",
+    "name": "三相异步电机 YE3-132M-4 7.5kW B35",
+    "local_stock": 1,
+    "safety_stock": 1,
+    "is_shortage": false,
+    "bin_location": "A-01-01",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-FUSE-RT1632A",
+    "name": "熔断器 RT16-32A 底座+熔芯",
+    "local_stock": 10,
+    "safety_stock": 4,
+    "is_shortage": false,
+    "bin_location": "B-03-09",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-BAT-6ES7971",
+    "name": "CPU锂电池 6ES7971-0BA00（S7-300 用）",
+    "local_stock": 3,
+    "safety_stock": 1,
+    "is_shortage": false,
+    "bin_location": "C-03-04",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-FAN-120AXIAL",
+    "name": "柜顶轴流风扇 380V Φ120 带滤网",
+    "local_stock": 6,
+    "safety_stock": 3,
+    "is_shortage": false,
+    "bin_location": "D-02-08",
+    "cross_warehouse": []
+   },
+   {
+    "part_no": "SP-INV-IGBT-03",
+    "name": "IGBT模块（主起升变频器）",
+    "local_stock": 0,
+    "safety_stock": 2,
+    "is_shortage": true,
+    "bin_location": null,
+    "cross_warehouse": [
+     {
+      "site": "South_China",
+      "stock": 12,
+      "eta_days": 1.5
+     }
+    ]
+   }
+  ]
+ },
+ "eam_dispatch_api": {
+  "endpoint": "POST /api/eam/v1/workorder/create_and_dispatch",
+  "six_elements_schema_note": "输入必须完整承接诊断 Agent 输出的 6 大要素；confidence_score<0.75 走人工专家审核流，>=0.75 走自动派工流",
+  "sample_workorders": [
+   {
+    "workorder_no": "WO-2026-1108-001",
+    "fault_classification": {
+     "device_id": "EJ2-A01-M-003",
+     "device_name": "三相异步电机（主输送线 3#）",
+     "fault_type": "三相异步电动机缺相运行",
+     "fault_code": "PHASE-LOSS",
+     "root_cause": "接触器一相主触头烧蚀氧化，接触电阻过大近乎断路（对齐 50个故障案例库.md#案例02）"
+    },
+    "confidence_score": 0.91,
+    "evidence_sources": [
+     {
+      "source": "50个故障案例库.md",
+      "section": "案例02",
+      "match_rate": 0.93
+     },
+     {
+      "source": "Scada-LTS",
+      "metric": "DP_MOTOR_01_CURRENT_U",
+      "value": "0.2A（其余两相 15.1A，不平衡度>90%）"
+     }
+    ],
+    "repair_steps_with_safety": [
+     {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "warning_source": "电气安全红线十条.md 第3条",
+      "action": "【强制 LOTO】停电→验电→放电→挂接地线→挂牌上锁（一人一锁一钥匙），须断上一级电源 403 回路"
+     },
+     {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "钳形表测三相电流确认缺相相别；停电检查接触器三副触点"
+     },
+     {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "更换交流接触器 LC1D18M7；电机冷却后摇测绝缘≥1MΩ 方可复投"
+     }
+    ],
+    "required_spares": [
+     {
+      "part_no": "SP-KM-LC1D18M7",
+      "part_name": "交流接触器 LC1D18M7",
+      "quantity": 1,
+      "bin_location": "B-01-07",
+      "stock_status": "INSTOCK"
+     }
+    ],
+    "estimated_hours_and_level": {
+     "estimated_hours": 1.5,
+     "urgency_level": "P1",
+     "assignee_skill_required": "低压电工作证"
+    },
+    "dispatch": {
+     "flow": "AUTO",
+     "matched_technician": {
+      "id": "T-0317",
+      "name": "张工（示例）",
+      "skill_tags": [
+       "低压电工作证",
+       "电机检修"
+      ],
+      "current_load": 1
+     }
+    }
+   },
+   {
+    "workorder_no": "WO-2026-1108-002",
+    "fault_classification": {
+     "device_id": "EQ-PORT-CRANE-03",
+     "device_name": "港口装卸设备主起升变频器",
+     "fault_type": "主起升变频器过流故障",
+     "fault_code": "ERR04",
+     "root_cause": "逆变侧 IGBT 模块过热击穿或输出电缆对地绝缘破损"
+    },
+    "confidence_score": 0.92,
+    "evidence_sources": [
+     {
+      "source": "50个故障案例库.md",
+      "section": "案例21（过流排查路径）",
+      "match_rate": 0.9
+     },
+     {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_TEMP",
+      "value": "88°C（超阈值 65°C）"
+     }
+    ],
+    "repair_steps_with_safety": [
+     {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "warning_source": "电气安全红线十条.md 第2/3条",
+      "action": "【强制高压 LOTO】切断进线电源刀闸，悬挂'有人工作，严禁合闸'牌，验电并挂接地线，等待母线电容放电15分钟（<36V 方可触碰）"
+     },
+     {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "摇表测电机电缆相间及对地绝缘阻值是否低于5MΩ；拆除动力线后再使能驱动器区分电机侧/驱动侧"
+     },
+     {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "更换 IGBT 模块并复紧功率端子；重新设置增益后空载试机"
+     }
+    ],
+    "required_spares": [
+     {
+      "part_no": "SP-INV-G120-5K5",
+      "part_name": "变频器 G120 PM240-2 5.5kW",
+      "quantity": 1,
+      "bin_location": "A-02-08",
+      "stock_status": "SHORTAGE",
+      "cross_transfer_draft": "TR-2026-1101（East_China 仓，ETA 2.0天）"
+     }
+    ],
+    "estimated_hours_and_level": {
+     "estimated_hours": 2.5,
+     "urgency_level": "P1",
+     "assignee_skill_required": "高压电工持证"
+    },
+    "dispatch": {
+     "flow": "AUTO_WITH_SPARE_ALERT",
+     "matched_technician": {
+      "id": "T-0102",
+      "name": "李工（示例）",
+      "skill_tags": [
+       "高压电工持证",
+       "变频器维修"
+      ],
+      "current_load": 0
+     },
+     "note": "备件缺失预警已随单推送；建议先行执行 LOTO 与绝缘检测，待调拨件到货后更换"
+    }
+   },
+   {
+    "workorder_no": "WO-2026-1108-003",
+    "fault_classification": {
+     "device_id": "EJ2-A01-S-001",
+     "device_name": "伺服驱动系统（装配单元）",
+     "fault_type": "绝对值编码器位置数据跳变",
+     "fault_code": "POS-ILLEGAL",
+     "root_cause": "编码器电池电压临界，掉电时多圈数据部分丢失（对齐 50个故障案例库.md#案例44）"
+    },
+    "confidence_score": 0.68,
+    "evidence_sources": [
+     {
+      "source": "50个故障案例库.md",
+      "section": "案例44",
+      "match_rate": 0.86
+     },
+     {
+      "source": "点检标准/周点检表.md",
+      "section": "第8项 编码器电池电压"
+     },
+     {
+      "source": "Scada-LTS",
+      "metric": "DP_SERVO_01_ENC_BAT",
+      "value": "2.71V（低于2.8V失效判据）"
+     }
+    ],
+    "repair_steps_with_safety": [
+     {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "warning_source": "电气安全红线十条.md 第3条",
+      "action": "【LOTO】伺服系统停电挂牌后方可触及编码器回路"
+     },
+     {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "通电状态更换编码器电池组件，重新校零点与圈数"
+     }
+    ],
+    "required_spares": [
+     {
+      "part_no": "SP-ENC-ABS-AVM58N",
+      "part_name": "多圈绝对值编码器 AVM58N",
+      "quantity": 1,
+      "bin_location": "C-02-02",
+      "stock_status": "SHORTAGE",
+      "cross_transfer_draft": "TR-2026-1102"
+     }
+    ],
+    "estimated_hours_and_level": {
+     "estimated_hours": 1.0,
+     "urgency_level": "P2",
+     "assignee_skill_required": "电气技术员"
+    },
+    "dispatch": {
+     "flow": "MANUAL_REVIEW",
+     "review_reason": "confidence_score<0.75 触发人工专家审核流",
+     "assigned_expert": "高级技师/总工"
+    }
+   }
+  ]
+ },
+ "eam_technicians": [
+  {
+   "id": "T-001",
+   "name": "张海涛",
+   "site_id": "East_China",
+   "current_workload": 2,
+   "fault_experience": 32,
+   "certificates": [
+    {
+     "name": "低压电工证",
+     "valid": true
+    },
+    {
+     "name": "高压电工证",
+     "valid": true
+    }
+   ]
+  },
+  {
+   "id": "T-002",
+   "name": "李建军",
+   "site_id": "East_China",
+   "current_workload": 4,
+   "fault_experience": 18,
+   "certificates": [
+    {
+     "name": "低压电工证",
+     "valid": true
+    }
+   ]
+  },
+  {
+   "id": "T-003",
+   "name": "王芳",
+   "site_id": "South_China",
+   "current_workload": 1,
+   "fault_experience": 25,
+   "certificates": [
+    {
+     "name": "低压电工证",
+     "valid": true
+    },
+    {
+     "name": "高处作业证",
+     "valid": true
+    }
+   ]
+  },
+  {
+   "id": "T-004",
+   "name": "刘小川",
+   "site_id": "East_China",
+   "current_workload": 0,
+   "fault_experience": 40,
+   "certificates": [
+    {
+     "name": "低压电工证",
+     "valid": false
+    }
+   ]
+  },
+  {
+   "id": "T-005",
+   "name": "陈强",
+   "site_id": "South_China",
+   "current_workload": 3,
+   "fault_experience": 10,
+   "certificates": [
+    {
+     "name": "高压电工证",
+     "valid": true
+    }
+   ]
+  },
+  {
+   "id": "T-006",
+   "name": "赵敏",
+   "site_id": "East_China",
+   "current_workload": 6,
+   "fault_experience": 45,
+   "certificates": [
+    {
+     "name": "低压电工证",
+     "valid": true
+    },
+    {
+     "name": "防爆作业证",
+     "valid": true
+    }
+   ]
+  }
+ ],
+ "mock_note": "eam_technicians 为仿真名册（T-004 证件过期 / T-005 缺低压证，供资质硬过滤验收）"
+}

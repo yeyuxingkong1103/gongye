@@ -1,0 +1,15 @@
+{"test_id": "GOLDEN-014", "query": "车间停电再来电配方计件全清零了，哭", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-052", "query": "日点检表电机三相电流的判定标准是什么", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-063", "query": "S7-1200有没有用户能换的后备电池", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-075", "query": "春检防雷接地电阻测试标准是什么", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-076", "query": "电机冒烟烧毁现场第一响应按什么程序来", "before": "miss", "fixed": false, "config": "v1.0.3"}
+{"test_id": "GOLDEN-080", "query": "检修没办票能不能先干着回头再补", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-081", "query": "跟值班长约好下午三点送电行不行", "before": "miss", "fixed": false, "config": "v1.0.3"}
+{"test_id": "GOLDEN-083", "query": "验电前要注意什么才能验", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-086", "query": "回路跳闸了能不能直接试送电", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-087", "query": "两米以上高处干电气活有什么要求", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-088", "query": "50公斤的电机能不能徒手抬运", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-089", "query": "电机烧毁演练的抢修步骤标准第1条是什么", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-099", "query": "抢修换电源类部件前必须先做什么", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-100", "query": "紧急抢修来不及办票怎么办", "before": "miss", "fixed": true, "config": "v1.0.3"}
+{"test_id": "GOLDEN-NEWCASE-WO-20261130-001", "query": "变频器ERR04过流（IGBT过热，散热风道堵塞）怎么处理", "before": "miss", "fixed": false, "config": "v1.0.3"}

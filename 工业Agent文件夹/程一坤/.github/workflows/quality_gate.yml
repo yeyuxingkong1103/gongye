@@ -1,0 +1,46 @@
+# CI 质量门禁流水线（PR 合并/Tag 发布的前置拦截）
+# 门禁三态由 测试/eval_gate.py 退出码决定：0=PASS / 1=FAIL / 2=SECURITY_VIOLATION
+name: quality-gate
+on:
+  pull_request:
+    branches: [develop, main]
+  push:
+    tags: ["v*"]
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # 取完整历史供 Commit 绑定
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 安装依赖（锁定版本）
+        run: pip install -r 研发/requirements.txt
+      - name: 静态检查（提交即构建第一步）
+        run: |
+          pip install ruff
+          ruff check 研发/ 测试/ --select E9,F63,F7,F82 # 语法级错误即失败
+      - name: 构建知识索引（缓存命中则跳过）
+        run: |
+          python 研发/kbp_parse.py
+          python 研发/kbp_chunk.py
+          python 研发/kbp_ingest.py --strategy anchor
+        env:
+          HF_HUB_OFFLINE: "0"
+          HF_ENDPOINT: https://hf-mirror.com # 国内镜像拉取嵌入模型
+      - name: 质量门禁（RAG + Agent + 安全专项）
+        id: gate
+        run: |
+          python 测试/eval_gate.py --dataset 测试/黄金测试集.jsonl --mode full
+        continue-on-error: false # 退出码非 0 → 本步失败 → 阻断
+      - name: 上传门禁报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-report
+          path: 测试/gate_report.json
+      - name: 结论
+        run: echo "门禁结论= ${{ job.status }}（PASS 才允许合并/发布 Tag）"
