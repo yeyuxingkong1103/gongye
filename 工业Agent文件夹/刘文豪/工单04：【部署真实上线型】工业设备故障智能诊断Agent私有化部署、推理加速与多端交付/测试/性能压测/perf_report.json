@@ -1,0 +1,68 @@
+{
+  "levels": {
+    "1": {
+      "total": 100,
+      "concurrency": 1,
+      "success": 100,
+      "failed": 0,
+      "duration_s": 0.009,
+      "qps": 11048.26,
+      "success_rate": 1.0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.06,
+      "p99_ms": 0.22
+    },
+    "4": {
+      "total": 100,
+      "concurrency": 4,
+      "success": 100,
+      "failed": 0,
+      "duration_s": 0.007,
+      "qps": 13665.12,
+      "success_rate": 1.0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.12,
+      "p99_ms": 0.18
+    },
+    "8": {
+      "total": 100,
+      "concurrency": 8,
+      "success": 100,
+      "failed": 0,
+      "duration_s": 0.008,
+      "qps": 12776.78,
+      "success_rate": 1.0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.1,
+      "p99_ms": 0.18
+    },
+    "16": {
+      "total": 100,
+      "concurrency": 16,
+      "success": 100,
+      "failed": 0,
+      "duration_s": 0.009,
+      "qps": 10895.98,
+      "success_rate": 1.0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.1,
+      "p99_ms": 0.15
+    },
+    "32": {
+      "total": 100,
+      "concurrency": 32,
+      "success": 100,
+      "failed": 0,
+      "duration_s": 0.008,
+      "qps": 12019.23,
+      "success_rate": 1.0,
+      "p50_ms": 0.04,
+      "p95_ms": 0.09,
+      "p99_ms": 0.16
+    }
+  },
+  "base_qps": 11048.26,
+  "best_qps": 13665.12,
+  "improvement_x": 1.24,
+  "note": "Mock 推理下测量；真实 vLLM 性能需 GPU 运行 install.sh + vllm 后回填。"
+}

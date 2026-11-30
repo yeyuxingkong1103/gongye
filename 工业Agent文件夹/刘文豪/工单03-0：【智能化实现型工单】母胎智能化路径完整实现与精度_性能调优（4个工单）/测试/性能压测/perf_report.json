@@ -1,0 +1,40 @@
+{
+  "levels": {
+    "1": {
+      "total": 12,
+      "concurrency": 1,
+      "success": 1,
+      "failed": 11,
+      "duration_s": 0.119,
+      "qps": 101.1,
+      "success_rate": 0.0833,
+      "p50_ms": 68.13,
+      "p95_ms": 68.13,
+      "p99_ms": 68.13
+    },
+    "4": {
+      "total": 12,
+      "concurrency": 4,
+      "success": 0,
+      "failed": 12,
+      "duration_s": 0.071,
+      "qps": 168.44,
+      "success_rate": 0.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.0
+    },
+    "8": {
+      "total": 12,
+      "concurrency": 8,
+      "success": 0,
+      "failed": 12,
+      "duration_s": 0.051,
+      "qps": 235.23,
+      "success_rate": 0.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.0
+    }
+  }
+}

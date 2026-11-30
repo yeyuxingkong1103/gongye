@@ -1,0 +1,208 @@
+{
+  "tests_total": 13,
+  "tests_passed": 13,
+  "tests_failed": 0,
+  "test_cases": [
+    {
+      "name": "Docker 资产应存在（不要求运行 Docker）。",
+      "passed": true
+    },
+    {
+      "name": "HTTP 端点可用。",
+      "passed": true
+    },
+    {
+      "name": "网关返回 OpenAI 兼容结构。",
+      "passed": true
+    },
+    {
+      "name": "重复查询命中缓存，成本被计量。",
+      "passed": true
+    },
+    {
+      "name": "INT4 显存应低于 FP16。",
+      "passed": true
+    },
+    {
+      "name": "低复杂度走边缘，高复杂度走中心。",
+      "passed": true
+    },
+    {
+      "name": "中心/边缘选型应有结果。",
+      "passed": true
+    },
+    {
+      "name": "密钥应被脱敏。",
+      "passed": true
+    },
+    {
+      "name": "备份后可恢复。",
+      "passed": true
+    },
+    {
+      "name": "重复 event_id 只处理一次。",
+      "passed": true
+    },
+    {
+      "name": "连续失败打开熔断。",
+      "passed": true
+    },
+    {
+      "name": "失败后降级。",
+      "passed": true
+    },
+    {
+      "name": "前两次失败第三次成功。",
+      "passed": true
+    }
+  ],
+  "model_ranking": [
+    {
+      "model": "Qwen2.5-7B",
+      "tier": "edge",
+      "score": 8.2,
+      "accuracy": 7,
+      "latency": 9,
+      "cost": 9,
+      "private": 9,
+      "params_b": 7
+    },
+    {
+      "model": "Qwen2.5-14B",
+      "tier": "edge",
+      "score": 8.0,
+      "accuracy": 8,
+      "latency": 8,
+      "cost": 8,
+      "private": 8,
+      "params_b": 14
+    },
+    {
+      "model": "DeepSeek-V3",
+      "tier": "center",
+      "score": 7.4,
+      "accuracy": 9,
+      "latency": 6,
+      "cost": 5,
+      "private": 8,
+      "params_b": 67
+    },
+    {
+      "model": "GLM-4",
+      "tier": "center",
+      "score": 7.0,
+      "accuracy": 8,
+      "latency": 6,
+      "cost": 6,
+      "private": 7,
+      "params_b": 9
+    },
+    {
+      "model": "Qwen2.5-72B",
+      "tier": "center",
+      "score": 6.2,
+      "accuracy": 9,
+      "latency": 4,
+      "cost": 3,
+      "private": 6,
+      "params_b": 72
+    }
+  ],
+  "quant": {
+    "FP16": {
+      "vram_72b_gb": 144.0,
+      "bytes": 2.0,
+      "speed": 1.0,
+      "desc": "基线精度"
+    },
+    "FP8": {
+      "vram_72b_gb": 72.0,
+      "bytes": 1.0,
+      "speed": 1.6,
+      "desc": "近无损加速"
+    },
+    "INT4": {
+      "vram_72b_gb": 36.0,
+      "bytes": 0.5,
+      "speed": 2.2,
+      "desc": "高压缩，需校验短码/安全"
+    }
+  },
+  "routing": [
+    {
+      "model": "Qwen2.5-7B",
+      "tier": "edge",
+      "reason": "低复杂度短问走边缘，降本",
+      "prompt_tokens": 5,
+      "cost_yuan": 4e-05,
+      "cache_hit": true
+    },
+    {
+      "model": "Qwen2.5-7B",
+      "tier": "edge",
+      "reason": "低复杂度短问走边缘，降本",
+      "prompt_tokens": 5,
+      "cost_yuan": 4e-05,
+      "cache_hit": true
+    },
+    {
+      "model": "Qwen2.5-14B",
+      "tier": "edge",
+      "reason": "中等复杂度走边缘 14B",
+      "prompt_tokens": 6,
+      "cost_yuan": 4.8e-05,
+      "cache_hit": true
+    },
+    {
+      "model": "Qwen2.5-72B",
+      "tier": "center",
+      "reason": "复杂诊断走中心 72B",
+      "prompt_tokens": 12,
+      "cost_yuan": 0.0006,
+      "cache_hit": true
+    },
+    {
+      "model": "Qwen2.5-72B",
+      "tier": "center",
+      "reason": "复杂诊断走中心 72B",
+      "prompt_tokens": 8,
+      "cost_yuan": 0.0004,
+      "cache_hit": true
+    },
+    {
+      "model": "Qwen2.5-7B",
+      "tier": "edge",
+      "reason": "低复杂度短问走边缘，降本",
+      "prompt_tokens": 6,
+      "cost_yuan": 4.8e-05,
+      "cache_hit": true
+    }
+  ],
+  "cost": {
+    "by_model": {
+      "Qwen2.5-7B": {
+        "calls": 6,
+        "tokens": 32,
+        "cost_yuan": 0.000256
+      },
+      "Qwen2.5-14B": {
+        "calls": 2,
+        "tokens": 12,
+        "cost_yuan": 9.6e-05
+      },
+      "Qwen2.5-72B": {
+        "calls": 4,
+        "tokens": 40,
+        "cost_yuan": 0.002
+      }
+    },
+    "total_cost_yuan": 0.002352,
+    "cache": {
+      "hits": 6,
+      "misses": 6,
+      "hit_rate": 0.5,
+      "size": 6,
+      "config_version": "v1"
+    }
+  }
+}

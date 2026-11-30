@@ -1,0 +1,107 @@
+{
+  "工单": "工单4（03-1）",
+  "parse": {
+    "total": 19,
+    "parsed": 19,
+    "failed": 0,
+    "concurrent_s": 0.0809,
+    "serial_s": 0.532,
+    "speedup": 6.57,
+    "concurrency": 4
+  },
+  "extraction": {
+    "count": 51,
+    "clean": {
+      "before": 51,
+      "after": 51,
+      "dropped": 0
+    },
+    "review_queue": 0,
+    "mongo_docs": 51
+  },
+  "graph": {
+    "nodes": 193,
+    "edges": 154,
+    "node_labels": {
+      "DeviceType": 7,
+      "FaultCode": 50,
+      "RootCause": 51,
+      "Measure": 51,
+      "SparePart": 28,
+      "Device": 6
+    },
+    "relations": {
+      "HAS_FAULT": 51,
+      "CAUSED_BY": 51,
+      "RESOLVED_BY": 51,
+      "REQUIRES_PART": 1
+    }
+  },
+  "cypher_statements": 347,
+  "chunk_counts": {
+    "fixed": 150,
+    "anchor": 524,
+    "parent_child": 1068
+  },
+  "hit_at_3_comparison": {
+    "fixed": {
+      "scheme": "fixed",
+      "chunk_count": 150,
+      "hit_at_3": 0.5556,
+      "recall_at_3": 0.5556,
+      "mrr": 0.5185,
+      "defect_distribution": {
+        "CHUNK_BROKEN": 8,
+        "NO_ACTION": 18,
+        "CODE_DRIFT": 14
+      }
+    },
+    "anchor": {
+      "scheme": "anchor",
+      "chunk_count": 524,
+      "hit_at_3": 0.8667,
+      "recall_at_3": 0.8667,
+      "mrr": 0.7611,
+      "defect_distribution": {
+        "NO_ACTION": 9,
+        "CODE_DRIFT": 2,
+        "CHUNK_BROKEN": 1
+      }
+    },
+    "parent_child": {
+      "scheme": "parent_child",
+      "chunk_count": 1068,
+      "hit_at_3": 0.8778,
+      "recall_at_3": 0.8778,
+      "mrr": 0.7722,
+      "defect_distribution": {
+        "NO_ACTION": 9,
+        "CODE_DRIFT": 1,
+        "CHUNK_BROKEN": 1
+      },
+      "retrieval_unit": "child_recall->parent_expand"
+    }
+  },
+  "storage": {
+    "ledger_rows": 19,
+    "mongo_index": "doc_id",
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "hit_rate": 0.0,
+      "size": 1,
+      "config_version": "v1"
+    }
+  },
+  "graph_queries": {
+    "ERR04_root_causes": [
+      "逆变侧 IGBT 模块长期高温运行导致热击穿，叠加输出电缆对地绝缘破损，加速时瞬"
+    ],
+    "ERR04_measures": [
+      "更换 IGBT 模块 FF450R12KE4（备件 SP-INV-IGBT-03），更换破损输出电缆"
+    ],
+    "ERR04_spares": [
+      "SP-INV-IGBT-03"
+    ]
+  }
+}

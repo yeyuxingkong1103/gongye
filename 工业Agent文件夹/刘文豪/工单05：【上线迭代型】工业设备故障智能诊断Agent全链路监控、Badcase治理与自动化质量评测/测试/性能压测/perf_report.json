@@ -1,0 +1,66 @@
+{
+  "levels": {
+    "1": {
+      "total": 200,
+      "concurrency": 1,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.008,
+      "qps": 26117.5,
+      "success_rate": 1.0,
+      "p50_ms": 0.02,
+      "p95_ms": 0.03,
+      "p99_ms": 0.03
+    },
+    "4": {
+      "total": 200,
+      "concurrency": 4,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.008,
+      "qps": 24278.33,
+      "success_rate": 1.0,
+      "p50_ms": 0.02,
+      "p95_ms": 0.04,
+      "p99_ms": 0.05
+    },
+    "8": {
+      "total": 200,
+      "concurrency": 8,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.007,
+      "qps": 28397.39,
+      "success_rate": 1.0,
+      "p50_ms": 0.02,
+      "p95_ms": 0.02,
+      "p99_ms": 0.02
+    },
+    "16": {
+      "total": 200,
+      "concurrency": 16,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.008,
+      "qps": 24111.78,
+      "success_rate": 1.0,
+      "p50_ms": 0.02,
+      "p95_ms": 0.03,
+      "p99_ms": 0.04
+    },
+    "32": {
+      "total": 200,
+      "concurrency": 32,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.008,
+      "qps": 24085.94,
+      "success_rate": 1.0,
+      "p50_ms": 0.02,
+      "p95_ms": 0.02,
+      "p99_ms": 0.02
+    }
+  },
+  "gate_ms": 1856.0,
+  "verdict": "PASS"
+}

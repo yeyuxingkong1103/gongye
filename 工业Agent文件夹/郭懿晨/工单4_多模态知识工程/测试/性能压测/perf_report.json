@@ -1,0 +1,126 @@
+{
+  "graph": {
+    "1": {
+      "total": 200,
+      "concurrency": 1,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.004,
+      "qps": 44895.39,
+      "success_rate": 1.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.0
+    },
+    "4": {
+      "total": 200,
+      "concurrency": 4,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.004,
+      "qps": 48734.13,
+      "success_rate": 1.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.01
+    },
+    "8": {
+      "total": 200,
+      "concurrency": 8,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.004,
+      "qps": 54664.22,
+      "success_rate": 1.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.0
+    },
+    "16": {
+      "total": 200,
+      "concurrency": 16,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.005,
+      "qps": 41708.38,
+      "success_rate": 1.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.01
+    },
+    "32": {
+      "total": 200,
+      "concurrency": 32,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.005,
+      "qps": 41330.0,
+      "success_rate": 1.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.01
+    }
+  },
+  "search": {
+    "1": {
+      "total": 200,
+      "concurrency": 1,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.146,
+      "qps": 1370.74,
+      "success_rate": 1.0,
+      "p50_ms": 0.58,
+      "p95_ms": 0.9,
+      "p99_ms": 1.05
+    },
+    "4": {
+      "total": 200,
+      "concurrency": 4,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.336,
+      "qps": 595.07,
+      "success_rate": 1.0,
+      "p50_ms": 6.6,
+      "p95_ms": 9.19,
+      "p99_ms": 9.84
+    },
+    "8": {
+      "total": 200,
+      "concurrency": 8,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.483,
+      "qps": 414.0,
+      "success_rate": 1.0,
+      "p50_ms": 20.15,
+      "p95_ms": 25.06,
+      "p99_ms": 25.64
+    },
+    "16": {
+      "total": 200,
+      "concurrency": 16,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.555,
+      "qps": 360.38,
+      "success_rate": 1.0,
+      "p50_ms": 43.63,
+      "p95_ms": 50.27,
+      "p99_ms": 52.18
+    },
+    "32": {
+      "total": 200,
+      "concurrency": 32,
+      "success": 200,
+      "failed": 0,
+      "duration_s": 0.598,
+      "qps": 334.54,
+      "success_rate": 1.0,
+      "p50_ms": 89.85,
+      "p95_ms": 119.94,
+      "p99_ms": 133.03
+    }
+  }
+}

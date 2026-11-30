@@ -1,0 +1,59 @@
+{
+  "tests_total": 10,
+  "tests_passed": 10,
+  "tests_failed": 0,
+  "test_cases": [
+    {
+      "name": "端到端问答应返回非空回复、3 张卡片与 Token 统计。",
+      "passed": true
+    },
+    {
+      "name": "Badcase 写入后可正确读回并统计。",
+      "passed": true
+    },
+    {
+      "name": "非法缺陷类型应被拒绝。",
+      "passed": true
+    },
+    {
+      "name": "成本报表应包含 Embedding 与 LLM 两部分。",
+      "passed": true
+    },
+    {
+      "name": "查询含 ERR04 但召回 ERR02 内容，应判为 CODE_DRIFT。",
+      "passed": true
+    },
+    {
+      "name": "空查询不应抛异常。",
+      "passed": true
+    },
+    {
+      "name": "ERR04 场景应在 Top-3 召回到含该代码/补充案例的内容（代码不被完全漂移）。",
+      "passed": true
+    },
+    {
+      "name": "在 15 条样本上评测，指标应落在 [0,1]。",
+      "passed": true
+    },
+    {
+      "name": "索引应成功构建且 Chunk 数 > 100。",
+      "passed": true
+    },
+    {
+      "name": "检索应返回不超过 K 条结果且分数降序。",
+      "passed": true
+    }
+  ],
+  "mvp_baseline": {
+    "hit_at_3": 0.5556,
+    "recall_at_3": 0.5556,
+    "mrr": 0.5185,
+    "defect_distribution": {
+      "CHUNK_BROKEN": 8,
+      "NO_ACTION": 18,
+      "CODE_DRIFT": 14
+    },
+    "sample_count": 90,
+    "chunk_count": 150
+  }
+}

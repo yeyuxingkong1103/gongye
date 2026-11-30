@@ -1,0 +1,96 @@
+{
+  "tests_total": 14,
+  "tests_passed": 14,
+  "tests_failed": 0,
+  "test_cases": [
+    {
+      "name": "置信度越界应触发校验错误。",
+      "passed": true
+    },
+    {
+      "name": "EAM 请求可展平为六字段 JSON。",
+      "passed": true
+    },
+    {
+      "name": "本地 0 库存且缺件应触发预警。",
+      "passed": true
+    },
+    {
+      "name": "示例载荷应通过校验且六要素齐全。",
+      "passed": true
+    },
+    {
+      "name": "置信度 <0.75 需人工审核。",
+      "passed": true
+    },
+    {
+      "name": "缺证据/备件应被识别为缺要素。",
+      "passed": true
+    },
+    {
+      "name": "应盘点出 8+ 个分类、19+ 份文档。",
+      "passed": true
+    },
+    {
+      "name": "原始代码在改写后必须保留（双向校验）。",
+      "passed": true
+    },
+    {
+      "name": "多个工业代码应被正确抽取去重。",
+      "passed": true
+    },
+    {
+      "name": "跳红灯报04 应改写为过流术语并保留 ERR04。",
+      "passed": true
+    },
+    {
+      "name": "带电拆铜排应判定不合格。",
+      "passed": true
+    },
+    {
+      "name": "出现\"带电作业\"应被拦截。",
+      "passed": true
+    },
+    {
+      "name": "含完整 LOTO 且置顶的步骤应通过。",
+      "passed": true
+    },
+    {
+      "name": "应解析出 10 条安全红线。",
+      "passed": true
+    }
+  ],
+  "inventory": {
+    "category_count": 9,
+    "file_count": 19,
+    "total_kb": 143.0
+  },
+  "safety_rules": 10,
+  "safety_checks": {
+    "合法步骤": {
+      "passed": true,
+      "issues": [],
+      "high_risk": true,
+      "loto_present": [
+        "停电",
+        "挂牌",
+        "接地",
+        "放电",
+        "验电"
+      ],
+      "first_step_is_safety": true,
+      "rules_count": 10
+    },
+    "违规步骤": {
+      "passed": false,
+      "issues": [
+        "高危作业缺少 LOTO 关键步骤: 停电/验电/放电/接地/挂牌",
+        "LOTO 安全步骤未置顶（首步应为安全警告）"
+      ],
+      "high_risk": true,
+      "loto_present": [],
+      "first_step_is_safety": false,
+      "rules_count": 10
+    }
+  }
+}

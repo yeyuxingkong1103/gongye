@@ -1,0 +1,720 @@
+{
+  "工单": "工单5（03-2）",
+  "sample_count": 90,
+  "baseline": {
+    "hit_at_3": 0.5556,
+    "recall_at_3": 0.5556,
+    "mrr": 0.5185,
+    "defect_distribution": {
+      "CHUNK_BROKEN": 8,
+      "NO_ACTION": 18,
+      "CODE_DRIFT": 14
+    }
+  },
+  "hybrid": {
+    "hit_at_3": 1.0,
+    "recall_at_3": 1.0,
+    "mrr": 0.9722,
+    "defect_distribution": {}
+  },
+  "improvement_pt": 44.44,
+  "badcase": {
+    "total": 40,
+    "fixed": 40,
+    "fix_rate": 1.0,
+    "details": [
+      {
+        "test_id": "GT-CASE-04",
+        "query": "电机轴承温度过高应该怎么排查处理？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/电气设备应急预案.md",
+          "故障库/50个故障案例库.md",
+          "培训材料/新员工电气安全培训大纲.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-15",
+        "query": "模拟量输入漂移跳变应该怎么排查处理？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/电机烧毁应急演练方案.md",
+          "故障库/50个故障案例库.md",
+          "制度文件/电气安全红线十条.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-16",
+        "query": "PLC 扫描周期过长应该怎么排查处理？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "resume/项目总结.md",
+          "应急演练/电气设备应急预案.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-17",
+        "query": "扩展模块无法识别应该怎么排查处理？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/演练复盘报告样例1-电机烧毁.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/补充案例_起升变频器ERR04过流.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-21",
+        "query": "伺服使能即报过流应该怎么排查处理？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "培训材料/新员工电气安全培训大纲.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "台账与票样/点检记录台账示例.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-23",
+        "query": "伺服报欠压应该怎么排查处理？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/电机烧毁应急演练方案.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "培训材料/新员工电气安全培训大纲.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-24",
+        "query": "伺服过载/过热应该怎么排查处理？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "培训材料/新员工电气安全培训大纲.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "培训材料/新员工电气安全培训大纲.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-28",
+        "query": "伺服低速抖动异响应该怎么排查处理？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气安全红线十条.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "培训材料/新员工电气安全培训大纲.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-CASE-46",
+        "query": "压力变送器零点漂移应该怎么排查处理？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/电气设备应急预案.md",
+          "故障库/50个故障案例库.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-000",
+        "query": "周点检中「接地电阻测量」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/点检记录台账示例.md",
+          "resume/项目总结.md",
+          "制度文件/电气设备管理制度汇编.md"
+        ],
+        "after_top": [
+          "点检标准/周点检表.md",
+          "resume/项目总结.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-001",
+        "query": "周点检中「绝缘电阻测试（低压回路）」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "故障库/50个故障案例库.md",
+          "台账与票样/点检记录台账示例.md"
+        ],
+        "after_top": [
+          "点检标准/周点检表.md",
+          "resume/项目总结.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-002",
+        "query": "周点检中「散热风扇与滤网清洁」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/点检记录台账示例.md",
+          "故障库/50个故障案例库.md",
+          "制度文件/电气设备管理制度汇编.md"
+        ],
+        "after_top": [
+          "resume/项目总结.md",
+          "点检标准/周点检表.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-003",
+        "query": "周点检中「端子与紧固件检查」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "制度文件/电气设备管理制度汇编.md",
+          "resume/项目总结.md"
+        ],
+        "after_top": [
+          "resume/项目总结.md",
+          "点检标准/周点检表.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-004",
+        "query": "周点检中「配电柜除尘」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/点检记录台账示例.md",
+          "resume/项目总结.md",
+          "制度文件/电气设备管理制度汇编.md"
+        ],
+        "after_top": [
+          "resume/项目总结.md",
+          "点检标准/周点检表.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-005",
+        "query": "周点检中「接触器 / 继电器触点检查」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "故障库/50个故障案例库.md",
+          "台账与票样/点检记录台账示例.md",
+          "故障库/50个故障案例库.md"
+        ],
+        "after_top": [
+          "点检标准/周点检表.md",
+          "resume/项目总结.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-007",
+        "query": "周点检中「PLC 备份电池/保持数据检查」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ],
+        "after_top": [
+          "点检标准/周点检表.md",
+          "resume/项目总结.md",
+          "点检标准/日点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-008",
+        "query": "周点检中「电缆桥架 / 穿线管检查」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "resume/项目总结.md",
+          "制度文件/电气设备管理制度汇编.md",
+          "制度文件/电气设备管理制度汇编.md"
+        ],
+        "after_top": [
+          "点检标准/周点检表.md",
+          "resume/项目总结.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-009",
+        "query": "周点检中「红外测温普查」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "resume/项目总结.md",
+          "故障库/50个故障案例库.md"
+        ],
+        "after_top": [
+          "resume/项目总结.md",
+          "点检标准/周点检表.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-TABLE-011",
+        "query": "周点检中「漏电保护器动作试验」的标准值和判定标准是什么？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/点检记录台账示例.md",
+          "resume/项目总结.md",
+          "制度文件/电气设备管理制度汇编.md"
+        ],
+        "after_top": [
+          "点检标准/周点检表.md",
+          "resume/项目总结.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-003",
+        "query": "热继电器 LRD16 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-005",
+        "query": "伺服驱动器 MR-JE-40A 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/设备台账示例.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-006",
+        "query": "伺服电机 HG-KN43J-S100 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/电机烧毁应急演练方案.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/设备台账示例.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-007",
+        "query": "PLC CPU S7-1200 CPU1214C DC/DC/DC 当前的库存和安全库存线是多少？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-008",
+        "query": "PLC 扩展模块 SM1231 AI4×13bit 当前的库存和安全库存线是多少？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "备件管理/备件安全库存表.md",
+          "故障库/补充案例_起升变频器ERR04过流.md",
+          "resume/项目总结.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "台账与票样/设备台账示例.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-009",
+        "query": "开关电源 DR-120-24 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "应急演练/电气设备应急预案.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-010",
+        "query": "中间继电器 MY2NJ DC24V + PYF08A 底座 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "备件管理/备件安全库存表.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-011",
+        "query": "接近开关 E2E-X5ME1 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "resume/项目总结.md",
+          "故障库/50个故障案例库.md",
+          "应急演练/电机烧毁应急演练方案.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-012",
+        "query": "光电开关 E3Z-D62 当前的库存和安全库存线是多少？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "应急演练/电机烧毁应急演练方案.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-013",
+        "query": "增量编码器 E6B2-CWZ6C 1024P/R NPN 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-015",
+        "query": "压力变送器 MPM480 0~1.6MPa 4~20mA 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "备件管理/备件安全库存表.md",
+          "应急演练/电机烧毁应急演练方案.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "故障库/50个故障案例库.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-016",
+        "query": "PT100 温度传感器 WZP-230 三线制 螺纹 M12×1 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "备件管理/备件安全库存表.md",
+          "应急演练/电机烧毁应急演练方案.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-017",
+        "query": "安全光幕 GL-06 4 光轴 + 控制器 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "应急演练/电气设备应急预案.md",
+          "故障库/50个故障案例库.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-018",
+        "query": "深沟球轴承 6208-2Z 当前的库存和安全库存线是多少？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-019",
+        "query": "三相异步电机 YE3-132M-4 7.5kW B35 当前的库存和安全库存线是多少？",
+        "defect_before": "NO_ACTION",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/设备台账示例.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-020",
+        "query": "柜顶轴流风扇 380V Φ120 带滤网整套 当前的库存和安全库存线是多少？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-021",
+        "query": "熔断器+熔芯 RT16-32A 底座 + 32A 熔芯 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-022",
+        "query": "PROFIBUS 总线接头 6ES7 972-0BB41-0XA0 带编程口 当前的库存和安全库存线是多少？",
+        "defect_before": "CHUNK_BROKEN",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "故障库/50个故障案例库.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-023",
+        "query": "工业交换机 SCALANCE XB008 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "故障库/补充案例_起升变频器ERR04过流.md",
+          "备件管理/备件安全库存表.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/设备台账示例.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-024",
+        "query": "拖链动力电缆 4G2.5 PUR 高柔性 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "制度文件/电气设备管理制度汇编.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "制度文件/电气设备管理制度汇编.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "故障库/50个故障案例库.md",
+          "resume/项目总结.md"
+        ]
+      },
+      {
+        "test_id": "GT-PART-025",
+        "query": "屏蔽控制电缆 RVVP 2×0.75 当前的库存和安全库存线是多少？",
+        "defect_before": "CODE_DRIFT",
+        "fixed_after": true,
+        "before_top": [
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "制度文件/电气设备管理制度汇编.md",
+          "应急演练/电机烧毁应急演练方案.md"
+        ],
+        "after_top": [
+          "备件管理/备件安全库存表.md",
+          "resume/项目总结.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      }
+    ]
+  },
+  "cache": {
+    "no_cache": {
+      "avg_latency_ms": 26.65,
+      "cache_stats": {
+        "hits": 0,
+        "misses": 90,
+        "hit_rate": 0.0,
+        "size": 90,
+        "config_version": "v1",
+        "rewrite_cache_hit_rate": 0.1818,
+        "injections_stripped": 0,
+        "tokens_saved": 1238
+      }
+    },
+    "with_cache": {
+      "avg_latency_ms": 24.63,
+      "cache_stats": {
+        "hits": 0,
+        "misses": 180,
+        "hit_rate": 0.0,
+        "size": 180,
+        "config_version": "v1",
+        "rewrite_cache_hit_rate": 0.129,
+        "injections_stripped": 0,
+        "tokens_saved": 1238
+      }
+    }
+  },
+  "retriever_cost": {
+    "embedding": {
+      "call_count": 794,
+      "total_tokens": 79723,
+      "cost_yuan": 0.007972,
+      "backend": "hash",
+      "dim": 1024
+    },
+    "rewrite_cache": {
+      "hits": 0,
+      "misses": 180,
+      "hit_rate": 0.0,
+      "size": 180,
+      "config_version": "v1",
+      "rewrite_cache_hit_rate": 0.129,
+      "injections_stripped": 0,
+      "tokens_saved": 1238
+    },
+    "latency": {
+      "count": 310,
+      "p50_ms": 24.22,
+      "p95_ms": 34.13
+    }
+  }
+}

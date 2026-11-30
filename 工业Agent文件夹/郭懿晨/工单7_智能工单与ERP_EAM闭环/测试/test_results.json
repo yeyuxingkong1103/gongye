@@ -1,0 +1,265 @@
+{
+  "tests_total": 15,
+  "tests_passed": 15,
+  "tests_failed": 0,
+  "test_cases": [
+    {
+      "name": "无资质人员应被硬性排除。",
+      "passed": true
+    },
+    {
+      "name": "合法流转成功，非法流转拒绝。",
+      "passed": true
+    },
+    {
+      "name": "ERP 故障降级为 UNKNOWN。",
+      "passed": true
+    },
+    {
+      "name": "IGBT 本地 0 库存应缺件并有跨仓。",
+      "passed": true
+    },
+    {
+      "name": "缺件应生成调拨草稿。",
+      "passed": true
+    },
+    {
+      "name": "未知备件返回 UNKNOWN 阻断。",
+      "passed": true
+    },
+    {
+      "name": "字段缺失进异常队列。",
+      "passed": true
+    },
+    {
+      "name": "发布成功；重复检测。",
+      "passed": true
+    },
+    {
+      "name": "回归失败应回滚。",
+      "passed": true
+    },
+    {
+      "name": "按意图动态选择工具。",
+      "passed": true
+    },
+    {
+      "name": "只读工具可直接调用。",
+      "passed": true
+    },
+    {
+      "name": "工具含三要素；写操作未审批被拦截。",
+      "passed": true
+    },
+    {
+      "name": "未审批不派工，审批后派工。",
+      "passed": true
+    },
+    {
+      "name": "ERP 未知阻断自动派工。",
+      "passed": true
+    },
+    {
+      "name": "生成工单六要素映射，重复键幂等。",
+      "passed": true
+    }
+  ],
+  "workorder": {
+    "workorder_id": "WO-CB7898B61D",
+    "device_id": "EQ-PORT-CRANE-03",
+    "site_id": "East_China",
+    "fault_type": "主起升变频器过流故障",
+    "fault_code": "ERR04",
+    "status": "待审批",
+    "confidence_score": 0.88,
+    "evidence_sources": [
+      {
+        "source": "故障库/补充案例_起升变频器ERR04过流.md",
+        "section": "案例51"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "warning_source": "电气安全红线十条.md 第3条",
+        "action": "【LOTO】停电→验电→放电→挂接地线→挂牌上锁"
+      },
+      {
+        "step_order": 2,
+        "action": "摇表测绝缘"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "part_name": "IGBT",
+        "quantity": 1,
+        "stock_status": "SHORTAGE"
+      }
+    ],
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "assignee": null,
+    "assignee_skill_required": "高压电工持证",
+    "approval": {},
+    "state_log": [
+      {
+        "from": "待创建",
+        "to": "待审批",
+        "operator": "Agent",
+        "note": "智能建单",
+        "timestamp": "2026-11-29T18:33:19"
+      }
+    ],
+    "created_at": "2026-11-29T18:33:19"
+  },
+  "erp": {
+    "part_no": "SP-INV-IGBT-03",
+    "name": "IGBT模块 FF450R12KE4",
+    "local_stock": 0,
+    "safety_stock": 2,
+    "is_shortage": true,
+    "bin_location": null,
+    "cross_warehouse": [
+      {
+        "site": "South_China",
+        "stock": 12,
+        "eta_days": 1.5
+      }
+    ],
+    "stock_data_status": "MOCK",
+    "timestamp": "2026-11-29T18:33:19"
+  },
+  "dispatch": {
+    "workorder_id": "WO-CB7898B61D",
+    "status": "待审批",
+    "candidates": [
+      {
+        "name": "赵工",
+        "skill": "高压电工持证/IGBT",
+        "site": "South_China",
+        "load": 1,
+        "experience": 8,
+        "match_score": 0.85,
+        "reason": "资质匹配S=1.0, 经验E=0.80, 负荷W=0.88, 基地L=0.5"
+      },
+      {
+        "name": "张工",
+        "skill": "高压电工持证/变频器",
+        "site": "East_China",
+        "load": 2,
+        "experience": 5,
+        "match_score": 0.825,
+        "reason": "资质匹配S=1.0, 经验E=0.50, 负荷W=0.75, 基地L=1.0"
+      },
+      {
+        "name": "李工",
+        "skill": "高压电工持证",
+        "site": "East_China",
+        "load": 5,
+        "experience": 3,
+        "match_score": 0.7,
+        "reason": "资质匹配S=1.0, 经验E=0.30, 负荷W=0.38, 基地L=1.0"
+      }
+    ],
+    "approval_required": true
+  },
+  "shortage_alert": true,
+  "dispatch_blocked": false,
+  "state_log": [
+    {
+      "from": "待创建",
+      "to": "待审批",
+      "operator": "Agent",
+      "note": "智能建单",
+      "timestamp": "2026-11-29T18:33:19"
+    },
+    {
+      "from": "待审批",
+      "to": "已派工",
+      "operator": "维修主管",
+      "note": "审批通过，派给 赵工",
+      "timestamp": "2026-11-29T18:33:19"
+    }
+  ],
+  "mcp_tools": [
+    {
+      "name": "scada.query",
+      "description": "查询工业现场实时测点数值与质量位（只读）",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "xid": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "xid"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "erp.inventory",
+      "description": "查询备件本地库存、安全库存与跨仓库存（只读）",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "part_no": {
+            "type": "string"
+          },
+          "site_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "part_no"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "knowledge.search",
+      "description": "工业知识库混合检索排故依据（只读）",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "eam.create_and_dispatch",
+      "description": "创建 EAM 工单并派工（写操作，仅在获得维修主管授权后方可调用）",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workorder_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "workorder_id"
+        ]
+      },
+      "requiresApproval": true
+    }
+  ],
+  "flywheel": {
+    "status": "PUBLISHED",
+    "version": "kb-v1",
+    "commit": "e5a2fc1",
+    "regression": {
+      "passed": true,
+      "checked": 1,
+      "detail": "新增案例可检索"
+    }
+  }
+}

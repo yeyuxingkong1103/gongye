@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# 运行产物 / 缓存 / 日志
+outputs/
+logs/
+.run/
+backups/
+
+# 模型权重（禁止入库）
+*.safetensors
+*.bin
+*.gguf
+models/
+
+# 密钥与配置
+.env
+.env.*
+*.pem
+*.key
+
+# 数据库数据目录
+qdrant_storage/
+neo4j_data/
+milvus_data/
+redis_data/
+mysql_data/
+mongo_data/

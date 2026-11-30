@@ -1,0 +1,130 @@
+{
+  "tests_total": 13,
+  "tests_passed": 13,
+  "tests_failed": 0,
+  "test_cases": [
+    {
+      "name": "应抽取 51 条（50+补充）且字段齐全。",
+      "passed": true
+    },
+    {
+      "name": "低完整度案例应标记复核。",
+      "passed": true
+    },
+    {
+      "name": "应生成 MERGE Cypher。",
+      "passed": true
+    },
+    {
+      "name": "ERR04 应可查到根因/措施/备件（五元组连通）。",
+      "passed": true
+    },
+    {
+      "name": "图谱应有足量节点与关系。",
+      "passed": true
+    },
+    {
+      "name": "图纸识别应抽元器件并给摘要。",
+      "passed": true
+    },
+    {
+      "name": "表格重建应保留表头。",
+      "passed": true
+    },
+    {
+      "name": "并发解析应快于串行（模拟解析耗时）。",
+      "passed": true
+    },
+    {
+      "name": "解析失败应进 parse_errors，不静默跳过。",
+      "passed": true
+    },
+    {
+      "name": "解析应产出章节与表格。",
+      "passed": true
+    },
+    {
+      "name": "锚点/Parent-Child 应优于固定基线。",
+      "passed": true
+    },
+    {
+      "name": "三方案切块数应为正且递增。",
+      "passed": true
+    },
+    {
+      "name": "分层存储台账行数应等于解析文档数。",
+      "passed": true
+    }
+  ],
+  "parse": {
+    "total": 19,
+    "parsed": 19,
+    "failed": 0,
+    "concurrent_s": 0.0809,
+    "serial_s": 0.532,
+    "speedup": 6.57,
+    "concurrency": 4
+  },
+  "graph": {
+    "nodes": 193,
+    "edges": 154,
+    "node_labels": {
+      "DeviceType": 7,
+      "FaultCode": 50,
+      "RootCause": 51,
+      "Measure": 51,
+      "SparePart": 28,
+      "Device": 6
+    },
+    "relations": {
+      "HAS_FAULT": 51,
+      "CAUSED_BY": 51,
+      "RESOLVED_BY": 51,
+      "REQUIRES_PART": 1
+    }
+  },
+  "chunk_counts": {
+    "fixed": 150,
+    "anchor": 524,
+    "parent_child": 1068
+  },
+  "hit_at_3_comparison": {
+    "fixed": {
+      "scheme": "fixed",
+      "chunk_count": 150,
+      "hit_at_3": 0.5556,
+      "recall_at_3": 0.5556,
+      "mrr": 0.5185,
+      "defect_distribution": {
+        "CHUNK_BROKEN": 8,
+        "NO_ACTION": 18,
+        "CODE_DRIFT": 14
+      }
+    },
+    "anchor": {
+      "scheme": "anchor",
+      "chunk_count": 524,
+      "hit_at_3": 0.8667,
+      "recall_at_3": 0.8667,
+      "mrr": 0.7611,
+      "defect_distribution": {
+        "NO_ACTION": 9,
+        "CODE_DRIFT": 2,
+        "CHUNK_BROKEN": 1
+      }
+    },
+    "parent_child": {
+      "scheme": "parent_child",
+      "chunk_count": 1068,
+      "hit_at_3": 0.8778,
+      "recall_at_3": 0.8778,
+      "mrr": 0.7722,
+      "defect_distribution": {
+        "NO_ACTION": 9,
+        "CODE_DRIFT": 1,
+        "CHUNK_BROKEN": 1
+      },
+      "retrieval_unit": "child_recall->parent_expand"
+    }
+  }
+}

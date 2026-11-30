@@ -1,0 +1,66 @@
+{
+  "工单": "工单02",
+  "query": "主起升汇川变频器跳红灯报 ERR04，设备启动不了怎么办？",
+  "levels": {
+    "1": {
+      "total": 120,
+      "concurrency": 1,
+      "success": 120,
+      "failed": 0,
+      "duration_s": 0.06,
+      "qps": 2009.37,
+      "success_rate": 1.0,
+      "p50_ms": 0.41,
+      "p95_ms": 0.66,
+      "p99_ms": 0.82
+    },
+    "2": {
+      "total": 120,
+      "concurrency": 2,
+      "success": 120,
+      "failed": 0,
+      "duration_s": 0.064,
+      "qps": 1875.47,
+      "success_rate": 1.0,
+      "p50_ms": 0.97,
+      "p95_ms": 1.82,
+      "p99_ms": 2.41
+    },
+    "4": {
+      "total": 120,
+      "concurrency": 4,
+      "success": 120,
+      "failed": 0,
+      "duration_s": 0.097,
+      "qps": 1235.37,
+      "success_rate": 1.0,
+      "p50_ms": 3.1,
+      "p95_ms": 5.49,
+      "p99_ms": 6.27
+    },
+    "8": {
+      "total": 120,
+      "concurrency": 8,
+      "success": 120,
+      "failed": 0,
+      "duration_s": 0.093,
+      "qps": 1283.78,
+      "success_rate": 1.0,
+      "p50_ms": 5.76,
+      "p95_ms": 9.94,
+      "p99_ms": 11.23
+    },
+    "16": {
+      "total": 120,
+      "concurrency": 16,
+      "success": 120,
+      "failed": 0,
+      "duration_s": 0.096,
+      "qps": 1245.79,
+      "success_rate": 1.0,
+      "p50_ms": 10.18,
+      "p95_ms": 20.74,
+      "p99_ms": 23.09
+    }
+  }
+}
