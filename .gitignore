@@ -1,12 +1,7 @@
+参考_旧版合并工程/
 __pycache__/
 *.pyc
 .env
-data/app.db
-data/app.db-*
-data/kb_index/kb_index.json
-.DS_Store
-*.egg-info/
-
-参考_旧版合并工程/
-
-工单03-1_工业多模态知识工程/.git_local_backup/
+*.log
+~$*
+Thumbs.db
