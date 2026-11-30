@@ -1,0 +1,14 @@
+{
+  "type": "mindmap",
+  "title": "工单02 · MVP白盒调试台与黄金测试集 思维导图",
+  "filename": "gongdan02_mindmap",
+  "root": "工单02 MVP基线",
+  "branches": [
+    {"name": "七步闭环", "children": ["数据挂载→切块", "向量化→检索", "生成→观测→评测"]},
+    {"name": "技术栈", "children": ["bge-1024维", "HNSW+Cosine", "Qwen/DeepSeek"]},
+    {"name": "白盒调试台", "children": ["左问答终端", "右透视窗", "一键打标留痕"]},
+    {"name": "黄金测试集", "children": ["40%短码", "30%多表多参", "30%高危应急"]},
+    {"name": "三大缺陷", "children": ["语义漂移", "分块破碎", "数据孤岛"]},
+    {"name": "验收指标", "children": ["Hit@3 78%±2%", "时延≤8s", "Badcase≥20"]}
+  ]
+}

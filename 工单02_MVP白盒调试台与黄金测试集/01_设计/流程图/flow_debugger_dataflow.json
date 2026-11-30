@@ -1,0 +1,32 @@
+{
+  "type": "flow",
+  "title": "工单02 · 白盒调试台数据流图",
+  "filename": "debugger_dataflow",
+  "direction": "LR",
+  "nodes": [
+    {"id": "input", "label": "用户输入 / 5个Badcase按钮", "kind": "start"},
+    {"id": "query", "label": "Query 提问(含ERR04短码)", "kind": "process"},
+    {"id": "emb", "label": "Embedding 1024维", "kind": "data"},
+    {"id": "ret", "label": "Dense检索 Top-3 (Cosine)", "kind": "tool"},
+    {"id": "llm", "label": "Prompt拼接 + LLM生成", "kind": "process"},
+    {"id": "left", "label": "左栏【技师问答终端】\n回复+耗时ms/Token", "kind": "process"},
+    {"id": "right", "label": "右栏【白盒排雷透视窗】\nTop-3 Chunk卡片", "kind": "data"},
+    {"id": "mark", "label": "一键打标三类缺陷", "kind": "safety"},
+    {"id": "write", "label": "badcases_pool.jsonl 留痕", "kind": "data"},
+    {"id": "eval", "label": "EvalPipeline 异步评测", "kind": "tool"},
+    {"id": "report", "label": "评测报告 Hit@3+归类", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "input", "to": "query"},
+    {"from": "query", "to": "emb"},
+    {"from": "emb", "to": "ret"},
+    {"from": "ret", "to": "llm"},
+    {"from": "llm", "to": "left", "label": "展示"},
+    {"from": "ret", "to": "right", "label": "Top-3"},
+    {"from": "right", "to": "mark"},
+    {"from": "mark", "to": "write"},
+    {"from": "left", "to": "eval"},
+    {"from": "right", "to": "eval"},
+    {"from": "eval", "to": "report"}
+  ]
+}

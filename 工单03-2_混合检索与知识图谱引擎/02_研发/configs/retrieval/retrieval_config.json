@@ -1,0 +1,55 @@
+{
+  "commit_sha": "demo-9f3c1a2",
+  "config_version": "retrieval-v1.0",
+  "description": "工单03-2 检索实验超参配置（与 eval_report.json 同 Commit 关联）",
+  "slang_rewrite": {
+    "dict_version": "1.0.0",
+    "llm_delay_ms": 3.0,
+    "concurrency": 16,
+    "cache_ttl_sec": 3600,
+    "llm_cost_tokens": 180
+  },
+  "dense": {
+    "embedding_model": "DeterministicEmbedding (BGE 替身)",
+    "dim": 64,
+    "vector_db": "MockRedis/Milvus 替身",
+    "top_k": 20
+  },
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75,
+    "field_weight": 3.0,
+    "exact_code_weight": 8.0,
+    "top_k": 20
+  },
+  "rrf": {
+    "k": 60,
+    "formula": "RRF(d) = sum over r of 1/(k + rank_r(d))"
+  },
+  "reranker": {
+    "model": "MockReranker (BGE Reranker 替身)",
+    "top_k": 3,
+    "pool_size": 15,
+    "timeout_sec": 3.0,
+    "max_retry": 2,
+    "exact_code_bonus": 0.5,
+    "fallback_status": "fallback"
+  },
+  "graphrag": {
+    "neo4j": "MockNeo4j (Neo4j 替身)",
+    "hops": 3,
+    "graph_weight": 0.12,
+    "evidence_paths_limit": 6
+  },
+  "cache": {
+    "rewrite_key": "slang:v:{dict_version}:{md5(raw_query)}",
+    "retrieval_key": "retrieval:v:{config_version}:{md5(query)}",
+    "retrieval_ttl_sec": 1800
+  },
+  "evaluation": {
+    "golden_set_size": 120,
+    "badcase_count": 24,
+    "metrics": ["Hit@3", "Recall@3", "MRR"],
+    "hard_gate": {"hit_at_3": 0.917, "token_cost_reduction": 0.15}
+  }
+}

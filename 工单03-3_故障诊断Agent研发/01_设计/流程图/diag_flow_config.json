@@ -1,0 +1,27 @@
+{
+  "type": "flow",
+  "title": "诊断Agent 12节点工作流",
+  "filename": "diagnosis_workflow",
+  "direction": "TB",
+  "nodes": [
+    {"id":"n1","label":"故障输入","kind":"start"},
+    {"id":"n2","label":"黑话识别与意图识别","kind":"process"},
+    {"id":"n3","label":"工业增强RAG检索","kind":"tool"},
+    {"id":"n4","label":"Neo4j图谱查询","kind":"data"},
+    {"id":"n5","label":"SCADA实时数据查询","kind":"tool"},
+    {"id":"n6","label":"多源证据融合","kind":"process"},
+    {"id":"n7","label":"故障根因推理","kind":"process"},
+    {"id":"n8","label":"置信度评估","kind":"decision"},
+    {"id":"n9","label":"安全红线校验","kind":"safety"},
+    {"id":"n10","label":"低置信/高风险?","kind":"decision"},
+    {"id":"n11","label":"人工审核interrupt","kind":"safety"},
+    {"id":"n12","label":"六字段JSON输出","kind":"end"}
+  ],
+  "edges": [
+    {"from":"n1","to":"n2"},{"from":"n2","to":"n3"},{"from":"n3","to":"n4"},
+    {"from":"n4","to":"n5"},{"from":"n5","to":"n6"},{"from":"n6","to":"n7"},
+    {"from":"n7","to":"n8"},{"from":"n8","to":"n9"},{"from":"n9","to":"n10"},
+    {"from":"n10","to":"n11","label":"yes"},{"from":"n10","to":"n12","label":"no"},
+    {"from":"n11","to":"n12","label":"审核通过"}
+  ]
+}

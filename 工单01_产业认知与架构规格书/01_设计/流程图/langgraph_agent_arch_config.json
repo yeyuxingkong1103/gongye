@@ -1,0 +1,36 @@
+{
+  "type": "flow",
+  "title": "工单01 LangGraph 诊断 Agent 架构技术规格图",
+  "filename": "langgraph_agent_architecture",
+  "direction": "TB",
+  "nodes": [
+    {"id": "g1", "label": "多模态输入(语音/文本/照片)", "kind": "start"},
+    {"id": "g2", "label": "黑话转写层(≥30组映射)", "kind": "process"},
+    {"id": "g8", "label": "知识库 8目录17+文档", "kind": "data"},
+    {"id": "g3", "label": "MinerU解析+锚点分块", "kind": "tool"},
+    {"id": "g4", "label": "pgvector+BM25双路召回", "kind": "tool"},
+    {"id": "g5", "label": "Neo4j五元组图谱推理", "kind": "tool"},
+    {"id": "g6", "label": "Scada-LTS实时交叉校验", "kind": "tool"},
+    {"id": "g7", "label": "置信度判定", "kind": "decision"},
+    {"id": "g11", "label": "人工专家审核(<0.75)", "kind": "process"},
+    {"id": "g9", "label": "LOTO安全关卡(红线前置)", "kind": "safety"},
+    {"id": "g10", "label": "结构化JSON(6大要素)", "kind": "data"},
+    {"id": "g12", "label": "ERP备件+EAM派工", "kind": "tool"},
+    {"id": "g13", "label": "数据飞轮脱敏回流知识库", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "g1", "to": "g2"},
+    {"from": "g2", "to": "g4"},
+    {"from": "g8", "to": "g3"},
+    {"from": "g3", "to": "g4"},
+    {"from": "g4", "to": "g5"},
+    {"from": "g5", "to": "g6"},
+    {"from": "g6", "to": "g7"},
+    {"from": "g7", "to": "g11", "label": "<0.75"},
+    {"from": "g11", "to": "g9", "label": "复核通过"},
+    {"from": "g7", "to": "g9", "label": "≥0.75"},
+    {"from": "g9", "to": "g10"},
+    {"from": "g10", "to": "g12"},
+    {"from": "g12", "to": "g13", "label": "回流沉淀"}
+  ]
+}

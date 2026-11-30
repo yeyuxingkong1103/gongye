@@ -1,0 +1,115 @@
+{
+  "total_works": 9,
+  "passed": 9,
+  "failed": 0,
+  "details": [
+    {
+      "work": "工单01_产业认知与架构规格书",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 4,
+        "py_max_lines": 193,
+        "screenshots": 7
+      }
+    },
+    {
+      "work": "工单02_MVP白盒调试台与黄金测试集",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 6,
+        "py_max_lines": 298,
+        "screenshots": 6
+      }
+    },
+    {
+      "work": "工单03-0_智能化总纲与综合验收",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 6,
+        "py_max_lines": 227,
+        "screenshots": 5
+      }
+    },
+    {
+      "work": "工单03-1_工业多模态知识工程",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 5,
+        "py_max_lines": 274,
+        "screenshots": 8
+      }
+    },
+    {
+      "work": "工单03-2_混合检索与知识图谱引擎",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 12,
+        "py_max_lines": 225,
+        "screenshots": 8
+      }
+    },
+    {
+      "work": "工单03-3_故障诊断Agent研发",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 8,
+        "py_max_lines": 277,
+        "screenshots": 7
+      }
+    },
+    {
+      "work": "工单03-4_智能工单与ERPEAM闭环",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 11,
+        "py_max_lines": 237,
+        "screenshots": 8
+      }
+    },
+    {
+      "work": "工单04_私有化部署与多端交付",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 7,
+        "py_max_lines": 153,
+        "screenshots": 8
+      }
+    },
+    {
+      "work": "工单05_全链路监控与质量评测",
+      "exists": true,
+      "issues": [],
+      "stats": {
+        "flow_png": 2,
+        "mind_png": 1,
+        "py_count": 10,
+        "py_max_lines": 292,
+        "screenshots": 5
+      }
+    }
+  ]
+}

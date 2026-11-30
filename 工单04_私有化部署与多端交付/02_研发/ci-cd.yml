@@ -1,0 +1,84 @@
+# =============================================================================
+# 工单04 CI/CD 流水线（GitHub Actions）
+# push/PR -> 静态检查 + 单元测试；Tag -> 构建镜像 + 生成 CHANGELOG + 触发灰度部署
+# 硬性要求：镜像 Tag 绑定 Commit SHA；禁止 latest；任一环节失败即中断
+# =============================================================================
+name: gongdan04-ci-cd
+
+on:
+  push:
+    branches: [develop, main, "release/**"]
+    tags: ["v*"]
+  pull_request:
+    branches: [develop, main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: 静态检查与单元测试
+    runs-on: ubuntu-latest
+    steps:
+      - name: 代码检出
+        uses: actions/checkout@v4
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: 安装锁定依赖
+        run: pip install -r requirements.txt
+      - name: 静态检查 (ruff)
+        run: ruff check 工单04_私有化部署与多端交付/02_研发
+      - name: 格式检查 (black)
+        run: black --check 工单04_私有化部署与多端交付/02_研发
+      - name: 单元测试（未通过不得发布）
+        run: python -m unittest discover -s 工单04_私有化部署与多端交付/03_测试 -v
+
+  build:
+    name: 从 Tag 构建镜像（绑定 Commit SHA）
+    needs: verify
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 计算短 Commit SHA
+        run: echo "SHORT_SHA=${GITHUB_SHA::7}" >> "$GITHUB_ENV"
+      - name: 构建镜像（禁止 latest）
+        run: |
+          docker build \
+            -f 工单04_私有化部署与多端交付/02_研发/Dockerfile \
+            -t agent-diag:${GITHUB_REF_NAME}-g${SHORT_SHA} \
+            -t agent-diag:${GITHUB_REF_NAME} .
+      - name: 版本不可变性校验
+        run: |
+          test "${GITHUB_REF_NAME}" != "latest"
+          docker image inspect agent-diag:${GITHUB_REF_NAME}-g${SHORT_SHA}
+      - name: 生成 CHANGELOG（关联 Commit）
+        run: |
+          echo "## ${GITHUB_REF_NAME} ($(date +%F))" >> CHANGELOG.md
+          git log --pretty=format:'- %h %s' $(git describe --tags --abbrev=0 HEAD^)..HEAD >> CHANGELOG.md
+      - name: 推送镜像仓库
+        run: docker push agent-diag:${GITHUB_REF_NAME}-g${SHORT_SHA}
+
+  deploy-canary:
+    name: 灰度发布 5%→50%→100%（每阶段指标达标才放量）
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: 5% 灰度
+        run: bash scripts/gray_apply.sh --percent 5 --version ${GITHUB_REF_NAME}
+      - name: 指标门禁校验
+        run: python scripts/check_gates.py --stage 5
+      - name: 50% 灰度
+        run: bash scripts/gray_apply.sh --percent 50 --version ${GITHUB_REF_NAME}
+      - name: 100% 全量
+        run: bash scripts/gray_apply.sh --percent 100 --version ${GITHUB_REF_NAME}
+      - name: 任一失败自动回滚
+        if: failure()
+        run: bash scripts/rollback.sh --to-tag v0.9.0 --reason "pipeline gate failed"

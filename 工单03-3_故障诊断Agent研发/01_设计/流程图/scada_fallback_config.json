@@ -1,0 +1,24 @@
+{
+  "type": "flow",
+  "title": "SCADA 超时-重试-降级链",
+  "filename": "scada_fallback",
+  "direction": "LR",
+  "nodes": [
+    {"id":"s1","label":"发起测点查询","kind":"start"},
+    {"id":"s2","label":"HTTP请求(超时5s)","kind":"tool"},
+    {"id":"s3","label":"成功?","kind":"decision"},
+    {"id":"s4","label":"返回REAL数据","kind":"data"},
+    {"id":"s5","label":"重试≤2次(指数退避)","kind":"process"},
+    {"id":"s6","label":"仍失败→降级","kind":"process"},
+    {"id":"s7","label":"历史测点/MOCK标记","kind":"data"},
+    {"id":"s8","label":"降低证据等级","kind":"safety"}
+  ],
+  "edges": [
+    {"from":"s1","to":"s2"},{"from":"s2","to":"s3"},
+    {"from":"s3","to":"s4","label":"ok"},
+    {"from":"s3","to":"s5","label":"timeout"},
+    {"from":"s5","to":"s3","label":"retry"},
+    {"from":"s5","to":"s6","label":"用尽"},
+    {"from":"s6","to":"s7"},{"from":"s7","to":"s8"}
+  ]
+}

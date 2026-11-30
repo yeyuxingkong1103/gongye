@@ -1,0 +1,28 @@
+{
+  "type": "flow",
+  "title": "工单03-4 显式状态机流转图",
+  "filename": "state_machine_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "s1", "label": "待创建", "kind": "start"},
+    {"id": "s2", "label": "待审批", "kind": "decision"},
+    {"id": "s3", "label": "已派工", "kind": "process"},
+    {"id": "s4", "label": "维修中", "kind": "process"},
+    {"id": "s5", "label": "待审核", "kind": "decision"},
+    {"id": "s6", "label": "已关闭", "kind": "end"},
+    {"id": "s7", "label": "退回补充", "kind": "safety"},
+    {"id": "s8", "label": "事件触发 Webhook/Trace", "kind": "data"}
+  ],
+  "edges": [
+    {"from": "s1", "to": "s2", "label": "提交审批"},
+    {"from": "s2", "to": "s3", "label": "主管确认"},
+    {"from": "s2", "to": "s7", "label": "驳回"},
+    {"from": "s3", "to": "s4", "label": "开始维修"},
+    {"from": "s3", "to": "s8", "label": "派工事件"},
+    {"from": "s4", "to": "s5", "label": "提交审核"},
+    {"from": "s5", "to": "s6", "label": "审核通过"},
+    {"from": "s5", "to": "s7", "label": "退回补充"},
+    {"from": "s7", "to": "s4", "label": "重新维修"},
+    {"from": "s6", "to": "s8", "label": "关闭事件"}
+  ]
+}

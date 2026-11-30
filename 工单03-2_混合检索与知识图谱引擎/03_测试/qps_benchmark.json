@@ -1,0 +1,10 @@
+{
+  "concurrency": 8,
+  "duration_sec": 4.02,
+  "total_requests": 1518,
+  "qps": 377.51,
+  "p50_ms": 7.44,
+  "p95_ms": 31.51,
+  "p99_ms": 48.69,
+  "note": "本机单进程 8 并发教学替身实测；生产集群需以 JMeter 结果为准"
+}

@@ -1,0 +1,29 @@
+{
+  "type": "flow",
+  "title": "工单04 灰度发布与一键回滚流程（5% → 50% → 100%）",
+  "filename": "gray_release_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "g1", "label": "Tag v1.0.0 构建镜像", "kind": "start"},
+    {"id": "g2", "label": "灰度5% CANARY_5", "kind": "process"},
+    {"id": "g3", "label": "指标达标? 准确率/p95/成本", "kind": "decision"},
+    {"id": "g4", "label": "灰度50% CANARY_50", "kind": "process"},
+    {"id": "g5", "label": "指标达标? 安全拦截/缓存命中", "kind": "decision"},
+    {"id": "g6", "label": "全量100% PRODUCTION", "kind": "process"},
+    {"id": "g7", "label": "一票否决或指标异常", "kind": "safety"},
+    {"id": "g8", "label": "一键回滚至上一稳定Tag", "kind": "process"},
+    {"id": "g9", "label": "回滚后验证+记录", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "g1", "to": "g2"},
+    {"from": "g2", "to": "g3"},
+    {"from": "g3", "to": "g4", "label": "达标"},
+    {"from": "g3", "to": "g8", "label": "异常"},
+    {"from": "g4", "to": "g5"},
+    {"from": "g5", "to": "g6", "label": "达标"},
+    {"from": "g5", "to": "g8", "label": "异常"},
+    {"from": "g6", "to": "g9", "label": "观察期通过"},
+    {"from": "g7", "to": "g8"},
+    {"from": "g8", "to": "g9"}
+  ]
+}

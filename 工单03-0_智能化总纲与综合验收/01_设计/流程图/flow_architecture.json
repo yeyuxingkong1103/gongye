@@ -1,0 +1,29 @@
+{
+  "type": "flow",
+  "title": "工单03 四模块总体流水线架构（端到端综合验收）",
+  "filename": "flow_architecture",
+  "direction": "LR",
+  "nodes": [
+    {"id": "n1", "label": "工业文档输入 PDF/Word/Excel/CAD/图片", "kind": "start"},
+    {"id": "n2", "label": "03-1 多模态知识工程 MinerU+Qwen-VL+OCR 版面解析/图纸识别/锚点分块", "kind": "process"},
+    {"id": "n3", "label": "03-2 混合检索与知识图谱 Dense+BM25+RRF+Reranker Neo4j+工业黑话映射", "kind": "tool"},
+    {"id": "n4", "label": "03-3 故障诊断Agent Qwen/DeepSeek+RAG JSON Schema+置信度校准", "kind": "tool"},
+    {"id": "n5", "label": "03-4 智能工单与ERP/EAM Function Calling 备件/派工/状态闭环", "kind": "tool"},
+    {"id": "n6", "label": "现场系统 MOCK SCADA/ERP/EAM", "kind": "data"},
+    {"id": "n7", "label": "一票否决核验 9条红线门禁", "kind": "safety"},
+    {"id": "n8", "label": "智能诊断结果与维修工单", "kind": "end"},
+    {"id": "n9", "label": "维修知识沉淀 草稿库待专家审核", "kind": "data"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n2", "label": "多模态文档"},
+    {"from": "n2", "to": "n3", "label": "锚点分块/索引"},
+    {"from": "n3", "to": "n4", "label": "证据+图谱"},
+    {"from": "n4", "to": "n5", "label": "结构化诊断JSON"},
+    {"from": "n6", "to": "n4", "label": "SCADA实时测点"},
+    {"from": "n6", "to": "n5", "label": "ERP库存/EAM人员"},
+    {"from": "n7", "to": "n8", "label": "合规放行"},
+    {"from": "n5", "to": "n8", "label": "工单生成"},
+    {"from": "n5", "to": "n9", "label": "维修记录回流"},
+    {"from": "n9", "to": "n2", "label": "飞轮(审核后)"}
+  ]
+}

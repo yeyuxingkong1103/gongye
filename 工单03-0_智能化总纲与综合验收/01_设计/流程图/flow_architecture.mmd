@@ -1,0 +1,20 @@
+flowchart LR
+  n1([工业文档输入 PDF/Word/Excel/CAD/图片])
+  n2[03-1 多模态知识工程 MinerU+Qwen-VL+OCR 版面解析/图纸识别/锚点分块]
+  n3[/03-2 混合检索与知识图谱 Dense+BM25+RRF+Reranker Neo4j+工业黑话映射/]
+  n4[/03-3 故障诊断Agent Qwen/DeepSeek+RAG JSON Schema+置信度校准/]
+  n5[/03-4 智能工单与ERP/EAM Function Calling 备件/派工/状态闭环/]
+  n6[(现场系统 MOCK SCADA/ERP/EAM)]
+  n7[[一票否决核验 9条红线门禁]]
+  n8([智能诊断结果与维修工单])
+  n9[(维修知识沉淀 草稿库待专家审核)]
+  n1 -->|多模态文档| n2
+  n2 -->|锚点分块/索引| n3
+  n3 -->|证据+图谱| n4
+  n4 -->|结构化诊断JSON| n5
+  n6 -->|SCADA实时测点| n4
+  n6 -->|ERP库存/EAM人员| n5
+  n7 -->|合规放行| n8
+  n5 -->|工单生成| n8
+  n5 -->|维修记录回流| n9
+  n9 -->|飞轮(审核后)| n2

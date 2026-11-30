@@ -1,0 +1,25 @@
+flowchart LR
+  input([用户输入 / 5个Badcase按钮])
+  query[Query 提问(含ERR04短码)]
+  emb[(Embedding 1024维)]
+  ret[/Dense检索 Top-3 (Cosine)/]
+  llm[Prompt拼接 + LLM生成]
+  left[左栏【技师问答终端】
+回复+耗时ms/Token]
+  right[(右栏【白盒排雷透视窗】
+Top-3 Chunk卡片)]
+  mark[[一键打标三类缺陷]]
+  write[(badcases_pool.jsonl 留痕)]
+  eval[/EvalPipeline 异步评测/]
+  report([评测报告 Hit@3+归类])
+  input --> query
+  query --> emb
+  emb --> ret
+  ret --> llm
+  llm -->|展示| left
+  ret -->|Top-3| right
+  right --> mark
+  mark --> write
+  left --> eval
+  right --> eval
+  eval --> report

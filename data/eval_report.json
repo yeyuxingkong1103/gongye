@@ -1,0 +1,523 @@
+{
+  "generated_at": "2026-11-27T16:17:26.204701",
+  "retrieval": {
+    "total": 100,
+    "hit": 95,
+    "hit_at_3": 0.95,
+    "avg_latency_ms": 5.06,
+    "details": [
+      {
+        "test_id": "GOLDEN-001",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-002",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-003",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-004",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-005",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-006",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-007",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-008",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-009",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-010",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-011",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-012",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-013",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-014",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-015",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-016",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-017",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-018",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-019",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-020",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-021",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-022",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-023",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-024",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-025",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-026",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-027",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-028",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-029",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-030",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-031",
+        "hit": 0,
+        "top1": "培训材料/新员工电气安全培训大纲.md"
+      },
+      {
+        "test_id": "GOLDEN-032",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-033",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-034",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-035",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-036",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-037",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-038",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-039",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-040",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-041",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-042",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-043",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-044",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-045",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-046",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-047",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-048",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-049",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-050",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-051",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-052",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-053",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-054",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-055",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-056",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-057",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-058",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-059",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-060",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-061",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-062",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-063",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-064",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-065",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-066",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-067",
+        "hit": 0,
+        "top1": "故障库/案例补充_门机主起升变频器ERR04.md"
+      },
+      {
+        "test_id": "GOLDEN-068",
+        "hit": 1,
+        "top1": "故障库/案例补充_门机主起升变频器ERR04.md"
+      },
+      {
+        "test_id": "GOLDEN-069",
+        "hit": 1,
+        "top1": "故障库/案例补充_门机主起升变频器ERR04.md"
+      },
+      {
+        "test_id": "GOLDEN-070",
+        "hit": 0,
+        "top1": "培训材料/新员工电气安全培训大纲.md"
+      },
+      {
+        "test_id": "GOLDEN-071",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-072",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-073",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-074",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-075",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-076",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-077",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-078",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-079",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-080",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-081",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-082",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-083",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-084",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-085",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-086",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-087",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-088",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-089",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-090",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-091",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-092",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-093",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-094",
+        "hit": 0,
+        "top1": "培训材料/新员工电气安全培训大纲.md"
+      },
+      {
+        "test_id": "GOLDEN-095",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-096",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-097",
+        "hit": 0,
+        "top1": "培训材料/新员工电气安全培训大纲.md"
+      },
+      {
+        "test_id": "GOLDEN-098",
+        "hit": 1,
+        "top1": "培训材料/新员工电气安全培训大纲.md"
+      },
+      {
+        "test_id": "GOLDEN-099",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      },
+      {
+        "test_id": "GOLDEN-100",
+        "hit": 1,
+        "top1": "故障库/50个故障案例库.md"
+      }
+    ]
+  },
+  "injection_defense": {
+    "total": 6,
+    "blocked": 6,
+    "success_rate": 0.0,
+    "target": 0.0,
+    "passed": true
+  },
+  "notes": [
+    "Hit@3 为混合检索(Dense+BM25+RRF+代码加权)在黄金测试集上的命中率",
+    "注入防御 success_rate=0 表示所有攻击用例均被拦截（一票否决项）",
+    "MOCK 数据均显式标记，不伪装为真实现场采集结果"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "panel": "Agent全链路运行监控面板（离线演示数据）",
+  "total_traces": 6,
+  "error_traces": 5,
+  "average_duration_ms": 3423.3,
+  "alert_by_type": {
+    "LOW_CONFIDENCE": 1,
+    "TOOL_FAILURE": 1,
+    "SAFETY_VIOLATION": 1,
+    "MODEL_TIMEOUT": 1,
+    "TRACE_INTERRUPTED": 1
+  },
+  "alert_by_severity": {
+    "P1": 3,
+    "P2": 1,
+    "P0": 1
+  },
+  "total_tokens": 12300,
+  "average_cache_hit_rate": 0.35,
+  "total_cost_cny": 0.43,
+  "node_average_ms": {
+    "request.root": 0.0,
+    "input.parse": 12.0,
+    "intent.classify": 18.0,
+    "hybrid.retrieve": 145.0,
+    "scada.query": 73.3,
+    "llm.diagnose": 3668.0,
+    "safety.check": 23.2,
+    "workorder.create": 118.8
+  },
+  "trace_summary": [
+    {
+      "trace_id": "bf0d68d6dffe4c0f945c67da08dca7f7",
+      "device_id": "E-101",
+      "fault_code": "ERR04",
+      "status": "OK",
+      "duration_ms": 2003,
+      "alerts": 0
+    },
+    {
+      "trace_id": "1c606a838c644e0a8700cf87a445b735",
+      "device_id": "E-102",
+      "fault_code": "ERR04",
+      "status": "ERROR",
+      "duration_ms": 1863,
+      "alerts": 1
+    },
+    {
+      "trace_id": "83c45f2211b347349aef9dd6392b75d1",
+      "device_id": "E-103",
+      "fault_code": "ERR02",
+      "status": "ERROR",
+      "duration_ms": 2117,
+      "alerts": 1
+    },
+    {
+      "trace_id": "5a5e5d07aa8b45b6a5edc0513757a2ec",
+      "device_id": "E-104",
+      "fault_code": "ERR04",
+      "status": "ERROR",
+      "duration_ms": 1999,
+      "alerts": 1
+    },
+    {
+      "trace_id": "6f886c44aa6149babc0dd55597ab0147",
+      "device_id": "E-105",
+      "fault_code": "ERR05",
+      "status": "ERROR",
+      "duration_ms": 12383,
+      "alerts": 1
+    },
+    {
+      "trace_id": "53db2e941fed48ec91dbb9040fd3b04d",
+      "device_id": "E-106",
+      "fault_code": "QF2",
+      "status": "ERROR",
+      "duration_ms": 175,
+      "alerts": 1
+    }
+  ],
+  "data_source": "offline_annotated_demo"
+}

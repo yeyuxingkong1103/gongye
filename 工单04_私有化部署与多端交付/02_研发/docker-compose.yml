@@ -1,0 +1,136 @@
+# =============================================================================
+# 工单04 全栈容器编排（8 服务）
+# 生成参考：DeploymentOrchestrator.generate_compose()
+# 密钥通过 .env 注入，镜像与仓库中不含明文密钥；镜像 Tag 绑定 Commit SHA，禁止 latest
+# =============================================================================
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: gongdan04_nginx
+    restart: unless-stopped
+    ports:
+      - "443:443"
+    volumes:
+      - ./certs:/etc/nginx/certs:ro      # 企业内网 CA 签发的 HTTPS 证书
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    networks: [agent-net]
+    depends_on: [fastapi, langgraph]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "https://localhost/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  fastapi:
+    image: agent-diag:v1.0.0-g1a2b3c4
+    container_name: gongdan04_fastapi
+    restart: unless-stopped
+    env_file: [.env]
+    environment:
+      - TZ=Asia/Shanghai
+      - DEPLOY_VERSION=v1.0.0-g1a2b3c4
+      - ALLOW_EXTERNAL_API=false       # 数据不出内网红线
+    networks: [agent-net]
+    depends_on: [mysql, redis]
+    volumes:
+      - fastapi_data:/var/lib/fastapi
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+  langgraph:
+    image: agent-diag:v1.0.0-g1a2b3c4
+    container_name: gongdan04_langgraph
+    restart: unless-stopped
+    env_file: [.env]
+    networks: [agent-net]
+    depends_on: [milvus, neo4j, vllm, redis]
+    volumes:
+      - langgraph_data:/var/lib/langgraph
+
+  vllm:
+    image: vllm/vllm-openai:0.6.3
+    container_name: gongdan04_vllm
+    restart: unless-stopped
+    command: >
+      --model /models/Qwen2.5-72B-Instruct-FP8
+      --quantization fp8
+      --max-model-len 32768
+      --gpu-memory-utilization 0.90
+      --max-num-seqs 64
+    volumes:
+      - model_weights:/models:ro        # 离线导入的模型权重，不外挂公网
+    networks: [agent-net]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 300s
+
+  milvus:
+    image: milvusdb/milvus:2.4.0
+    container_name: gongdan04_milvus
+    restart: unless-stopped
+    networks: [agent-net]
+    volumes: [milvus_data:/var/lib/milvus]
+
+  neo4j:
+    image: neo4j:5.20-community
+    container_name: gongdan04_neo4j
+    restart: unless-stopped
+    env_file: [.env]                    # NEO4J_AUTH 从 .env 注入
+    networks: [agent-net]
+    volumes: [neo4j_data:/data]
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: gongdan04_redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    networks: [agent-net]
+    volumes: [redis_data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+
+  mysql:
+    image: mysql:8.0
+    container_name: gongdan04_mysql
+    restart: unless-stopped
+    env_file: [.env]                    # MYSQL_ROOT_PASSWORD 从 .env 注入
+    networks: [agent-net]
+    volumes: [mysql_data:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+# 内部网络：internal=true 禁止公网出站，落实数据不出内网红线
+networks:
+  agent-net:
+    driver: bridge
+    internal: true
+
+volumes:
+  fastapi_data:
+  langgraph_data:
+  milvus_data:
+  neo4j_data:
+  redis_data:
+  mysql_data:
+  model_weights:

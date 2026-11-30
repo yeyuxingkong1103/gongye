@@ -1,0 +1,42 @@
+{
+  "type": "flow",
+  "title": "工单01 端到端跨角色业务重构泳道图（As-Is → To-Be）",
+  "filename": "as_is_to_be_swimlane",
+  "direction": "TB",
+  "nodes": [
+    {"id": "a0", "label": "故障发生/意外停机", "kind": "start"},
+    {"id": "a1", "label": "[一线]翻手册找规程", "kind": "process"},
+    {"id": "a2", "label": "[一线]电话找专家", "kind": "process"},
+    {"id": "a3", "label": "[专家]凭经验口述", "kind": "process"},
+    {"id": "a4", "label": "[主管]手工填单派工", "kind": "process"},
+    {"id": "a5", "label": "As-Is 定位47min/MTTR7.8h", "kind": "end"},
+    {"id": "t1", "label": "[一线]PAD报修+黑话转写", "kind": "process"},
+    {"id": "t2", "label": "Scada实时参数校验", "kind": "tool"},
+    {"id": "t3", "label": "混合检索+图谱推理", "kind": "tool"},
+    {"id": "t4", "label": "置信度≥0.75?", "kind": "decision"},
+    {"id": "t10", "label": "[专家]人工审核(低置信)", "kind": "process"},
+    {"id": "t5", "label": "LOTO安全红线前置", "kind": "safety"},
+    {"id": "t6", "label": "ERP备件联动", "kind": "tool"},
+    {"id": "t7", "label": "EAM自动派工", "kind": "tool"},
+    {"id": "t8", "label": "[专家]完工复核+脱敏回流", "kind": "process"},
+    {"id": "t9", "label": "To-Be 定位3.2min/MTTR2.6h", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "a0", "to": "a1"},
+    {"from": "a1", "to": "a2"},
+    {"from": "a2", "to": "a3"},
+    {"from": "a3", "to": "a4"},
+    {"from": "a4", "to": "a5"},
+    {"from": "a0", "to": "t1", "label": "智能化重构"},
+    {"from": "t1", "to": "t2"},
+    {"from": "t2", "to": "t3"},
+    {"from": "t3", "to": "t4"},
+    {"from": "t4", "to": "t10", "label": "<0.75转人工"},
+    {"from": "t10", "to": "t5", "label": "审核通过"},
+    {"from": "t4", "to": "t5", "label": "≥0.75"},
+    {"from": "t5", "to": "t6"},
+    {"from": "t6", "to": "t7"},
+    {"from": "t7", "to": "t8"},
+    {"from": "t8", "to": "t9", "label": "数据飞轮闭环"}
+  ]
+}

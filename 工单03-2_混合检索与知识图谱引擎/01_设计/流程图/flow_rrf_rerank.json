@@ -1,0 +1,30 @@
+{
+  "type": "flow",
+  "title": "RRF + Reranker 重排与降级流程图",
+  "filename": "rrf_rerank_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "n1", "label": "Dense召回 Top-20", "kind": "data"},
+    {"id": "n2", "label": "BM25召回 Top-20", "kind": "data"},
+    {"id": "n3", "label": "RRF(d)=Σ1/(k+rank_r(d))", "kind": "process"},
+    {"id": "n4", "label": "重复Chunk去重", "kind": "process"},
+    {"id": "n5", "label": "故障码精确匹配保护", "kind": "safety"},
+    {"id": "n6", "label": "BGE Reranker 精排", "kind": "tool"},
+    {"id": "n7", "label": "超时3s/重试≤2成功?", "kind": "decision"},
+    {"id": "n8", "label": "降级RRF排序 fallback", "kind": "safety"},
+    {"id": "n9", "label": "Top-3输出", "kind": "end"},
+    {"id": "n10", "label": "全过程日志+reranker_status", "kind": "data"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n3"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n4", "to": "n5"},
+    {"from": "n5", "to": "n6"},
+    {"from": "n6", "to": "n7"},
+    {"from": "n7", "to": "n9", "label": "成功"},
+    {"from": "n7", "to": "n8", "label": "失败"},
+    {"from": "n8", "to": "n9"},
+    {"from": "n9", "to": "n10"}
+  ]
+}

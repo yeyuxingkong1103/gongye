@@ -1,0 +1,1 @@
+{"metrics": {"context_recall": 0.5, "faithfulness": 0.5, "answer_relevance": 0.5, "field_pass_rate": 0.5, "task_success_rate": 0.5, "tool_success_rate": 0.5}}

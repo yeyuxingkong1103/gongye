@@ -1,0 +1,27 @@
+{
+  "type": "flow",
+  "title": "工单02 · MVP 七步最小闭环流程图",
+  "filename": "mvp_7steps_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "start", "label": "开始：离线建库+在线评测双链", "kind": "start"},
+    {"id": "n1", "label": "① 数据挂载\n8大目录17+份Markdown资产", "kind": "data"},
+    {"id": "n2", "label": "② 通用加载与固定切块\nLoader + Splitter(500/50) 无语义", "kind": "process"},
+    {"id": "n3", "label": "③ 向量化与入库\nbge-large-zh 1024维 HNSW/Cosine", "kind": "data"},
+    {"id": "n4", "label": "④ 提问与检索\n自然语言/短码 Dense-only Top-3", "kind": "process"},
+    {"id": "n5", "label": "⑤ 生成与溯源\nPrompt拼接 + Qwen/DeepSeek", "kind": "process"},
+    {"id": "n6", "label": "⑥ 白盒观测\nChunk/相似度/长度/耗时/Token", "kind": "tool"},
+    {"id": "n7", "label": "⑦ 评测与基线确立\n100条金测集 Hit@3 78%±2%", "kind": "decision"},
+    {"id": "end", "label": "基线锁定 + ≥20个Badcase抓包", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "start", "to": "n1"},
+    {"from": "n1", "to": "n2"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n4", "to": "n5"},
+    {"from": "n5", "to": "n6"},
+    {"from": "n6", "to": "n7"},
+    {"from": "n7", "to": "end", "label": "22%硬失败"}
+  ]
+}

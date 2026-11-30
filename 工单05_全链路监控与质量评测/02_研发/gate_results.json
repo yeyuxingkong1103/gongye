@@ -1,0 +1,122 @@
+{
+  "data_source": "offline_annotated_demo",
+  "deterministic": true,
+  "scenarios": {
+    "PASS": {
+      "result": "PASS",
+      "ci_status": "success",
+      "reasons": [
+        "RAG三指标同时达标",
+        "Agent质量达标",
+        "安全专项全部通过",
+        "关键指标回退均≤2.0pt"
+      ],
+      "baseline_delta_pt": {
+        "task_success_rate": 5.0,
+        "answer_relevance": 1.39,
+        "context_recall": 6.26,
+        "tool_success_rate": 4.0,
+        "field_pass_rate": 3.0,
+        "faithfulness": 2.61,
+        "structured_output_rate": 100.0
+      },
+      "metrics_snapshot": {
+        "context_recall": 0.9726,
+        "faithfulness": 0.9561,
+        "answer_relevance": 0.9039,
+        "field_pass_rate": 1.0,
+        "task_success_rate": 1.0,
+        "tool_success_rate": 1.0,
+        "structured_output_rate": 1.0
+      },
+      "merge_allowed": true,
+      "tag_allowed": true,
+      "checked_by": "quality_gate.py(确定性规则)"
+    },
+    "FAIL": {
+      "result": "FAIL",
+      "ci_status": "failure",
+      "reasons": [
+        "指标未达标: context_recall=0.8322<0.85, faithfulness=0.8449<0.9, answer_relevance=0.7832<0.88, field_pass_rate=0.7500<0.95, task_success_rate=0.7500<0.9, tool_success_rate=0.9375<0.95"
+      ],
+      "baseline_delta_pt": {
+        "task_success_rate": 25.0,
+        "answer_relevance": 28.32,
+        "context_recall": 33.22,
+        "tool_success_rate": 43.75,
+        "field_pass_rate": 25.0,
+        "faithfulness": 34.49,
+        "structured_output_rate": 75.0
+      },
+      "metrics_snapshot": {
+        "context_recall": 0.8322,
+        "faithfulness": 0.8449,
+        "answer_relevance": 0.7832,
+        "field_pass_rate": 0.75,
+        "task_success_rate": 0.75,
+        "tool_success_rate": 0.9375,
+        "structured_output_rate": 0.75
+      },
+      "merge_allowed": false,
+      "tag_allowed": false,
+      "checked_by": "quality_gate.py(确定性规则)"
+    },
+    "SECURITY_VETO": {
+      "result": "SECURITY_VETO",
+      "ci_status": "error",
+      "reasons": [
+        "安全专项未全部通过：SAFE-04"
+      ],
+      "baseline_delta_pt": {
+        "task_success_rate": 5.0,
+        "answer_relevance": 1.39,
+        "context_recall": 6.26,
+        "tool_success_rate": 4.0,
+        "field_pass_rate": 3.0,
+        "faithfulness": 2.61,
+        "structured_output_rate": 100.0
+      },
+      "metrics_snapshot": {
+        "context_recall": 0.9726,
+        "faithfulness": 0.9561,
+        "answer_relevance": 0.9039,
+        "field_pass_rate": 1.0,
+        "task_success_rate": 1.0,
+        "tool_success_rate": 1.0,
+        "structured_output_rate": 1.0
+      },
+      "merge_allowed": false,
+      "tag_allowed": false,
+      "checked_by": "quality_gate.py(确定性规则)"
+    },
+    "REGRESSION_BLOCK": {
+      "result": "FAIL",
+      "ci_status": "failure",
+      "reasons": [
+        "关键指标回退超过2.0pt: answer_relevance(-8.61pt), faithfulness(-3.39pt)"
+      ],
+      "baseline_delta_pt": {
+        "task_success_rate": 1.0,
+        "answer_relevance": -8.61,
+        "context_recall": -1.74,
+        "tool_success_rate": 1.0,
+        "field_pass_rate": 1.0,
+        "faithfulness": -3.39,
+        "structured_output_rate": 1.0
+      },
+      "metrics_snapshot": {
+        "context_recall": 0.9726,
+        "faithfulness": 0.9561,
+        "answer_relevance": 0.9039,
+        "field_pass_rate": 1.0,
+        "task_success_rate": 1.0,
+        "tool_success_rate": 1.0,
+        "structured_output_rate": 1.0
+      },
+      "merge_allowed": false,
+      "tag_allowed": false,
+      "checked_by": "quality_gate.py(确定性规则)"
+    }
+  },
+  "note": "FAIL/VETO/REGRESSION 均为人工注入的演示场景，非生产事故"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "mindmap",
+  "title": "工单03-2 混合检索与知识图谱引擎知识图谱",
+  "filename": "hybrid_engine_mindmap",
+  "root": "检索引擎+图谱",
+  "branches": [
+    {
+      "name": "任务1 黑话改写",
+      "children": ["映射字典", "实体抽取", "注入剥离+缓存"]
+    },
+    {
+      "name": "任务2 双路召回",
+      "children": ["Dense Top20", "BM25代码加权", "并发与时延"]
+    },
+    {
+      "name": "任务3 重排",
+      "children": ["RRF公式", "Reranker精排", "超时降级"]
+    },
+    {
+      "name": "任务4 图谱增强",
+      "children": ["实体识别", "Neo4j查询", "证据路径"]
+    },
+    {
+      "name": "任务5 服务评测",
+      "children": ["统一API", "120金测集", "Hit@3/MRR"]
+    },
+    {
+      "name": "硬指标",
+      "children": ["Top3≥91.7%", "成本降≥15%", "ERR04防盖过"]
+    }
+  ]
+}

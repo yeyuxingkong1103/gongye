@@ -1,0 +1,108 @@
+===== 工单01 安装开始 2026-11-27 20:07:14 =====
+脚本目录: /c/Users/15277/Desktop/工单/工业设备故障智能诊断与工单管理Agent/工单01_产业认知与架构规格书/05_部署
+工单目录: /c/Users/15277/Desktop/工单/工业设备故障智能诊断与工单管理Agent/工单01_产业认知与架构规格书
+[1/4] 检测到 conda，检查环境 gongdan01 ...
+Retrieving notices: - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+Channels:
+ - defaults
+Platform: win-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: C:\Anaconda3\envs\gongdan01
+
+  added / updated specs:
+    - python=3.10
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    python-3.10.22             |       hb00fc5c_1        14.8 MB
+    setuptools-84.2.1          |  py310haa95532_0         1.0 MB
+    wheel-0.48.0               |  py310haa95532_0          83 KB
+    ------------------------------------------------------------
+                                           Total:        15.9 MB
+
+The following NEW packages will be INSTALLED:
+
+  bzip2              pkgs/main/win-64::bzip2-1.0.8-h2bbff1b_6 
+  ca-certificates    pkgs/main/noarch::ca-certificates-2026.11.5-h382c6e5_0 
+  libexpat           pkgs/main/win-64::libexpat-2.10.0-hd7fb8db_0 
+  libffi             pkgs/main/win-64::libffi-3.4.8-h42d73b9_3 
+  libzlib            pkgs/main/win-64::libzlib-1.3.2-h1c6eee0_0 
+  openssl            pkgs/main/win-64::openssl-3.5.9-hbb43b14_0 
+  packaging          pkgs/main/win-64::packaging-26.3-py310haa95532_0 
+  pip                pkgs/main/noarch::pip-26.2.2-pyhc872135_0 
+  python             pkgs/main/win-64::python-3.10.22-hb00fc5c_1 
+  setuptools         pkgs/main/win-64::setuptools-84.2.1-py310haa95532_0 
+  sqlite             pkgs/main/win-64::sqlite-3.54.1-hee5a0db_0 
+  tk                 pkgs/main/win-64::tk-8.6.15-hf199647_0 
+  tzdata             pkgs/main/noarch::tzdata-2026c-he532380_0 
+  ucrt               pkgs/main/win-64::ucrt-10.0.22621.0-haa95532_0 
+  vc                 pkgs/main/win-64::vc-14.3-h2df5915_12 
+  vc14_runtime       pkgs/main/win-64::vc14_runtime-14.44.35208-h4927774_12 
+  vs2015_runtime     pkgs/main/win-64::vs2015_runtime-14.44.35208-ha6b5a95_12 
+  wheel              pkgs/main/win-64::wheel-0.48.0-py310haa95532_0 
+  xz                 pkgs/main/win-64::xz-5.8.4-hb851c79_0 
+  zlib               pkgs/main/win-64::zlib-1.3.2-h1c6eee0_0 
+
+
+
+Downloading and Extracting Packages: ...working...python-3.10.22       | 14.8 MB   |            |   0% 
+setuptools-84.2.1    | 1.0 MB    |            |   0% [A
+
+wheel-0.48.0         | 83 KB     |            |   0% [A[Apython-3.10.22       | 14.8 MB   |            |   0% python-3.10.22       | 14.8 MB   |            |   0% 
+
+wheel-0.48.0         | 83 KB     | #9         |  19% [A[A
+
+wheel-0.48.0         | 83 KB     | ########## | 100% [A[Apython-3.10.22       | 14.8 MB   | 1          |   1% 
+setuptools-84.2.1    | 1.0 MB    | 1          |   2% [Apython-3.10.22       | 14.8 MB   | 1          |   2% python-3.10.22       | 14.8 MB   | 2          |   2% 
+
+wheel-0.48.0         | 83 KB     | ########## | 100% [A[A
+
+wheel-0.48.0         | 83 KB     | ########## | 100% [A[A
+setuptools-84.2.1    | 1.0 MB    | 7          |   8% [Apython-3.10.22       | 14.8 MB   | 3          |   3% 
+setuptools-84.2.1    | 1.0 MB    | #          |  11% [A
+setuptools-84.2.1    | 1.0 MB    | #5         |  15% [Apython-3.10.22       | 14.8 MB   | 3          |   4% python-3.10.22       | 14.8 MB   | 4          |   4% 
+setuptools-84.2.1    | 1.0 MB    | #8         |  18% [Apython-3.10.22       | 14.8 MB   | 6          |   7% 
+setuptools-84.2.1    | 1.0 MB    | ##7        |  28% [Apython-3.10.22       | 14.8 MB   | 7          |   8% 
+setuptools-84.2.1    | 1.0 MB    | ###        |  31% [Apython-3.10.22       | 14.8 MB   | 9          |  10% python-3.10.22       | 14.8 MB   | #          |  11% python-3.10.22       | 14.8 MB   | #2         |  12% python-3.10.22       | 14.8 MB   | #4         |  14% 
+setuptools-84.2.1    | 1.0 MB    | #####3     |  54% [Apython-3.10.22       | 14.8 MB   | #4         |  15% 
+setuptools-84.2.1    | 1.0 MB    | #####9     |  60% [Apython-3.10.22       | 14.8 MB   | #6         |  16% 
+setuptools-84.2.1    | 1.0 MB    | ######7    |  68% [A
+setuptools-84.2.1    | 1.0 MB    | #######9   |  80% [A
+setuptools-84.2.1    | 1.0 MB    | ########2  |  83% [Apython-3.10.22       | 14.8 MB   | ##         |  20% python-3.10.22       | 14.8 MB   | ##         |  21% 
+setuptools-84.2.1    | 1.0 MB    | ########6  |  86% [Apython-3.10.22       | 14.8 MB   | ##1        |  21% 
+setuptools-84.2.1    | 1.0 MB    | ########9  |  89% [Apython-3.10.22       | 14.8 MB   | ##7        |  27% 
+setuptools-84.2.1    | 1.0 MB    | #########9 | 100% [A
+setuptools-84.2.1    | 1.0 MB    | ########## | 100% [Apython-3.10.22       | 14.8 MB   | ##8        |  28% python-3.10.22       | 14.8 MB   | ##8        |  29% python-3.10.22       | 14.8 MB   | ###        |  31% python-3.10.22       | 14.8 MB   | ###2       |  33% python-3.10.22       | 14.8 MB   | ###3       |  33% python-3.10.22       | 14.8 MB   | ###4       |  35% python-3.10.22       | 14.8 MB   | ###5       |  36% python-3.10.22       | 14.8 MB   | ###6       |  36% python-3.10.22       | 14.8 MB   | ###7       |  37% python-3.10.22       | 14.8 MB   | ###7       |  38% python-3.10.22       | 14.8 MB   | ###9       |  40% python-3.10.22       | 14.8 MB   | ####       |  40% python-3.10.22       | 14.8 MB   | ####       |  41% 
+setuptools-84.2.1    | 1.0 MB    | ########## | 100% [Apython-3.10.22       | 14.8 MB   | ####1      |  42% python-3.10.22       | 14.8 MB   | ####2      |  42% python-3.10.22       | 14.8 MB   | ####3      |  43% python-3.10.22       | 14.8 MB   | ####3      |  44% python-3.10.22       | 14.8 MB   | ####4      |  45% python-3.10.22       | 14.8 MB   | ####5      |  45% python-3.10.22       | 14.8 MB   | ####7      |  47% python-3.10.22       | 14.8 MB   | ####8      |  48% python-3.10.22       | 14.8 MB   | ####8      |  49% python-3.10.22       | 14.8 MB   | ####9      |  49% python-3.10.22       | 14.8 MB   | #####      |  50% python-3.10.22       | 14.8 MB   | #####1     |  51% python-3.10.22       | 14.8 MB   | #####1     |  52% python-3.10.22       | 14.8 MB   | #####2     |  52% python-3.10.22       | 14.8 MB   | #####2     |  53% python-3.10.22       | 14.8 MB   | #####2     |  53% python-3.10.22       | 14.8 MB   | #####4     |  54% python-3.10.22       | 14.8 MB   | #####4     |  55% python-3.10.22       | 14.8 MB   | #####6     |  56% python-3.10.22       | 14.8 MB   | #####6     |  57% python-3.10.22       | 14.8 MB   | #####7     |  57% python-3.10.22       | 14.8 MB   | #####7     |  58% python-3.10.22       | 14.8 MB   | #####8     |  58% python-3.10.22       | 14.8 MB   | ######1    |  61% python-3.10.22       | 14.8 MB   | ######2    |  62% python-3.10.22       | 14.8 MB   | ######3    |  63% python-3.10.22       | 14.8 MB   | ######3    |  64% python-3.10.22       | 14.8 MB   | ######4    |  64% python-3.10.22       | 14.8 MB   | ######6    |  67% python-3.10.22       | 14.8 MB   | ######8    |  68% python-3.10.22       | 14.8 MB   | ######8    |  69% python-3.10.22       | 14.8 MB   | ######9    |  70% python-3.10.22       | 14.8 MB   | #######    |  70% python-3.10.22       | 14.8 MB   | #######    |  71% python-3.10.22       | 14.8 MB   | #######1   |  72% python-3.10.22       | 14.8 MB   | #######3   |  73% python-3.10.22       | 14.8 MB   | #######4   |  75% python-3.10.22       | 14.8 MB   | #######5   |  76% python-3.10.22       | 14.8 MB   | #######6   |  76% python-3.10.22       | 14.8 MB   | #######6   |  77% python-3.10.22       | 14.8 MB   | #######7   |  78% python-3.10.22       | 14.8 MB   | #######9   |  79% python-3.10.22       | 14.8 MB   | #######9   |  80% python-3.10.22       | 14.8 MB   | ########   |  80% python-3.10.22       | 14.8 MB   | ########   |  81% python-3.10.22       | 14.8 MB   | ########1  |  81% python-3.10.22       | 14.8 MB   | ########2  |  82% python-3.10.22       | 14.8 MB   | ########2  |  83% python-3.10.22       | 14.8 MB   | ########3  |  83% python-3.10.22       | 14.8 MB   | ########3  |  84% python-3.10.22       | 14.8 MB   | ########4  |  84% python-3.10.22       | 14.8 MB   | ########4  |  85% python-3.10.22       | 14.8 MB   | ########5  |  85% python-3.10.22       | 14.8 MB   | ########5  |  85% python-3.10.22       | 14.8 MB   | ########5  |  86% python-3.10.22       | 14.8 MB   | ########6  |  86% python-3.10.22       | 14.8 MB   | ########6  |  87% python-3.10.22       | 14.8 MB   | ########8  |  89% python-3.10.22       | 14.8 MB   | ########9  |  89% python-3.10.22       | 14.8 MB   | #########  |  91% python-3.10.22       | 14.8 MB   | #########1 |  92% python-3.10.22       | 14.8 MB   | #########2 |  92% python-3.10.22       | 14.8 MB   | #########2 |  93% python-3.10.22       | 14.8 MB   | #########3 |  93% python-3.10.22       | 14.8 MB   | #########4 |  95% python-3.10.22       | 14.8 MB   | #########5 |  95% python-3.10.22       | 14.8 MB   | #########5 |  96% python-3.10.22       | 14.8 MB   | #########6 |  97% python-3.10.22       | 14.8 MB   | #########8 |  98% python-3.10.22       | 14.8 MB   | #########9 |  99% python-3.10.22       | 14.8 MB   | #########9 | 100% python-3.10.22       | 14.8 MB   | ########## | 100% python-3.10.22       | 14.8 MB   | ########## | 100%                                                      
+                                                     [A
+
+                                                     [A[A done
+Preparing transaction: / - \ | / - \ | / - \ | / - \ | / - \ | / - done
+Verifying transaction: | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+Executing transaction: / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / ===== 工单01 安装开始 2026-11-27 20:10:21 =====
+脚本目录: /c/Users/15277/Desktop/工单/工业设备故障智能诊断与工单管理Agent/工单01_产业认知与架构规格书/05_部署
+工单目录: /c/Users/15277/Desktop/工单/工业设备故障智能诊断与工单管理Agent/工单01_产业认知与架构规格书
+[1/4] 检测到 conda，检查环境 gongdan01 ...
+  SKIP_CONDA_CREATE=1：演示模式跳过 conda 环境创建（使用系统 Python）
+  提示：后续 start.sh 将自动激活该环境
+[2/4] 检测到 NVIDIA 驱动：
+NVIDIA GeForce RTX 4060 Laptop GPU, 566.26, 8188 MiB
+  CUDA 版本: UNKNOWN（nvcc 未安装或未加入 PATH）
+  cuDNN 版本: UNKNOWN（需现场 'conda list cudnn' 确认）
+[3/4] 检查并安装 Python 依赖 ...
+  pillow 已安装（13.0.0），跳过
+  requests 已安装（2.34.2），跳过
+  可选依赖（现场按需）：fastapi uvicorn pymongo neo4j langgraph torch vllm —— 版本 UNKNOWN（现场确认）
+[4/4] 初始化目录并运行自检 ...
+----------------------------------------------------------------------
+Ran 18 tests in 0.001s
+
+OK
+===== 工单01 安装完成 2026-11-27 20:10:25 =====

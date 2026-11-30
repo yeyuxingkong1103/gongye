@@ -1,0 +1,25 @@
+flowchart TB
+  start([开始：离线建库+在线评测双链])
+  n1[(① 数据挂载
+8大目录17+份Markdown资产)]
+  n2[② 通用加载与固定切块
+Loader + Splitter(500/50) 无语义]
+  n3[(③ 向量化与入库
+bge-large-zh 1024维 HNSW/Cosine)]
+  n4[④ 提问与检索
+自然语言/短码 Dense-only Top-3]
+  n5[⑤ 生成与溯源
+Prompt拼接 + Qwen/DeepSeek]
+  n6[/⑥ 白盒观测
+Chunk/相似度/长度/耗时/Token/]
+  n7{⑦ 评测与基线确立
+100条金测集 Hit@3 78%±2%}
+  end([基线锁定 + ≥20个Badcase抓包])
+  start --> n1
+  n1 --> n2
+  n2 --> n3
+  n3 --> n4
+  n4 --> n5
+  n5 --> n6
+  n6 --> n7
+  n7 -->|22%硬失败| end

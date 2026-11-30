@@ -1,0 +1,36 @@
+{
+  "type": "flow",
+  "title": "Trace 全链路追踪流程图（一次请求从入口到工单）",
+  "filename": "trace_fullchain_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "n1", "label": "用户请求 PC/PAD/手机", "kind": "start"},
+    {"id": "n2", "label": "生成 trace_id + 根 span_id", "kind": "process"},
+    {"id": "n3", "label": "意图识别 / 设备黑话映射", "kind": "tool"},
+    {"id": "n4", "label": "混合检索 Dense+BM25+RRF", "kind": "tool"},
+    {"id": "n5", "label": "SCADA 实时数据查询", "kind": "data"},
+    {"id": "n6", "label": "LLM 诊断生成 JSON", "kind": "tool"},
+    {"id": "n7", "label": "置信度 ≥ 0.6 ?", "kind": "decision"},
+    {"id": "n8", "label": "转人工复核（NO_ACTION）", "kind": "safety"},
+    {"id": "n9", "label": "安全校验 LOTO / 注入防护", "kind": "safety"},
+    {"id": "n10", "label": "ERP备件 + EAM派工单", "kind": "tool"},
+    {"id": "n11", "label": "Span 落库 + Token/成本统计", "kind": "data"},
+    {"id": "n12", "label": "告警规则扫描 + 面板", "kind": "process"},
+    {"id": "n13", "label": "返回诊断与维修工单", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n2"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n4", "to": "n5"},
+    {"from": "n5", "to": "n6"},
+    {"from": "n6", "to": "n7"},
+    {"from": "n7", "to": "n8", "label": "否"},
+    {"from": "n7", "to": "n9", "label": "是"},
+    {"from": "n8", "to": "n11"},
+    {"from": "n9", "to": "n10"},
+    {"from": "n10", "to": "n11"},
+    {"from": "n11", "to": "n12"},
+    {"from": "n12", "to": "n13"}
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "source": "工单03-4演示代码真实生成",
+    "data_status": "MOCK",
+    "generated_at": "2026-11-27T21:24:39+08:00"
+  },
+  "workorder_id": "WO-20261127-0001",
+  "idempotent_replay": {
+    "ok": true,
+    "created": false,
+    "code": "OK_IDEMPOTENT",
+    "workorder_id": "WO-20261127-0001",
+    "status": "PENDING_CREATE",
+    "fields_count": 14
+  },
+  "diagnosis_input": {
+    "diagnosis_id": "DG-20261124-0031",
+    "device_id": "DEV-DQ-20231001",
+    "site_id": "East_China",
+    "fault_classification": "变频器过流故障",
+    "fault_code": "ERR04",
+    "confidence_score": 0.98,
+    "evidence_sources": [
+      "SCADA:PT-ERR04-01=690V",
+      "KB:ERR04-维修手册"
+    ],
+    "repair_steps_with_safety": [
+      "断电并挂牌验电",
+      "检测IGBT模块",
+      "更换损坏模块",
+      "上电试运行"
+    ],
+    "safety_warnings": [
+      "高压作业必须断电挂牌",
+      "穿戴绝缘防护用具"
+    ],
+    "required_spares": [
+      "SP-INV-IGBT-03"
+    ],
+    "estimated_hours": 3.5,
+    "urgency_level": "P1",
+    "assignee_skills_required": [
+      "IGBT",
+      "变频器"
+    ]
+  },
+  "inventory": {
+    "part_no": "SP-INV-IGBT-03",
+    "name": "IGBT模块",
+    "local_stock": 0,
+    "safety_stock": 2,
+    "is_shortage": true,
+    "bin_location": null,
+    "cross_warehouse": [
+      {
+        "site": "South_China",
+        "stock": 12,
+        "eta_days": 1.5
+      }
+    ],
+    "stock_data_status": "MOCK",
+    "source": "ERP_MOCK",
+    "queried_at": "2026-11-27T21:24:39+08:00",
+    "action": "CREATE_TRANSFER_DRAFT",
+    "from_cache": false,
+    "concurrency": 4,
+    "p95_ms": 0.0,
+    "elapsed_ms": 16.47
+  },
+  "transfer_draft": {
+    "draft_id": "TR-1795785879023",
+    "part_no": "SP-INV-IGBT-03",
+    "from_site": "South_China",
+    "to_site": "East_China",
+    "quantity": 2,
+    "requested_by": "agent-03-4",
+    "status": "DRAFT_NOT_SUBMITTED",
+    "stock_data_status": "MOCK"
+  },
+  "dispatch": {
+    "ok": true,
+    "code": "OK",
+    "eam_workorder_no": "EAM20261127-79547",
+    "recommendations": [
+      {
+        "name": "王强",
+        "site": "East_China",
+        "score": 0.935,
+        "reason": "资质达标；技能匹配、经验0.9、负荷0.2",
+        "qualified": true
+      },
+      {
+        "name": "赵敏",
+        "site": "South_China",
+        "score": 0.7275,
+        "reason": "资质达标；技能匹配、经验0.75、负荷0.45",
+        "qualified": true
+      },
+      {
+        "name": "陈工",
+        "site": "East_China",
+        "score": 0.565,
+        "reason": "资质达标；技能匹配、经验0.6、负荷0.8",
+        "qualified": true
+      }
+    ],
+    "filtered_out": [
+      {
+        "name": "李某",
+        "reason": "缺少资质高压电工，硬过滤"
+      }
+    ],
+    "state": "DISPATCHED",
+    "event_emitted": "WORKORDER_DISPATCHED",
+    "approved_by": "SUP-008",
+    "trace_id": "tr-1795785879547"
+  },
+  "expert_review": {
+    "decision": "APPROVE",
+    "reviewer": "EXP-012"
+  },
+  "knowledge_version": "v1.1",
+  "state_history": [
+    "待创建",
+    "待审批",
+    "已派工",
+    "维修中",
+    "待审核",
+    "已关闭"
+  ],
+  "tool_selection_accuracy": {
+    "hardcoded_accuracy": 0.8333,
+    "mcp_accuracy": 1.0,
+    "cases": 6,
+    "trajectory_steps": 10,
+    "note": "数据来自本地 Golden Test Case 实测，非编造"
+  }
+}

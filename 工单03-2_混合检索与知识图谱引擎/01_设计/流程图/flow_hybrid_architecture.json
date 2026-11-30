@@ -1,0 +1,32 @@
+{
+  "type": "flow",
+  "title": "工单03-2 工业混合检索与知识图谱增强架构图",
+  "filename": "hybrid_architecture",
+  "direction": "TB",
+  "nodes": [
+    {"id": "n1", "label": "原始Query(含黑话)", "kind": "start"},
+    {"id": "n2", "label": "黑话识别改写+注入剥离", "kind": "process"},
+    {"id": "n3", "label": "标准Query+设备/故障码/元器件实体", "kind": "data"},
+    {"id": "n4", "label": "Dense向量检索 Top-20", "kind": "tool"},
+    {"id": "n5", "label": "BM25倒排检索 Top-20(代码加权)", "kind": "tool"},
+    {"id": "n6", "label": "RRF融合去重 k=60", "kind": "process"},
+    {"id": "n7", "label": "Reranker精排 Top-3+代码保护", "kind": "tool"},
+    {"id": "n8", "label": "Neo4j图谱增强(根因/措施/备件/制度)", "kind": "tool"},
+    {"id": "n9", "label": "Top-3+关系路径证据输出", "kind": "end"},
+    {"id": "n10", "label": "Redis缓存 TTL+命中率统计", "kind": "data"},
+    {"id": "n11", "label": "MongoDB检索明细+Commit SHA", "kind": "data"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n2"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n3", "to": "n5"},
+    {"from": "n4", "to": "n6"},
+    {"from": "n5", "to": "n6"},
+    {"from": "n6", "to": "n7"},
+    {"from": "n7", "to": "n8"},
+    {"from": "n8", "to": "n9"},
+    {"from": "n9", "to": "n11"},
+    {"from": "n2", "to": "n10", "label": "缓存"}
+  ]
+}

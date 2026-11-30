@@ -1,0 +1,36 @@
+{
+  "type": "flow",
+  "title": "质量门禁决策流程图（七步评测 + 三结果判定）",
+  "filename": "quality_gate_flow",
+  "direction": "TB",
+  "nodes": [
+    {"id": "g1", "label": "变更触发 eval_gate.py", "kind": "start"},
+    {"id": "g2", "label": "①加载 Golden Test Set", "kind": "data"},
+    {"id": "g3", "label": "②批量执行 RAG + Agent", "kind": "tool"},
+    {"id": "g4", "label": "③计算 RAG 三指标", "kind": "process"},
+    {"id": "g5", "label": "④统计 Agent 质量", "kind": "process"},
+    {"id": "g6", "label": "⑤工业安全专项测试", "kind": "safety"},
+    {"id": "g7", "label": "安全专项全通过 ?", "kind": "decision"},
+    {"id": "g8", "label": "安全一票否决 SECURITY_VETO", "kind": "safety"},
+    {"id": "g9", "label": "关键指标回退 > 2pt ?", "kind": "decision"},
+    {"id": "g10", "label": "RAG三项+Agent阈值达标 ?", "kind": "decision"},
+    {"id": "g11", "label": "⑥输出报告 + 关联版本", "kind": "data"},
+    {"id": "g12", "label": "不通过 FAIL → 阻断发布", "kind": "end"},
+    {"id": "g13", "label": "通过 PASS → 写 Git CI", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "g1", "to": "g2"},
+    {"from": "g2", "to": "g3"},
+    {"from": "g3", "to": "g4"},
+    {"from": "g4", "to": "g5"},
+    {"from": "g5", "to": "g6"},
+    {"from": "g6", "to": "g7"},
+    {"from": "g7", "to": "g8", "label": "否"},
+    {"from": "g7", "to": "g9", "label": "是"},
+    {"from": "g9", "to": "g12", "label": "是"},
+    {"from": "g9", "to": "g10", "label": "否"},
+    {"from": "g10", "to": "g12", "label": "否"},
+    {"from": "g10", "to": "g11", "label": "是"},
+    {"from": "g11", "to": "g13"}
+  ]
+}

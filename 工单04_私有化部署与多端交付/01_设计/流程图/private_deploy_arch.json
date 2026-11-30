@@ -1,0 +1,35 @@
+{
+  "type": "flow",
+  "title": "工单04 私有化部署架构（中心-边缘协同 · 数据不出内网）",
+  "filename": "private_deploy_arch",
+  "direction": "TB",
+  "nodes": [
+    {"id": "n1", "label": "PC/PAD/手机三端", "kind": "start"},
+    {"id": "n2", "label": "Nginx网关 HTTPS+鉴权+灰度", "kind": "process"},
+    {"id": "n3", "label": "FastAPI+LangGraph Agent", "kind": "process"},
+    {"id": "n4", "label": "复杂度评分 路由决策", "kind": "decision"},
+    {"id": "n5", "label": "中心vLLM Qwen-72B FP8", "kind": "tool"},
+    {"id": "n6", "label": "边缘vLLM 14B/7B INT4", "kind": "tool"},
+    {"id": "n7", "label": "Redis 结果缓存+成本计量", "kind": "data"},
+    {"id": "n8", "label": "Milvus/Neo4j/MySQL 检索图谱业务库", "kind": "data"},
+    {"id": "n9", "label": "安全红线+故障代码保真校验", "kind": "safety"},
+    {"id": "n10", "label": "EAM工单+Webhook幂等", "kind": "process"},
+    {"id": "n11", "label": "结构化JSON返回+脱敏审计", "kind": "end"},
+    {"id": "n12", "label": "外联阻断 数据不出内网", "kind": "safety"}
+  ],
+  "edges": [
+    {"from": "n1", "to": "n2"},
+    {"from": "n2", "to": "n3"},
+    {"from": "n3", "to": "n4"},
+    {"from": "n4", "to": "n5", "label": "复杂"},
+    {"from": "n4", "to": "n6", "label": "简单/弱网"},
+    {"from": "n4", "to": "n7", "label": "命中"},
+    {"from": "n3", "to": "n8"},
+    {"from": "n5", "to": "n9"},
+    {"from": "n6", "to": "n9"},
+    {"from": "n7", "to": "n9"},
+    {"from": "n9", "to": "n10"},
+    {"from": "n10", "to": "n11"},
+    {"from": "n2", "to": "n12", "label": "强制"}
+  ]
+}

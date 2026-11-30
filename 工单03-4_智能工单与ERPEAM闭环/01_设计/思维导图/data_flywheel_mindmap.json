@@ -1,0 +1,14 @@
+{
+  "type": "mindmap",
+  "title": "工单03-4 工业维修知识数据飞轮全景",
+  "filename": "data_flywheel_mindmap",
+  "root": "数据飞轮全景",
+  "branches": [
+    {"name": "源头：审核通过工单", "children": ["维修结果回填", "专家审核通过", "根因一致性校验"]},
+    {"name": "标准案例提炼", "children": ["故障现象", "故障代码", "实际根因", "维修措施"]},
+    {"name": "质量校验", "children": ["重复检测", "字段完整性校验", "证据校验"]},
+    {"name": "知识增量更新", "children": ["先建快照", "向量库增量", "Neo4j图谱增量"]},
+    {"name": "回归与版本", "children": ["Golden Test Set", "版本号+Commit SHA", "回归测试", "失败可Rollback"]},
+    {"name": "异常治理", "children": ["异常队列", "记录失败原因", "不静默丢弃"]}
+  ]
+}

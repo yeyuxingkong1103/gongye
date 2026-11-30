@@ -1,0 +1,13 @@
+{
+  "type": "mindmap",
+  "title": "工单03 智能化路径体系全景（四子工单+总纲验收）",
+  "filename": "mind_overview",
+  "root": "工单03 智能化路径体系",
+  "branches": [
+    {"name": "03-0 总纲与综合验收", "children": ["15动作链路", "9条一票否决", "端到端验收矩阵", "四模块流水线编排"]},
+    {"name": "03-1 多模态知识工程", "children": ["MinerU版面解析", "Qwen-VL图纸识别", "OCR文字提取", "锚点分块+五元组"]},
+    {"name": "03-2 检索与图谱引擎", "children": ["Dense+BM25", "RRF+Reranker", "Neo4j关系查询", "工业黑话映射"]},
+    {"name": "03-3 故障诊断Agent", "children": ["Qwen/DeepSeek+RAG", "JSON Schema约束", "置信度校准", "注入防护+安全规则"]},
+    {"name": "03-4 工单与ERP/EAM闭环", "children": ["Function Calling", "备件只读查询", "授权派工", "状态追踪+知识飞轮"]}
+  ]
+}

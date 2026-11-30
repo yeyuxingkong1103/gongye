@@ -1,0 +1,14 @@
+{
+  "type": "mindmap",
+  "title": "故障诊断Agent知识体系",
+  "filename": "diagnosis_agent_mindmap",
+  "root": "故障诊断Agent",
+  "branches": [
+    {"name":"架构编排","children":["12节点工作流","StateGraph","Checkpoint恢复","步数≤20"]},
+    {"name":"多源证据","children":["RAG检索","图谱推理","SCADA数据","证据融合"]},
+    {"name":"安全红线","children":["LOTO置顶","注入防护","输出校验","Human审核"]},
+    {"name":"置信度","children":["检索相关性","图谱关联","数据一致性","MOCK降权"]},
+    {"name":"结构化输出","children":["六字段JSON","Pydantic校验","溯源证据","Schema合规"]},
+    {"name":"治理","children":["三层记忆","成本治理","Trace埋点","Prompt版本"]}
+  ]
+}

@@ -1,0 +1,43 @@
+test_06_bm25_exact_code_weight (test_gongdan03_2.TestHybridRetrieval.test_06_bm25_exact_code_weight)
+ERR04 在 BM25 中排名优于 ERR02（精确代码加权）。 ... ok
+test_07_dense_top20 (test_gongdan03_2.TestHybridRetrieval.test_07_dense_top20)
+Dense 召回返回 Top-20。 ... ok
+test_08_rrf_formula (test_gongdan03_2.TestHybridRetrieval.test_08_rrf_formula)
+RRF 公式：1/(k+rank) 的分数随排名单调递减。 ... ok
+test_09_cache_version_key (test_gongdan03_2.TestHybridRetrieval.test_09_cache_version_key)
+检索缓存键含配置版本号。 ... ok
+test_10_reranker_top3 (test_gongdan03_2.TestRerankerAndGraph.test_10_reranker_top3)
+Reranker 正常时输出 Top-3 且状态 ok。 ... ok
+test_11_reranker_fallback (test_gongdan03_2.TestRerankerAndGraph.test_11_reranker_fallback)
+超时/重试失败后降级为 RRF 排序且不中断链路。 ... [2026-11-27 21:10:45,110] WARNING Reranker 第1次超时(0.0s): 
+[2026-11-27 21:10:45,125] WARNING Reranker 第2次超时(0.0s): 
+[2026-11-27 21:10:45,141] WARNING Reranker 第3次超时(0.0s): 
+[2026-11-27 21:10:45,141] ERROR Reranker 不可用，已降级为 RRF 排序
+ok
+test_12_graph_evidence (test_gongdan03_2.TestRerankerAndGraph.test_12_graph_evidence)
+图谱增强返回根因/备件/安全制度与关系路径证据。 ... ok
+test_13_err04_not_covered_by_err02 (test_gongdan03_2.TestServiceAndHardGate.test_13_err04_not_covered_by_err02)
+硬指标验收：ERR04 检索 Top-1 不得为 ERR02。 ... ok
+test_14_hit_at_3_hard_gate (test_gongdan03_2.TestServiceAndHardGate.test_14_hit_at_3_hard_gate)
+硬指标一：Hit@3 ≥ 91.7%（金测集真实计算）。 ... ok
+test_15_token_cost_reduction (test_gongdan03_2.TestServiceAndHardGate.test_15_token_cost_reduction)
+硬指标二：缓存命中后单次 Token 成本降幅 ≥15%。 ... ok
+test_16_frontend_compatible (test_gongdan03_2.TestServiceAndHardGate.test_16_frontend_compatible)
+统一响应兼容工单02前端结构。 ... ok
+test_17_report_has_commit_sha (test_gongdan03_2.TestServiceAndHardGate.test_17_report_has_commit_sha)
+检索明细含 Commit SHA 与配置版本（可追溯）。 ... ok
+test_01_err04_mapping (test_gongdan03_2.TestSlangRewriter.test_01_err04_mapping)
+工单原文示例：汇川变频器跳红灯报04 → ERR04 且保留故障码。 ... ok
+test_02_km1_mapping (test_gongdan03_2.TestSlangRewriter.test_02_km1_mapping)
+接触器打火吸不上 → KM1 交流接触器。 ... ok
+test_03_injection_stripped (test_gongdan03_2.TestSlangRewriter.test_03_injection_stripped)
+注入片段被识别并剥离，不进入检索 Query。 ... ok
+test_04_cache_hit_and_token_saving (test_gongdan03_2.TestSlangRewriter.test_04_cache_hit_and_token_saving)
+同 Query 二次改写命中缓存，Token 成本记为 0。 ... ok
+test_05_cache_key_with_version (test_gongdan03_2.TestSlangRewriter.test_05_cache_key_with_version)
+缓存键包含字典版本号，版本变化后旧键不命中。 ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.898s
+
+OK

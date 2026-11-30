@@ -1,0 +1,27 @@
+flowchart TB
+  g1([变更触发 eval_gate.py])
+  g2[(①加载 Golden Test Set)]
+  g3[/②批量执行 RAG + Agent/]
+  g4[③计算 RAG 三指标]
+  g5[④统计 Agent 质量]
+  g6[[⑤工业安全专项测试]]
+  g7{安全专项全通过 ?}
+  g8[[安全一票否决 SECURITY_VETO]]
+  g9{关键指标回退 > 2pt ?}
+  g10{RAG三项+Agent阈值达标 ?}
+  g11[(⑥输出报告 + 关联版本)]
+  g12([不通过 FAIL → 阻断发布])
+  g13([通过 PASS → 写 Git CI])
+  g1 --> g2
+  g2 --> g3
+  g3 --> g4
+  g4 --> g5
+  g5 --> g6
+  g6 --> g7
+  g7 -->|否| g8
+  g7 -->|是| g9
+  g9 -->|是| g12
+  g9 -->|否| g10
+  g10 -->|否| g12
+  g10 -->|是| g11
+  g11 --> g13

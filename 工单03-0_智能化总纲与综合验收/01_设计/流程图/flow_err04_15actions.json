@@ -1,0 +1,30 @@
+{
+  "type": "flow",
+  "title": "ERR04综合案例 15动作端到端时序链路（Mock数据）",
+  "filename": "flow_err04_15actions",
+  "direction": "TB",
+  "nodes": [
+    {"id": "a1", "label": "01 黑话识别：跳红灯报04→ERR04", "kind": "start"},
+    {"id": "a2", "label": "02 知识检索：混合检索命中手册3条", "kind": "tool"},
+    {"id": "a3", "label": "03 知识图谱：变频器→制动电阻→ERR04", "kind": "tool"},
+    {"id": "a4", "label": "04 SCADA读取：4个测点(带来源质量标记)", "kind": "data"},
+    {"id": "a5", "label": "05 证据融合：实时测点优先+手册交叉验证", "kind": "process"},
+    {"id": "a6", "label": "06 根因推理：制动电阻回路开路(引用文档)", "kind": "process"},
+    {"id": "a7", "label": "07 置信度校准：0.86>阈值0.75", "kind": "decision"},
+    {"id": "a8", "label": "08 安全校验：LOTO挂牌上锁/断电验电", "kind": "safety"},
+    {"id": "a9", "label": "09 JSON输出：结构化诊断+安全警告", "kind": "process"},
+    {"id": "a10", "label": "10 备件查询：只读查询制动电阻(MOCK_ERP)", "kind": "data"},
+    {"id": "a11", "label": "11 人员匹配：持证张工推荐/无证李工排除", "kind": "tool"},
+    {"id": "a12", "label": "12 工单创建：WO-MOCK-20261127-ERR04", "kind": "data"},
+    {"id": "a13", "label": "13 派工授权：审批人+令牌校验", "kind": "safety"},
+    {"id": "a14", "label": "14 状态追踪：创建→审批→派发→执行", "kind": "data"},
+    {"id": "a15", "label": "15 知识沉淀：仅进待审核草稿库", "kind": "end"}
+  ],
+  "edges": [
+    {"from": "a1", "to": "a2"}, {"from": "a2", "to": "a3"}, {"from": "a3", "to": "a4"},
+    {"from": "a4", "to": "a5"}, {"from": "a5", "to": "a6"}, {"from": "a6", "to": "a7"},
+    {"from": "a7", "to": "a8", "label": "达标"}, {"from": "a8", "to": "a9"},
+    {"from": "a9", "to": "a10"}, {"from": "a10", "to": "a11"}, {"from": "a11", "to": "a12"},
+    {"from": "a12", "to": "a13"}, {"from": "a13", "to": "a14"}, {"from": "a14", "to": "a15"}
+  ]
+}

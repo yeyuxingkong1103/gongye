@@ -1,0 +1,76 @@
+{
+  "server": {
+    "name": "gongdan03-4-tools",
+    "version": "1.0.0",
+    "transport": "stdio",
+    "data_status": "MOCK"
+  },
+  "tools": [
+    {
+      "name": "scada_query_point",
+      "description": "查询SCADA测点实时值（只读）。仅在需要设备实时参数时调用，Agent可自主调用。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "point_id": {
+            "type": "string"
+          },
+          "site_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "point_id"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "erp_query_spare_inventory",
+      "description": "查询指定基地备件库存、安全库存、库位及跨仓可用量。仅在判断备件可用性时调用；不得用于扣减库存。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "part_no": {
+            "type": "string"
+          },
+          "site_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "part_no",
+          "site_id"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "eam_create_and_dispatch",
+      "description": "创建EAM维修工单并正式派工（写操作）。仅在获得维修主管授权后调用，必须提供审批人。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workorder_id": {
+            "type": "string"
+          },
+          "approved_by": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "workorder_id",
+          "approved_by"
+        ]
+      },
+      "requiresApproval": true
+    }
+  ],
+  "permissions": {
+    "readonly": "requiresApproval=false",
+    "write": "requiresApproval=true"
+  },
+  "discovered": [
+    "erp_query_spare_inventory"
+  ]
+}

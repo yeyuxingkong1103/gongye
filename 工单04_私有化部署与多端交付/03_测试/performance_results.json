@@ -1,0 +1,89 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "environment": "本机离线，无物理 GPU，推理以 sleep 模拟计算耗时",
+  "concurrency": {
+    "baseline": {
+      "label": "FP16_SERIAL_BASELINE",
+      "samples": 150,
+      "elapsed_s": 3.0496,
+      "qps": 49.19,
+      "tps": 49.19,
+      "p50_ms": 20.33,
+      "p95_ms": 20.54,
+      "p99_ms": 20.61,
+      "avg_ms": 20.32
+    },
+    "optimized": {
+      "label": "FP8_CONTINUOUS_BATCHING",
+      "samples": 150,
+      "elapsed_s": 0.9262,
+      "qps": 161.96,
+      "tps": 161.96,
+      "p50_ms": 24.29,
+      "p95_ms": 24.55,
+      "p99_ms": 24.65,
+      "avg_ms": 24.3
+    },
+    "speedup_x": 3.293,
+    "target_speedup_x": 3.2,
+    "passed": true,
+    "same_hardware": true,
+    "same_dataset": true,
+    "same_load": true
+  },
+  "end_to_end": {
+    "first_cache_hit": false,
+    "second_cache_hit": true,
+    "first_model": "qwen14b-edge",
+    "total_tokens": 56,
+    "cost": 8.4e-05,
+    "saved_cost": 0.000476,
+    "stats": {
+      "total_requests": 2,
+      "cache_hits": 1,
+      "hit_rate": 0.5,
+      "total_cost": 8.4e-05,
+      "total_saved": 0.000476
+    }
+  },
+  "quantization_demo": {
+    "data_status": "DEMO_ESTIMATED_NOT_MEASURED",
+    "note": "以下为公开资料/算法估算，非本环境实测；实测请用 measure() 接入 GPU。",
+    "rows": [
+      {
+        "scheme": "FP16",
+        "vram_gb": 144.0,
+        "tokens_per_s": 22.0,
+        "accuracy": 0.932,
+        "first_token_ms": 620.0,
+        "source": "DEMO/公开资料估算（非实测）",
+        "vram_reduction_x": 1.0,
+        "speedup_x": 1.0
+      },
+      {
+        "scheme": "FP8",
+        "vram_gb": 72.0,
+        "tokens_per_s": 38.0,
+        "accuracy": 0.928,
+        "first_token_ms": 410.0,
+        "source": "DEMO/公开资料估算（非实测）",
+        "vram_reduction_x": 2.0,
+        "speedup_x": 1.73
+      },
+      {
+        "scheme": "INT4",
+        "vram_gb": 38.0,
+        "tokens_per_s": 56.0,
+        "accuracy": 0.906,
+        "first_token_ms": 305.0,
+        "source": "DEMO/公开资料估算（非实测）",
+        "vram_reduction_x": 3.79,
+        "speedup_x": 2.55
+      }
+    ],
+    "recommendation": "中心默认 FP8（显存减半、速度约1.7x）；边缘 INT4；高精度基线 FP16。"
+  },
+  "data_status": "MOCK-LOCAL-MEASURED",
+  "note": "并发数据为本机真实计时（以 sleep 模拟推理）；量化显存/速度为 DEMO 估算非实测。"
+}
