@@ -1,0 +1,172 @@
+[
+  {
+    "asset_id": "AST-3d26cfc848",
+    "filename": "电气安全红线十条.md",
+    "category": "制度文件",
+    "path": "制度文件/电气安全红线十条.md",
+    "size_bytes": 2341,
+    "format": "md",
+    "source_hash": "d9df2a46896945eb",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-ce7bcd2c99",
+    "filename": "电气设备管理制度汇编.md",
+    "category": "制度文件",
+    "path": "制度文件/电气设备管理制度汇编.md",
+    "size_bytes": 9602,
+    "format": "md",
+    "source_hash": "b93d9b3fac657d7f",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-561995ba01",
+    "filename": "50个故障案例库.md",
+    "category": "故障库",
+    "path": "故障库/50个故障案例库.md",
+    "size_bytes": 40072,
+    "format": "md",
+    "source_hash": "150d50c855ca02c0",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-e02d13ce52",
+    "filename": "周点检表.md",
+    "category": "点检标准",
+    "path": "点检标准/周点检表.md",
+    "size_bytes": 5969,
+    "format": "md",
+    "source_hash": "50a13fdfac44bd36",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-b045461ed3",
+    "filename": "日点检表.md",
+    "category": "点检标准",
+    "path": "点检标准/日点检表.md",
+    "size_bytes": 7846,
+    "format": "md",
+    "source_hash": "d820b5a5c05a6c1f",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-c5ec82982c",
+    "filename": "备件安全库存表.md",
+    "category": "备件管理",
+    "path": "备件管理/备件安全库存表.md",
+    "size_bytes": 6315,
+    "format": "md",
+    "source_hash": "2439e959fd0348a4",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-1ac6cd37ae",
+    "filename": "MTTR与MTBF月度统计示例.md",
+    "category": "台账与票样",
+    "path": "台账与票样/MTTR与MTBF月度统计示例.md",
+    "size_bytes": 6105,
+    "format": "md",
+    "source_hash": "742edbf4e346e0ca",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-ad385db6dd",
+    "filename": "作业票与操作票票样.md",
+    "category": "台账与票样",
+    "path": "台账与票样/作业票与操作票票样.md",
+    "size_bytes": 4037,
+    "format": "md",
+    "source_hash": "cc5db0339cd56a61",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-01e4bb07b8",
+    "filename": "点检记录台账示例.md",
+    "category": "台账与票样",
+    "path": "台账与票样/点检记录台账示例.md",
+    "size_bytes": 2873,
+    "format": "md",
+    "source_hash": "2fc7a1e3174b0ba8",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-a15096de6b",
+    "filename": "设备台账示例.md",
+    "category": "台账与票样",
+    "path": "台账与票样/设备台账示例.md",
+    "size_bytes": 3243,
+    "format": "md",
+    "source_hash": "68eab50c8e77ab97",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-edb8c328aa",
+    "filename": "演练复盘报告样例1-电机烧毁.md",
+    "category": "应急演练",
+    "path": "应急演练/演练复盘报告样例1-电机烧毁.md",
+    "size_bytes": 5435,
+    "format": "md",
+    "source_hash": "7a29eded8074a812",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-10a0bb93a3",
+    "filename": "演练复盘报告样例2-PLC掉站.md",
+    "category": "应急演练",
+    "path": "应急演练/演练复盘报告样例2-PLC掉站.md",
+    "size_bytes": 4925,
+    "format": "md",
+    "source_hash": "81b9608c91468dc4",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-2f5282e90b",
+    "filename": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "category": "应急演练",
+    "path": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+    "size_bytes": 5494,
+    "format": "md",
+    "source_hash": "212de66e5c7724c9",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-757a536d60",
+    "filename": "电机烧毁应急演练方案.md",
+    "category": "应急演练",
+    "path": "应急演练/电机烧毁应急演练方案.md",
+    "size_bytes": 9740,
+    "format": "md",
+    "source_hash": "c6352fe1b3e8c7e5",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-3bb777daef",
+    "filename": "电气设备应急预案.md",
+    "category": "应急演练",
+    "path": "应急演练/电气设备应急预案.md",
+    "size_bytes": 9328,
+    "format": "md",
+    "source_hash": "50914b2ea2576343",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-9620b259df",
+    "filename": "年度保养计划.md",
+    "category": "保养计划",
+    "path": "保养计划/年度保养计划.md",
+    "size_bytes": 8070,
+    "format": "md",
+    "source_hash": "e1ab08c927c81980",
+    "commit_sha": "teaching-repo-2026.09"
+  },
+  {
+    "asset_id": "AST-ec39a77bde",
+    "filename": "新员工电气安全培训大纲.md",
+    "category": "培训材料",
+    "path": "培训材料/新员工电气安全培训大纲.md",
+    "size_bytes": 9383,
+    "format": "md",
+    "source_hash": "ee9a812a182c846f",
+    "commit_sha": "teaching-repo-2026.09"
+  }
+]

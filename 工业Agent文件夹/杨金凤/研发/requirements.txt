@@ -1,0 +1,12 @@
+# 核心依赖（零外部服务即可运行）
+numpy>=1.24,<3.0
+pymupdf>=1.23          # 多格式 PDF 解析（知识工程扩展）
+
+# 可选：接入真实组件时取消注释
+# bge-large-zh-v1.5 / sentence-transformers>=2.2  # 替换本地哈希向量
+# qdrant-client>=1.7 / pymilvus>=2.3              # 生产向量库
+# neo4j>=5.0                                       # 生产图谱库
+# redis>=4.5 / pymysql>=1.0 / pymongo>=4.3        # 生产存储分层
+# fastapi>=0.100 / uvicorn>=0.22                   # API 服务（见 部署/）
+# langgraph>=0.0.20 / langchain-core>=0.1         # 生产状态机
+# streamlit>=1.28                                  # 白盒调试台（见 测试/）

@@ -1,0 +1,66 @@
+{
+  "version": "mcp-tools-v1.0",
+  "source": "industrial_agent/tools.py::MCP_TOOLS",
+  "tool_count": 3,
+  "tools": [
+    {
+      "name": "scada_get_point_value",
+      "description": "查询 SCADA 实时测点数值、时间戳与质量位。只读，Agent 可自主调用。参数 xid 为测点标识，如 DP_INVERTER_01_TEMP。返回 data_status=MOCK 表示为仿真数据。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "xid": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "xid"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "erp_query_spare_inventory",
+      "description": "查询指定基地的备件库存、安全库存线与跨仓调拨。只读。part_no 为物料编码，site_id 为基地(East_China/South_China/West_China)。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "part_no": {
+            "type": "string"
+          },
+          "site_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "part_no"
+        ]
+      },
+      "requiresApproval": false
+    },
+    {
+      "name": "eam_create_and_dispatch",
+      "description": "创建 EAM 维修工单并派工。写操作，仅在获得维修主管授权(role=repair_supervisor)后方可调用，requiresApproval=true。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workorder": {
+            "type": "object"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "workorder"
+        ]
+      },
+      "requiresApproval": true
+    }
+  ],
+  "notes": [
+    "写操作 requiresApproval=true",
+    "工具描述已通过注入检查",
+    "无真实环境时 Provider 为 MOCK"
+  ]
+}

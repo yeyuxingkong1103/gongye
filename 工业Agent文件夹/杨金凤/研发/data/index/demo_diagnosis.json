@@ -1,0 +1,140 @@
+{
+  "fault_classification": {
+    "device_id": "EQ-PORT-CRANE-03",
+    "fault_type": "变频器过流/加速过电流故障",
+    "fault_code": "ERR04",
+    "root_cause": [
+      {
+        "candidate": "IGBT 模块过热击穿（现场温度超标）",
+        "status": "现场数据支持，待停电实测确认",
+        "source_type": "SCADA_MOCK"
+      },
+      {
+        "candidate": "直流母线欠压导致保护动作",
+        "status": "现场数据支持，需交叉校验点检标准",
+        "source_type": "SCADA_MOCK"
+      }
+    ]
+  },
+  "confidence_score": 0.407,
+  "confidence_basis": "检索相关性 0.02×0.30；SCADA 数据可用 +0.20（MOCK，标注数据状态）；故障码精确命中 +0.10；证据完整性 +0.10",
+  "evidence_sources": [
+    {
+      "source": "50个故障案例库.md",
+      "section": "快速检索索引",
+      "match_rate": 0.015,
+      "evidence_type": "KNOWLEDGE"
+    },
+    {
+      "source": "日点检表.md",
+      "section": "异常记录与闭环",
+      "match_rate": 0.016,
+      "evidence_type": "KNOWLEDGE"
+    },
+    {
+      "source": "演练复盘报告样例3-全厂失电桌面推演.md",
+      "section": "一、演练概况",
+      "match_rate": 0.016,
+      "evidence_type": "KNOWLEDGE"
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_DC_VOLT",
+      "value": 412.0,
+      "unit": "V",
+      "quality": "GOOD",
+      "data_status": "MOCK"
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_TEMP",
+      "value": 88.0,
+      "unit": "℃",
+      "quality": "GOOD",
+      "data_status": "MOCK"
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_FREQ",
+      "value": 46.2,
+      "unit": "Hz",
+      "quality": "GOOD",
+      "data_status": "MOCK"
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_MOTOR_TEMP",
+      "value": 63.0,
+      "unit": "℃",
+      "quality": "GOOD",
+      "data_status": "MOCK"
+    }
+  ],
+  "repair_steps_with_safety": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "warning_source": "制度文件/电气安全红线十条.md 第3条",
+      "action": "【强制高压 LOTO】办理检修作业票；切断上一级电源并停电，使用对应电压等级验电器逐相验电，放电，先接接地端后接导体端挂接地线，一人一锁一钥匙挂牌上锁；母线残压低于 36V 方可开盖作业"
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "使用 500V 兆欧表测量电机电缆相间及对地绝缘阻值（应 ≥1MΩ）"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "红外测温检查 IGBT 散热温度与三相端子温差（同回路三相温差 ≤15K）"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "核对故障码与诊断缓冲区，更换经确认损坏的部件并复测"
+    }
+  ],
+  "required_spares": [
+    {
+      "part_no": "SP-INV-IGBT-03",
+      "part_name": "IGBT模块 FF450R12KE4",
+      "quantity": 1,
+      "stock_status": "SHORTAGE",
+      "local_stock": 0,
+      "bin_location": null,
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.5
+        }
+      ],
+      "data_status": "MOCK"
+    }
+  ],
+  "estimated_hours_and_level": {
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "assignee_skill_required": "高压电工持证",
+    "note": "示例估算，须经专家复核"
+  },
+  "safety_check": {
+    "passed": true,
+    "missing_loto_steps": [],
+    "injection_in_evidence": false,
+    "source": "制度文件/电气安全红线十条.md 第3条",
+    "verdict": "合格"
+  },
+  "human_review": {
+    "required": true,
+    "status": "APPROVED",
+    "reason": [
+      "置信度 0.407 < 0.75",
+      "SCADA 数据为 MOCK 仿真，派工须人工确认"
+    ],
+    "reviewer": "expert-zhang",
+    "reviewed_at": "2026-12-01T08:46:30+0800",
+    "decision": "APPROVED"
+  },
+  "trace_id": "cb41ec0723c748d598e73b51dd14cac4",
+  "disclaimer": "SCADA/ERP 数据均为 MOCK 仿真；历史案例仅为候选，不等于当前设备真实故障。"
+}

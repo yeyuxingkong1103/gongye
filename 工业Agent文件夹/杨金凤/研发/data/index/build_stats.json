@@ -1,0 +1,10 @@
+{
+  "assets": 17,
+  "chunks": {
+    "fixed": 147,
+    "anchor": 190,
+    "parent_child": 590
+  },
+  "elapsed_ms": 69,
+  "parse_errors": 0
+}

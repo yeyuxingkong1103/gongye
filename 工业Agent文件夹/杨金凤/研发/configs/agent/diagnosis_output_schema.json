@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IndustrialDiagnosisOutput",
+  "description": "六要素结构化诊断输出；示例见 data/index/demo_diagnosis.json",
+  "type": "object",
+  "required": [
+    "fault_classification",
+    "confidence_score",
+    "confidence_basis",
+    "evidence_sources",
+    "repair_steps_with_safety",
+    "required_spare_parts",
+    "estimated_hours_and_level"
+  ],
+  "properties": {
+    "fault_classification": {
+      "type": "object",
+      "required": ["device_id", "fault_type", "fault_code", "root_cause"],
+      "properties": {
+        "device_id": {"type": "string"},
+        "fault_type": {"type": "string"},
+        "fault_code": {"type": "string"},
+        "root_cause": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["candidate", "status", "source_type"],
+            "properties": {
+              "candidate": {"type": "string"},
+              "status": {"type": "string"},
+              "source_type": {"type": "string", "enum": ["KNOWLEDGE", "SCADA_MOCK", "SCADA", "MEMORY"]}
+            }
+          }
+        }
+      }
+    },
+    "confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "confidence_basis": {"type": "string"},
+    "evidence_sources": {"type": "array", "minItems": 1},
+    "repair_steps_with_safety": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["step_order", "is_safety_warning"],
+        "properties": {
+          "step_order": {"type": "integer", "minimum": 1},
+          "is_safety_warning": {"type": "boolean"},
+          "warning_source": {"type": "string"},
+          "content": {"type": "string"}
+        }
+      }
+    },
+    "required_spare_parts": {"type": "array"},
+    "estimated_hours_and_level": {
+      "type": "object",
+      "required": ["estimated_hours", "urgency_level", "assignee_skill_required"],
+      "properties": {
+        "estimated_hours": {"type": "number"},
+        "urgency_level": {"type": "string", "enum": ["P0", "P1", "P2", "P3"]},
+        "assignee_skill_required": {"type": "string"}
+      }
+    }
+  },
+  "x-gates": {
+    "first_step_must_be_loto": true,
+    "low_confidence_below_0_75_route_to_human": true,
+    "unconfirmed_high_risk_must_not_enter_workorder": true
+  }
+}

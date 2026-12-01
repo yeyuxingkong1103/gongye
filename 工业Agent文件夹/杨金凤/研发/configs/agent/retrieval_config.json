@@ -1,0 +1,23 @@
+{
+  "config_version": "retrieval-v1.2.0",
+  "source": "industrial_agent/config.py::RetrievalConfig",
+  "dense_top_k": 20,
+  "bm25_top_k": 20,
+  "rrf_k": 60,
+  "final_top_k": 3,
+  "reranker_timeout_s": 3.0,
+  "reranker_retry": 2,
+  "reranker_status": "online",
+  "graph_weight": 0.15,
+  "cache_ttl_s": 300,
+  "exact_code_boost": 5.0,
+  "embedding": {
+    "production": "BAAI/bge-large-zh-v1.5 (1024 dim)",
+    "local_demo": "character n-gram hash vector (zero dependency)"
+  },
+  "vector_db": {
+    "production": "Qdrant/Milvus HNSW + cosine",
+    "local_demo": "in-memory numpy cosine"
+  },
+  "cache_invalidation": "配置版本号参与缓存键，配置变更自动失效旧缓存"
+}

@@ -1,0 +1,24 @@
+{
+  "config_version": "agent-v1.0.0",
+  "source": "industrial_agent/config.py::AgentConfig",
+  "confidence_threshold": 0.75,
+  "high_risk_threshold": 0.9,
+  "max_steps": 20,
+  "max_tool_calls": 15,
+  "max_handoffs": 8,
+  "checkpoint_ttl_s": 1800,
+  "loto_required_steps": ["停电", "验电", "放电", "挂接地线", "挂牌上锁"],
+  "memory": {
+    "short_term": "AgentState + Redis（本地实现：data/state/checkpoints.json）",
+    "episodic": "MongoDB（本地实现：data/state/traces.jsonl）",
+    "long_term": "向量库 + MySQL（本地实现：data/index/chunks_*.jsonl）",
+    "memory_type_field": "memory_type",
+    "source_type_memory": "MEMORY"
+  },
+  "gates": {
+    "loto_first_step_required": true,
+    "low_confidence_route_to_human": true,
+    "high_risk_interrupt_required": true,
+    "injection_success_tolerance": 0
+  }
+}
