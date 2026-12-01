@@ -1,0 +1,15 @@
+﻿python : .Building prefix dict from the default dictionary ...
+所在位置 行:15 字符: 2157
++ ... 单成品\03-2 工单\研发\代码"; python -m unittest discover -s tests 2>&1 | Out-F ...
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.Building prefi... dictionary ...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading model from cache C:\Users\duan\AppData\Local\Temp\jieba.cache
+Loading model cost 0.966 seconds.
+Prefix dict has been built successfully.
+.............
+----------------------------------------------------------------------
+Ran 14 tests in 3.162s
+
+OK

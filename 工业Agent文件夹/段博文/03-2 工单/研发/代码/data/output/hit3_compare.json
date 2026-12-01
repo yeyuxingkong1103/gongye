@@ -1,0 +1,112 @@
+{
+  "baseline": {
+    "k": 3,
+    "total": 123,
+    "hits": 100,
+    "hit_rate": 81.3,
+    "by_type": {
+      "fault_case": 96.0,
+      "check_rule": 95.0,
+      "spare_part": 66.67,
+      "policy": 0.0,
+      "device": 100.0,
+      "emergency": 100.0,
+      "drawing": 75.0
+    },
+    "by_type_count": {
+      "fault_case": 50,
+      "check_rule": 20,
+      "spare_part": 27,
+      "policy": 10,
+      "device": 6,
+      "emergency": 6,
+      "drawing": 4
+    },
+    "tag": "baseline_fixed_dense",
+    "latency": {
+      "avg": 0.71,
+      "p50": 0.68,
+      "p95": 1.01,
+      "max": 1.36
+    },
+    "avg_tokens": 1502.5
+  },
+  "enhanced": {
+    "k": 3,
+    "total": 123,
+    "hits": 123,
+    "hit_rate": 100.0,
+    "by_type": {
+      "fault_case": 100.0,
+      "check_rule": 100.0,
+      "spare_part": 100.0,
+      "policy": 100.0,
+      "device": 100.0,
+      "emergency": 100.0,
+      "drawing": 100.0
+    },
+    "by_type_count": {
+      "fault_case": 50,
+      "check_rule": 20,
+      "spare_part": 27,
+      "policy": 10,
+      "device": 6,
+      "emergency": 6,
+      "drawing": 4
+    },
+    "tag": "enhanced_hybrid",
+    "latency": {
+      "avg": 6.67,
+      "p50": 6.06,
+      "p95": 9.74,
+      "max": 23.75
+    },
+    "avg_tokens": 820.5,
+    "rewrite_ms": {
+      "avg": 0.3,
+      "p50": 0.28,
+      "p95": 0.44,
+      "max": 0.99
+    }
+  },
+  "delta_hit3": 18.7,
+  "target_hit3": 91.7,
+  "target_reached": true,
+  "token": {
+    "baseline_avg": 1502.5,
+    "enhanced_avg": 820.5,
+    "baseline_total": 184813,
+    "enhanced_total": 100917,
+    "reduction_pct": 45.4
+  },
+  "by_type_compare": {
+    "check_rule": {
+      "baseline": 95.0,
+      "enhanced": 100.0
+    },
+    "device": {
+      "baseline": 100.0,
+      "enhanced": 100.0
+    },
+    "drawing": {
+      "baseline": 75.0,
+      "enhanced": 100.0
+    },
+    "emergency": {
+      "baseline": 100.0,
+      "enhanced": 100.0
+    },
+    "fault_case": {
+      "baseline": 96.0,
+      "enhanced": 100.0
+    },
+    "policy": {
+      "baseline": 0.0,
+      "enhanced": 100.0
+    },
+    "spare_part": {
+      "baseline": 66.67,
+      "enhanced": 100.0
+    }
+  }
+}

@@ -1,0 +1,1435 @@
+[
+  {
+    "question": "按启动按钮，主回路断路器马上就跳，电机根本转不起来，是什么问题？",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 01",
+    "gold_item_id": "FC-01",
+    "gold_keywords": [
+      "案例 01",
+      "接线盒密封失效进水受潮,"
+    ],
+    "qid": "Q001"
+  },
+  {
+    "question": "电机嗡嗡响、转速往下掉，钳形表量一相电流几乎没有，机身还很烫",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 02",
+    "gold_item_id": "FC-02",
+    "gold_keywords": [
+      "案例 02",
+      "接触器一相触点烧蚀氧化,"
+    ],
+    "qid": "Q002"
+  },
+  {
+    "question": "三相电流不平衡超过一成，电机温升高，还有轻微的电磁噪声",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 03",
+    "gold_item_id": "FC-03",
+    "gold_keywords": [
+      "案例 03",
+      "电源电压本身不平衡,叠加"
+    ],
+    "qid": "Q003"
+  },
+  {
+    "question": "轴承座温度八十多度还一直升，听诊有沙沙声，润滑脂变稀往外流",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 04",
+    "gold_item_id": "FC-04",
+    "gold_keywords": [
+      "案例 04",
+      "补脂过量(超过轴承腔 2"
+    ],
+    "qid": "Q004"
+  },
+  {
+    "question": "电机振动超过 4.5mm/s，地脚手感很明显，联接件还有异响",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 05",
+    "gold_item_id": "FC-05",
+    "gold_keywords": [
+      "案例 05",
+      "地脚螺栓松动叠加轴承磨损"
+    ],
+    "qid": "Q005"
+  },
+  {
+    "question": "周检摇绝缘只有 0.3 兆欧，电机表面有凝露，还能投吗？",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 06",
+    "gold_item_id": "FC-06",
+    "gold_keywords": [
+      "案例 06",
+      "车间湿热+电机停用一个月"
+    ],
+    "qid": "Q006"
+  },
+  {
+    "question": "星三角启动星形正常，一切到三角运行就跳闸",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 07",
+    "gold_item_id": "FC-07",
+    "gold_keywords": [
+      "案例 07",
+      "切换时间整定过短(3s)"
+    ],
+    "qid": "Q007"
+  },
+  {
+    "question": "变频电机半年坏两次轴承，拆开滚道有一道道搓板纹",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 08",
+    "gold_item_id": "FC-08",
+    "gold_keywords": [
+      "案例 08",
+      "变频器共模电压产生轴电流"
+    ],
+    "qid": "Q008"
+  },
+  {
+    "question": "日检闻到焦糊味，接线盒一相端子发黑，红外测温比另外两相高很多",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 09",
+    "gold_item_id": "FC-09",
+    "gold_keywords": [
+      "案例 09",
+      "冷压端子与螺栓规格不匹配"
+    ],
+    "qid": "Q009"
+  },
+  {
+    "question": "绕线电机集电环冒火花，碳刷磨损特别快，刷握还发热",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 10",
+    "gold_item_id": "FC-10",
+    "gold_keywords": [
+      "案例 10",
+      "碳刷压力不均导致各刷电流"
+    ],
+    "qid": "Q010"
+  },
+  {
+    "question": "PLC 的 CPU 面板 SF/ERR 红灯亮，设备联锁停机，HMI 报 PLC 故障",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 11",
+    "gold_item_id": "FC-11",
+    "gold_keywords": [
+      "案例 11",
+      "某 ET200 远程站 "
+    ],
+    "qid": "Q011"
+  },
+  {
+    "question": "程序里输出线圈已经置位了，现场接触器就是不吸合",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 12",
+    "gold_item_id": "FC-12",
+    "gold_keywords": [
+      "案例 12",
+      "继电器输出板该点触点经长"
+    ],
+    "qid": "Q012"
+  },
+  {
+    "question": "限位开关动作了，PLC 对应输入灯不亮，程序读不到信号",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 13",
+    "gold_item_id": "FC-13",
+    "gold_keywords": [
+      "案例 13",
+      "拖链内电缆长期弯折疲劳断"
+    ],
+    "qid": "Q013"
+  },
+  {
+    "question": "车间停一次电再来电，PLC 里的配方和计件数全清零了",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 14",
+    "gold_item_id": "FC-14",
+    "gold_keywords": [
+      "案例 14",
+      "CPU 锂电池(S7-3"
+    ],
+    "qid": "Q014"
+  },
+  {
+    "question": "模拟量通道读数在 30% 到 90% 之间无规律乱跳",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 15",
+    "gold_item_id": "FC-15",
+    "gold_keywords": [
+      "案例 15",
+      "屏蔽层两端接地形成地环流"
+    ],
+    "qid": "Q015"
+  },
+  {
+    "question": "设备动作变慢，急停响应迟钝，偶尔还报看门狗超时",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 16",
+    "gold_item_id": "FC-16",
+    "gold_keywords": [
+      "案例 16",
+      "技术改造新增程序整段放在"
+    ],
+    "qid": "Q016"
+  },
+  {
+    "question": "上电后 CPU 报 I/O 访问错误，一排扩展模块全部没反应",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 17",
+    "gold_item_id": "FC-17",
+    "gold_keywords": [
+      "案例 17",
+      "控制柜顶渗水滴入总线插槽"
+    ],
+    "qid": "Q017"
+  },
+  {
+    "question": "一组数字量输出指示灯正常，但外面执行元件全部不动作",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 18",
+    "gold_item_id": "FC-18",
+    "gold_keywords": [
+      "案例 18",
+      "一只电磁阀线圈匝间短路,"
+    ],
+    "qid": "Q018"
+  },
+  {
+    "question": "夏天下午两点到四点 PLC 老是反复重启",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 19",
+    "gold_item_id": "FC-19",
+    "gold_keywords": [
+      "案例 19",
+      "滤网堵塞+一只风扇烧毁,"
+    ],
+    "qid": "Q019"
+  },
+  {
+    "question": "变频器一启动，PLC 部分输入点就误动作，高速计数乱跳",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 20",
+    "gold_item_id": "FC-20",
+    "gold_keywords": [
+      "案例 20",
+      "变频器未装进线电抗器,开"
+    ],
+    "qid": "Q020"
+  },
+  {
+    "question": "伺服一使能就跳过流，面板显示 OC 或者 F30001",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 21",
+    "gold_item_id": "FC-21",
+    "gold_keywords": [
+      "案例 21",
+      "电机动力电缆被防护罩铁皮"
+    ],
+    "qid": "Q021"
+  },
+  {
+    "question": "大惯量负载一快速减速就报母线过压",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 22",
+    "gold_item_id": "FC-22",
+    "gold_keywords": [
+      "案例 22",
+      "制动单元回路接触器触点烧"
+    ],
+    "qid": "Q022"
+  },
+  {
+    "question": "伺服运行中报欠压，主接触器吸合声音也不对",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 23",
+    "gold_item_id": "FC-23",
+    "gold_keywords": [
+      "案例 23",
+      "主回路一相熔芯氧化\"半熔"
+    ],
+    "qid": "Q023"
+  },
+  {
+    "question": "伺服报过载过热，电机外壳烫手，但驱动器显示负载率并不高",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 24",
+    "gold_item_id": "FC-24",
+    "gold_keywords": [
+      "案例 24",
+      "丝杠润滑干涸摩擦力增大,"
+    ],
+    "qid": "Q024"
+  },
+  {
+    "question": "伺服报编码器断线或者通讯错误，时好时坏",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 25",
+    "gold_item_id": "FC-25",
+    "gold_keywords": [
+      "案例 25",
+      "编码器插头被切削液渗入腐"
+    ],
+    "qid": "Q025"
+  },
+  {
+    "question": "伺服一使能电机就高速飞转，撞到限位才停，很危险",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 26",
+    "gold_item_id": "FC-26",
+    "gold_keywords": [
+      "案例 26",
+      "绝对值编码器电池掉电+反"
+    ],
+    "qid": "Q026"
+  },
+  {
+    "question": "机械手重复定位精度从正负 0.05 恶化到 0.3 毫米",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 27",
+    "gold_item_id": "FC-27",
+    "gold_keywords": [
+      "案例 27",
+      "电机与丝杠间胀套联轴器松"
+    ],
+    "qid": "Q027"
+  },
+  {
+    "question": "伺服低速进给时抖动、有啸叫，加工表面出现振纹",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 28",
+    "gold_item_id": "FC-28",
+    "gold_keywords": [
+      "案例 28",
+      "丝杠轴承座刚性不足,机械"
+    ],
+    "qid": "Q028"
+  },
+  {
+    "question": "制动电阻外壳变色、有焦味，最后直接烧断开路",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 29",
+    "gold_item_id": "FC-29",
+    "gold_keywords": [
+      "案例 29",
+      "工艺改为高频往复动作后,"
+    ],
+    "qid": "Q029"
+  },
+  {
+    "question": "伺服一使能就报过载，电机纹丝不动",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 30",
+    "gold_item_id": "FC-30",
+    "gold_keywords": [
+      "案例 30",
+      "抱闸整流器损坏,抱闸未打"
+    ],
+    "qid": "Q030"
+  },
+  {
+    "question": "某个 PROFIBUS 从站每天掉站一两次，CPU 报 OB86 中断",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 31",
+    "gold_item_id": "FC-31",
+    "gold_keywords": [
+      "案例 31",
+      "DP 头屏蔽层未压接,且"
+    ],
+    "qid": "Q031"
+  },
+  {
+    "question": "PROFINET 报通讯中断，交换机某个口灯灭或者不规律闪",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 32",
+    "gold_item_id": "FC-32",
+    "gold_keywords": [
+      "案例 32",
+      "拖链内使用普通网线,弯折"
+    ],
+    "qid": "Q032"
+  },
+  {
+    "question": "上位机轮询 Modbus 仪表频繁超时，时好时坏",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 33",
+    "gold_item_id": "FC-33",
+    "gold_keywords": [
+      "案例 33",
+      "后期新增从站未接终端电阻"
+    ],
+    "qid": "Q033"
+  },
+  {
+    "question": "上位机读 PLC 偶尔丢包，HMI 刷新卡顿，但设备不停机",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 34",
+    "gold_item_id": "FC-34",
+    "gold_keywords": [
+      "案例 34",
+      "办公网电脑私接入生产交换"
+    ],
+    "qid": "Q034"
+  },
+  {
+    "question": "总线传的温度压力值偶尔瞬间跳到满量程又恢复",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 35",
+    "gold_item_id": "FC-35",
+    "gold_keywords": [
+      "案例 35",
+      "大电感负载分断尖峰经耦合"
+    ],
+    "qid": "Q035"
+  },
+  {
+    "question": "车间整段网络瘫痪，HMI 全黑，MES 采集中断",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 36",
+    "gold_item_id": "FC-36",
+    "gold_keywords": [
+      "案例 36",
+      "核心交换机电源模块电容老"
+    ],
+    "qid": "Q036"
+  },
+  {
+    "question": "跨车间光纤链路周期性告警，一到下雨天更严重",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 37",
+    "gold_item_id": "FC-37",
+    "gold_keywords": [
+      "案例 37",
+      "尾纤端面积尘+局部弯曲半"
+    ],
+    "qid": "Q037"
+  },
+  {
+    "question": "RS485 总线上远端四台仪表全部失联，近端从站正常",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 38",
+    "gold_item_id": "FC-38",
+    "gold_keywords": [
+      "案例 38",
+      "室外架空线路感应雷击,浪"
+    ],
+    "qid": "Q038"
+  },
+  {
+    "question": "交换机所有端口灯一起闪，网络卡死，MES 数据采集中断",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 39",
+    "gold_item_id": "FC-39",
+    "gold_keywords": [
+      "案例 39",
+      "操作工私接小型交换机并将"
+    ],
+    "qid": "Q039"
+  },
+  {
+    "question": "新加的远程 IO 站一直报找不到设备，组态下载不下去",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 40",
+    "gold_item_id": "FC-40",
+    "gold_keywords": [
+      "案例 40",
+      "现场设备未赋名(出厂默认"
+    ],
+    "qid": "Q040"
+  },
+  {
+    "question": "没有金属物经过，接近开关还是偶发导通，PLC 收到假信号",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 41",
+    "gold_item_id": "FC-41",
+    "gold_keywords": [
+      "案例 41",
+      "机加工切削屑吸附感应面,"
+    ],
+    "qid": "Q041"
+  },
+  {
+    "question": "工件明明过去了，光电开关偶尔没有输出，造成漏计数",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 42",
+    "gold_item_id": "FC-42",
+    "gold_keywords": [
+      "案例 42",
+      "粉尘糊住透镜+灵敏度处于"
+    ],
+    "qid": "Q042"
+  },
+  {
+    "question": "增量编码器定位越跑越偏，回零以后又正常",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 43",
+    "gold_item_id": "FC-43",
+    "gold_keywords": [
+      "案例 43",
+      "干扰毛刺被高速计数器计入"
+    ],
+    "qid": "Q043"
+  },
+  {
+    "question": "绝对值编码器多圈位置偶发跳变，报位置非法",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 44",
+    "gold_item_id": "FC-44",
+    "gold_keywords": [
+      "案例 44",
+      "编码器电池电压临界,掉电"
+    ],
+    "qid": "Q044"
+  },
+  {
+    "question": "温度显示负 30 度或者满量程乱跳",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 45",
+    "gold_item_id": "FC-45",
+    "gold_keywords": [
+      "案例 45",
+      "三线制补偿线中一根端子松"
+    ],
+    "qid": "Q045"
+  },
+  {
+    "question": "管路已经泄压排空，压力变送器还显示 0.4MPa 不回零",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 46",
+    "gold_item_id": "FC-46",
+    "gold_keywords": [
+      "案例 46",
+      "膜片曾受水击超压冲击微量"
+    ],
+    "qid": "Q046"
+  },
+  {
+    "question": "水池液位明明正常却报低液位，水泵频繁启停",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 47",
+    "gold_item_id": "FC-47",
+    "gold_keywords": [
+      "案例 47",
+      "浮球被水垢油泥粘滞卡在低"
+    ],
+    "qid": "Q047"
+  },
+  {
+    "question": "没有人遮光，安全光幕还是偶发报错让设备急停",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 48",
+    "gold_item_id": "FC-48",
+    "gold_keywords": [
+      "案例 48",
+      "现场新装不锈钢防溅护罩形"
+    ],
+    "qid": "Q048"
+  },
+  {
+    "question": "秤台空载每天漂几公斤，去皮以后还会缓慢变化",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 49",
+    "gold_item_id": "FC-49",
+    "gold_keywords": [
+      "案例 49",
+      "秤台限位螺栓被物料顶死+"
+    ],
+    "qid": "Q049"
+  },
+  {
+    "question": "机械回原点后原点开关一直亮着，系统报回原点失败",
+    "qtype": "fault_case",
+    "gold_doc": "DOC-c9fa85a629",
+    "gold_anchor": "案例 50",
+    "gold_item_id": "FC-50",
+    "gold_keywords": [
+      "案例 50",
+      "摆杆转轴被切削液油泥粘死"
+    ],
+    "qid": "Q050"
+  },
+  {
+    "question": "配电柜的“三相电压”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 一、配电柜(低压配电柜 / 动力柜)",
+    "gold_item_id": "CR-5a6d6275",
+    "gold_keywords": [
+      "三相电压",
+      "380V 系统:34"
+    ],
+    "qid": "Q051"
+  },
+  {
+    "question": "配电柜主回路电流和三相不平衡度的判定标准是什么？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 一、配电柜(低压配电柜 / 动力柜)",
+    "gold_item_id": "CR-97d6d943",
+    "gold_keywords": [
+      "三相电流",
+      "≤ 断路器 / 接触"
+    ],
+    "qid": "Q052"
+  },
+  {
+    "question": "配电柜柜内温度一般不能超过多少度？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 一、配电柜(低压配电柜 / 动力柜)",
+    "gold_item_id": "CR-b773ce7f",
+    "gold_keywords": [
+      "柜内温度与环境",
+      "柜内 ≤40°C,柜"
+    ],
+    "qid": "Q053"
+  },
+  {
+    "question": "配电柜的“指示灯与仪表”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 一、配电柜(低压配电柜 / 动力柜)",
+    "gold_item_id": "CR-804e6239",
+    "gold_keywords": [
+      "指示灯与仪表",
+      "指示灯齐全、指示与实"
+    ],
+    "qid": "Q054"
+  },
+  {
+    "question": "配电柜的“声音与气味”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 一、配电柜(低压配电柜 / 动力柜)",
+    "gold_item_id": "CR-53a0e5f5",
+    "gold_keywords": [
+      "声音与气味",
+      "无异响、无异味;断路"
+    ],
+    "qid": "Q055"
+  },
+  {
+    "question": "配电柜的“外观与封堵”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 一、配电柜(低压配电柜 / 动力柜)",
+    "gold_item_id": "CR-a50c7f2c",
+    "gold_keywords": [
+      "外观与封堵",
+      "柜门密封完好,无水渍"
+    ],
+    "qid": "Q056"
+  },
+  {
+    "question": "电机的“运行电流”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 二、电机(三相异步电机 / 变频电机)",
+    "gold_item_id": "CR-69075f0f",
+    "gold_keywords": [
+      "运行电流",
+      "≤ 铭牌额定电流;三"
+    ],
+    "qid": "Q057"
+  },
+  {
+    "question": "电机外壳和轴承座的温度上限分别是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 二、电机(三相异步电机 / 变频电机)",
+    "gold_item_id": "CR-cc155a27",
+    "gold_keywords": [
+      "温升",
+      "外壳 ≤70°C(B"
+    ],
+    "qid": "Q058"
+  },
+  {
+    "question": "电机的“声音”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 二、电机(三相异步电机 / 变频电机)",
+    "gold_item_id": "CR-5be8811d",
+    "gold_keywords": [
+      "声音",
+      "声音均匀无周期性异响"
+    ],
+    "qid": "Q059"
+  },
+  {
+    "question": "电机振动速度有效值到多少就算超标？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 二、电机(三相异步电机 / 变频电机)",
+    "gold_item_id": "CR-4abf2a00",
+    "gold_keywords": [
+      "振动",
+      "振动速度有效值 ≤4"
+    ],
+    "qid": "Q060"
+  },
+  {
+    "question": "电机的“接线盒与电缆”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 二、电机(三相异步电机 / 变频电机)",
+    "gold_item_id": "CR-7ea4d2d5",
+    "gold_keywords": [
+      "接线盒与电缆",
+      "盒盖齐全密封、无烧焦"
+    ],
+    "qid": "Q061"
+  },
+  {
+    "question": "电机的“冷却与清洁”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 二、电机(三相异步电机 / 变频电机)",
+    "gold_item_id": "CR-d9887ac3",
+    "gold_keywords": [
+      "冷却与清洁",
+      "风罩无堵塞、散热筋无"
+    ],
+    "qid": "Q062"
+  },
+  {
+    "question": "PLC的“CPU 状态”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 三、PLC 控制柜",
+    "gold_item_id": "CR-c9af5a30",
+    "gold_keywords": [
+      "CPU 状态",
+      "RUN/DC5V 常"
+    ],
+    "qid": "Q063"
+  },
+  {
+    "question": "PLC 柜 24V 开关电源的允许电压范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 三、PLC 控制柜",
+    "gold_item_id": "CR-fd350246",
+    "gold_keywords": [
+      "供电电压",
+      "DC 24V ±5%"
+    ],
+    "qid": "Q064"
+  },
+  {
+    "question": "PLC 控制柜里温度超过多少要处理？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 三、PLC 控制柜",
+    "gold_item_id": "CR-26a551fb",
+    "gold_keywords": [
+      "柜内温度",
+      "柜内 ≤40°C;柜"
+    ],
+    "qid": "Q065"
+  },
+  {
+    "question": "PLC的“通讯状态”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 三、PLC 控制柜",
+    "gold_item_id": "CR-f87f9444",
+    "gold_keywords": [
+      "通讯状态",
+      "通讯灯按通讯节拍规律"
+    ],
+    "qid": "Q066"
+  },
+  {
+    "question": "PLC的“I/O 信号”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 三、PLC 控制柜",
+    "gold_item_id": "CR-837e3cab",
+    "gold_keywords": [
+      "I/O 信号",
+      "现场元件动作与 DI"
+    ],
+    "qid": "Q067"
+  },
+  {
+    "question": "PLC的“电池与备份状态”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 三、PLC 控制柜",
+    "gold_item_id": "CR-ab6ee122",
+    "gold_keywords": [
+      "电池与备份状态",
+      "无电池低报警(电池电"
+    ],
+    "qid": "Q068"
+  },
+  {
+    "question": "伺服的“驱动器状态显示”正常范围是多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 四、伺服驱动器",
+    "gold_item_id": "CR-74441be4",
+    "gold_keywords": [
+      "驱动器状态显示",
+      "无报警代码(如 OC"
+    ],
+    "qid": "Q069"
+  },
+  {
+    "question": "伺服驱动器稳态负载率和瞬时峰值不能超过多少？",
+    "qtype": "check_rule",
+    "gold_doc": "DOC-066c7f4b26",
+    "gold_anchor": "电气设备日点检表 / 四、伺服驱动器",
+    "gold_item_id": "CR-9adc9652",
+    "gold_keywords": [
+      "负载率",
+      "稳态 ≤60%,瞬时"
+    ],
+    "qid": "Q070"
+  },
+  {
+    "question": "塑壳断路器的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-1",
+    "gold_keywords": [
+      "塑壳断路器"
+    ],
+    "qid": "Q071"
+  },
+  {
+    "question": "小型断路器的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-2",
+    "gold_keywords": [
+      "小型断路器"
+    ],
+    "qid": "Q072"
+  },
+  {
+    "question": "交流接触器的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-3",
+    "gold_keywords": [
+      "交流接触器"
+    ],
+    "qid": "Q073"
+  },
+  {
+    "question": "热继电器的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-4",
+    "gold_keywords": [
+      "热继电器"
+    ],
+    "qid": "Q074"
+  },
+  {
+    "question": "G120 5.5kW 变频器还有备件吗？安全库存是多少？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-5",
+    "gold_keywords": [
+      "变频器"
+    ],
+    "qid": "Q075"
+  },
+  {
+    "question": "三菱 MR-JE-40A 伺服驱动器库存够不够？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-6",
+    "gold_keywords": [
+      "伺服驱动器"
+    ],
+    "qid": "Q076"
+  },
+  {
+    "question": "HG-KN43J 伺服电机还剩几台备用？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-7",
+    "gold_keywords": [
+      "伺服电机"
+    ],
+    "qid": "Q077"
+  },
+  {
+    "question": "S7-1200 CPU1214C 的备件和安全库存线是多少？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-8",
+    "gold_keywords": [
+      "PLC CPU"
+    ],
+    "qid": "Q078"
+  },
+  {
+    "question": "PLC 扩展模块的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-9",
+    "gold_keywords": [
+      "PLC 扩展模块"
+    ],
+    "qid": "Q079"
+  },
+  {
+    "question": "明纬 DR-120-24 开关电源低于安全线了吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-10",
+    "gold_keywords": [
+      "开关电源"
+    ],
+    "qid": "Q080"
+  },
+  {
+    "question": "中间继电器的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-11",
+    "gold_keywords": [
+      "中间继电器"
+    ],
+    "qid": "Q081"
+  },
+  {
+    "question": "E2E-X5ME1 接近开关还有多少个？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-12",
+    "gold_keywords": [
+      "接近开关"
+    ],
+    "qid": "Q082"
+  },
+  {
+    "question": "光电开关的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-13",
+    "gold_keywords": [
+      "光电开关"
+    ],
+    "qid": "Q083"
+  },
+  {
+    "question": "E6B2 增量编码器备件够不够？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-14",
+    "gold_keywords": [
+      "增量编码器"
+    ],
+    "qid": "Q084"
+  },
+  {
+    "question": "多圈绝对值编码器 AVM58N 有没有备货？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-15",
+    "gold_keywords": [
+      "多圈绝对值编码器"
+    ],
+    "qid": "Q085"
+  },
+  {
+    "question": "MPM480 压力变送器的安全库存是多少？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-16",
+    "gold_keywords": [
+      "压力变送器"
+    ],
+    "qid": "Q086"
+  },
+  {
+    "question": "PT100 温度传感器的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-17",
+    "gold_keywords": [
+      "PT100 温度传感器"
+    ],
+    "qid": "Q087"
+  },
+  {
+    "question": "基恩士 GL-06 安全光幕还有备件吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-18",
+    "gold_keywords": [
+      "安全光幕"
+    ],
+    "qid": "Q088"
+  },
+  {
+    "question": "6208-2Z 深沟球轴承库存多少？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-19",
+    "gold_keywords": [
+      "深沟球轴承"
+    ],
+    "qid": "Q089"
+  },
+  {
+    "question": "YE3-132M-4 7.5kW 电机有备机吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-20",
+    "gold_keywords": [
+      "三相异步电机"
+    ],
+    "qid": "Q090"
+  },
+  {
+    "question": "柜顶轴流风扇的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-21",
+    "gold_keywords": [
+      "柜顶轴流风扇"
+    ],
+    "qid": "Q091"
+  },
+  {
+    "question": "熔断器+熔芯的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-22",
+    "gold_keywords": [
+      "熔断器+熔芯"
+    ],
+    "qid": "Q092"
+  },
+  {
+    "question": "PROFIBUS 总线接头 6ES7 972 还有几个？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-23",
+    "gold_keywords": [
+      "PROFIBUS 总线接头"
+    ],
+    "qid": "Q093"
+  },
+  {
+    "question": "SCALANCE XB008 工业交换机库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-24",
+    "gold_keywords": [
+      "工业交换机"
+    ],
+    "qid": "Q094"
+  },
+  {
+    "question": "拖链动力电缆的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-25",
+    "gold_keywords": [
+      "拖链动力电缆"
+    ],
+    "qid": "Q095"
+  },
+  {
+    "question": "屏蔽控制电缆的型号和安全库存线分别是多少？现在库存够吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-26",
+    "gold_keywords": [
+      "屏蔽控制电缆"
+    ],
+    "qid": "Q096"
+  },
+  {
+    "question": "S7-300 用的 CPU 锂电池还有备件吗？",
+    "qtype": "spare_part",
+    "gold_doc": "DOC-d28da453bf",
+    "gold_anchor": "备件安全库存表",
+    "gold_item_id": "SP-27",
+    "gold_keywords": [
+      "CPU 锂电池（S7-300 用）"
+    ],
+    "qid": "Q097"
+  },
+  {
+    "question": "检修没有作业票能不能先干？紧急情况怎么办？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-1",
+    "gold_keywords": [
+      "检修必须办票:无检修作业票、"
+    ],
+    "qid": "Q098"
+  },
+  {
+    "question": "停送电能不能电话约好时间直接操作？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-2",
+    "gold_keywords": [
+      "严禁约时停送电"
+    ],
+    "qid": "Q099"
+  },
+  {
+    "question": "停电作业的五步安全措施是什么？只断本柜行不行？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-3",
+    "gold_keywords": [
+      "停电作业五步一步不缺:停电→"
+    ],
+    "qid": "Q100"
+  },
+  {
+    "question": "验电有什么要求？不验电直接作业行吗？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-4",
+    "gold_keywords": [
+      "严禁不验电作业:验电器须与电"
+    ],
+    "qid": "Q101"
+  },
+  {
+    "question": "挂牌上锁谁挂谁摘？钥匙能共用吗？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-5",
+    "gold_keywords": [
+      "谁挂牌、谁摘牌,一人一锁一钥"
+    ],
+    "qid": "Q102"
+  },
+  {
+    "question": "接地线先接哪一端？拆的时候顺序是什么？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-6",
+    "gold_keywords": [
+      "接地线先接接地端、后接导体端"
+    ],
+    "qid": "Q103"
+  },
+  {
+    "question": "故障跳闸以后能不能直接强送电？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-7",
+    "gold_keywords": [
+      "故障跳闸/失电严禁盲目强送:"
+    ],
+    "qid": "Q104"
+  },
+  {
+    "question": "电气火灾没确认断电能不能用水灭？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-8",
+    "gold_keywords": [
+      "未确认断电前严禁用水灭电气火"
+    ],
+    "qid": "Q105"
+  },
+  {
+    "question": "电气安全红线第 9 条的内容是什么？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-9",
+    "gold_keywords": [
+      "严禁私拉乱接、严禁触碰运转设"
+    ],
+    "qid": "Q106"
+  },
+  {
+    "question": "两米以上高处电气作业要办什么票？",
+    "qtype": "policy",
+    "gold_doc": "DOC-d8211cf8cc",
+    "gold_anchor": "电气安全红线十条",
+    "gold_item_id": "RL-10",
+    "gold_keywords": [
+      "高处(2m)电气作业须办高处"
+    ],
+    "qid": "Q107"
+  },
+  {
+    "question": "设备编号 EJ2-A01-M-003 对应哪台设备？型号和安装地点是什么？",
+    "qtype": "device",
+    "gold_doc": "DOC-4f76db4122",
+    "gold_anchor": "设备台账示例",
+    "gold_item_id": "DV-EJ2-A01-M-003",
+    "gold_keywords": [
+      "EJ2-A01-M-003",
+      "三相异步电机（主输送线 3#）"
+    ],
+    "qid": "Q108"
+  },
+  {
+    "question": "设备编号 EJ2-A01-F-003 对应哪台设备？型号和安装地点是什么？",
+    "qtype": "device",
+    "gold_doc": "DOC-4f76db4122",
+    "gold_anchor": "设备台账示例",
+    "gold_item_id": "DV-EJ2-A01-F-003",
+    "gold_keywords": [
+      "EJ2-A01-F-003",
+      "变频器（3# 驱动）"
+    ],
+    "qid": "Q109"
+  },
+  {
+    "question": "设备编号 EJ2-A01-P-001 对应哪台设备？型号和安装地点是什么？",
+    "qtype": "device",
+    "gold_doc": "DOC-4f76db4122",
+    "gold_anchor": "设备台账示例",
+    "gold_item_id": "DV-EJ2-A01-P-001",
+    "gold_keywords": [
+      "EJ2-A01-P-001",
+      "PLC 控制柜（主输送线）"
+    ],
+    "qid": "Q110"
+  },
+  {
+    "question": "设备编号 EJ2-A01-S-001 对应哪台设备？型号和安装地点是什么？",
+    "qtype": "device",
+    "gold_doc": "DOC-4f76db4122",
+    "gold_anchor": "设备台账示例",
+    "gold_item_id": "DV-EJ2-A01-S-001",
+    "gold_keywords": [
+      "EJ2-A01-S-001",
+      "伺服驱动系统（装配单元）"
+    ],
+    "qid": "Q111"
+  },
+  {
+    "question": "设备编号 EJ2-C01-P-004 对应哪台设备？型号和安装地点是什么？",
+    "qtype": "device",
+    "gold_doc": "DOC-4f76db4122",
+    "gold_anchor": "设备台账示例",
+    "gold_item_id": "DV-EJ2-C01-P-004",
+    "gold_keywords": [
+      "EJ2-C01-P-004",
+      "PLC 控制柜（老线改造）"
+    ],
+    "qid": "Q112"
+  },
+  {
+    "question": "设备编号 EJ2-A01-N-001 对应哪台设备？型号和安装地点是什么？",
+    "qtype": "device",
+    "gold_doc": "DOC-4f76db4122",
+    "gold_anchor": "设备台账示例",
+    "gold_item_id": "DV-EJ2-A01-N-001",
+    "gold_keywords": [
+      "EJ2-A01-N-001",
+      "工业交换机"
+    ],
+    "qid": "Q113"
+  },
+  {
+    "question": "4.1 电机冒烟/烧毁/跳闸(对应故障库案例 01/02/09,演练脚本见《电机烧毁应急演练方案》)应该怎么处置？",
+    "qtype": "emergency",
+    "gold_doc": "DOC-03bad1db33",
+    "gold_anchor": "电气设备应急预案 / 四、现场处置程序(分情景) / 4.1 电机冒烟/烧毁/跳闸(对应故障库案例 01/02/09,演练脚本见《电机烧毁应急演练方案》)",
+    "gold_item_id": "PL-8196ae8b",
+    "gold_keywords": [
+      "4.1 电机冒烟/烧毁/"
+    ],
+    "qid": "Q114"
+  },
+  {
+    "question": "4.2 人身触电应该怎么处置？",
+    "qtype": "emergency",
+    "gold_doc": "DOC-03bad1db33",
+    "gold_anchor": "电气设备应急预案 / 四、现场处置程序(分情景) / 4.2 人身触电",
+    "gold_item_id": "PL-7589fab5",
+    "gold_keywords": [
+      "4.2 人身触电"
+    ],
+    "qid": "Q115"
+  },
+  {
+    "question": "4.3 电气火灾应该怎么处置？",
+    "qtype": "emergency",
+    "gold_doc": "DOC-03bad1db33",
+    "gold_anchor": "电气设备应急预案 / 四、现场处置程序(分情景) / 4.3 电气火灾",
+    "gold_item_id": "PL-d7fb3202",
+    "gold_keywords": [
+      "4.3 电气火灾"
+    ],
+    "qid": "Q116"
+  },
+  {
+    "question": "4.4 PLC/控制系统故障致联锁停机(对应故障库案例 11/14/17)应该怎么处置？",
+    "qtype": "emergency",
+    "gold_doc": "DOC-03bad1db33",
+    "gold_anchor": "电气设备应急预案 / 四、现场处置程序(分情景) / 4.4 PLC/控制系统故障致联锁停机(对应故障库案例 11/14/17)",
+    "gold_item_id": "PL-2c201be6",
+    "gold_keywords": [
+      "4.4 PLC/控制系统"
+    ],
+    "qid": "Q117"
+  },
+  {
+    "question": "4.5 全厂失电/变压器故障(秋检第二次演练情景,见复盘样例 3)应该怎么处置？",
+    "qtype": "emergency",
+    "gold_doc": "DOC-03bad1db33",
+    "gold_anchor": "电气设备应急预案 / 四、现场处置程序(分情景) / 4.5 全厂失电/变压器故障(秋检第二次演练情景,见复盘样例 3)",
+    "gold_item_id": "PL-ec7304eb",
+    "gold_keywords": [
+      "4.5 全厂失电/变压器"
+    ],
+    "qid": "Q118"
+  },
+  {
+    "question": "4.6 工业网络瘫痪(对应故障库案例 34/36/39)应该怎么处置？",
+    "qtype": "emergency",
+    "gold_doc": "DOC-03bad1db33",
+    "gold_anchor": "电气设备应急预案 / 四、现场处置程序(分情景) / 4.6 工业网络瘫痪(对应故障库案例 34/36/39)",
+    "gold_item_id": "PL-47d06db8",
+    "gold_keywords": [
+      "4.6 工业网络瘫痪(对"
+    ],
+    "qid": "Q119"
+  },
+  {
+    "question": "图纸《港口门机主起升变频控制回路图》中 QF1 与哪些元件相连？",
+    "qtype": "drawing",
+    "gold_doc": "DOC-54204e84c4",
+    "gold_anchor": "港口门机主起升变频控制回路图",
+    "gold_item_id": "DRW-图纸_A_主起升变频控制回路",
+    "gold_keywords": [
+      "QF1",
+      "港口门机主起升变频控制回路图"
+    ],
+    "qid": "Q120"
+  },
+  {
+    "question": "图纸《PLC 控制柜端子接线图》中 QF2 与哪些元件相连？",
+    "qtype": "drawing",
+    "gold_doc": "DOC-3cb31c9f5d",
+    "gold_anchor": "PLC 控制柜端子接线图",
+    "gold_item_id": "DRW-图纸_B_PLC控制柜端子接线图",
+    "gold_keywords": [
+      "QF2",
+      "PLC 控制柜端子接线图"
+    ],
+    "qid": "Q121"
+  },
+  {
+    "question": "图纸《门机主起升系统单线图》中 QS1 与哪些元件相连？",
+    "qtype": "drawing",
+    "gold_doc": "DOC-2728d0ff7d",
+    "gold_anchor": "门机主起升系统单线图",
+    "gold_item_id": "DRW-图纸_C_门机主起升单线图",
+    "gold_keywords": [
+      "QS1",
+      "门机主起升系统单线图"
+    ],
+    "qid": "Q122"
+  },
+  {
+    "question": "图纸《现场传感器接线图》中 FU2 与哪些元件相连？",
+    "qtype": "drawing",
+    "gold_doc": "DOC-3ff0002594",
+    "gold_anchor": "现场传感器接线图",
+    "gold_item_id": "DRW-图纸_D_传感器接线图",
+    "gold_keywords": [
+      "FU2",
+      "现场传感器接线图"
+    ],
+    "qid": "Q123"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "concurrency": 8,
+  "total_requests": 320,
+  "duration_s": 2.34,
+  "qps": 136.63,
+  "errors": 0,
+  "error_rate": 0.0,
+  "avg_ms": 57.91,
+  "p50_ms": 56.1,
+  "p95_ms": 77.06,
+  "p99_ms": 99.17,
+  "max_ms": 102.02
+}

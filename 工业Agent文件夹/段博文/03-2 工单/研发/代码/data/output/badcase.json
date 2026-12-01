@@ -1,0 +1,526 @@
+{
+  "summary": {
+    "baseline_miss": 23,
+    "enhanced_miss": 0,
+    "fixed_count": 23,
+    "remaining_count": 0,
+    "badcase_target": 20,
+    "badcase_reached": true
+  },
+  "fixed": [
+    {
+      "qid": "Q006",
+      "qtype": "fault_case",
+      "question": "周检摇绝缘只有 0.3 兆欧，电机表面有凝露，还能投吗？",
+      "baseline_top3": [
+        "电气设备日点检表 / 四、伺服驱动器",
+        "电气设备周点检表",
+        "电气设备周点检表 / 周点检项目(12 项)"
+      ],
+      "enhanced_top3": [
+        "案例 06",
+        "电气设备周点检表 / 周点检项目(12 项)",
+        "点检记录台账(示例) / 二、周点检数据台账示例(节选:接地电阻与绝缘趋势)"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "图谱 HAS_SYMPTOM/CAUSED_BY 扩展补齐同义描述，BM25 抓住案例编号"
+    },
+    {
+      "qid": "Q043",
+      "qtype": "fault_case",
+      "question": "增量编码器定位越跑越偏，回零以后又正常",
+      "baseline_top3": [
+        "fixed-6141b2a87d4b59",
+        "fixed-7d2d30c234c0bc",
+        "备件安全库存表 / 一、备件安全库存总表(27 项)"
+      ],
+      "enhanced_top3": [
+        "案例 43",
+        "案例 25",
+        "备件安全库存表"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "图谱 HAS_SYMPTOM/CAUSED_BY 扩展补齐同义描述，BM25 抓住案例编号"
+    },
+    {
+      "qid": "Q065",
+      "qtype": "check_rule",
+      "question": "PLC 控制柜里温度超过多少要处理？",
+      "baseline_top3": [
+        "年度保养计划(1—12 月) / 一、全年任务总览表",
+        "fixed-2762b745caf0e4",
+        "年度保养计划(1—12 月) / 一、全年任务总览表"
+      ],
+      "enhanced_top3": [
+        "电气设备日点检表 / 三、PLC 控制柜",
+        "图纸_B_PLC控制柜端子接线图",
+        "电气设备日点检表 / 四、伺服驱动器"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "点检项名称与部位同时命中，Section 特征降低答非所问"
+    },
+    {
+      "qid": "Q073",
+      "qtype": "spare_part",
+      "question": "交流接触器的型号和安全库存线分别是多少？现在库存够吗？",
+      "baseline_top3": [
+        "fixed-6098d2550f999d",
+        "备件安全库存",
+        "fixed-b35bfd637750c3"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "备件安全库存",
+        "备件安全库存表_跨页"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q074",
+      "qtype": "spare_part",
+      "question": "热继电器的型号和安全库存线分别是多少？现在库存够吗？",
+      "baseline_top3": [
+        "fixed-6098d2550f999d",
+        "fixed-1721acc2cbe276",
+        "fixed-6141b2a87d4b59"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "备件安全库存表_跨页",
+        "备件安全库存"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q075",
+      "qtype": "spare_part",
+      "question": "G120 5.5kW 变频器还有备件吗？安全库存是多少？",
+      "baseline_top3": [
+        "fixed-6098d2550f999d",
+        "fixed-1721acc2cbe276",
+        "fixed-b35bfd637750c3"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "设备台账示例",
+        "备件安全库存表_跨页"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q079",
+      "qtype": "spare_part",
+      "question": "PLC 扩展模块的型号和安全库存线分别是多少？现在库存够吗？",
+      "baseline_top3": [
+        "fixed-6141b2a87d4b59",
+        "fixed-1721acc2cbe276",
+        "fixed-7d2d30c234c0bc"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "备件安全库存表_跨页",
+        "备件安全库存"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q081",
+      "qtype": "spare_part",
+      "question": "中间继电器的型号和安全库存线分别是多少？现在库存够吗？",
+      "baseline_top3": [
+        "fixed-6141b2a87d4b59",
+        "备件安全库存",
+        "fixed-1721acc2cbe276"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "备件安全库存表_跨页",
+        "备件安全库存"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q084",
+      "qtype": "spare_part",
+      "question": "E6B2 增量编码器备件够不够？",
+      "baseline_top3": [
+        "fixed-7d2d30c234c0bc",
+        "备件安全库存",
+        "fixed-6141b2a87d4b59"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "备件安全库存",
+        "备件安全库存表_跨页"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q090",
+      "qtype": "spare_part",
+      "question": "YE3-132M-4 7.5kW 电机有备机吗？",
+      "baseline_top3": [
+        "设备台账(示例)",
+        "检修作业票 / 停送电操作票 票样",
+        "电机烧毁应急演练方案 / 四、演练脚本(时间轴)"
+      ],
+      "enhanced_top3": [
+        "设备台账示例",
+        "备件安全库存表",
+        "电机烧毁应急演练方案 / 一、演练基本信息"
+      ],
+      "fixed_by_rank": 2,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q093",
+      "qtype": "spare_part",
+      "question": "PROFIBUS 总线接头 6ES7 972 还有几个？",
+      "baseline_top3": [
+        "MTTR / MTBF 月度统计(示例) / 三、KPI 复算(可加法验证)",
+        "备件安全库存",
+        "fixed-1721acc2cbe276"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "MTTR / MTBF 月度统计(示例) / 四、单张工单 MTTR 构成示例(WX-2508-04,合计 2.5h = 150 min)",
+        "备件安全库存表_跨页"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q096",
+      "qtype": "spare_part",
+      "question": "屏蔽控制电缆的型号和安全库存线分别是多少？现在库存够吗？",
+      "baseline_top3": [
+        "fixed-b35bfd637750c3",
+        "fixed-1721acc2cbe276",
+        "备件安全库存"
+      ],
+      "enhanced_top3": [
+        "备件安全库存表",
+        "备件安全库存表_跨页",
+        "备件安全库存"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "备件编码精确命中 + 图谱 REQUIRES 关系提供旁证"
+    },
+    {
+      "qid": "Q098",
+      "qtype": "policy",
+      "question": "检修没有作业票能不能先干？紧急情况怎么办？",
+      "baseline_top3": [
+        "新员工电气安全培训大纲(4 课时) / 第 4 课时:点检实务与故障上报(45 分钟)",
+        "电气安全红线十条(一页纸)",
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / 三、目录结构"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "电气设备应急预案 / 三、报警与启动程序",
+        "新员工电气安全培训大纲(4 课时) / 第 4 课时:点检实务与故障上报(45 分钟)"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q099",
+      "qtype": "policy",
+      "question": "停送电能不能电话约好时间直接操作？",
+      "baseline_top3": [
+        "新员工电气安全培训大纲(4 课时) / 第 4 课时:点检实务与故障上报(45 分钟)",
+        "新员工电气安全培训大纲(4 课时) / 第 3 课时:两票三制与停送电/检修作业(45 分钟)",
+        "新员工电气安全培训大纲(4 课时) / 第 2 课时:触电急救与个人防护(45 分钟)"
+      ],
+      "enhanced_top3": [
+        "第三章 停送电操作票制度 / 第五条 停送电安全要点",
+        "电气安全红线十条",
+        "检修作业票 / 停送电操作票 票样 / 样式二:停送电操作票(示例填写)"
+      ],
+      "fixed_by_rank": 2,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q100",
+      "qtype": "policy",
+      "question": "停电作业的五步安全措施是什么？只断本柜行不行？",
+      "baseline_top3": [
+        "检修作业票 / 停送电操作票 票样 / 样式二:停送电操作票(示例填写)",
+        "电气安全红线十条(一页纸)",
+        "检修作业票 / 停送电操作票 票样 / 样式一:检修作业票(二类票,示例填写)"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "检修作业票 / 停送电操作票 票样 / 样式一:检修作业票(二类票,示例填写)",
+        "第二章 检修作业票制度 / 第五条 安全措施要求"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q101",
+      "qtype": "policy",
+      "question": "验电有什么要求？不验电直接作业行吗？",
+      "baseline_top3": [
+        "电气安全红线十条(一页纸)",
+        "点检记录台账(示例) / 二、周点检数据台账示例(节选:接地电阻与绝缘趋势)",
+        "电气设备周点检表"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "电机烧毁应急演练方案 / 七、安全注意事项(红线)",
+        "第二章 检修作业票制度 / 第五条 安全措施要求"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q102",
+      "qtype": "policy",
+      "question": "挂牌上锁谁挂谁摘？钥匙能共用吗？",
+      "baseline_top3": [
+        "新员工电气安全培训大纲(4 课时) / 第 3 课时:两票三制与停送电/检修作业(45 分钟)",
+        "电机烧毁应急演练方案 / 六、备件调用流程",
+        "演练复盘报告样例 1:电机烧毁应急演练(现场实战) / 二、时间线记录与 MTTR 构成复算"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "第三章 停送电操作票制度 / 第五条 停送电安全要点",
+        "第五条 停送电安全要点"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q103",
+      "qtype": "policy",
+      "question": "接地线先接哪一端？拆的时候顺序是什么？",
+      "baseline_top3": [
+        "新员工电气安全培训大纲(4 课时) / 第 3 课时:两票三制与停送电/检修作业(45 分钟)",
+        "检修作业票 / 停送电操作票 票样 / 样式二:停送电操作票(示例填写)",
+        "第五条 停送电安全要点"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "第三章 停送电操作票制度 / 第五条 停送电安全要点",
+        "第五条 停送电安全要点"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q104",
+      "qtype": "policy",
+      "question": "故障跳闸以后能不能直接强送电？",
+      "baseline_top3": [
+        "第四类:工业通讯故障(案例 31—40) / 案例 32|PROFINET 通讯中断",
+        "fixed-b35bfd637750c3",
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / 六、声明"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / ❓ FAQ",
+        "演练复盘报告样例 3:全厂失电应急演练(桌面推演) / 三、亮点(做得好的 3 条)"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q105",
+      "qtype": "policy",
+      "question": "电气火灾没确认断电能不能用水灭？",
+      "baseline_top3": [
+        "4.3 电气火灾",
+        "电气安全红线十条(一页纸)",
+        "演练复盘报告样例 3:全厂失电应急演练(桌面推演) / 二、时间线记录与 MTTR 构成复算"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "电气设备应急预案 / 四、现场处置程序(分情景) / 4.3 电气火灾",
+        "4.3 电气火灾"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q106",
+      "qtype": "policy",
+      "question": "电气安全红线第 9 条的内容是什么？",
+      "baseline_top3": [
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / 三、目录结构",
+        "电气安全红线十条(一页纸)",
+        "电气安全红线十条(一页纸)"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "电气安全红线十条",
+        "电气安全红线十条"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q107",
+      "qtype": "policy",
+      "question": "两米以上高处电气作业要办什么票？",
+      "baseline_top3": [
+        "电机烧毁应急演练方案 / 六、备件调用流程",
+        "电气安全红线十条(一页纸)",
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / 三、目录结构"
+      ],
+      "enhanced_top3": [
+        "电气安全红线十条",
+        "电机烧毁应急演练方案 / 七、安全注意事项(红线)",
+        "第二章 检修作业票制度 / 第二条 适用范围"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "条款正文关键词命中，BM25 补足 Dense 对长制度的稀释"
+    },
+    {
+      "qid": "Q123",
+      "qtype": "drawing",
+      "question": "图纸《现场传感器接线图》中 FU2 与哪些元件相连？",
+      "baseline_top3": [
+        "fixed-ba5a2713928a58",
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / 🚀 如何使用本包(快速开始)",
+        "Electrical-Equipment-Maintenance-System(工厂电气设备全流程维护体系文档包 + 故障场景推演材料) / ❓ FAQ"
+      ],
+      "enhanced_top3": [
+        "现场传感器接线图",
+        "图纸_D_传感器接线图",
+        "图纸_D_传感器接线图"
+      ],
+      "fixed_by_rank": 1,
+      "reason": "图纸元件编号精确命中，图谱 CONNECTS 关系补足接线语义"
+    }
+  ],
+  "remaining": [],
+  "reference_correct": [
+    {
+      "qid": "Q001",
+      "qtype": "fault_case",
+      "question": "按启动按钮，主回路断路器马上就跳，电机根本转不起来，是什么问题？",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q002",
+      "qtype": "fault_case",
+      "question": "电机嗡嗡响、转速往下掉，钳形表量一相电流几乎没有，机身还很烫",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q003",
+      "qtype": "fault_case",
+      "question": "三相电流不平衡超过一成，电机温升高，还有轻微的电磁噪声",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q004",
+      "qtype": "fault_case",
+      "question": "轴承座温度八十多度还一直升，听诊有沙沙声，润滑脂变稀往外流",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q005",
+      "qtype": "fault_case",
+      "question": "电机振动超过 4.5mm/s，地脚手感很明显，联接件还有异响",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q006",
+      "qtype": "fault_case",
+      "question": "周检摇绝缘只有 0.3 兆欧，电机表面有凝露，还能投吗？",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q007",
+      "qtype": "fault_case",
+      "question": "星三角启动星形正常，一切到三角运行就跳闸",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q008",
+      "qtype": "fault_case",
+      "question": "变频电机半年坏两次轴承，拆开滚道有一道道搓板纹",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q009",
+      "qtype": "fault_case",
+      "question": "日检闻到焦糊味，接线盒一相端子发黑，红外测温比另外两相高很多",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q010",
+      "qtype": "fault_case",
+      "question": "绕线电机集电环冒火花，碳刷磨损特别快，刷握还发热",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q011",
+      "qtype": "fault_case",
+      "question": "PLC 的 CPU 面板 SF/ERR 红灯亮，设备联锁停机，HMI 报 PLC 故障",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q012",
+      "qtype": "fault_case",
+      "question": "程序里输出线圈已经置位了，现场接触器就是不吸合",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q013",
+      "qtype": "fault_case",
+      "question": "限位开关动作了，PLC 对应输入灯不亮，程序读不到信号",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q014",
+      "qtype": "fault_case",
+      "question": "车间停一次电再来电，PLC 里的配方和计件数全清零了",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q015",
+      "qtype": "fault_case",
+      "question": "模拟量通道读数在 30% 到 90% 之间无规律乱跳",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q016",
+      "qtype": "fault_case",
+      "question": "设备动作变慢，急停响应迟钝，偶尔还报看门狗超时",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q017",
+      "qtype": "fault_case",
+      "question": "上电后 CPU 报 I/O 访问错误，一排扩展模块全部没反应",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q018",
+      "qtype": "fault_case",
+      "question": "一组数字量输出指示灯正常，但外面执行元件全部不动作",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q019",
+      "qtype": "fault_case",
+      "question": "夏天下午两点到四点 PLC 老是反复重启",
+      "matched_rank": 1
+    },
+    {
+      "qid": "Q020",
+      "qtype": "fault_case",
+      "question": "变频器一启动，PLC 部分输入点就误动作，高速计数乱跳",
+      "matched_rank": 1
+    }
+  ]
+}

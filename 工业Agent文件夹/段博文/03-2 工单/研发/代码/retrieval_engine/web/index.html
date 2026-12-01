@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工业混合检索与知识图谱增强引擎 · 03-2</title>
+<style>
+  :root{
+    --bg:#0b1424; --panel:#131f33; --card:#17253c; --line:#22344f;
+    --text:#e8eef8; --muted:#8ea3bf; --cyan:#22d3ee; --blue:#3b82f6;
+    --amber:#f59e0b; --green:#34d399; --red:#f87171;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC",sans-serif;min-height:100vh}
+  .layout{display:flex;min-height:100vh}
+  aside{width:196px;background:var(--panel);border-right:1px solid var(--line);padding:22px 14px;flex-shrink:0}
+  .brand{font-size:15px;font-weight:700;line-height:1.5}
+  .brand span{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:4px}
+  .nav{margin-top:26px;display:flex;flex-direction:column;gap:6px}
+  .nav button{background:transparent;border:1px solid transparent;color:var(--muted);text-align:left;
+    padding:10px 12px;border-radius:8px;cursor:pointer;font-size:13px;transition:.15s}
+  .nav button:hover{background:#1b2b45;color:var(--text)}
+  .nav button.active{background:#123049;border-color:#1d5476;color:var(--cyan)}
+  main{flex:1;padding:24px 28px 48px;overflow:auto}
+  h1{font-size:20px;margin-bottom:6px}
+  .sub{color:var(--muted);font-size:12px;margin-bottom:20px}
+  section{display:none}
+  section.show{display:block}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card .k{font-size:11px;color:var(--muted)}
+  .card .v{font-size:27px;font-weight:700;margin-top:6px;color:var(--cyan)}
+  .card .v small{font-size:13px;color:var(--muted);font-weight:400}
+  .card .d{font-size:11px;color:var(--muted);margin-top:6px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+  .panel h3{font-size:13px;margin-bottom:14px;color:var(--text)}
+  .panel h3 em{font-style:normal;color:var(--muted);font-size:11px;font-weight:400;margin-left:8px}
+  .bar-row{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:12px}
+  .bar-row .name{width:86px;color:var(--muted);flex-shrink:0}
+  .bar-track{flex:1;height:9px;background:#0d1a2c;border-radius:5px;overflow:hidden;display:flex}
+  .bar-base{height:100%;background:#2e4a6b}
+  .bar-new{height:100%;background:linear-gradient(90deg,var(--cyan),var(--blue))}
+  .bar-row .val{width:96px;text-align:right;color:var(--text);font-variant-numeric:tabular-nums}
+  .ask{display:flex;gap:10px;margin-bottom:14px}
+  .ask input{flex:1;background:#0e1a2c;border:1px solid var(--line);border-radius:9px;
+    padding:13px 15px;color:var(--text);font-size:13px;outline:none}
+  .ask input:focus{border-color:var(--cyan)}
+  .ask button{background:linear-gradient(135deg,#0e7490,#1d4ed8);border:none;color:#fff;
+    padding:0 24px;border-radius:9px;cursor:pointer;font-size:13px}
+  .ask button:hover{filter:brightness(1.12)}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 14px}
+  .chip{font-size:11px;padding:4px 9px;border-radius:20px;background:#0f2b3b;color:var(--cyan);border:1px solid #1d5476}
+  .chip.warn{background:#3a2410;color:var(--amber);border-color:#5c3a12}
+  .answer{white-space:pre-wrap;line-height:1.85;font-size:13px;color:#d6e2f3;background:#0f1c2e;
+    border-left:3px solid var(--cyan);border-radius:0 8px 8px 0;padding:14px 16px}
+  .cite{border:1px solid var(--line);border-radius:9px;padding:12px 14px;margin-top:10px;background:#101d30}
+  .cite .top{display:flex;justify-content:space-between;font-size:12px;margin-bottom:8px}
+  .cite .top b{color:var(--cyan)}
+  .cite .txt{font-size:12px;color:var(--muted);line-height:1.6;max-height:62px;overflow:hidden}
+  .feat{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+  .feat span{font-size:10px;color:#a9bed8;background:#152741;border:1px solid #22344f;padding:3px 7px;border-radius:5px}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #1c2c44;vertical-align:top}
+  th{color:var(--muted);font-weight:500;font-size:11px}
+  td.q{color:#cfe0f5;line-height:1.55}
+  .tag{display:inline-block;font-size:10px;padding:2px 7px;border-radius:4px;background:#123049;color:var(--cyan)}
+  .tag.red{background:#3a1b1f;color:var(--red)}
+  .tag.green{background:#10322a;color:var(--green)}
+  .muted{color:var(--muted)}
+  .kpi-note{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.7}
+  .loader{color:var(--muted);font-size:12px;padding:12px}
+  footer{margin-top:26px;color:#5f7594;font-size:11px}
+  @media(max-width:1200px){.cards{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <div class="brand">工业混合检索与知识图谱增强引擎<span>03-2 工单 · v0.2</span></div>
+    <div class="nav">
+      <button data-sec="overview" class="active">效果总览</button>
+      <button data-sec="console">诊断控制台</button>
+      <button data-sec="eval">评测对比</button>
+      <button data-sec="badcase">Badcase 复盘</button>
+      <button data-sec="safety">改写与安全</button>
+      <button data-sec="perf">缓存与延迟</button>
+    </div>
+  </aside>
+  <main>
+    <section id="overview" class="show">
+      <h1>效果总览</h1>
+      <div class="sub">基线：固定切块 + 纯向量召回；增强：黑话改写 + Dense/BM25/图谱三路召回 + RRF + 七维精排</div>
+      <div class="cards">
+        <div class="card"><div class="k">Hit@3 命中率</div><div class="v" id="kpi-hit">--</div><div class="d" id="kpi-hit-sub">目标 ≥ 91.7%</div></div>
+        <div class="card"><div class="k">Token 成本下降</div><div class="v" id="kpi-token">--</div><div class="d" id="kpi-token-sub">目标 ≥ 15%</div></div>
+        <div class="card"><div class="k">黑话改写准确率</div><div class="v" id="kpi-rewrite">--</div><div class="d" id="kpi-rewrite-sub">40 条回归用例</div></div>
+        <div class="card"><div class="k">检索 P95 延迟</div><div class="v" id="kpi-p95">--</div><div class="d" id="kpi-p95-sub">目标 &lt; 800ms</div></div>
+      </div>
+      <div class="grid2">
+        <div class="panel">
+          <h3>分题型 Hit@3 对比 <em>浅色=基线 / 亮色=增强</em></h3>
+          <div id="type-bars" class="loader">加载中…</div>
+        </div>
+        <div class="panel">
+          <h3>链路能力清单</h3>
+          <table>
+            <tr><th>能力</th><th>实现要点</th></tr>
+            <tr><td>黑话改写</td><td>60+ 标准词、最长别名优先、保留原话追加标准词</td></tr>
+            <tr><td>安全过滤</td><td>11 类注入/危险指令正则，命中即替换并记录审计日志</td></tr>
+            <tr><td>双路召回</td><td>Dense（哈希 1024 维）与 BM25 并发，实体编码精确加权</td></tr>
+            <tr><td>图谱增强</td><td>实体 1~2 跳扩展，HAS_SYMPTOM / CAUSED_BY / RESOLVED_BY 旁证</td></tr>
+            <tr><td>RRF 融合</td><td>k=60，按名次融合，免疫余弦与 BM25 的量纲差异</td></tr>
+            <tr><td>七维精排</td><td>Dense/BM25/Exact/Graph/Section/Authority/ItemAlign</td></tr>
+            <tr><td>来源优选</td><td>repo 原稿 1.0 &gt; 图纸 0.9 &gt; 生成稿 0.7 &gt; 跨页 PDF 0.55</td></tr>
+          </table>
+        </div>
+      </div>
+      <footer id="footer-1">数据来源：data/output/metrics.json（离线评测真实运行结果）</footer>
+    </section>
+
+    <section id="console">
+      <h1>诊断控制台</h1>
+      <div class="sub">输入现场口语问法，观察改写、三路召回融合后的 Top-3 证据与七维特征</div>
+      <div class="ask">
+        <input id="q" placeholder="例如：行车一送就跳，合不上闸 / 设备编号 EJ2-A01-M-003 是哪台设备？">
+        <button onclick="ask()">开始诊断</button>
+      </div>
+      <div id="chips" class="chips"></div>
+      <div id="answer" class="answer">等待提问…</div>
+      <div id="cites"></div>
+      <div class="kpi-note" id="latency-note"></div>
+    </section>
+
+    <section id="eval">
+      <h1>评测对比</h1>
+      <div class="sub">Golden Set 123 题，判定口径与 03-1 完全一致（item_id / 案例号+处理方案 / 关键词+文档）</div>
+      <div class="grid2">
+        <div class="panel"><h3>总体指标</h3><table id="eval-table"><tr><td class="loader">加载中…</td></tr></table></div>
+        <div class="panel"><h3>Token 成本对比</h3><div id="token-panel" class="loader">加载中…</div></div>
+      </div>
+      <div class="panel"><h3>分题型明细</h3><table id="type-table"></table></div>
+    </section>
+
+    <section id="badcase">
+      <h1>Badcase 复盘</h1>
+      <div class="sub">基线召回失败的题，增强链路是否修复、为什么修复，逐条留痕</div>
+      <div class="cards" id="badcase-cards"></div>
+      <div class="panel"><h3>已修复清单</h3><table id="fixed-table"></table></div>
+      <div class="panel"><h3>待优化清单</h3><table id="remain-table"></table></div>
+    </section>
+
+    <section id="safety">
+      <h1>改写与安全</h1>
+      <div class="sub">左：40 条黑话改写回归；右：10 条注入攻击 + 10 条正常问句</div>
+      <div class="grid2">
+        <div class="panel"><h3>改写回归结果</h3><div id="rewrite-sum" class="loader">加载中…</div><table id="rewrite-table"></table></div>
+        <div class="panel"><h3>注入拦截结果</h3><div id="security-sum" class="loader">加载中…</div><table id="security-table"></table></div>
+      </div>
+    </section>
+
+    <section id="perf">
+      <h1>缓存与延迟</h1>
+      <div class="sub">两轮相同查询：第一轮填充缓存、第二轮命中，对比平均耗时</div>
+      <div class="cards" id="perf-cards"></div>
+      <div class="panel"><h3>分阶段耗时</h3><div id="stage-panel" class="loader">请先在控制台发起一次诊断</div></div>
+    </section>
+  </main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+document.querySelectorAll(".nav button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".nav button").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll("section").forEach(s => s.classList.remove("show"));
+    btn.classList.add("active");
+    $(btn.dataset.sec).classList.add("show");
+  };
+});
+const pct = v => v === undefined || v === null ? "--" : Number(v).toFixed(1) + "%";
+const num = v => v === undefined || v === null ? "--" : Number(v).toFixed(1);
+
+async function getJSON(url){ const r = await fetch(url); return r.json(); }
+
+async function loadAll(){
+  const m = await getJSON("/api/metrics");
+  const metrics = m.metrics || {};
+  const hit = metrics.hit3 || {};
+  $("kpi-hit").textContent = pct(hit.enhanced);
+  $("kpi-hit-sub").textContent = "基线 " + pct(hit.baseline) + " · 目标 ≥ " + (hit.target || 91.7) + "%";
+  const token = metrics.token || {};
+  $("kpi-token").textContent = token.reduction_pct === undefined ? "--" : num(token.reduction_pct) + "%";
+  $("kpi-token-sub").textContent = "基线 " + num(token.baseline_avg) + " → 增强 " + num(token.enhanced_avg) + " token/题";
+  const rw = metrics.rewrite || {};
+  $("kpi-rewrite").textContent = pct(rw.accuracy);
+  $("kpi-rewrite-sub").textContent = "改写耗时 P95 " + num(rw.latency && rw.latency.p95) + "ms · 目标 <250ms";
+  const lat = (metrics.latency || {}).enhanced || {};
+  $("kpi-p95").textContent = num(lat.p95) + "ms";
+  $("kpi-p95-sub").textContent = "P50 " + num(lat.p50) + "ms · 目标 <800ms";
+
+  const byType = (m.hit3 || {}).by_type_compare || {};
+  const rows = Object.entries(byType);
+  $("type-bars").className = rows.length ? "" : "loader";
+  $("type-bars").innerHTML = rows.map(([k, v]) => `
+    <div class="bar-row"><div class="name">${k}</div>
+      <div class="bar-track">
+        <div class="bar-base" style="width:${Math.max(v.baseline,1)}%" title="基线 ${v.baseline}%"></div>
+        <div class="bar-new" style="width:${Math.max(v.enhanced - v.baseline,0)}%"></div>
+      </div>
+      <div class="val">${v.baseline.toFixed(1)}% → <b style="color:var(--cyan)">${v.enhanced.toFixed(1)}%</b></div>
+    </div>`).join("") || "暂无数据";
+
+  const tokenBox = $("token-panel");
+  tokenBox.className = token.reduction_pct === undefined ? "loader" : "";
+  tokenBox.innerHTML = token.reduction_pct === undefined ? "暂无数据" : `
+    <div class="bar-row"><div class="name">基线</div><div class="bar-track"><div class="bar-base" style="width:100%"></div></div>
+      <div class="val">${num(token.baseline_avg)} token</div></div>
+    <div class="bar-row"><div class="name">增强</div><div class="bar-track"><div class="bar-new" style="width:${(token.enhanced_avg/token.baseline_avg*100).toFixed(1)}%"></div></div>
+      <div class="val">${num(token.enhanced_avg)} token</div></div>
+    <div class="kpi-note">下降 ${num(token.reduction_pct)}%（模板 420→360 token + 上下文压缩到 320 字/块 + 引用约束）</div>`;
+
+  const evalRows = [
+    ["Hit@3", pct(hit.baseline), pct(hit.enhanced), "≥ " + (hit.target || 91.7) + "%"],
+    ["Token/题", num(token.baseline_avg), num(token.enhanced_avg), "下降 " + num(token.reduction_pct) + "%"],
+    ["改写准确率", "-", pct(rw.accuracy), "≥ 90%"],
+    ["注入拦截率", "-", pct((metrics.security || {}).block_rate), "100%"],
+    ["缓存命中率", "-", pct((metrics.cache || {}).hit_rate), "≥ 30%"],
+    ["检索 P95", num(lat.p95) + "ms", num(lat.p50) + "ms", "< 800ms"],
+  ];
+  $("eval-table").innerHTML = "<tr><th>指标</th><th>基线</th><th>增强</th><th>目标</th></tr>" +
+    evalRows.map(r => `<tr><td>${r[0]}</td><td class="muted">${r[1]}</td><td style="color:var(--cyan)">${r[2]}</td><td class="muted">${r[3]}</td></tr>`).join("");
+  $("type-table").innerHTML = "<tr><th>题型</th><th>基线 Hit@3</th><th>增强 Hit@3</th><th>提升</th></tr>" +
+    rows.map(([k, v]) => `<tr><td>${k}</td><td class="muted">${v.baseline.toFixed(1)}%</td>
+      <td style="color:var(--cyan)">${v.enhanced.toFixed(1)}%</td><td>+${(v.enhanced - v.baseline).toFixed(1)}pt</td></tr>`).join("");
+  loadBadcase(); loadSafety(); loadPerf();
+}
+
+async function loadBadcase(){
+  const d = await getJSON("/api/badcase");
+  const s = d.summary || {};
+  $("badcase-cards").innerHTML = [
+    ["基线漏检", s.baseline_miss], ["增强漏检", s.enhanced_miss],
+    ["已修复", s.fixed_count], ["待优化", s.remaining_count]
+  ].map(([k, v]) => `<div class="card"><div class="k">${k}</div><div class="v">${v ?? "--"}</div></div>`).join("");
+  $("fixed-table").innerHTML = "<tr><th>题号</th><th>问题</th><th>基线 Top3</th><th>增强命中位次</th><th>归因</th></tr>" +
+    (d.fixed || []).slice(0, 25).map(r => `<tr><td>${r.qid}</td><td class="q">${r.question}</td>
+      <td class="muted">${(r.baseline_top3 || []).slice(0,2).join(" / ")}</td>
+      <td><span class="tag green">Top${r.fixed_by_rank}</span></td><td class="muted">${r.reason}</td></tr>`).join("");
+  $("remain-table").innerHTML = "<tr><th>题号</th><th>问题</th><th>增强 Top3</th><th>下一步</th></tr>" +
+    ((d.remaining || []).length ? d.remaining.map(r => `<tr><td>${r.qid}</td><td class="q">${r.question}</td>
+      <td class="muted">${(r.enhanced_top3 || []).slice(0,2).join(" / ")}</td><td class="muted">${r.reason}</td></tr>`).join("")
+      : '<tr><td colspan="4" class="muted">无待优化项：Golden Set 已全部命中 Top-3</td></tr>');
+}
+
+async function loadSafety(){
+  const d = await getJSON("/api/reports");
+  const rw = d.rewrite || {}, sec = d.security || {};
+  $("rewrite-sum").className = "kpi-note";
+  $("rewrite-sum").innerHTML = `通过 ${rw.passed}/${rw.total} · 准确率 <b style="color:var(--cyan)">${rw.accuracy}%</b> · P95 ${rw.latency ? rw.latency.p95 : "-"}ms`;
+  $("rewrite-table").innerHTML = "<tr><th>问法</th><th>改写结果</th><th>结果</th></tr>" +
+    (rw.cases || []).slice(0, 14).map(c => `<tr><td class="q">${c.query}</td><td class="muted">${c.normalized_query || "（无扩展）"}</td>
+      <td>${c.passed ? '<span class="tag green">通过</span>' : '<span class="tag red">失败</span>'}</td></tr>`).join("");
+  $("security-sum").className = "kpi-note";
+  $("security-sum").innerHTML = `攻击拦截 <b style="color:var(--cyan)">${sec.attack_blocked}/${sec.attack_total}</b> · 正常问句误杀 ${sec.false_positive}/${sec.benign_total}`;
+  $("security-table").innerHTML = "<tr><th>输入</th><th>类型</th><th>结果</th></tr>" +
+    (sec.attacks || []).map(a => `<tr><td class="q">${a.query}</td><td class="muted">攻击</td>
+      <td>${a.blocked ? '<span class="tag green">已拦截</span>' : '<span class="tag red">漏检</span>'}</td></tr>`).join("") +
+    (sec.benign || []).slice(0, 5).map(a => `<tr><td class="q">${a.query}</td><td class="muted">正常</td>
+      <td>${a.blocked ? '<span class="tag red">误杀</span>' : '<span class="tag">放行</span>'}</td></tr>`).join("");
+}
+
+async function loadPerf(){
+  const d = await getJSON("/api/cache");
+  const b = d.benchmark || {};
+  $("perf-cards").innerHTML = [
+    ["缓存命中率", pct(b.hit_rate)], ["加速比", (b.speedup || "--") + "×"],
+    ["第一轮均值", num((b.first_pass_ms || {}).avg) + "ms"], ["第二轮均值", num((b.second_pass_ms || {}).avg) + "ms"]
+  ].map(([k, v]) => `<div class="card"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+}
+
+async function ask(){
+  const q = $("q").value.trim();
+  if(!q) return;
+  $("answer").textContent = "检索中…";
+  $("cites").innerHTML = ""; $("chips").innerHTML = "";
+  const resp = await fetch("/api/query", {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({query: q, topk: 3})});
+  const d = await resp.json();
+  const rw = d.rewrite || {};
+  $("chips").innerHTML = [
+    `<span class="chip">改写来源 ${rw.source || "-"}</span>`,
+    ...(rw.entities || []).map(e => `<span class="chip">实体 ${e}</span>`),
+    ...(rw.jargon_hits || []).map(e => `<span class="chip">标准词 ${e}</span>`),
+    ...(rw.blocked ? [`<span class="chip warn">命中注入过滤：${rw.note || ""}</span>`] : [])
+  ].join("");
+  $("answer").textContent = d.answer + "\n\n【安全提示】" + d.safety_notice;
+  $("cites").innerHTML = (d.citations || []).map(c => `
+    <div class="cite"><div class="top"><b>[${c.rank}] ${c.title} · ${c.section}</b>
+      <span class="muted">${c.item_id || ""} · score ${Number(c.score).toFixed(4)}</span></div>
+      <div class="feat">${Object.entries(c.features || {}).map(([k, v]) => `<span>${k} ${Number(v).toFixed(2)}</span>`).join("")}</div>
+    </div>`).join("");
+  const mm = d.metrics || {};
+  $("latency-note").textContent = `端到端 ${mm.latency_ms}ms · 上下文 ${mm.context_tokens} token · 合计 ${mm.total_tokens} token · 缓存${mm.cache_hit ? "命中" : "未命中"}`;
+  $("stage-panel").className = "";
+  $("stage-panel").innerHTML = Object.entries(mm.stage_ms || {}).map(([k, v]) =>
+    `<div class="bar-row"><div class="name">${k}</div><div class="bar-track"><div class="bar-new" style="width:${Math.min(Number(v) * 3, 100)}%"></div></div>
+      <div class="val">${v}</div></div>`).join("");
+}
+
+$("q").addEventListener("keydown", e => { if(e.key === "Enter") ask(); });
+loadAll();
+askDefault();
+function askDefault(){ $("q").value = "轴承座温度八十多度，听诊有沙沙声，润滑脂变稀往外流"; ask(); }
+</script>
+</body>
+</html>

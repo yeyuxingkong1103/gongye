@@ -1,0 +1,4 @@
+# 03-2 开发与测试依赖
+-r requirements.txt
+playwright>=1.44,<2.0
+requests>=2.31,<3.0

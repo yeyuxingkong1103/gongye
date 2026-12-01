@@ -1,0 +1,64 @@
+name: kb-03-2
+
+# 启动核心服务：docker compose up -d
+# 同时启动 Neo4j（可选）：docker compose --profile graph up -d
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: 部署/Dockerfile
+    container_name: kb32-app
+    ports:
+      - "8032:8032"
+    environment:
+      RAG_DATA_DIR: /app/data
+      RAG_REDIS_URL: redis://redis:6379/0
+      RAG_CACHE_TTL: "600"
+      RAG_CACHE_MAX: "2000"
+      RAG_DENSE_TOP_K: "30"
+      RAG_BM25_TOP_K: "30"
+      RAG_FINAL_TOP_K: "3"
+      RAG_RETRIEVAL_CONCURRENCY: "4"
+    volumes:
+      - ../研发/代码/data:/app/data
+      - app_logs:/app/logs
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: kb32-redis
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "512mb", "--maxmemory-policy", "allkeys-lru"]
+    ports:
+      - "6381:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  # ---------- 图谱可选栈（--profile graph） ----------
+  neo4j:
+    image: neo4j:5-community
+    container_name: kb32-neo4j
+    profiles: ["graph"]
+    environment:
+      NEO4J_AUTH: neo4j/neo4j_pass_2026
+      NEO4J_PLUGINS: '["apoc"]'
+    ports:
+      - "7475:7474"
+      - "7688:7687"
+    volumes:
+      - neo4j_data:/data
+      - ../研发/代码/data/kb:/import/kb:ro
+    restart: unless-stopped
+
+volumes:
+  redis_data:
+  neo4j_data:
+  app_logs:

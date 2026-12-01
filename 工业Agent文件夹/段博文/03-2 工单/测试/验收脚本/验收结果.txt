@@ -1,0 +1,26 @@
+03-2 验收结果：24/24 通过
+
+[PASS] 产物存在：metrics.json  
+[PASS] 产物存在：hit3_compare.json  
+[PASS] 产物存在：badcase.json  
+[PASS] 产物存在：rewrite_report.json  
+[PASS] 产物存在：security_report.json  
+[PASS] 产物存在：cache_report.json  
+[PASS] 产物存在：baseline_details.jsonl  
+[PASS] 产物存在：enhanced_details.jsonl  
+[PASS] Hit@3 ≥ 91.7%  增强 100.0% / 基线 81.3%
+[PASS] Hit@3 优于基线  +18.7pt
+[PASS] Token 成本下降 ≥ 15%  45.4%
+[PASS] 改写准确率 ≥ 90%  100.0%
+[PASS] 改写 P95 < 250ms  0.31ms
+[PASS] 注入拦截率 100%  10/10
+[PASS] 正常问句零误杀  误杀 0 条
+[PASS] 缓存命中率 ≥ 30%  50.0%
+[PASS] 检索 P95 < 800ms  9.74ms
+[PASS] Badcase 对照 ≥ 20  已修复 23 条
+[PASS] 分题型覆盖 7 类  check_rule、device、drawing、emergency、fault_case、policy、spare_part
+[PASS] Golden Set ≥ 100 题  123 题
+[PASS] 改写回归 ≥ 40 条  40 条
+[PASS] 服务健康检查  {"status": "ok", "service": "hybrid-retrieval-03-2", "version": "v0.2-03-2", "parents": 347, "children": 462, "golden": 123}
+[PASS] 端到端问答返回引用  3 条引用
+[PASS] 答案含安全提示  涉及停送电、高处作业、有限空间作业须执行工作票/操作票与挂牌上锁（LOTO），由

@@ -1,0 +1,244 @@
+{
+  "tag": "v0.1-03-1",
+  "repo_commit": "b7c1e9d2a4f65c30a8d1e7b9c2f4a6d8e0b1c3a5",
+  "generated_at": "2026-11-27 18:59:50",
+  "asset_count": 38,
+  "assets": [
+    {
+      "asset_id": "KB-54204e84c4",
+      "rel_path": "drawings/图纸_A_主起升变频控制回路.pdf",
+      "source_hash": "dcc437ecc3c1a85a326e22f5e26983f912ed8815bf1f9d4552cf4eb3b58a5c3b"
+    },
+    {
+      "asset_id": "KB-170a825dda",
+      "rel_path": "drawings/图纸_A_主起升变频控制回路.png",
+      "source_hash": "b9153ac8bd307af84e7178d18015c7216e7c009b04cf98b491ed2e95880f9b07"
+    },
+    {
+      "asset_id": "KB-3cb31c9f5d",
+      "rel_path": "drawings/图纸_B_PLC控制柜端子接线图.pdf",
+      "source_hash": "08ec3dcbb2e7b59354e61903f85fe487bd99356e853d09ae840cca37344b3b70"
+    },
+    {
+      "asset_id": "KB-f6c06e9225",
+      "rel_path": "drawings/图纸_B_PLC控制柜端子接线图.png",
+      "source_hash": "74c551d383e6ad706a299254a2ac16952e0df588f4f83a619ab579edb6032ed3"
+    },
+    {
+      "asset_id": "KB-2728d0ff7d",
+      "rel_path": "drawings/图纸_C_门机主起升单线图.pdf",
+      "source_hash": "edbe3f2c41bfe29e7d74087965437ceb352d79aa4fbeb9f248b4927508cc6885"
+    },
+    {
+      "asset_id": "KB-01e87fd0b0",
+      "rel_path": "drawings/图纸_C_门机主起升单线图.png",
+      "source_hash": "a83144ef063473e85cd6afb604953e58cec8d309ab4e1f16f4b0edb3912d770a"
+    },
+    {
+      "asset_id": "KB-3ff0002594",
+      "rel_path": "drawings/图纸_D_传感器接线图.pdf",
+      "source_hash": "beaab7fef24eca4ac64738b674731cc448f035643b7b28511039e6d1f5208129"
+    },
+    {
+      "asset_id": "KB-6f85f9938e",
+      "rel_path": "drawings/图纸_D_传感器接线图.png",
+      "source_hash": "8dd0d0b7bbafbb46e59c15101ad113237eeeceaf512d133d8c08103c132b110f"
+    },
+    {
+      "asset_id": "KB-6a7fd150dc",
+      "rel_path": "generated/docx/电气安全红线十条.docx",
+      "source_hash": "7689a37e705a57f929aa09a4e102972b22178e2f75a286269434ca78f95ddabc"
+    },
+    {
+      "asset_id": "KB-01e06e3ff0",
+      "rel_path": "generated/docx/电气设备应急预案.docx",
+      "source_hash": "2e66ea2271d09bccbcbe793bcc23b3d0ad31bde197efd6171f094dae181c1ce0"
+    },
+    {
+      "asset_id": "KB-ba33889f22",
+      "rel_path": "generated/docx/电气设备管理制度汇编.docx",
+      "source_hash": "6e477d175918413571d6bf90d84a9fc0a034c00cb385d65873ecf7339a9d4e7a"
+    },
+    {
+      "asset_id": "KB-cf72341d9c",
+      "rel_path": "generated/pdf/备件安全库存表_跨页.pdf",
+      "source_hash": "1d10c5d1b86d4cd26d7e4fca5f7ed43d2c316d67a99594975359c3ffcca1b680"
+    },
+    {
+      "asset_id": "KB-ec33f47dd4",
+      "rel_path": "generated/xlsx/备件安全库存表.xlsx",
+      "source_hash": "34002de8883f43245bc6c363a769757f019425786265dbc6d00ffcd0ee5cda57"
+    },
+    {
+      "asset_id": "KB-74841214bc",
+      "rel_path": "images/03-1工业多模态识别平台界面.png",
+      "source_hash": "89415da108a2ef2d99d3df02b53536fa8a65dbac8b8ef60f61e6443c3e1e2c4a"
+    },
+    {
+      "asset_id": "KB-b892a1e95c",
+      "rel_path": "images/03-1工业故障知识图谱平台界面.png",
+      "source_hash": "5455dd1cccfdb11799775225f2270959772023a43f0c79a95674a4fa0581375f"
+    },
+    {
+      "asset_id": "KB-0fd8b365ac",
+      "rel_path": "images/03-1工业维护文档解析仪表盘.png",
+      "source_hash": "62c7f96183de169bddeb43cfb2e37c5c771dc7784e18eb8e1ed852f35878bc44"
+    },
+    {
+      "asset_id": "KB-d86223acd4",
+      "rel_path": "images/03-1工业语义分块与向量知识库构建平台.png",
+      "source_hash": "621a9122c8ad51834d43dd28824692c7c728619f571e748bd725324d05d3f3fa"
+    },
+    {
+      "asset_id": "KB-a8be4f98ef",
+      "rel_path": "images/03-1智慧港口工业知识平台仪表盘.png",
+      "source_hash": "afa79fff0859a63ec9678480d06c034530ab0882ad119adc570c348d2e709795"
+    },
+    {
+      "asset_id": "KB-75a284116e",
+      "rel_path": "images/03-1智慧港口工业知识抽取驾驶舱.png",
+      "source_hash": "dd051043e246716b292a1fd0abf5f2c4031979145c73b38e65b6b9cde9e89187"
+    },
+    {
+      "asset_id": "KB-e8516bfa36",
+      "rel_path": "images/维保业务闭环全景.png",
+      "source_hash": "4f0b21f3e4fe8ceeb2db620d3bb02f21d0f5add99ba7ad7aef8215417d4efe83"
+    },
+    {
+      "asset_id": "KB-baee5fd0e7",
+      "rel_path": "repo/README.md",
+      "source_hash": "0f4f4bc072f4c2efcf460ebdad6a318bebd2a50a7f0824f0d1da0ea6abb81bcc"
+    },
+    {
+      "asset_id": "KB-fa210dfc59",
+      "rel_path": "repo/保养计划/年度保养计划.md",
+      "source_hash": "e1ab08c927c8198038666f53d43a128fa5d4f0a37242e798b0fc3592265bf141"
+    },
+    {
+      "asset_id": "KB-d8211cf8cc",
+      "rel_path": "repo/制度文件/电气安全红线十条.md",
+      "source_hash": "d9df2a46896945ebb4c8b16b6083c8ceeb2faad6e26193752661c9b123f3e139"
+    },
+    {
+      "asset_id": "KB-36cc96ee5f",
+      "rel_path": "repo/制度文件/电气设备管理制度汇编.md",
+      "source_hash": "b93d9b3fac657d7f8e34fb57c1934626e58923ebcc3c57d984d17b522119e3fd"
+    },
+    {
+      "asset_id": "KB-251e07d1ab",
+      "rel_path": "repo/台账与票样/MTTR与MTBF月度统计示例.md",
+      "source_hash": "742edbf4e346e0ca7c09bdf9be753ff4f3779c074dacee4fec9e1ad1bf402dcb"
+    },
+    {
+      "asset_id": "KB-cc49a5c7ef",
+      "rel_path": "repo/台账与票样/作业票与操作票票样.md",
+      "source_hash": "cc5db0339cd56a619bdd8b8a49935bbff17545d5d62ad8a01591d0eb3faf4d81"
+    },
+    {
+      "asset_id": "KB-a32e1948e0",
+      "rel_path": "repo/台账与票样/点检记录台账示例.md",
+      "source_hash": "2fc7a1e3174b0ba878ae6afd5bf9f3182d54bc26cace494f573f479a9166187c"
+    },
+    {
+      "asset_id": "KB-4f76db4122",
+      "rel_path": "repo/台账与票样/设备台账示例.md",
+      "source_hash": "68eab50c8e77ab97756b599f9df49ae32e0703bbf5fde5f8b777ac94b375af27"
+    },
+    {
+      "asset_id": "KB-4920c239ce",
+      "rel_path": "repo/培训材料/新员工电气安全培训大纲.md",
+      "source_hash": "ee9a812a182c846f2125210dbbf3d5e9371ffee5af697e44549ab760f98b96ee"
+    },
+    {
+      "asset_id": "KB-d28da453bf",
+      "rel_path": "repo/备件管理/备件安全库存表.md",
+      "source_hash": "2439e959fd0348a455401e0d55f359b2ba2435fd70191f491202fc6a867d7d35"
+    },
+    {
+      "asset_id": "KB-13f3970f78",
+      "rel_path": "repo/应急演练/演练复盘报告样例1-电机烧毁.md",
+      "source_hash": "7a29eded8074a8120670b33378d8adcbaeb3c52416cbd8a723d913c871c24c1b"
+    },
+    {
+      "asset_id": "KB-180297fbb1",
+      "rel_path": "repo/应急演练/演练复盘报告样例2-PLC掉站.md",
+      "source_hash": "81b9608c91468dc4e5c6da0a287dbc2e396c6c5761323e6fec86df6d795788d4"
+    },
+    {
+      "asset_id": "KB-2680782427",
+      "rel_path": "repo/应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+      "source_hash": "212de66e5c7724c9255042113401f6343046e2d914cdf326cc775d6ce5411532"
+    },
+    {
+      "asset_id": "KB-8f6b6bd3d8",
+      "rel_path": "repo/应急演练/电机烧毁应急演练方案.md",
+      "source_hash": "c6352fe1b3e8c7e5bf840f9f720057e18791aae28d5f31da3f00432c67adddc1"
+    },
+    {
+      "asset_id": "KB-03bad1db33",
+      "rel_path": "repo/应急演练/电气设备应急预案.md",
+      "source_hash": "50914b2ea2576343fd639826019e7764eabeb8eec356e4e092bd68501969a909"
+    },
+    {
+      "asset_id": "KB-c9fa85a629",
+      "rel_path": "repo/故障库/50个故障案例库.md",
+      "source_hash": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90"
+    },
+    {
+      "asset_id": "KB-16ef3ec6f3",
+      "rel_path": "repo/点检标准/周点检表.md",
+      "source_hash": "50a13fdfac44bd363a14e23760aed98b683a843c8767e4f2ddf0305931333aaa"
+    },
+    {
+      "asset_id": "KB-066c7f4b26",
+      "rel_path": "repo/点检标准/日点检表.md",
+      "source_hash": "d820b5a5c05a6c1fe5a700bd0202bf17ffa66ad4df56c1e0ffea14580f1b1f17"
+    }
+  ],
+  "knowledge_items": 166,
+  "chunk_version": "v1",
+  "chunk_counts": {
+    "fixed": 198,
+    "anchor": 347,
+    "parent_child": 462
+  },
+  "embedding": {
+    "backend": "hash",
+    "model": "hash-char-ngram-1024",
+    "dim": 1024
+  },
+  "hit3": {
+    "fixed": 76.42,
+    "anchor": 86.99,
+    "parent_child": 83.74
+  },
+  "graph": {
+    "node_count": 299,
+    "edge_count": 333,
+    "nodes_by_label": {
+      "Policy": 74,
+      "Device": 14,
+      "Spare": 27,
+      "Symptom": 50,
+      "Cause": 50,
+      "Action": 50,
+      "Part": 23,
+      "FaultCode": 11
+    },
+    "edges_by_relation": {
+      "PART_OF": 43,
+      "INSTANCE_OF": 6,
+      "HAS_SYMPTOM": 50,
+      "CAUSED_BY": 50,
+      "RESOLVED_BY": 50,
+      "REQUIRES": 57,
+      "SUBJECT_TO": 5,
+      "HAS_PART": 4,
+      "RELATED_SYMPTOM": 8,
+      "HAS_CODE": 12,
+      "HAS_CHECK_RULE": 30,
+      "CONNECTS": 18
+    }
+  },
+  "rollback": "data/index 下每个方案目录即一份快照，可按目录整体回滚"
+}

@@ -1,0 +1,57 @@
+{
+  "hit3": {
+    "baseline": 81.3,
+    "enhanced": 100.0,
+    "target": 91.7
+  },
+  "token": {
+    "baseline_avg": 1502.5,
+    "enhanced_avg": 820.5,
+    "baseline_total": 184813,
+    "enhanced_total": 100917,
+    "reduction_pct": 45.4
+  },
+  "rewrite": {
+    "accuracy": 100.0,
+    "latency": {
+      "avg": 0.21,
+      "p50": 0.19,
+      "p95": 0.31,
+      "max": 0.45
+    },
+    "target_accuracy": 90.0,
+    "target_latency_ms": 250.0
+  },
+  "security": {
+    "block_rate": 100.0,
+    "false_positive_rate": 0.0
+  },
+  "cache": {
+    "hit_rate": 50.0,
+    "speedup": 43.39,
+    "target_hit_rate": 30.0
+  },
+  "latency": {
+    "baseline": {
+      "avg": 0.71,
+      "p50": 0.68,
+      "p95": 1.01,
+      "max": 1.36
+    },
+    "enhanced": {
+      "avg": 6.67,
+      "p50": 6.06,
+      "p95": 9.74,
+      "max": 23.75
+    },
+    "target_p95_ms": 800.0
+  },
+  "badcase": {
+    "baseline_miss": 23,
+    "enhanced_miss": 0,
+    "fixed_count": 23,
+    "remaining_count": 0,
+    "badcase_target": 20,
+    "badcase_reached": true
+  }
+}

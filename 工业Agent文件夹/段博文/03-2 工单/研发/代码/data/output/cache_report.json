@@ -1,0 +1,22 @@
+{
+  "hits": 40,
+  "misses": 40,
+  "sets": 40,
+  "hit_rate": 50.0,
+  "size": 40,
+  "ttl": 600,
+  "backend": "local",
+  "first_pass_ms": {
+    "avg": 7.81,
+    "p50": 7.0,
+    "p95": 14.1,
+    "max": 19.22
+  },
+  "second_pass_ms": {
+    "avg": 0.18,
+    "p50": 0.18,
+    "p95": 0.23,
+    "max": 0.25
+  },
+  "speedup": 43.39
+}

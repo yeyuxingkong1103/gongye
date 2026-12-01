@@ -1,0 +1,417 @@
+{
+  "total": 40,
+  "passed": 40,
+  "accuracy": 100.0,
+  "latency": {
+    "avg": 0.21,
+    "p50": 0.19,
+    "p95": 0.31,
+    "max": 0.45
+  },
+  "cases": [
+    {
+      "query": "行车一送就跳，合不上闸",
+      "expect": [
+        "跳闸"
+      ],
+      "normalized_query": "行车一送就跳，合不上闸 跳闸",
+      "jargon_hits": [
+        "跳闸"
+      ],
+      "passed": true
+    },
+    {
+      "query": "电机缺一相，单相运行",
+      "expect": [
+        "缺相"
+      ],
+      "normalized_query": "电机缺一相，单相运行 缺相",
+      "jargon_hits": [
+        "缺相"
+      ],
+      "passed": true
+    },
+    {
+      "query": "热继跳了，可能超载",
+      "expect": [
+        "过载"
+      ],
+      "normalized_query": "热继跳了，可能超载 过载 热继电器",
+      "jargon_hits": [
+        "热继电器",
+        "过载"
+      ],
+      "passed": true
+    },
+    {
+      "query": "变频器报 F30001 过流",
+      "expect": [
+        "过流"
+      ],
+      "normalized_query": "变频器报 F30001 过流 过流 变频器",
+      "jargon_hits": [
+        "变频器",
+        "过流"
+      ],
+      "passed": true
+    },
+    {
+      "query": "直流母线电压高，报 OU",
+      "expect": [
+        "过压"
+      ],
+      "normalized_query": "直流母线电压高，报 OU 过压",
+      "jargon_hits": [
+        "过压"
+      ],
+      "passed": true
+    },
+    {
+      "query": "电压低报 LU",
+      "expect": [
+        "欠压"
+      ],
+      "normalized_query": "电压低报 LU 欠压",
+      "jargon_hits": [
+        "欠压"
+      ],
+      "passed": true
+    },
+    {
+      "query": "一使能电机狂转",
+      "expect": [
+        "飞车"
+      ],
+      "normalized_query": "一使能电机狂转 飞车",
+      "jargon_hits": [
+        "飞车"
+      ],
+      "passed": true
+    },
+    {
+      "query": "从站掉线报 OB86",
+      "expect": [
+        "掉站"
+      ],
+      "normalized_query": "从站掉线报 OB86 掉站 通讯中断",
+      "jargon_hits": [
+        "掉站",
+        "通讯中断"
+      ],
+      "passed": true
+    },
+    {
+      "query": "总线失联，连接中断",
+      "expect": [
+        "通讯中断"
+      ],
+      "normalized_query": "总线失联，连接中断 通讯中断",
+      "jargon_hits": [
+        "通讯中断"
+      ],
+      "passed": true
+    },
+    {
+      "query": "HMI黑屏，屏不亮",
+      "expect": [
+        "黑屏"
+      ],
+      "normalized_query": "HMI黑屏，屏不亮 黑屏 上位机",
+      "jargon_hits": [
+        "上位机",
+        "黑屏"
+      ],
+      "passed": true
+    },
+    {
+      "query": "上位机卡死无响应",
+      "expect": [
+        "死机"
+      ],
+      "normalized_query": "上位机卡死无响应 死机",
+      "jargon_hits": [
+        "死机"
+      ],
+      "passed": true
+    },
+    {
+      "query": "采集数据跳变丢数",
+      "expect": [
+        "丢包"
+      ],
+      "normalized_query": "采集数据跳变丢数 丢包",
+      "jargon_hits": [
+        "丢包"
+      ],
+      "passed": true
+    },
+    {
+      "query": "信号时通时断",
+      "expect": [
+        "闪断"
+      ],
+      "normalized_query": "信号时通时断 闪断",
+      "jargon_hits": [
+        "闪断"
+      ],
+      "passed": true
+    },
+    {
+      "query": "熔断器烧了，保险烧",
+      "expect": [
+        "烧保险"
+      ],
+      "normalized_query": "熔断器烧了，保险烧 烧保险",
+      "jargon_hits": [
+        "烧保险"
+      ],
+      "passed": true
+    },
+    {
+      "query": "接线盒有烟，烧焦",
+      "expect": [
+        "冒烟"
+      ],
+      "normalized_query": "接线盒有烟，烧焦 冒烟",
+      "jargon_hits": [
+        "冒烟"
+      ],
+      "passed": true
+    },
+    {
+      "query": "接触器拉弧放炮",
+      "expect": [
+        "打火"
+      ],
+      "normalized_query": "接触器拉弧放炮 打火",
+      "jargon_hits": [
+        "打火"
+      ],
+      "passed": true
+    },
+    {
+      "query": "柜内有焦糊味",
+      "expect": [
+        "异味"
+      ],
+      "normalized_query": "柜内有焦糊味 异味",
+      "jargon_hits": [
+        "异味"
+      ],
+      "passed": true
+    },
+    {
+      "query": "电机嗡鸣噪音大",
+      "expect": [
+        "嗡嗡响"
+      ],
+      "normalized_query": "电机嗡鸣噪音大 嗡嗡响",
+      "jargon_hits": [
+        "嗡嗡响"
+      ],
+      "passed": true
+    },
+    {
+      "query": "轴承温度高发热",
+      "expect": [
+        "烫手"
+      ],
+      "normalized_query": "轴承温度高发热 烫手",
+      "jargon_hits": [
+        "烫手"
+      ],
+      "passed": true
+    },
+    {
+      "query": "减速机有摩擦声",
+      "expect": [
+        "沙沙声"
+      ],
+      "normalized_query": "减速机有摩擦声 沙沙声",
+      "jargon_hits": [
+        "沙沙声"
+      ],
+      "passed": true
+    },
+    {
+      "query": "轴承没油干摩擦",
+      "expect": [
+        "缺脂"
+      ],
+      "normalized_query": "轴承没油干摩擦 缺脂",
+      "jargon_hits": [
+        "缺脂"
+      ],
+      "passed": true
+    },
+    {
+      "query": "联轴器找正不良",
+      "expect": [
+        "对中"
+      ],
+      "normalized_query": "联轴器找正不良 对中",
+      "jargon_hits": [
+        "对中"
+      ],
+      "passed": true
+    },
+    {
+      "query": "摇绝缘，兆欧表测绝缘电阻",
+      "expect": [
+        "绝缘"
+      ],
+      "normalized_query": "摇绝缘，兆欧表测绝缘电阻 绝缘",
+      "jargon_hits": [
+        "绝缘"
+      ],
+      "passed": true
+    },
+    {
+      "query": "地线接零怎么做",
+      "expect": [
+        "接地"
+      ],
+      "normalized_query": "地线接零怎么做 接地",
+      "jargon_hits": [
+        "接地"
+      ],
+      "passed": true
+    },
+    {
+      "query": "相序接反会怎样",
+      "expect": [
+        "相序"
+      ],
+      "normalized_query": "相序接反会怎样 相序",
+      "jargon_hits": [
+        "相序"
+      ],
+      "passed": true
+    },
+    {
+      "query": "码盘反馈异常",
+      "expect": [
+        "编码器"
+      ],
+      "normalized_query": "码盘反馈异常 编码器",
+      "jargon_hits": [
+        "编码器"
+      ],
+      "passed": true
+    },
+    {
+      "query": "安全光栅报警",
+      "expect": [
+        "光幕"
+      ],
+      "normalized_query": "安全光栅报警 光幕",
+      "jargon_hits": [
+        "光幕"
+      ],
+      "passed": true
+    },
+    {
+      "query": "工作票操作票有什么区别",
+      "expect": [
+        "两票"
+      ],
+      "normalized_query": "工作票操作票有什么区别 两票",
+      "jargon_hits": [
+        "两票"
+      ],
+      "passed": true
+    },
+    {
+      "query": "LOTO 上锁挂牌流程",
+      "expect": [
+        "挂牌上锁"
+      ],
+      "normalized_query": "LOTO 上锁挂牌流程 挂牌上锁",
+      "jargon_hits": [
+        "挂牌上锁"
+      ],
+      "passed": true
+    },
+    {
+      "query": "受限空间作业需要几人监护",
+      "expect": [
+        "有限空间"
+      ],
+      "normalized_query": "受限空间作业需要几人监护 有限空间",
+      "jargon_hits": [
+        "有限空间"
+      ],
+      "passed": true
+    },
+    {
+      "query": "PLC 模拟量模块端子松动怎么查",
+      "expect": [],
+      "normalized_query": "PLC 模拟量模块端子松动怎么查",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "更换 22kW 制动电阻后，制动时间变短",
+      "expect": [],
+      "normalized_query": "更换 22kW 制动电阻后，制动时间变短",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "今天下午三点停线检修，需要提前准备什么",
+      "expect": [],
+      "normalized_query": "今天下午三点停线检修，需要提前准备什么",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "备件库台账怎么导出 Excel",
+      "expect": [],
+      "normalized_query": "备件库台账怎么导出 Excel",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "设备保养周期是多长时间",
+      "expect": [],
+      "normalized_query": "设备保养周期是多长时间",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "安全帽和绝缘手套多久检验一次",
+      "expect": [],
+      "normalized_query": "安全帽和绝缘手套多久检验一次",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "控制柜风扇异响是否需要停机",
+      "expect": [],
+      "normalized_query": "控制柜风扇异响是否需要停机",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "MES 工单如何回填故障代码",
+      "expect": [],
+      "normalized_query": "MES 工单如何回填故障代码",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "点检表签字后归档到哪个目录",
+      "expect": [],
+      "normalized_query": "点检表签字后归档到哪个目录",
+      "jargon_hits": [],
+      "passed": true
+    },
+    {
+      "query": "电机铭牌参数在哪里查看",
+      "expect": [],
+      "normalized_query": "电机铭牌参数在哪里查看",
+      "jargon_hits": [],
+      "passed": true
+    }
+  ]
+}
