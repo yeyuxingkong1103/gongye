@@ -1,0 +1,16 @@
+{
+  "schema": "a1.ragas_eval/v1",
+  "config": {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "llm_model": "qwen-flash-2025-07-28",
+    "embed_model": "qwen3.7-text-embedding-flash",
+    "key_present": true
+  },
+  "limit": 1,
+  "target": 0.9,
+  "proxy_reference": 0.6493,
+  "proxy_note": "proxy_reference 为确定性代理口径，仅作对照，非达标依据",
+  "samples": 1,
+  "verdict": "LLM_UNAVAILABLE",
+  "error": "OpenAIInvalidRequestError('Error code: 400 - Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment')"
+}

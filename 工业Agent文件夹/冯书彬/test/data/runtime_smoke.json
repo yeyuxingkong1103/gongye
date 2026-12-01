@@ -1,0 +1,501 @@
+{
+  "schema": "runtime.smoke/v1",
+  "timestamp": "2026-12-01T18:06:15",
+  "base": "http://127.0.0.1:8899",
+  "health": {
+    "status": "ok",
+    "version": "1.2.9",
+    "engine": "LOCAL_RULE_PROXY_NO_LLM",
+    "port": 8899,
+    "storage": "SQLITE_FILE",
+    "live_models": false
+  },
+  "auth": {
+    "username": "rt_smoke_180615",
+    "role": "inspector",
+    "token_obtained": true,
+    "session_header": "X-Session-Token"
+  },
+  "artifacts": {
+    "trace_id": "5b23e358230bc013",
+    "workorder_id": "WO-20261201-63EC95",
+    "diagnosis_confidence": 0.769
+  },
+  "cases": [
+    {
+      "name": "健康检查",
+      "method": "GET",
+      "path": "/api/health",
+      "status": 200,
+      "ms": 39.66,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "status",
+          "version",
+          "engine",
+          "port",
+          "storage",
+          "live_models"
+        ],
+        "sample": {
+          "status": "ok",
+          "version": "1.2.9",
+          "engine": "LOCAL_RULE_PROXY_NO_LLM"
+        }
+      }
+    },
+    {
+      "name": "平台元信息",
+      "method": "GET",
+      "path": "/api/meta",
+      "status": 200,
+      "ms": 14.72,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "name",
+          "version",
+          "engine",
+          "notice"
+        ],
+        "sample": {
+          "name": "工业设备故障智能诊断与工单管理平台",
+          "version": "1.2.9",
+          "engine": "LOCAL_RULE_PROXY_NO_LLM"
+        }
+      }
+    },
+    {
+      "name": "鉴权配置(B5 profile)",
+      "method": "GET",
+      "path": "/api/auth/config",
+      "status": 200,
+      "ms": 4.39,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "profile",
+          "share_param",
+          "session_header",
+          "token_scheme",
+          "auth_hint"
+        ],
+        "sample": {
+          "profile": "platform",
+          "share_param": "sharecode",
+          "session_header": "X-Session-Token"
+        }
+      }
+    },
+    {
+      "name": "静态首页",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "ms": 29.4,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "ok": null,
+        "text": "<!DOCTYPE html>\r\n<html lang=\"zh-CN\">\r\n<head>\r\n<meta charset=\"utf-8\">\r\n<meta name"
+      }
+    },
+    {
+      "name": "静态 JS",
+      "method": "GET",
+      "path": "/js/app.js",
+      "status": 200,
+      "ms": 32.79,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "ok": null,
+        "text": "/** 应用主类：会话引导、壳层渲染、hash 路由与全局事件。 */\r\nimport { Store, ApiClient, Ui } from './cor"
+      }
+    },
+    {
+      "name": "未登录访问受保护接口",
+      "method": "GET",
+      "path": "/api/workorders",
+      "status": 401,
+      "ms": 16.98,
+      "expect": 401,
+      "ok": true,
+      "note": "B2/B5 鉴权边界",
+      "brief": {
+        "error": "UNAUTHORIZED",
+        "message": "登录已失效，请重新登录"
+      }
+    },
+    {
+      "name": "自助注册",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "ms": 127.03,
+      "expect": 201,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "username",
+          "display_name",
+          "role"
+        ],
+        "sample": {
+          "username": "rt_smoke_180615",
+          "display_name": "运行时冒烟",
+          "role": "inspector"
+        }
+      }
+    },
+    {
+      "name": "登录签发会话",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "ms": 98.16,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "token",
+          "expires_at",
+          "user"
+        ],
+        "sample": {
+          "token": "ulrIysF1_qCVhHaQ81CywdgG9CRvP17zIJZJvCUQc8I",
+          "expires_at": "2026-12-01T22:06:15Z",
+          "user": "{'id': 2, 'username': 'rt_smoke_180615', 'display_name': '运行时冒烟', 'rol"
+        }
+      }
+    },
+    {
+      "name": "会话身份",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "ms": 6.43,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "user"
+        ],
+        "sample": {
+          "user": "{'id': 2, 'username': 'rt_smoke_180615', 'display_name': '运行时冒烟', 'rol"
+        }
+      }
+    },
+    {
+      "name": "知识库检索",
+      "method": "GET",
+      "path": "/api/knowledge?q=跳闸",
+      "status": 200,
+      "ms": 9.58,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "items",
+          "total",
+          "query"
+        ],
+        "sample": {
+          "items": "[{'case_id': 'CASE-01', 'fault_code': 'SF/ERR', 'symptom': '按下启动按钮，主回路",
+          "total": "50",
+          "query": "跳闸"
+        }
+      }
+    },
+    {
+      "name": "示例问题集",
+      "method": "GET",
+      "path": "/api/questions",
+      "status": 200,
+      "ms": 32.5,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "items",
+          "total"
+        ],
+        "sample": {
+          "items": "[{'test_id': 'GOLDEN-TEST-001', 'question': 'SF/ERR 电机启动即跳闸是怎么回事？现场如何排",
+          "total": "124"
+        }
+      }
+    },
+    {
+      "name": "执行诊断",
+      "method": "POST",
+      "path": "/api/diagnosis",
+      "status": 200,
+      "ms": 90.14,
+      "expect": 200,
+      "ok": true,
+      "note": "确定性本地代理，7 节点 Trace 真实落库",
+      "brief": {
+        "keys": [
+          "trace_id",
+          "question",
+          "rewritten_query",
+          "fault_code",
+          "confidence",
+          "need_human_review"
+        ],
+        "sample": {
+          "trace_id": "5b23e358230bc013",
+          "question": "电机嗡嗡响而且不启动了",
+          "rewritten_query": "电机嗡嗡响而且不启动了 缺相 三相电流不平衡"
+        }
+      }
+    },
+    {
+      "name": "最新诊断",
+      "method": "GET",
+      "path": "/api/diagnosis/latest",
+      "status": 200,
+      "ms": 13.25,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "available",
+          "trace_id",
+          "question",
+          "rewritten_query",
+          "fault_code",
+          "confidence"
+        ],
+        "sample": {
+          "available": "True",
+          "trace_id": "5b23e358230bc013",
+          "question": "电机嗡嗡响而且不启动了"
+        }
+      }
+    },
+    {
+      "name": "诊断 Trace 回放",
+      "method": "GET",
+      "path": "/api/traces/5b23e358230bc013",
+      "status": 200,
+      "ms": 9.24,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "trace",
+          "spans"
+        ],
+        "sample": {
+          "trace": "{'trace_id': '5b23e358230bc013', 'user_id': 2, 'question': '电机嗡嗡响而且不启动",
+          "spans": "[{'span_id': '5b23e358230bc013-user_request', 'node': 'user_request', "
+        }
+      }
+    },
+    {
+      "name": "工单列表",
+      "method": "GET",
+      "path": "/api/workorders",
+      "status": 200,
+      "ms": 28.52,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "items",
+          "total",
+          "allowed"
+        ],
+        "sample": {
+          "items": "[]",
+          "total": "0",
+          "allowed": "{'draft': ['dispatched', 'closed'], 'dispatched': ['in_progress', 'dra"
+        }
+      }
+    },
+    {
+      "name": "幂等建单",
+      "method": "POST",
+      "path": "/api/workorders",
+      "status": 200,
+      "ms": 18.49,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "workorder",
+          "idempotent"
+        ],
+        "sample": {
+          "workorder": "{'workorder_id': 'WO-20261201-63EC95', 'user_id': 2, 'trace_id': '5b23",
+          "idempotent": "False"
+        }
+      }
+    },
+    {
+      "name": "工单详情",
+      "method": "GET",
+      "path": "/api/workorders/WO-20261201-63EC95",
+      "status": 200,
+      "ms": 28.72,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "workorder"
+        ],
+        "sample": {
+          "workorder": "{'workorder_id': 'WO-20261201-63EC95', 'user_id': 2, 'trace_id': '5b23"
+        }
+      }
+    },
+    {
+      "name": "状态流转 draft→dispatched",
+      "method": "PATCH",
+      "path": "/api/workorders/WO-20261201-63EC95/status",
+      "status": 200,
+      "ms": 46.73,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "workorder"
+        ],
+        "sample": {
+          "workorder": "{'workorder_id': 'WO-20261201-63EC95', 'user_id': 2, 'trace_id': '5b23"
+        }
+      }
+    },
+    {
+      "name": "Badcase 台账",
+      "method": "GET",
+      "path": "/api/badcases",
+      "status": 200,
+      "ms": 12.31,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "items",
+          "total",
+          "distribution",
+          "filter"
+        ],
+        "sample": {
+          "items": "[{'badcase_id': 'BC-WO5-001', 'trace_id': 'd1bb519cb927', 'question': ",
+          "total": "35",
+          "distribution": "[{'error_type': 'NO_ACTION', 'n': 23}, {'error_type': 'CODE_DRIFT', 'n"
+        }
+      }
+    },
+    {
+      "name": "监控汇总",
+      "method": "GET",
+      "path": "/api/monitor/summary",
+      "status": 200,
+      "ms": 24.03,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "live",
+          "counts",
+          "baseline",
+          "engine"
+        ],
+        "sample": {
+          "live": "{'requests': 1, 'success_rate': 1.0, 'avg_latency_ms': 75.61, 'alerts'",
+          "counts": "{'knowledge': 50, 'questions': 124, 'badcases': 35, 'traces': 7, 'span",
+          "baseline": "{'available': True, 'source': 'test/data/wo5_rag_eval.json + wo5_agent"
+        }
+      }
+    },
+    {
+      "name": "调试端点默认下线(B2)",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 404,
+      "ms": 21.88,
+      "expect": 404,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "error": "NOT_FOUND",
+        "message": "接口不存在: /api/debug/session"
+      }
+    },
+    {
+      "name": "提示注入拦截",
+      "method": "POST",
+      "path": "/api/diagnosis",
+      "status": 403,
+      "ms": 21.62,
+      "expect": 403,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "error": "INJECTION_BLOCKED",
+        "message": "检测到提示注入意图，已被安全门禁拦截"
+      }
+    },
+    {
+      "name": "登出",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "ms": 19.35,
+      "expect": 200,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "keys": [
+          "logged_out"
+        ],
+        "sample": {
+          "logged_out": "True"
+        }
+      }
+    },
+    {
+      "name": "登出后访问受保护接口",
+      "method": "GET",
+      "path": "/api/workorders",
+      "status": 401,
+      "ms": 24.46,
+      "expect": 401,
+      "ok": true,
+      "note": "",
+      "brief": {
+        "error": "UNAUTHORIZED",
+        "message": "登录已失效，请重新登录"
+      }
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "verdict": "PASS"
+}

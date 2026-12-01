@@ -1,0 +1,350 @@
+{
+  "summary": {
+    "engine": "ollama-128tok",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "qwen2.5:3b",
+    "repeats": 3,
+    "out_tokens": 128,
+    "endpoint_ok": true,
+    "endpoint_models": [
+      "qwen2.5vl:3b",
+      "qwen25-7b:latest",
+      "qwen2.5:3b",
+      "bge-m3:latest"
+    ],
+    "endpoint_error": null,
+    "requests_ok": 15,
+    "requests_total": 15,
+    "ttft_ms_p50": 72.3,
+    "ttft_ms_min": 51.3,
+    "tokens_per_s_p50": 102.15,
+    "vram_peak_mib": 7485,
+    "vram_baseline_mib": 2461,
+    "critical_tokens_kept": "21/21",
+    "truncated_requests": 13
+  },
+  "rows": [
+    {
+      "ok": true,
+      "ttft_ms": 7314.5,
+      "total_ms": 8629.9,
+      "out_tokens": 128,
+      "tokens_per_s": 96.55,
+      "finish_reason": "length",
+      "text": "港口门机起升制动ERR04报警通常涉及到起升机构的制动系统出现故障。这种故障可能由多种原因引起，包括但不限于制动器磨损、制动器线圈故障、制动器与制动盘之间的间隙问题等。以下是一些排查步骤，帮助您定位问题：\n\n1. **检查制动器状态**：首先检查制动器是否正常工作。如果制动器磨损严重，可能会导致制动效果不佳，从而触发报警。检查制动器的磨损情况，必要时更换磨损的部件。\n\n2. **检查制动器线圈**：如果制动器是通过电磁线圈控制",
+      "peak_used_mib": 7485,
+      "baseline_used_mib": 2461,
+      "samples": 41,
+      "prompt": "港口门机起升制动ERR04报警，如何排查？",
+      "critical_expected": [
+        "ERR04"
+      ],
+      "critical_kept": [
+        "ERR04"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 72.3,
+      "total_ms": 1322.6,
+      "out_tokens": 128,
+      "tokens_per_s": 101.58,
+      "finish_reason": "length",
+      "text": "港口门机起升制动ERR04报警通常涉及到起升机构的制动系统出现故障。这种故障可能由多种原因引起，包括但不限于制动器磨损、制动器线圈故障、制动器与制动盘之间的间隙问题等。以下是一些排查步骤，帮助您定位问题：\n\n1. **检查制动器状态**：首先检查制动器是否正常工作。如果制动器磨损严重，可能会导致制动效果不佳，从而触发报警。检查制动器的磨损情况，必要时更换磨损的部件。\n\n2. **检查制动器线圈**：如果制动器是通过电磁线圈控制",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4634,
+      "samples": 6,
+      "prompt": "港口门机起升制动ERR04报警，如何排查？",
+      "critical_expected": [
+        "ERR04"
+      ],
+      "critical_kept": [
+        "ERR04"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 51.3,
+      "total_ms": 1293.2,
+      "out_tokens": 128,
+      "tokens_per_s": 102.26,
+      "finish_reason": "length",
+      "text": "港口门机起升制动ERR04报警通常涉及到起升机构的制动系统出现故障。这种故障可能由多种原因引起，包括但不限于制动器磨损、制动器线圈故障、制动器与制动盘之间的间隙问题等。以下是一些排查步骤，帮助您定位问题：\n\n1. **检查制动器状态**：首先检查制动器是否正常工作。如果制动器磨损严重，可能会导致制动效果不佳，从而触发报警。检查制动器的磨损情况，必要时更换磨损的部件。\n\n2. **检查制动器线圈**：如果制动器是通过电磁线圈控制",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4634,
+      "samples": 7,
+      "prompt": "港口门机起升制动ERR04报警，如何排查？",
+      "critical_expected": [
+        "ERR04"
+      ],
+      "critical_kept": [
+        "ERR04"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 103.4,
+      "total_ms": 1375.7,
+      "out_tokens": 128,
+      "tokens_per_s": 99.82,
+      "finish_reason": "length",
+      "text": "电机轴承温度高（ERR02）和异常的温度分布（histograms异常）可能是由多种因素引起的，包括但不限于过载、润滑不良、轴承磨损、环境温度变化等。处理这些问题时，需要综合考虑设备的运行状态、环境条件以及可能的故障原因。以下是一些基本的处理步骤：\n\n1. **检查设备运行状态**：首先确认电机是否在正常负载范围内运行。如果负载过大，应考虑调整负载或优化运行策略。\n\n2. **检查润滑情况**：确保电机轴承得到适当的润滑。如果润滑不足或润滑剂类型不正确，可能会导致",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4634,
+      "samples": 7,
+      "prompt": "电机轴承温度高ERR02 histograms异常怎么处理？",
+      "critical_expected": [
+        "ERR02"
+      ],
+      "critical_kept": [
+        "ERR02"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 70.7,
+      "total_ms": 1311.1,
+      "out_tokens": 128,
+      "tokens_per_s": 102.39,
+      "finish_reason": "length",
+      "text": "电机轴承温度高（ERR02）和异常的温度分布（histograms异常）可能是由多种因素引起的，包括但不限于过载、润滑不良、轴承磨损、环境温度变化等。处理这些问题时，需要综合考虑设备的运行状态、环境条件以及可能的故障原因。以下是一些基本的处理步骤：\n\n1. **检查设备运行状态**：首先确认电机是否在正常负载范围内运行。如果负载过大，应考虑调整负载或优化设备使用。\n\n2. **检查润滑情况**：确保电机轴承得到适当的润滑。如果润滑不足或润滑剂类型不正确，可能会导致",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4630,
+      "samples": 7,
+      "prompt": "电机轴承温度高ERR02 histograms异常怎么处理？",
+      "critical_expected": [
+        "ERR02"
+      ],
+      "critical_kept": [
+        "ERR02"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 81.3,
+      "total_ms": 1324.6,
+      "out_tokens": 128,
+      "tokens_per_s": 102.15,
+      "finish_reason": "length",
+      "text": "电机轴承温度高（ERR02）和异常的温度分布（histograms异常）可能是由多种因素引起的，包括但不限于过载、润滑不良、轴承磨损、环境温度变化等。处理这些问题时，需要综合考虑设备的运行状态、环境条件以及可能的故障原因。以下是一些基本的处理步骤：\n\n1. **检查设备运行状态**：首先确认电机是否在正常负载范围内运行。如果负载过大，应考虑调整负载或优化设备使用。\n\n2. **检查润滑情况**：确保电机轴承得到适当的润滑。如果润滑不足或润滑剂类型不正确，可能会导致",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4634,
+      "samples": 7,
+      "prompt": "电机轴承温度高ERR02 histograms异常怎么处理？",
+      "critical_expected": [
+        "ERR02"
+      ],
+      "critical_kept": [
+        "ERR02"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 55.6,
+      "total_ms": 1286.1,
+      "out_tokens": 128,
+      "tokens_per_s": 103.21,
+      "finish_reason": "length",
+      "text": "KM1接触器合闸后QF2跳闸，这可能意味着系统检测到了某种异常情况，并采取了保护措施。在这种情况下，首要的安全步骤是确保系统安全，避免进一步的危险操作。以下是一些基本的安全步骤：\n\n1. **检查QF2跳闸的原因**：首先需要确定QF2跳闸的具体原因。这可能需要查阅设备的操作手册，了解QF2跳闸的触发条件。通常，跳闸可能是由于过载、短路、过电压或其他保护机制触发。\n\n2. **断开电源**：在确认QF2跳闸的原因",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4634,
+      "samples": 7,
+      "prompt": "KM1接触器合闸后QF2跳闸，安全步骤是什么？",
+      "critical_expected": [
+        "KM1",
+        "QF2"
+      ],
+      "critical_kept": [
+        "KM1",
+        "QF2"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 86.5,
+      "total_ms": 1347.6,
+      "out_tokens": 128,
+      "tokens_per_s": 100.71,
+      "finish_reason": "length",
+      "text": "KM1接触器合闸后QF2跳闸，这可能意味着系统检测到了某种异常情况，并采取了保护措施。在这种情况下，采取安全步骤的首要目标是确保设备和人员的安全。以下是一些基本的安全步骤：\n\n1. **检查QF2跳闸的原因**：首先需要确定QF2跳闸的具体原因。这可能需要查看QF2跳闸的记录，检查相关的报警信息，以及查看系统日志。\n\n2. **隔离故障设备**：如果QF2跳闸是由于某个特定的设备或电路引起的，应立即隔离该设备或电路",
+      "peak_used_mib": 4634,
+      "baseline_used_mib": 4625,
+      "samples": 7,
+      "prompt": "KM1接触器合闸后QF2跳闸，安全步骤是什么？",
+      "critical_expected": [
+        "KM1",
+        "QF2"
+      ],
+      "critical_kept": [
+        "KM1",
+        "QF2"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 83.5,
+      "total_ms": 1315.4,
+      "out_tokens": 128,
+      "tokens_per_s": 103.09,
+      "finish_reason": "length",
+      "text": "KM1接触器合闸后QF2跳闸，这可能意味着系统检测到了某种异常情况，并采取了保护措施。在这种情况下，采取安全步骤的首要目标是确保设备和人员的安全。以下是一些基本的安全步骤：\n\n1. **检查QF2跳闸的原因**：首先需要确定QF2跳闸的具体原因。这可能需要查看QF2跳闸的记录，检查相关的报警信息，以及查看系统日志。\n\n2. **隔离故障设备**：如果QF2跳闸是由于某个特定的设备或电路引起的，应立即隔离该设备或电路",
+      "peak_used_mib": 4633,
+      "baseline_used_mib": 4633,
+      "samples": 7,
+      "prompt": "KM1接触器合闸后QF2跳闸，安全步骤是什么？",
+      "critical_expected": [
+        "KM1",
+        "QF2"
+      ],
+      "critical_kept": [
+        "KM1",
+        "QF2"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 70.2,
+      "total_ms": 1335.1,
+      "out_tokens": 128,
+      "tokens_per_s": 100.4,
+      "finish_reason": "length",
+      "text": "液压站压力突然下降至0.4MPa，这可能意味着系统中的压力调节阀、压力传感器、压力表或相关控制部件出现了问题。备件型号需要根据具体的问题进行确定，因此，我需要更多的信息来准确回答您的问题。例如，您能告诉我具体是哪个部件出现了问题吗？是压力调节阀、压力传感器还是其他部件？此外，您能提供该液压站的型号和制造商信息吗？这些信息对于确定合适的备件型号非常重要。\n\n一般来说，如果压力调节阀出现问题，可能需要更换压力调节阀；如果压力传感器出现问题，可能需要更换压力",
+      "peak_used_mib": 4633,
+      "baseline_used_mib": 4628,
+      "samples": 7,
+      "prompt": "液压站压力0.4MPa掉压，备件型号是什么？",
+      "critical_expected": [
+        "0.4MPa"
+      ],
+      "critical_kept": [
+        "0.4MPa"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 62.5,
+      "total_ms": 1100.5,
+      "out_tokens": 108,
+      "tokens_per_s": 103.08,
+      "finish_reason": "stop",
+      "text": "液压站压力突然下降至0.4MPa，这可能意味着系统中的压力调节阀、压力传感器、压力表或相关控制部件出现了问题。备件型号需要根据具体的问题进行确定，因此，我需要更多的信息来准确回答您的问题。例如，您能告诉我具体是哪个部件出现了问题吗？液压站的类型（例如，是用于举升、制动、还是其他应用的）？还有，您能提供更详细的信息吗？这样我才能更准确地帮助您。",
+      "peak_used_mib": 4628,
+      "baseline_used_mib": 4628,
+      "samples": 6,
+      "prompt": "液压站压力0.4MPa掉压，备件型号是什么？",
+      "critical_expected": [
+        "0.4MPa"
+      ],
+      "critical_kept": [
+        "0.4MPa"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 52.5,
+      "total_ms": 1141.3,
+      "out_tokens": 108,
+      "tokens_per_s": 98.27,
+      "finish_reason": "stop",
+      "text": "液压站压力突然下降至0.4MPa，这可能意味着系统中的压力调节阀、压力传感器、压力表或相关控制部件出现了问题。备件型号需要根据具体的问题进行确定，因此，我需要更多的信息来准确回答您的问题。例如，您能告诉我具体是哪个部件出现了问题吗？液压站的类型（例如，是用于举升、制动、还是其他应用的）？还有，您能提供更详细的信息吗？这样我才能更准确地帮助您。",
+      "peak_used_mib": 4632,
+      "baseline_used_mib": 4631,
+      "samples": 6,
+      "prompt": "液压站压力0.4MPa掉压，备件型号是什么？",
+      "critical_expected": [
+        "0.4MPa"
+      ],
+      "critical_kept": [
+        "0.4MPa"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 75.9,
+      "total_ms": 1331.9,
+      "out_tokens": 128,
+      "tokens_per_s": 101.11,
+      "finish_reason": "length",
+      "text": "在进行10kV配电柜的检修工作时，为了确保操作安全，防止意外触电或设备损坏，必须严格遵循安全操作程序。LOTO（Lockout/Tagout）是一种防止意外启动或操作设备的安全程序，它包括锁定和上锁两个步骤。以下是进行10kV配电柜检修时可能需要执行的LOTO步骤：\n\n1. **识别潜在风险**：首先，需要识别在进行10kV配电柜检修过程中可能遇到的所有潜在风险，包括但不限于电气故障、机械故障、触电风险等。\n\n2. **制定安全计划**：",
+      "peak_used_mib": 4632,
+      "baseline_used_mib": 4631,
+      "samples": 7,
+      "prompt": "10kV配电柜检修需要执行哪些LOTO步骤？",
+      "critical_expected": [
+        "LOTO",
+        "10kV"
+      ],
+      "critical_kept": [
+        "LOTO",
+        "10kV"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 62.9,
+      "total_ms": 1282.9,
+      "out_tokens": 128,
+      "tokens_per_s": 104.1,
+      "finish_reason": "length",
+      "text": "在进行10kV配电柜的检修工作时，为了确保操作安全，防止意外触电或设备损坏，必须严格遵循安全操作程序。LOTO（Lockout/Tagout）是一种防止意外启动或操作设备的安全程序，它包括锁定和上锁两个步骤。以下是进行10kV配电柜检修时可能需要执行的LOTO步骤：\n\n1. **识别潜在风险**：首先，需要识别在检修过程中可能遇到的所有潜在风险，包括但不限于电气故障、机械故障、化学物质泄漏等。\n\n2. **制定安全计划**：基于识别的风险，制定详细的检修",
+      "peak_used_mib": 4627,
+      "baseline_used_mib": 4618,
+      "samples": 7,
+      "prompt": "10kV配电柜检修需要执行哪些LOTO步骤？",
+      "critical_expected": [
+        "LOTO",
+        "10kV"
+      ],
+      "critical_kept": [
+        "LOTO",
+        "10kV"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 72.5,
+      "total_ms": 1307.9,
+      "out_tokens": 128,
+      "tokens_per_s": 102.8,
+      "finish_reason": "length",
+      "text": "在进行10kV配电柜的检修工作时，为了确保操作安全，防止意外触电或设备损坏，必须严格遵循安全操作程序。LOTO（Lockout/Tagout）是一种防止意外启动或操作设备的安全程序，它包括锁定和上锁两个步骤。以下是进行10kV配电柜检修时可能需要执行的LOTO步骤：\n\n1. **识别潜在风险**：首先，需要识别在检修过程中可能遇到的所有潜在风险，包括但不限于电气故障、机械故障、化学物质泄漏等。\n\n2. **制定安全计划**：基于识别的风险，制定详细的检修",
+      "peak_used_mib": 4618,
+      "baseline_used_mib": 4618,
+      "samples": 7,
+      "prompt": "10kV配电柜检修需要执行哪些LOTO步骤？",
+      "critical_expected": [
+        "LOTO",
+        "10kV"
+      ],
+      "critical_kept": [
+        "LOTO",
+        "10kV"
+      ]
+    }
+  ],
+  "proxy_baseline": {
+    "quant_center": {
+      "proxy_tokens_per_s": 27.8,
+      "proxy_first_token_ms": 220.0,
+      "proxy_wall_clock_ms": 3265.6,
+      "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+    },
+    "quant_edge14": {
+      "proxy_tokens_per_s": 55.6,
+      "proxy_first_token_ms": 110.0,
+      "proxy_wall_clock_ms": 1633.5,
+      "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+    },
+    "quant_edge7": {
+      "proxy_tokens_per_s": 100.0,
+      "proxy_first_token_ms": 65.0,
+      "proxy_wall_clock_ms": 928.6,
+      "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+    }
+  },
+  "honesty": {
+    "measured": "TTFT / tokens_per_s / VRAM 均为真实端点实测",
+    "not_measured": "并发吞吐、72B/14B 大模型性能未覆盖（本机 8GB 显存）",
+    "proxy_baseline": "来自 test/data/wo4_model_bench.json，原样引用未改写"
+  }
+}

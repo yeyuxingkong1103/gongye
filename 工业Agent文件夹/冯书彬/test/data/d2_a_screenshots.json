@@ -1,0 +1,31 @@
+{
+  "shots": [
+    {
+      "file": "129-D2-产品真实库后端接入总览.png",
+      "bytes": 79981
+    },
+    {
+      "file": "130-D2-真实MilvusNeo4j双轨三集.png",
+      "bytes": 72856
+    },
+    {
+      "file": "131-D2-隔离自清理与历史守门.png",
+      "bytes": 76660
+    },
+    {
+      "file": "132-T12-本地CI门禁真实结果.png",
+      "bytes": 71095
+    },
+    {
+      "file": "133-A类T10-T15真实可实现性矩阵.png",
+      "bytes": 96549
+    },
+    {
+      "file": "134-全量缺陷清单与优化候选.png",
+      "bytes": 114034
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "facts_ref": "t09_d2_product_integration/t12_local_ci_gate"
+}

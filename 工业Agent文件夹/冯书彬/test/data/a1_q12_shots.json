@@ -1,0 +1,18 @@
+{
+  "pages": [
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\a1-q12-probe.html",
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\a1-q12-ragas.html"
+  ],
+  "shots": [
+    {
+      "file": "116-Q12-密钥三项探测.png",
+      "bytes": 61944
+    },
+    {
+      "file": "117-Q12-Ragas冒烟结果.png",
+      "bytes": 56294
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

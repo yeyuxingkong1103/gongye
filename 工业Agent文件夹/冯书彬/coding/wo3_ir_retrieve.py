@@ -140,10 +140,15 @@ class RRFMerger:
 class HybridRetriever:
     """统一检索服务：Query 改写结果 → 双路并发 → RRF → Reranker。"""
 
-    def __init__(self, chunks: List[Dict]) -> None:
-        """初始化检索引擎。"""
+    def __init__(self, chunks: List[Dict], dense_backend=None) -> None:
+        """初始化检索引擎。
+
+        参数 chunks: anchor 切块；dense_backend: 可选真实向量后端
+        （None = 内存穷举代理，保持既有行为逐字不变；由 wo3_real_backends
+        的 RealBackendFactory 注入时走真实 Milvus HNSW ANN）。
+        """
         self.bm25 = BM25Index(chunks)
-        self.dense = DenseIndex(chunks)
+        self.dense = dense_backend if dense_backend is not None else DenseIndex(chunks)
         self.merger = RRFMerger()
         self.latencies: List[float] = []
 

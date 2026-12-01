@@ -1,0 +1,66 @@
+{
+  "schema": "t12.local_ci_gate/v1",
+  "generated_at": "2026-12-01T18:14:43",
+  "scope": "A6 本地可闭环部分：CI 门禁只读校验（非平台 CI）",
+  "checks": {
+    "compile_all": true,
+    "line_limit": true,
+    "baseline_unchanged": true,
+    "default_zero_regression": true,
+    "quality_gate_verdict_pass": true
+  },
+  "verdict": "PASS",
+  "compile": {
+    "total": 68,
+    "passed": 68,
+    "failed": [],
+    "ok": true
+  },
+  "line_limit": {
+    "limit": 300,
+    "checked": 69,
+    "over_limit": [],
+    "max_lines": 300,
+    "ok": true
+  },
+  "baseline_guard": {
+    "unchanged": true,
+    "files": {
+      "p0_graph_query_eval_result.json": true,
+      "wo3_ir_result.json": true,
+      "wo5_gate_result.json": true,
+      "s1_milvus_retest.json": true,
+      "s2_neo4j_retest.json": true
+    },
+    "count": 5
+  },
+  "default_regression": {
+    "engine": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J",
+    "records_equal": true,
+    "main_accuracy": 1.0,
+    "dense_is_proxy": true,
+    "hit_at_3": 0.96,
+    "ir_baseline": 0.96,
+    "ir_equal": true,
+    "ok": true
+  },
+  "platform": {
+    "git_remote_configured": false,
+    "github_workflows_dir": false,
+    "workflow_files": [],
+    "quality_gate_definition_exists": true,
+    "platform_ci_executed_here": false,
+    "note": "本地门禁可真实运行；GitHub Actions / 分支保护 / PR 检查 需远程仓库与平台授权，本机无法真实触发"
+  },
+  "existing_gate": {
+    "verdict": "PASS",
+    "reasons": [
+      "所有质量指标达标，允许进入发布流程"
+    ]
+  },
+  "boundaries": [
+    "全部检查只读或写自身状态文件，不覆盖任何既有基线 JSON",
+    "本地门禁真实运行；平台 CI / 分支保护 / PR 门禁未闭环，如实标注",
+    "门禁阈值仍为既有代理口径（answer_relevance 等），重校准待真实 Ragas 资源"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "schema": "a3.capability_probe/v1",
+  "generated_at": "2026-12-01T13:16:01",
+  "scope": "T09 第一子步：仅探真实能力，不接入产品代码",
+  "milvus": {
+    "endpoint": "http://127.0.0.1:19531",
+    "instance": "rag-milvus / milvusdb:milvus:v2.5.4",
+    "healthz": {
+      "http": 200,
+      "body": {
+        "state": "OK",
+        "detail": [
+          {
+            "name": "rootcoord",
+            "code": 1
+          },
+          {
+            "name": "datacoord",
+            "code": 1
+          },
+          {
+            "name": "indexcoord",
+            "code": 1
+          },
+          {
+            "name": "querycoord",
+            "code": 1
+          },
+          {
+            "name": "querynode",
+            "code": 1
+          },
+          {
+            "name": "datanode",
+            "code": 1
+          },
+          {
+            "name": "indexnode",
+            "code": 1
+          },
+          {
+            "name": "proxy",
+            "code": 1
+          }
+        ]
+      }
+    },
+    "collections": [
+      "rag_chunks",
+      "rag_kbs",
+      "rag_docs",
+      "rag_memories"
+    ],
+    "hnsw": {
+      "collection": "t09_probe_cap",
+      "steps": [
+        {
+          "step": "create_hnsw",
+          "http": 200,
+          "code": 0,
+          "body": {
+            "code": 0,
+            "data": {}
+          }
+        },
+        {
+          "step": "insert_5",
+          "http": 200,
+          "code": 0,
+          "body": {
+            "code": 0,
+            "cost": 0,
+            "data": {
+              "insertCount": 5,
+              "insertIds": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          }
+        },
+        {
+          "step": "ann_search",
+          "http": 200,
+          "code": 0,
+          "body": {
+            "code": 0,
+            "cost": 0,
+            "data": [
+              {
+                "distance": 1,
+                "id": 0,
+                "txt": "chunk-0"
+              },
+              {
+                "distance": 0,
+                "id": 2,
+                "txt": "chunk-2"
+              },
+              {
+                "distance": 0,
+                "id": 1,
+                "txt": "chunk-1"
+              }
+            ]
+          }
+        },
+        {
+          "step": "drop_self",
+          "http": 200,
+          "code": 0,
+          "body": {
+            "code": 0,
+            "data": {}
+          }
+        }
+      ],
+      "cleaned": true,
+      "top3": [
+        {
+          "id": 0,
+          "distance": 1,
+          "txt": "chunk-0"
+        },
+        {
+          "id": 2,
+          "distance": 0,
+          "txt": "chunk-2"
+        },
+        {
+          "id": 1,
+          "distance": 0,
+          "txt": "chunk-1"
+        }
+      ]
+    },
+    "available": true
+  },
+  "neo4j": {
+    "image": "neo4j:5-community",
+    "http_port": 7475,
+    "bolt_port": 7688,
+    "container": "t09_neo4j_probe",
+    "ensure": {
+      "rc": 0,
+      "container_id": "8d9d665d4c6957e88a3c8473"
+    },
+    "ready": {
+      "ready": true,
+      "attempt": 3
+    },
+    "load": {
+      "cypher_lines": 131,
+      "submitted_ok": 131,
+      "batch_errors": [],
+      "source": "design\\wo3_knowledge_graph.cypher"
+    },
+    "query": {
+      "errors": [],
+      "results": {
+        "rel_distribution": [
+          [
+            "HAS_ROOT_CAUSE",
+            50
+          ],
+          [
+            "PREVENT_BY",
+            31
+          ],
+          [
+            "REPAIR_BY",
+            50
+          ]
+        ],
+        "nodes": 183,
+        "relations": 131,
+        "err04_cause": "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。",
+        "multi_hop": [
+          [
+            1,
+            "HAS_ROOT_CAUSE",
+            "接线盒密封失效进水受潮，绕组相间短路。"
+          ],
+          [
+            2,
+            "HAS_ROOT_CAUSE",
+            "拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。"
+          ],
+          [
+            1,
+            "PREVENT_BY",
+            "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+          ]
+        ]
+      }
+    },
+    "cleanup": {
+      "removed": true,
+      "label_verified": true
+    },
+    "available": true
+  },
+  "proxy_baseline": {
+    "vectordb_proxy": true,
+    "graph_proxy": true,
+    "ir_hybrid_hit_at_3": 0.96,
+    "graph_engine": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J",
+    "graph_main_accuracy": 1.0,
+    "graph_nodes_in_source": "183 entities",
+    "graph_facts_in_source": "131 facts",
+    "limitations": [
+      "无真实 Neo4j / Cypher；查询为内存倒排代理",
+      "主集由 facts 自身生成，用于检验查询链路正确性与不编造，不代表真实自然语言问答"
+    ]
+  },
+  "verdict": "REAL_CAPABILITY_AVAILABLE",
+  "boundaries": [
+    "Milvus 使用他人 rag-stack 项目的 rag-milvus 实例，仅做隔离临时 collection 并自清理",
+    "Neo4j 为本探针一次性隔离容器，测完自清理；既有 medical-neo4j 等容器零触碰",
+    "代理指标（Top-3 96% / 关系查询 1.0）不可等同真实 Milvus/Neo4j 生产结论",
+    "本轮未把产品检索器 / 图谱评测器接到真实库，接入重测为下一子步"
+  ]
+}

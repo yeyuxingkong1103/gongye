@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "http://127.0.0.1:8899/",
+    "http://127.0.0.1:8899/?demo_token=iPA90YZv2NfECvnIUYFyu4EETQGJbI6xRQKJjCBWW2k#/diagnosis",
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\runtime-overview.html",
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\runtime-boundary.html"
+  ],
+  "token_obtained": true,
+  "shots": [
+    {
+      "file": "135-真实前端-登录页.png",
+      "bytes": 361278
+    },
+    {
+      "file": "136-真实前端-诊断工作台.png",
+      "bytes": 59752
+    },
+    {
+      "file": "137-运行时核验总览.png",
+      "bytes": 77819
+    },
+    {
+      "file": "138-可测试范围与边界.png",
+      "bytes": 80631
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

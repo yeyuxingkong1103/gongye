@@ -1,0 +1,25 @@
+{
+  "engine": "ollama",
+  "unloaded_before": [
+    "qwen2.5:3b"
+  ],
+  "device_baseline_mib": 2560,
+  "device_total_mib": 8188,
+  "models": [
+    {
+      "model": "qwen2.5:3b",
+      "device_used_mib": 4809,
+      "engine_size_vram_mib": 2063,
+      "engine_size_bytes": 2163568803,
+      "ok": true
+    },
+    {
+      "model": "qwen25-7b:latest",
+      "device_used_mib": 7473,
+      "engine_size_vram_mib": 4910,
+      "engine_size_bytes": 5148633988,
+      "ok": true
+    }
+  ],
+  "note": "device_used_mib 含驱动/桌面占用；engine_size_vram_mib 为引擎自报权重驻留"
+}

@@ -1,0 +1,49 @@
+{
+  "key_present": true,
+  "base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "models": {
+    "http": 200,
+    "ok": true,
+    "model_count": 192,
+    "embedding_models": [
+      "qwen3.7-text-embedding-flash",
+      "qwen3.7-text-embedding"
+    ],
+    "sample_models": [
+      "stepfun/step-5",
+      "qwen3-coder-flash-2025-07-28",
+      "qwen-deep-research",
+      "qwen-flash-2025-07-28",
+      "gui-plus-2026-02-26",
+      "tongyi-intent-detect-v3",
+      "qwen-plus-character",
+      "qwen-doc-turbo",
+      "qwen4-max",
+      "Xing/Xing4.1-Preview",
+      "kimi-k3.1-pro",
+      "antdigital/Ling-3.1-flash"
+    ]
+  },
+  "chat": {
+    "http": 400,
+    "ok": false,
+    "model": "qwen-flash-2025-07-28",
+    "error_code": "Arrearage",
+    "error_type": "Arrearage",
+    "error_message": "Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment"
+  },
+  "embedding": {
+    "http": 200,
+    "ok": true,
+    "model": "qwen3.7-text-embedding-flash",
+    "dim": 1024,
+    "usage": {
+      "prompt_tokens": 17,
+      "total_tokens": 17
+    },
+    "error_code": null,
+    "error_message": ""
+  },
+  "verdict": "EMBEDDING_ONLY",
+  "note": "verdict=RAGAS_LLM_READY 才可用 Ragas 生产口径；EMBEDDING_ONLY 表示仅嵌入可用、LLM 评判器不可用"
+}

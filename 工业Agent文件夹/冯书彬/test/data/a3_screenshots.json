@@ -1,0 +1,178 @@
+{
+  "shots": [
+    {
+      "file": "121-A3-真实能力探测总览.png",
+      "bytes": 86759
+    },
+    {
+      "file": "122-A3-代理口径与真实图数据对照.png",
+      "bytes": 94347
+    },
+    {
+      "file": "123-A3-隔离边界与待决策.png",
+      "bytes": 108410
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "facts": {
+    "verdict": "REAL_CAPABILITY_AVAILABLE",
+    "generated_at": "2026-12-01T13:16:01",
+    "m_endpoint": "http://127.0.0.1:19531",
+    "m_health": 200,
+    "m_cols": [
+      "rag_chunks",
+      "rag_kbs",
+      "rag_docs",
+      "rag_memories"
+    ],
+    "m_steps": [
+      {
+        "step": "create_hnsw",
+        "http": 200,
+        "code": 0,
+        "body": {
+          "code": 0,
+          "data": {}
+        }
+      },
+      {
+        "step": "insert_5",
+        "http": 200,
+        "code": 0,
+        "body": {
+          "code": 0,
+          "cost": 0,
+          "data": {
+            "insertCount": 5,
+            "insertIds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        }
+      },
+      {
+        "step": "ann_search",
+        "http": 200,
+        "code": 0,
+        "body": {
+          "code": 0,
+          "cost": 0,
+          "data": [
+            {
+              "distance": 1,
+              "id": 0,
+              "txt": "chunk-0"
+            },
+            {
+              "distance": 0,
+              "id": 2,
+              "txt": "chunk-2"
+            },
+            {
+              "distance": 0,
+              "id": 1,
+              "txt": "chunk-1"
+            }
+          ]
+        }
+      },
+      {
+        "step": "drop_self",
+        "http": 200,
+        "code": 0,
+        "body": {
+          "code": 0,
+          "data": {}
+        }
+      }
+    ],
+    "m_cleaned": true,
+    "m_top3": [
+      {
+        "id": 0,
+        "distance": 1,
+        "txt": "chunk-0"
+      },
+      {
+        "id": 2,
+        "distance": 0,
+        "txt": "chunk-2"
+      },
+      {
+        "id": 1,
+        "distance": 0,
+        "txt": "chunk-1"
+      }
+    ],
+    "m_ok": true,
+    "n_ok": true,
+    "n_image": "neo4j:5-community",
+    "n_ports": "7475/7688",
+    "n_ready": true,
+    "n_lines": 131,
+    "n_oklines": 131,
+    "n_errors": [],
+    "n_cleanup": {
+      "removed": true,
+      "label_verified": true
+    },
+    "n_nodes": 183,
+    "n_rels": 131,
+    "n_dist": [
+      [
+        "HAS_ROOT_CAUSE",
+        50
+      ],
+      [
+        "PREVENT_BY",
+        31
+      ],
+      [
+        "REPAIR_BY",
+        50
+      ]
+    ],
+    "n_cause": "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。",
+    "n_hops": [
+      [
+        1,
+        "HAS_ROOT_CAUSE",
+        "接线盒密封失效进水受潮，绕组相间短路。"
+      ],
+      [
+        2,
+        "HAS_ROOT_CAUSE",
+        "拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。"
+      ],
+      [
+        1,
+        "PREVENT_BY",
+        "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+      ]
+    ],
+    "proxy": {
+      "vectordb_proxy": true,
+      "graph_proxy": true,
+      "ir_hybrid_hit_at_3": 0.96,
+      "graph_engine": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J",
+      "graph_main_accuracy": 1.0,
+      "graph_nodes_in_source": "183 entities",
+      "graph_facts_in_source": "131 facts",
+      "limitations": [
+        "无真实 Neo4j / Cypher；查询为内存倒排代理",
+        "主集由 facts 自身生成，用于检验查询链路正确性与不编造，不代表真实自然语言问答"
+      ]
+    },
+    "boundaries": [
+      "Milvus 使用他人 rag-stack 项目的 rag-milvus 实例，仅做隔离临时 collection 并自清理",
+      "Neo4j 为本探针一次性隔离容器，测完自清理；既有 medical-neo4j 等容器零触碰",
+      "代理指标（Top-3 96% / 关系查询 1.0）不可等同真实 Milvus/Neo4j 生产结论",
+      "本轮未把产品检索器 / 图谱评测器接到真实库，接入重测为下一子步"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html><html lang='zh-CN'><head><meta charset='utf-8'><style>
+body{margin:0;padding:26px 30px;background:#f5f7fb;color:#1b2436;
+ font-family:'Microsoft YaHei','Segoe UI',sans-serif;font-size:14px}
+h1{font-size:22px;margin:0 0 6px;color:#12305e}
+.sub{color:#5a6a85;font-size:13px;margin-bottom:18px}
+.card{background:#fff;border:1px solid #dfe6f0;border-radius:10px;
+ padding:16px 18px;margin-bottom:14px}
+.grid{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.metric{flex:1;min-width:150px;background:#fff;border:1px solid #dfe6f0;
+ border-radius:10px;padding:12px 14px}
+.metric .k{color:#5a6a85;font-size:12px}
+.metric .v{font-size:22px;font-weight:700;color:#12305e;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid #dfe6f0;padding:8px 10px;text-align:left;
+ vertical-align:top;font-size:13px}
+th{background:#eef3fb;color:#12305e;font-weight:600}
+tr:nth-child(even) td{background:#fafbfe}
+.tag{display:inline-block;padding:2px 9px;border-radius:11px;
+ font-size:12px;font-weight:600}
+.ok{background:#e3f4e9;color:#177245}
+.bad{background:#fdeaea;color:#b42318}
+.warn{background:#fff4dd;color:#8a5b00}
+.info{background:#e8eefb;color:#21418b}
+.note{background:#fff8e6;border-left:4px solid #e0a800;
+ padding:10px 14px;font-size:13px;color:#5c4400}
+code{font-family:Consolas,monospace;font-size:12px;color:#334}
+.foot{color:#8492a8;font-size:12px;margin-top:10px}
+</style></head><body><h1>工单04 TC5-07 灰度三阶段 · 关键步骤</h1><div class='sub'>任务5 压测监控发布 ｜ 用例编号 W04-TC5-07 ｜ 按用例顺序逐项执行</div><div class='grid'><div class='metric'><div class='k'>用例编号</div><div class='v'>W04-TC5-07</div></div><div class='metric'><div class='k'>所属工单</div><div class='v'>工单04</div></div><div class='metric'><div class='k'>执行序号</div><div class='v'>69 / 76</div></div><div class='metric'><div class='k'>本用例结论</div><div class='v'>PASS</div></div></div><div class='card'><h2>测试步骤（按顺序逐项执行）</h2><table><tr><th>#</th><th>步骤</th><th>状态</th><th>真实输出</th></tr><tr><td>1</td><td>1 证据文件存在性检查</td><td><span class='tag ok'>完成</span></td><td><code>全部存在: wo4_release_result.json</code></td></tr><tr><td>2</td><td>2 运行 wo4_release.py</td><td><span class='tag ok'>完成</span></td><td><code>rc=0 耗时=0.328s 本用例首次真实执行 | stdout=WO4-TASK5 RELEASE gray: True rollback: True duration: 0.061 s</code></td></tr><tr><td>3</td><td>3 证据 JSON 加载解析</td><td><span class='tag ok'>完成</span></td><td><code>已解析 1 份: wo4_release_result.json</code></td></tr><tr><td>4</td><td>4 实测指标取数</td><td><span class='tag ok'>完成</span></td><td><code>共 2 项，见「最终结果」页</code></td></tr><tr><td>5</td><td>5 核对预期结果</td><td><span class='tag ok'>完成</span></td><td><code>check=len(d0[&#x27;gray&#x27;][&#x27;stages&#x27;])==3 and all(x[&#x27;passed&#x27;] is True for x in d0[&#x27;gray&#x27;][&#x27;stages&#x27;]) → 满足</code></td></tr><tr><td>6</td><td>6 单用例结论与证据页</td><td><span class='tag ok'>完成</span></td><td><code>verdict=PASS</code></td></tr></table></div><div class='card'><b>证据文件：</b><code>wo4_release_result.json</code><br><b>执行入口：</b><code>wo4_release.py</code><br><b>预期：</b>全通过</div><div class='foot'>工单03–05 全量回归 · 本页数据来自本轮真实执行结果 test/data/wo3_05_regression.json</div></body></html>

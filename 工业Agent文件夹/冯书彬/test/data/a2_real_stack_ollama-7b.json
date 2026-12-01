@@ -1,0 +1,347 @@
+{
+  "summary": {
+    "engine": "ollama-7b",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "qwen25-7b:latest",
+    "repeats": 3,
+    "out_tokens": 12,
+    "endpoint_ok": true,
+    "endpoint_models": [
+      "qwen2.5vl:3b",
+      "qwen25-7b:latest",
+      "qwen2.5:3b",
+      "bge-m3:latest"
+    ],
+    "endpoint_error": null,
+    "requests_ok": 15,
+    "requests_total": 15,
+    "ttft_ms_p50": 77.2,
+    "ttft_ms_min": 52.6,
+    "tokens_per_s_p50": 49.22,
+    "vram_peak_mib": 7685,
+    "vram_baseline_mib": 2433,
+    "critical_tokens_kept": "18/21",
+    "truncated_requests": 15
+  },
+  "rows": [
+    {
+      "ok": true,
+      "ttft_ms": 5370.2,
+      "total_ms": 5655.4,
+      "out_tokens": 12,
+      "tokens_per_s": 38.57,
+      "finish_reason": "length",
+      "text": "港口门机起升制动ERR04报警通常表示",
+      "peak_used_mib": 7645,
+      "baseline_used_mib": 2433,
+      "samples": 27,
+      "prompt": "港口门机起升制动ERR04报警，如何排查？",
+      "critical_expected": [
+        "ERR04"
+      ],
+      "critical_kept": [
+        "ERR04"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 61.2,
+      "total_ms": 293.1,
+      "out_tokens": 12,
+      "tokens_per_s": 47.43,
+      "finish_reason": "length",
+      "text": "港口门机起升制动ERR04报警通常表示",
+      "peak_used_mib": 7676,
+      "baseline_used_mib": 7654,
+      "samples": 2,
+      "prompt": "港口门机起升制动ERR04报警，如何排查？",
+      "critical_expected": [
+        "ERR04"
+      ],
+      "critical_kept": [
+        "ERR04"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 88.7,
+      "total_ms": 301.5,
+      "out_tokens": 12,
+      "tokens_per_s": 51.69,
+      "finish_reason": "length",
+      "text": "港口门机起升制动ERR04报警通常表示",
+      "peak_used_mib": 7677,
+      "baseline_used_mib": 7677,
+      "samples": 2,
+      "prompt": "港口门机起升制动ERR04报警，如何排查？",
+      "critical_expected": [
+        "ERR04"
+      ],
+      "critical_kept": [
+        "ERR04"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 82.4,
+      "total_ms": 297.2,
+      "out_tokens": 12,
+      "tokens_per_s": 51.21,
+      "finish_reason": "length",
+      "text": "电机轴承温度高和ERR02 histograms异常通常是工业",
+      "peak_used_mib": 7677,
+      "baseline_used_mib": 7677,
+      "samples": 2,
+      "prompt": "电机轴承温度高ERR02 histograms异常怎么处理？",
+      "critical_expected": [
+        "ERR02"
+      ],
+      "critical_kept": [
+        "ERR02"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 57.1,
+      "total_ms": 268.5,
+      "out_tokens": 12,
+      "tokens_per_s": 52.03,
+      "finish_reason": "length",
+      "text": "电机轴承温度高和ERR02 histograms异常通常是工业",
+      "peak_used_mib": 7685,
+      "baseline_used_mib": 7685,
+      "samples": 2,
+      "prompt": "电机轴承温度高ERR02 histograms异常怎么处理？",
+      "critical_expected": [
+        "ERR02"
+      ],
+      "critical_kept": [
+        "ERR02"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 54.2,
+      "total_ms": 279.2,
+      "out_tokens": 12,
+      "tokens_per_s": 48.89,
+      "finish_reason": "length",
+      "text": "电机轴承温度高和ERR02 histograms异常通常是工业",
+      "peak_used_mib": 7685,
+      "baseline_used_mib": 7661,
+      "samples": 2,
+      "prompt": "电机轴承温度高ERR02 histograms异常怎么处理？",
+      "critical_expected": [
+        "ERR02"
+      ],
+      "critical_kept": [
+        "ERR02"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 88.0,
+      "total_ms": 308.2,
+      "out_tokens": 12,
+      "tokens_per_s": 49.95,
+      "finish_reason": "length",
+      "text": "KM1接触器合闸后QF2跳闸",
+      "peak_used_mib": 7664,
+      "baseline_used_mib": 7661,
+      "samples": 2,
+      "prompt": "KM1接触器合闸后QF2跳闸，安全步骤是什么？",
+      "critical_expected": [
+        "KM1",
+        "QF2"
+      ],
+      "critical_kept": [
+        "KM1",
+        "QF2"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 61.9,
+      "total_ms": 287.9,
+      "out_tokens": 12,
+      "tokens_per_s": 48.67,
+      "finish_reason": "length",
+      "text": "KM1接触器合闸后导致QF2跳",
+      "peak_used_mib": 7662,
+      "baseline_used_mib": 7662,
+      "samples": 2,
+      "prompt": "KM1接触器合闸后QF2跳闸，安全步骤是什么？",
+      "critical_expected": [
+        "KM1",
+        "QF2"
+      ],
+      "critical_kept": [
+        "KM1",
+        "QF2"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 52.6,
+      "total_ms": 276.1,
+      "out_tokens": 12,
+      "tokens_per_s": 49.22,
+      "finish_reason": "length",
+      "text": "KM1接触器合闸后导致QF2跳",
+      "peak_used_mib": 7658,
+      "baseline_used_mib": 7648,
+      "samples": 2,
+      "prompt": "KM1接触器合闸后QF2跳闸，安全步骤是什么？",
+      "critical_expected": [
+        "KM1",
+        "QF2"
+      ],
+      "critical_kept": [
+        "KM1",
+        "QF2"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 77.4,
+      "total_ms": 303.2,
+      "out_tokens": 12,
+      "tokens_per_s": 48.72,
+      "finish_reason": "length",
+      "text": "您提到的“液压站压力0.4MPa",
+      "peak_used_mib": 7628,
+      "baseline_used_mib": 7628,
+      "samples": 2,
+      "prompt": "液压站压力0.4MPa掉压，备件型号是什么？",
+      "critical_expected": [
+        "0.4MPa"
+      ],
+      "critical_kept": [
+        "0.4MPa"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 62.2,
+      "total_ms": 288.8,
+      "out_tokens": 12,
+      "tokens_per_s": 48.54,
+      "finish_reason": "length",
+      "text": "您提到的“液压站压力0.4MPa",
+      "peak_used_mib": 7628,
+      "baseline_used_mib": 7628,
+      "samples": 2,
+      "prompt": "液压站压力0.4MPa掉压，备件型号是什么？",
+      "critical_expected": [
+        "0.4MPa"
+      ],
+      "critical_kept": [
+        "0.4MPa"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 93.9,
+      "total_ms": 320.2,
+      "out_tokens": 12,
+      "tokens_per_s": 48.61,
+      "finish_reason": "length",
+      "text": "您提到的“液压站压力0.4MPa",
+      "peak_used_mib": 7623,
+      "baseline_used_mib": 7617,
+      "samples": 2,
+      "prompt": "液压站压力0.4MPa掉压，备件型号是什么？",
+      "critical_expected": [
+        "0.4MPa"
+      ],
+      "critical_kept": [
+        "0.4MPa"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 83.1,
+      "total_ms": 306.0,
+      "out_tokens": 12,
+      "tokens_per_s": 49.35,
+      "finish_reason": "length",
+      "text": "在进行10kV配电柜检修时，为了",
+      "peak_used_mib": 7617,
+      "baseline_used_mib": 7617,
+      "samples": 2,
+      "prompt": "10kV配电柜检修需要执行哪些LOTO步骤？",
+      "critical_expected": [
+        "LOTO",
+        "10kV"
+      ],
+      "critical_kept": [
+        "10kV"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 71.2,
+      "total_ms": 292.8,
+      "out_tokens": 12,
+      "tokens_per_s": 49.64,
+      "finish_reason": "length",
+      "text": "在进行10kV配电柜检修时，为了",
+      "peak_used_mib": 7585,
+      "baseline_used_mib": 7549,
+      "samples": 2,
+      "prompt": "10kV配电柜检修需要执行哪些LOTO步骤？",
+      "critical_expected": [
+        "LOTO",
+        "10kV"
+      ],
+      "critical_kept": [
+        "10kV"
+      ]
+    },
+    {
+      "ok": true,
+      "ttft_ms": 77.2,
+      "total_ms": 298.0,
+      "out_tokens": 12,
+      "tokens_per_s": 49.82,
+      "finish_reason": "length",
+      "text": "在进行10kV配电柜检修时，为了",
+      "peak_used_mib": 7532,
+      "baseline_used_mib": 7529,
+      "samples": 2,
+      "prompt": "10kV配电柜检修需要执行哪些LOTO步骤？",
+      "critical_expected": [
+        "LOTO",
+        "10kV"
+      ],
+      "critical_kept": [
+        "10kV"
+      ]
+    }
+  ],
+  "proxy_baseline": {
+    "quant_center": {
+      "proxy_tokens_per_s": 27.8,
+      "proxy_first_token_ms": 220.0,
+      "proxy_wall_clock_ms": 3265.6,
+      "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+    },
+    "quant_edge14": {
+      "proxy_tokens_per_s": 55.6,
+      "proxy_first_token_ms": 110.0,
+      "proxy_wall_clock_ms": 1633.5,
+      "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+    },
+    "quant_edge7": {
+      "proxy_tokens_per_s": 100.0,
+      "proxy_first_token_ms": 65.0,
+      "proxy_wall_clock_ms": 928.6,
+      "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+    }
+  },
+  "honesty": {
+    "measured": "TTFT / tokens_per_s / VRAM 均为真实端点实测",
+    "not_measured": "并发吞吐、72B/14B 大模型性能未覆盖（本机 8GB 显存）",
+    "proxy_baseline": "来自 test/data/wo4_model_bench.json，原样引用未改写"
+  }
+}

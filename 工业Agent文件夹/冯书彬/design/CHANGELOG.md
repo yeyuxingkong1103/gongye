@@ -4,6 +4,152 @@
 > 本版本变更 / 修复 Badcase ID / 关联 Commit。
 > v1.0.0 以下历史条目缺失部分字段为早期记录，自 v1.1.0 起逐项补全。
 
+## 工单03–05 全量回归 · 76 用例逐项执行（2026-12-01 · 零产品代码改动）
+
+- **严格按原始测试文档顺序逐项执行 76 条用例**（工单03 36 / 工单04 34 / 工单05 6，不跳过、不合并），
+  全部 PASS（76/76）：工单03 为模块级真实复算（加载证据 JSON + 真实表达式取数判定），
+  工单04/05 绑定 CLI 本轮真实运行（`wo4_model_bench/container_verify/interface/stress/monitor/release/
+  terminal_verify`、`wo5_trace/eval_rag/eval_agent`、`eval_gate`）
+- **新增**：`test/wo3_05_cases.py`（252 行，76 条用例定义）、`test/wo3_05_regression.py`（237 行执行器）、
+  `test/wo3_05_pages.py`（205 行证据页）、`test/wo3_05_report.py`（124 行报告生成器）+
+  `test/data/wo3_05_regression.json`、`test/工单03-05全量回归汇总与结果.md`
+- **截图**：CDP 真实渲染 140–291 共 **152 张**（每用例「关键步骤 + 最终结果」各 1 张），
+  统一存放 `test/screenshots/`，命名含工单号与用例编号；证据页 HTML 152 份于 `test/screenshots/html/wo3_05/`
+- **诚实边界**：全部为确定性本地代理口径（`*_PROXY`）；文档记录值与当前结果文件存在 4 处数值偏差
+  （加速比 3.12x→2.4、p50/p95 15.6/31.8→11.371/30.824、成本 ¥0.0113→0.0124、INT4 2.37×→2.38×），
+  均按预期语义判定 PASS 并如实保留于异常说明；`eval_gate.py` 重写受保护基线的问题已恢复并复跑门禁
+- **历史基线守门**：CLI 改动的 8 个历史 JSON 已从 git HEAD 恢复（历史不重写），
+  复跑 T12 门禁 PASS（编译 68/68、`baseline_unchanged=True`）
+- **环境异常记录**：本轮发现外部进程两次破坏工作区（`test/screenshots` 136 张历史截图被清空、
+  `design/CHANGELOG.md` 先后被截断为 5 行/改写为 9 行旧版本），均已从 git HEAD 无损恢复；
+  建议排查本机杀毒/同步/清理类软件对该目录的自动行为
+
+## 运行时核验 · 全链路可运行性实测（2026-12-01 · 零产品代码改动，新增冒烟与截图工具）
+
+- **逐层真实实测**：本地门禁 PASS（编译 68/68、≤300 行、5 份基线 sha256 不变、默认零回归）；`webapp_start.sh` 真实启动 v1.2.9（SQLite 初始化、安全扫描 findings=0、HTTP 200）；`runtime_smoke.py` 24/24 PASS（注册→登录→诊断→Trace→建单→draft→dispatched→Badcase→监控→注入拦截 403→调试端点 404→登出后 401）；图谱评测 CLI 主集 1.0；工单05 门禁 PASS；D2 真实库回归 D2_PRODUCT_BACKEND_INTEGRATED（Milvus 228 条 hit@3=0.96、Neo4j 双轨 273+273、容器自清理）；线上应用复测连续 HTTP 200（18:02 曾观测一次瞬时 502，已如实记录）
+- **新增**：`test/runtime_smoke.py`（205 行）、`test/runtime_screenshots.py`（299 行）+ 证据 JSON ×3 + CDP 真实截图 135–138（含真实前端登录页与登录后诊断工作台）+ `test/运行时核验与测试结果.md`
+- **发现并处理**：`eval_gate.py` 默认重写受门禁保护的 `wo5_gate_result.json`（仅元数据，结论不变），已恢复历史文件并复跑门禁确认 `baseline_unchanged=True`；冒烟脚本修复 2 个真实 bug（str 型 error、中文 URL 编码）
+
+## D2 + A 类推进 · T09 第四/五子步（2026-12-01 · 产品接入 + 序列推进，未修缺陷）
+
+- **D2 产品正式接入真实库后端**：新增 `coding/wo3_real_backends.py`（281 行，
+  `RealBackendConfig`/`HttpJson`/`MilvusDenseBackend`/`Neo4jGraphBackend`/
+  `RealBackendFactory` 五类封装）；`HybridRetriever` / `GraphQueryEvaluator`
+  仅新增**可选注入参数**（默认 `None` 时与既有代理逐字等价，线上 v1.2.9 零影响）；
+  真实实测：默认路径 hit@3=0.96 / main=1.0 / records 逐条相等，既有 CLI 落盘
+  文件 sha256 前后一致；显式开关后真实 Milvus HNSW hit@3=0.96（隔离 collection
+  测完 drop、他人 4 个 rag_* 集合不变）、真实 Neo4j strict/norm 双轨 273+273 次
+  参数化 Cypher（main 0.9925 / neg 1.0 / var 0.0076 与 0.8626，与 S2 逐字一致），
+  隔离容器 `d2_neo4j_product` 运行时随机口令、label 校验后删除；
+  `deploy/.env.example` 追加 D2 开关区块（全注释、`__INJECT_BY_VAULT__` 占位）
+- **A6（T12）本地 CI 门禁**：新增 `deploy/local_ci_gate.sh`（bash 幂等带日志）+
+  `test/t12_local_ci_gate.py`（197 行）：编译 68/68、单文件 ≤300 行、5 份基线
+  sha256 不变、默认零回归、既有门禁 PASS → 本地 PASS（连跑 2 次）；平台侧
+  remote/workflows/分支保护如实标注未闭环，不冒充平台 CI
+- **A 类 T10–T15 逐项真实可实现性判定**：运行时真实探测（仅 opentelemetry-api
+  无 SDK；Langfuse/DeepEval/pymilvus/neo4j/OCR 缺；DashScope 欠费 Arrearage；
+  GPU/Ollama qwen2.5vl:3b/bge-m3 可用；无图纸标注集；remote 空）；仅 T12 本地
+  部分闭环，其余如实标注未闭环，不生成空壳
+- **缺陷清单（本轮终点产出）**：`optimize/项目全量缺陷清单与优化候选.md` 固化
+  DF-01～DF-06 / A 类未闭环 / H-01～H-10 + 优化候选 O-01～O-12；按用户指令
+  本轮**未修复任何缺陷**、未重新发布，待确认后进入优化阶段
+- 新增/改动源码 ≤300 行 class 封装带注释；证据 JSON ×2、截图 129–134（CDP 真实
+  渲染逐张复核，修正灌入总数 28→228 取值错误）；T09 结项（建模缺陷 DF-01 待修）
+
+## S1+S2 · T09 真实库接入重测（2026-12-01 · 第二/三子步，评测器接入、产品代码零改动）
+
+- **S1 真实 Milvus HNSW**：228 条 anchor / 1024 维向量灌入健康实例隔离临时 collection
+  （HNSW/COSINE M=16 efConstruction=200，5 批全部 code=0），单变量替换产品
+  `HybridRetriever.dense` 后重测 100 条 golden：**Top-3 = 0.96，0 case 翻转**；
+  全链路 p50 23.516→6.874ms，ANN 单路 p50 5.972ms；另做 ABBA 交替 5 轮
+  dense-only 公平对照（各 500 采样）：HNSW 5.417ms vs 内存穷举 22.984ms
+- **S2 真实 Neo4j**：一次性隔离容器灌入 131 条项目 Cypher（131/131 零错误，
+  183 节点 / 131 关系），strict/norm 双轨各 273 次真实参数化 Cypher 重跑三集：
+  main **0.9925**（≥95% 两轨 PASS）/ negative **1.0 零幻觉** / variant
+  strict **0.0076** vs norm **0.8626**——坐实代理 0.8702 的鲁棒性来自应用层
+  `_norm` 而非图库，并暴露 Cypher 资产 tail 60 字符截断的真实建模缺陷（GQ-M130）
+- 新增可复跑脚本 ×4（`s1_milvus_retest.py` / `s1_latency_bench.py` /
+  `s2_neo4j_retest.py` / `s1s2_screenshots.py`），证据 JSON ×5，截图 124–128；
+  自建 collection/容器测完自清理，他人 4 个 rag_* collection 与既有容器零触碰
+- 边界：embedding 仍为确定性哈希代理（只验证检索后端）；时延为本机回环单线程
+  口径；产品检索器/评测器未正式切换；D1（修截断）/D2（切产品）/D3（结项）待决策
+
+## A3 · T09 真实向量/图数据库能力探测（2026-12-01 · 第一子步，零产品代码改动）
+
+- 既有代理口径核对（只读未改写）：`mvp_vectordb.py` 为内存余弦代理、
+  `wo3_ke_graph.py`/`p0_graph_query_eval.py` 为内存倒排代理（main 1.0 为链路正确性），
+  `wo3_knowledge_graph.cypher` 131 条 MERGE 从未真实执行——清单「代理口径不可作生产依据」成立
+- **真实 Milvus 能力坐实**：本机两实例——19530 `milvus-standalone` 因 MinIO 挂掉
+  healthz 3/8 半健康（未修，属他人环境）；19531 `rag-milvus`（他人 rag-stack 项目）healthy。
+  经 REST v2 对健康实例做 HNSW 建库→插入→ANN 检索→自清理四步，全部 code=0，
+  Top-3 真实返回 id=0(d=1) 居首
+- **真实 Neo4j 能力坐实**：现成 `neo4j:5-community` 镜像起一次性隔离容器（7475/7688，
+  label 双保险），131 条项目 Cypher 经 HTTP tx 真实提交 **131/131 零错误**；
+  真实查询 **183 节点 / 131 关系**（与源数据吻合），关系分布 HAS_ROOT_CAUSE 50 /
+  REPAIR_BY 50 / PREVENT_BY 31，ERR04 根因与案例01 多跳路径真实返回
+- 新增可复跑探针 `test/a3_capability_probe.py`（299 行，幂等自清理：临时 collection
+  drop + 自建容器按镜像+label 校验后 rm）；pymilvus/neo4j 客户端未装（零依赖探测），
+  接入重测为下一子步 S1/S2/S3 待用户决策
+- 隔离与诚实边界：他人容器零触碰零停止；自建资源零残留；产品代码/git/线上零改动；
+  截图 121–123（逐张复核）；证据 JSON ×2；design/test 两份 A3 文档
+
+## A2 · T08 真实推理栈重测工单04（2026-12-01 · 零产品代码改动）
+
+- 清单原判「本机无 GPU」被实测推翻：RTX 4060 Laptop 8GB（cap 8.9）可用，
+  Docker 容器内 GPU 直通可用；WSL 被本机安全策略黑名单阻止（未绕过）
+- 真实 GPU 推理实测（`test/a2_real_stack_bench.py`，274 行）：Ollama 0.40.19 +
+  真实 Qwen 权重（qwen2.5:3b / qwen25-7b Q4），OpenAI 兼容 /v1 流式端点，
+  工单04 同一 5 条 prompt / 12 token / 9 关键串，每配置 15 请求：
+  **3B：TTFT 57.3ms / 103.0 tok/s；7B：TTFT 77.2ms / 49.22 tok/s**
+- **代理基线被真实数据推翻**：7B 档代理 100.0 tok/s vs 实测 49.22（高估 2.03 倍），
+  TTFT 65.0ms vs 77.2ms（低估 18.8%）；工单04 性能数据不可作生产容量规划依据
+- 关键串保真归因：代理「5/5」是 `_completion()` 程序化补写（源码确证）；
+  真实模型 12 token 全截断（finish_reason=length）丢 LOTO → 18/21，
+  放宽 128 token 恢复 21/21（`--max-tokens` 参数与 finish_reason 计数为本次新增）
+- 单模型驻留显存探针（`test/a2_vram_probe.py`，137 行，卸载全部→逐个加载）：
+  3B 设备 4809 MiB / 引擎自报 2063；7B 设备 7473 MiB / 引擎自报 4910；
+  **14B/72B 本机不可承载**（清单该条原判成立）
+- 诚实边界：72B/14B、并发/P99、FP8 三档、真实 vLLM 引擎未测；
+  vLLM 镜像双通道拉取（Docker Hub 直连 ~2.2h + daocloud 加速 ~25min）均未完成
+  （21 层中 8 层解压完成、大层反复停滞），未接入前 Ollama 数据不得标注为 vLLM；
+  Qwen2.5-0.5B 权重已从 ModelScope 下载完整并校验（988MB/sha256 前缀 fdf756fa）
+- 代理数据原样保留未改写；新增证据 JSON ×4、截图 118–120（逐张复核）、
+  design/test A2 两份文档；模型权重目录与 .venv_eval 加入 .gitignore
+
+## A1 · Q1/Q2 授权执行：key 验证 + Ragas 安装与真实冒烟（2026-12-01 · 零产品代码改动）
+
+- 用户授权「Q1 和 Q2 都授权，先最小验证 key 再装 Ragas」后真实执行：
+- **key 三项最小探测**（`test/a1_key_probe.py`，131 行，密钥不打印不入档）：
+  `GET /models` 200/192 个模型 ✅；`POST /embeddings` 200（qwen3.7-text-embedding-flash，
+  dim 1024）✅；`POST /chat/completions` **400 `Arrearage`（账户欠费 / Access denied）
+  ❌** → 综合判定 `EMBEDDING_ONLY`
+- **Ragas 安装**（Q1）：独立 `.venv_eval`（py3.13.14，已加 .gitignore），
+  ragas 0.4.4 + datasets 5.2.0 + langchain 1.5.2 + openai 3.61.0，INSTALL_RC=0
+- **Ragas 真实冒烟**（Q2，`test/a1_ragas_eval.py --limit 1`，190 行）：上下文与
+  回答来自既有检索管线真实产物；Ragas 内部调 LLM 报 400 overdue-payment →
+  `answer_relevancy=None`（null 不填假数），`verdict=LLM_UNAVAILABLE`；
+  **A1 唯一卡点=百炼账户欠费**，账户恢复后去掉 `--limit` 即跑全量 100 条（零代码改动）
+- 新增证据 `test/data/a1_key_probe.json / a1_ragas_eval.json / a1_q12_shots.json`；
+  截图 116–117（CDP 真实渲染、逐张复核）；文档同步 design/test A1 两份
+- 未打新 Tag；`answer_relevance` 仍未达标、未出任何伪造数值
+
+## A1 · T07 answer_relevance 现状核对（2026-12-01 · 零产品代码改动）
+
+- 真实复跑既有确定性代理评测（`coding/wo5_eval_rag.py`）：100 条，
+  `answer_relevance=0.6493` 与历史完全一致（复跑前后仅 `latency_ms` 不同，
+  逐字段对比确认），`context_recall=0.9298 / faithfulness=1.0 / hit_at_3=0.96`；
+- 口径澄清（不改任何文件）：`wo5_gate_result.json` verdict=PASS 属代理口径
+  0.60 阈值通过，生产 Ragas 目标 0.90 **缺口 0.2507**，A1 **未达标、未闭环**，
+  现有指标不可作生产上线依据；
+- 本机资源真实探测：ragas/deepeval/langfuse/pymilvus/neo4j/openai/torch/
+  vllm/transformers 全缺失；GPU（RTX 4060 8GB）可用；Docker daemon 未运行；
+  无 remote / 无 CI workflow；`DASHSCOPE_API_KEY` 已设置但未验证、未调用；
+- 新增 `design/A1-answer_relevance达标-现状核对与达标路径.md`（含可插拔
+  Ragas 评测器契约示意与 Q1–Q3 待决策）、`test/A1测试与验证结果.md`、
+  `test/a1_screenshots.py`（293 行）；截图 113–115（CDP 真实渲染、逐张复核）；
+  证据 `test/data/a1_screenshots.json`
+- 未安装 Ragas、未调用真实 LLM、未生成任何「达标」结论；未打新 Tag
+
 ## D3 · compose 明文口令修复（2026-12-01 · 部署配置安全修复，不改应用代码）
 
 - `deploy/docker-compose.yml:12/14` 明文 `MYSQL_*_PASSWORD=root` 改为

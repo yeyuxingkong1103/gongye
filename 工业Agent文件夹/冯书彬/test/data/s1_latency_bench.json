@@ -1,0 +1,94 @@
+{
+  "schema": "s1.latency_bench/v1",
+  "generated_at": "2026-12-01T13:47:10",
+  "scope": "S1 补充：dense 检索后端时延公平对照（ABBA 交替 5 轮）",
+  "method": {
+    "queries": 100,
+    "rounds": 5,
+    "samples_per_backend": 500,
+    "warmup": {
+      "warmup_queries": 100,
+      "excluded": true
+    },
+    "order": "ABBA 交替，单线程顺序计时",
+    "included": "嵌入 + 检索后端本身；不含 asyncio/BM25/RRF/Rerank"
+  },
+  "proxy_mem_exhaustive": {
+    "p50_ms": 22.984,
+    "p95_ms": 28.44,
+    "mean_ms": 22.946,
+    "min_ms": 10.293,
+    "max_ms": 38.337,
+    "count": 500
+  },
+  "real_milvus_hnsw_ann": {
+    "p50_ms": 5.417,
+    "p95_ms": 25.984,
+    "mean_ms": 8.383,
+    "min_ms": 3.233,
+    "max_ms": 33.075,
+    "count": 500
+  },
+  "comparison": {
+    "p50_ratio_real_over_proxy": 0.2357,
+    "p50_delta_ms": -17.567
+  },
+  "rounds_detail": [
+    {
+      "round": 1,
+      "backend": "proxy",
+      "p50_ms": 23.271
+    },
+    {
+      "round": 1,
+      "backend": "milvus",
+      "p50_ms": 6.509
+    },
+    {
+      "round": 2,
+      "backend": "milvus",
+      "p50_ms": 5.203
+    },
+    {
+      "round": 2,
+      "backend": "proxy",
+      "p50_ms": 23.337
+    },
+    {
+      "round": 3,
+      "backend": "proxy",
+      "p50_ms": 23.964
+    },
+    {
+      "round": 3,
+      "backend": "milvus",
+      "p50_ms": 6.372
+    },
+    {
+      "round": 4,
+      "backend": "milvus",
+      "p50_ms": 5.037
+    },
+    {
+      "round": 4,
+      "backend": "proxy",
+      "p50_ms": 22.264
+    },
+    {
+      "round": 5,
+      "backend": "proxy",
+      "p50_ms": 22.254
+    },
+    {
+      "round": 5,
+      "backend": "milvus",
+      "p50_ms": 5.107
+    }
+  ],
+  "cleanup": {
+    "http": 200,
+    "code": 0,
+    "cleaned": true
+  },
+  "note": "真实 Milvus 为 C++ HNSW + HTTP 回环；内存穷举为纯 Python 228×1024 点积"
+}

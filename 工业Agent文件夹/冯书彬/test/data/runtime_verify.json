@@ -1,0 +1,41 @@
+{
+  "schema": "runtime.verify/v1",
+  "timestamp": "2026-12-01T18:14:44",
+  "base": "http://127.0.0.1:8899",
+  "gate": {
+    "rc": 0,
+    "verdict": "PASS",
+    "compile": 68,
+    "compile_total": 68,
+    "max_lines": 300,
+    "baseline_unchanged": true
+  },
+  "web_smoke": {
+    "verdict": "PASS",
+    "passed": 24,
+    "total": 24,
+    "version": "1.2.9",
+    "engine": "LOCAL_RULE_PROXY_NO_LLM",
+    "token_obtained": true,
+    "trace_id": "5b23e358230bc013",
+    "workorder_id": "WO-20261201-63EC95"
+  },
+  "d2": {
+    "verdict": "D2_PRODUCT_BACKEND_INTEGRATED",
+    "milvus_hit": 0.96,
+    "rows": 228,
+    "others_unchanged": true,
+    "neo4j_main": 0.9925,
+    "cleanup": {
+      "removed": true,
+      "label_verified": true
+    }
+  },
+  "external": {
+    "milvus": 200,
+    "ollama": 200,
+    "docker": "29.9.2",
+    "gpu": "GPU 0: NVIDIA GeForce RTX 4060 Laptop GPU (UUID: GPU-7ac2f1d6-e88e-7772-1d53-e98b2d5913a6)"
+  },
+  "online_http": 200
+}

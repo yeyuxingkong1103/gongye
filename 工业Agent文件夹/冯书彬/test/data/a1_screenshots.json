@@ -1,0 +1,66 @@
+{
+  "facts": {
+    "overall": {
+      "context_recall": 0.9298,
+      "faithfulness": 1.0,
+      "answer_relevance": 0.6493,
+      "hit_at_3": 0.96
+    },
+    "targets": {
+      "context_recall": 0.9,
+      "faithfulness": 0.95,
+      "answer_relevance": 0.9
+    },
+    "proxy": "DETERMINISTIC_TEXT_METRIC_PROXY_FOR_RAGAS_TRULENS",
+    "evaluated": 100,
+    "retrieval_config": "v2.2-domain-anchor@d3e98e14(core_docs=6)",
+    "failures": 11,
+    "sha": "f14add96565f6bda",
+    "probe": {
+      "modules": {
+        "ragas": false,
+        "deepeval": false,
+        "langfuse": false,
+        "pymilvus": false,
+        "neo4j": false,
+        "openai": false,
+        "torch": false,
+        "vllm": false,
+        "transformers": false
+      },
+      "keys": {
+        "DASHSCOPE_API_KEY": true,
+        "OPENAI_API_KEY": false,
+        "HF_TOKEN": false,
+        "LANGFUSE_PUBLIC_KEY": false,
+        "SCADA_TOKEN": false,
+        "ERP_TOKEN": false
+      },
+      "gpu": "GPU 0: NVIDIA GeForce RTX 4060 Laptop GPU (UUID: GPU-7ac2f1d6-e88e-7772-1d53-e98b2d5913a6)",
+      "docker": "",
+      "remotes": "",
+      "workflows": false
+    }
+  },
+  "pages": [
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\a1-overview.html",
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\a1-matrix.html",
+    "C:\\Users\\Administrator\\Desktop\\工业\\test\\screenshots\\html\\a1-boundary.html"
+  ],
+  "shots": [
+    {
+      "file": "113-A1-真实基线与目标落差.png",
+      "bytes": 68888
+    },
+    {
+      "file": "114-A1-资源需求与本机边界.png",
+      "bytes": 81891
+    },
+    {
+      "file": "115-A1-完成范围与待决策.png",
+      "bytes": 78095
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

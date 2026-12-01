@@ -1,0 +1,27 @@
+{
+  "shots": [
+    {
+      "file": "124-S1-真实Milvus接入Top3总览.png",
+      "bytes": 93259
+    },
+    {
+      "file": "125-S1-Top3重测时延ABBA对照.png",
+      "bytes": 93139
+    },
+    {
+      "file": "126-S2-真实Neo4j三集对照.png",
+      "bytes": 86358
+    },
+    {
+      "file": "127-S2-真实差异逐条归因.png",
+      "bytes": 95057
+    },
+    {
+      "file": "128-S1S2-隔离边界与待决策.png",
+      "bytes": 138327
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "facts_ref": "s1_milvus_retest/s1_latency_bench/s2_neo4j_retest"
+}

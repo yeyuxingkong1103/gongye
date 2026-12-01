@@ -1,0 +1,108 @@
+{
+  "shots": [
+    {
+      "file": "118-A2-真实栈实测与代理对照.png",
+      "bytes": 86261
+    },
+    {
+      "file": "119-A2-关键串保真与显存.png",
+      "bytes": 73585
+    },
+    {
+      "file": "120-A2-完成范围与诚实边界.png",
+      "bytes": 78268
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "facts": {
+    "real": [
+      {
+        "label": "ollama-3b",
+        "model": "qwen2.5:3b",
+        "engine": "ollama",
+        "ttft": 57.3,
+        "tps": 103.0,
+        "vram": 7502,
+        "fidelity": "18/21",
+        "trunc": 15,
+        "ok": 15,
+        "total": 15,
+        "out_tokens": 12
+      },
+      {
+        "label": "ollama-7b",
+        "model": "qwen25-7b:latest",
+        "engine": "ollama-7b",
+        "ttft": 77.2,
+        "tps": 49.22,
+        "vram": 7685,
+        "fidelity": "18/21",
+        "trunc": 15,
+        "ok": 15,
+        "total": 15,
+        "out_tokens": 12
+      },
+      {
+        "label": "ollama-3b-128tok",
+        "model": "qwen2.5:3b",
+        "engine": "ollama-128tok",
+        "ttft": 72.3,
+        "tps": 102.15,
+        "vram": 7485,
+        "fidelity": "21/21",
+        "trunc": 13,
+        "ok": 15,
+        "total": 15,
+        "out_tokens": 128
+      }
+    ],
+    "vram": {
+      "engine": "ollama",
+      "unloaded_before": [
+        "qwen2.5:3b"
+      ],
+      "device_baseline_mib": 2560,
+      "device_total_mib": 8188,
+      "models": [
+        {
+          "model": "qwen2.5:3b",
+          "device_used_mib": 4809,
+          "engine_size_vram_mib": 2063,
+          "engine_size_bytes": 2163568803,
+          "ok": true
+        },
+        {
+          "model": "qwen25-7b:latest",
+          "device_used_mib": 7473,
+          "engine_size_vram_mib": 4910,
+          "engine_size_bytes": 5148633988,
+          "ok": true
+        }
+      ],
+      "note": "device_used_mib 含驱动/桌面占用；engine_size_vram_mib 为引擎自报权重驻留"
+    },
+    "proxy": {
+      "center 72B": {
+        "first": 220.0,
+        "tps": 27.8,
+        "vram": 172.8
+      },
+      "edge14 14B": {
+        "first": 110.0,
+        "tps": 55.6,
+        "vram": 33.6
+      },
+      "edge7 7B": {
+        "first": 65.0,
+        "tps": 100.0,
+        "vram": 16.8
+      }
+    },
+    "engines": {
+      "vllm_images": [],
+      "vllm_containers": [],
+      "docker_ok": true
+    }
+  }
+}

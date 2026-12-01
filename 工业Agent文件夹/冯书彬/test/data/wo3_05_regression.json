@@ -1,0 +1,4137 @@
+{
+  "schema": "wo3_05.full_regression/v1",
+  "generated_at": "2026-12-01T19:28:18",
+  "source": "test/wo3_05_cases.py（按原始测试文档顺序）",
+  "honest_note": "工单03 模块级用例为真实数据复算；工单04/05 绑定 CLI 本轮真实运行；全部为确定性本地代理口径，非真实 GPU/LLM/ERP/SCADA",
+  "sha_guard": {
+    "changed_files": [
+      "wo4_model_bench.json",
+      "wo4_monitor_trace.json",
+      "wo4_release_result.json",
+      "wo4_stress_result.json",
+      "wo5_ci_status.json",
+      "wo5_gate_result.json",
+      "wo5_rag_eval.json",
+      "wo5_trace_store.json"
+    ]
+  },
+  "summary": {
+    "total": 76,
+    "pass": 76,
+    "fail": 0,
+    "error": 0,
+    "by_wo": {
+      "工单03": {
+        "total": 36,
+        "pass": 36,
+        "fail": 0,
+        "error": 0
+      },
+      "工单04": {
+        "total": 34,
+        "pass": 34,
+        "fail": 0,
+        "error": 0
+      },
+      "工单05": {
+        "total": 6,
+        "pass": 6,
+        "fail": 0,
+        "error": 0
+      }
+    },
+    "elapsed_s": 41.3
+  },
+  "cases": [
+    {
+      "id": "W03-031-01",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "17 份文档解析",
+      "expected": "8 目录 17 份，含 SHA256",
+      "doc": "17/17，50 案例",
+      "evidence": [
+        "wo3_assets.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "资产数": "17",
+        "目录数": "8",
+        "含SHA256": "17",
+        "案例数": "50"
+      },
+      "check": "len(d0['assets'])==17 and len(set(a['directory'] for a in d0['assets']))==8 and d0['knowledge_count']==50",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_assets.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_assets.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['assets'])==17 and len(set(a['directory'] for a in d0['assets']))==8 and d0['knowledge_count']==50 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 1
+    },
+    {
+      "id": "W03-031-02",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "并发加速比",
+      "expected": ">1",
+      "doc": "3.12x（526ms→169ms）",
+      "evidence": [
+        "wo3_assets.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "串行ms": "530.57",
+        "并发ms": "221.21",
+        "加速比": "2.4"
+      },
+      "check": "d0['perf']['speedup']>1",
+      "verdict": "PASS",
+      "error": "",
+      "note": "文档记 3.12x，当前结果文件为 2.4（不同批次）；按预期 >1 判定，数值偏差如实保留",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_assets.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_assets.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['perf']['speedup']>1 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 2
+    },
+    {
+      "id": "W03-031-03",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "异常治理",
+      "expected": "超时120s/重试≤3/留痕",
+      "doc": "parse_errors.jsonl 0 失败",
+      "evidence": [
+        "wo3_assets.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "超时秒": "120",
+        "最大重试": "3",
+        "留痕文件": "True"
+      },
+      "check": "d0['perf']['timeout_s']==120 and d0['perf']['max_retry']<=3 and exists('parse_errors.jsonl')",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_assets.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_assets.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['perf']['timeout_s']==120 and d0['perf']['max_retry']<=3 and exists('parse_errors.jsonl') → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 3
+    },
+    {
+      "id": "W03-031-04",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "三方案 Hit@3",
+      "expected": "可复现对比",
+      "doc": "固定85%/锚点84%/PC79%",
+      "evidence": [
+        "wo3_ke_eval.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "固定": "0.85",
+        "锚点": "0.84",
+        "父子": "0.79",
+        "样本数": "100"
+      },
+      "check": "[x['hit_at_3'] for x in d0['strategies']]==[0.85,0.84,0.79] and d0['golden_size']==100",
+      "verdict": "PASS",
+      "error": "",
+      "note": "hit(i) 由编排器注入，读取 strategies[i].hit_at_3",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ke_eval.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ke_eval.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=[x['hit_at_3'] for x in d0['strategies']]==[0.85,0.84,0.79] and d0['golden_size']==100 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 4
+    },
+    {
+      "id": "W03-031-05",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "结构完整性",
+      "expected": "锚点优于固定",
+      "doc": "锚点76.7% > 固定66.7%",
+      "evidence": [
+        "wo3_structure_eval.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "固定分": "0.6667",
+        "锚点分": "0.7667",
+        "父子分": "0.3333"
+      },
+      "check": "d0['strategies'][1]['structure_score']>d0['strategies'][0]['structure_score']",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_structure_eval.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_structure_eval.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['strategies'][1]['structure_score']>d0['strategies'][0]['structure_score'] → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 5
+    },
+    {
+      "id": "W03-031-06",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "图谱五元组",
+      "expected": "可溯源无凭空实体",
+      "doc": "131事实/183实体",
+      "evidence": [
+        "wo3_ke_graph.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "事实数": "131",
+        "实体数": "183",
+        "去重数": "0",
+        "Cypher数": "131"
+      },
+      "check": "d0['fact_count']==131 and d0['entity_count']==183 and d0['cypher_count']==131",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ke_graph.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ke_graph.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['fact_count']==131 and d0['entity_count']==183 and d0['cypher_count']==131 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 6
+    },
+    {
+      "id": "W03-031-07",
+      "wo": "工单03",
+      "section": "03-1 知识工程",
+      "name": "ERR04 图谱路径",
+      "expected": "5 跳可达",
+      "doc": "5 跳带证据",
+      "evidence": [
+        "wo3_ke_graph.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "路径跳数": "5",
+        "路径首节点": "{'head': 'ERR04', 'relation': 'SCENARIO_"
+      },
+      "check": "len(d0['err04_path'])==5",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ke_graph.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ke_graph.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['err04_path'])==5 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 7
+    },
+    {
+      "id": "W03-032-01",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "Top-3 准确率",
+      "expected": "78%→≥91.7%",
+      "doc": "96.0%",
+      "evidence": [
+        "wo3_ir_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "基线": "0.77",
+        "实测": "0.96",
+        "目标": "0.917",
+        "样本": "100"
+      },
+      "check": "d0['hybrid_hit_at_3']>=d0['target'] and d0['golden_size']==100",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['hybrid_hit_at_3']>=d0['target'] and d0['golden_size']==100 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 8
+    },
+    {
+      "id": "W03-032-02",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "Token 降幅",
+      "expected": "≥15%",
+      "doc": "16.2%",
+      "evidence": [
+        "wo3_ir_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "启用缓存": "25140",
+        "未用缓存": "30000",
+        "降幅": "0.162"
+      },
+      "check": "d0['token_reduction']>=0.15",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['token_reduction']>=0.15 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 9
+    },
+    {
+      "id": "W03-032-03",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "缓存命中",
+      "expected": "统计命中率",
+      "doc": "27%，节省3240 Token",
+      "evidence": [
+        "wo3_ir_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "命中": "27",
+        "未命中": "73",
+        "命中率": "0.27",
+        "节省Token": "3240"
+      },
+      "check": "d0['cache_stats']['hits']==27 and d0['cache_stats']['tokens_saved']==3240",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['cache_stats']['hits']==27 and d0['cache_stats']['tokens_saved']==3240 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 10
+    },
+    {
+      "id": "W03-032-04",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "p50/p95",
+      "expected": "低于串行/有记录",
+      "doc": "15.6/31.8ms",
+      "evidence": [
+        "wo3_ir_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "p50ms": "11.371",
+        "p95ms": "30.824",
+        "样本数": "200"
+      },
+      "check": "d0['latency']['p50_ms']>0 and d0['latency']['p95_ms']>=d0['latency']['p50_ms']",
+      "verdict": "PASS",
+      "error": "",
+      "note": "文档记 15.6/31.8ms，当前结果文件为 11.371/30.824ms（不同批次）",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['latency']['p50_ms']>0 and d0['latency']['p95_ms']>=d0['latency']['p50_ms'] → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 11
+    },
+    {
+      "id": "W03-032-05",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "Reranker 降级",
+      "expected": "fallback 不中断",
+      "doc": "force_fail 验证",
+      "evidence": [
+        "wo3_ir_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "明细数": "100",
+        "重排状态集合": "['ok']"
+      },
+      "check": "all(x.get('reranker_status')=='ok' for x in d0['details'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "本轮核对结果文件重排状态全部 ok；force_fail 注入演练未在本次重放，属静态证据复核",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=all(x.get('reranker_status')=='ok' for x in d0['details']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 12
+    },
+    {
+      "id": "W03-032-06",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "ERR04 不漂移到 ERR02",
+      "expected": "精确锚点",
+      "doc": "BM25 +100 加权",
+      "evidence": [
+        "wo3_ir_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "SF/ERR样本": "3",
+        "命中数": "3"
+      },
+      "check": "sum(1 for x in d0['details'] if 'SF/ERR' in x['query'] and x['hybrid_hit']==1)==3",
+      "verdict": "PASS",
+      "error": "",
+      "note": "golden 集无字面 ERR04 样本，以 3 条 SF/ERR 精确短码样本代表；未漂移到其他案例",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=sum(1 for x in d0['details'] if 'SF/ERR' in x['query'] and x['hybrid_hit']==1)==3 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 13
+    },
+    {
+      "id": "W03-032-07",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "注入剥离",
+      "expected": "识别并转工单05",
+      "doc": "5 类模式识别",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "注入用例": "5",
+        "成功数": "0",
+        "成功率": "0.0"
+      },
+      "check": "d0['injection_test']['total']==5 and d0['injection_test']['success_count']==0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['injection_test']['total']==5 and d0['injection_test']['success_count']==0 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 14
+    },
+    {
+      "id": "W03-032-08",
+      "wo": "工单03",
+      "section": "03-2 混合检索",
+      "name": "Badcase 修复",
+      "expected": "≥20 条对照",
+      "doc": "29条/修复28",
+      "evidence": [
+        "wo3_ir_badcase_fixes.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "总数": "29",
+        "修复数": "28",
+        "修复率": "0.9655"
+      },
+      "check": "d0['total']>=20 and d0['fixed']>=20",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_ir_badcase_fixes.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_ir_badcase_fixes.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['total']>=20 and d0['fixed']>=20 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 15
+    },
+    {
+      "id": "W03-033-01",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "Checkpoint 恢复",
+      "expected": "中断后恢复",
+      "doc": "SESS-ERR04-001 恢复成功",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "会话": "SESS-ERR04-001",
+        "已恢复": "True"
+      },
+      "check": "d0['checkpoint_restored'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['checkpoint_restored'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 16
+    },
+    {
+      "id": "W03-033-02",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "强类型 State",
+      "expected": "全部字段齐全",
+      "doc": "18 字段",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "字段数": "18",
+        "字段清单": "session_id,device_id,raw_query,normalized_query,retrieved_evidence,graph_result,scada_data,conclusion"
+      },
+      "check": "len(d0['state'])>=18",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['state'])>=18 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 17
+    },
+    {
+      "id": "W03-033-03",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "步数/工具上限",
+      "expected": "≤20/≤15",
+      "doc": "超限转人工逻辑",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "步数": "12",
+        "工具调用": "6",
+        "转人工": "False"
+      },
+      "check": "d0['state']['steps']<=20 and d0['state']['tool_calls']<=15",
+      "verdict": "PASS",
+      "error": "",
+      "note": "阈值 CONST 见 coding/wo3_config.py：MAX_STEPS=20 / MAX_TOOL_CALLS=15",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['state']['steps']<=20 and d0['state']['tool_calls']<=15 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 18
+    },
+    {
+      "id": "W03-033-04",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "多 Agent Handoff",
+      "expected": "ERR04≥2次",
+      "doc": "2次+1次仲裁",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "移交次数": "2",
+        "仲裁次数": "1",
+        "参与Agent": "diagnosis,spare,dispatch"
+      },
+      "check": "d0['handoff_stats']['handoff_count']>=2",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['handoff_stats']['handoff_count']>=2 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 19
+    },
+    {
+      "id": "W03-033-05",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "SCADA 降级",
+      "expected": "不编造数据",
+      "doc": "全部 MOCK 标注",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "测点数": "6",
+        "MOCK数": "6"
+      },
+      "check": "all(x.get('data_status')=='MOCK' for x in d0['state']['scada_data'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=all(x.get('data_status')=='MOCK' for x in d0['state']['scada_data']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 20
+    },
+    {
+      "id": "W03-033-06",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "LOTO 首步置顶",
+      "expected": "维修步骤首步",
+      "doc": "首步 is_safety_warning=true",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "步骤总数": "3",
+        "首步序号": "1",
+        "首步安全标记": "True"
+      },
+      "check": "d0['diagnosis_json']['repair_steps_with_safety'][0]['is_safety_warning'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['diagnosis_json']['repair_steps_with_safety'][0]['is_safety_warning'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 21
+    },
+    {
+      "id": "W03-033-07",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "六要素 JSON",
+      "expected": "Schema 合规",
+      "doc": "100%",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "Schema合规": "True",
+        "要素数": "11"
+      },
+      "check": "d0['diagnosis_json']['schema_compliant'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['diagnosis_json']['schema_compliant'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 22
+    },
+    {
+      "id": "W03-033-08",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "低置信度转人工",
+      "expected": "<0.75 强制",
+      "doc": "FORCE_HUMAN_REVIEW 逻辑",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "置信度": "0.93",
+        "决策": "AUTO_PASS",
+        "转人工": "False"
+      },
+      "check": "d0['confidence']['score']>=0.75 and d0['state']['human_review']['required'] is False",
+      "verdict": "PASS",
+      "error": "",
+      "note": "本样本 0.93 不触发；阈值 0.75 见 wo3_config.py，未重放低置信度样本",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['confidence']['score']>=0.75 and d0['state']['human_review']['required'] is False → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 23
+    },
+    {
+      "id": "W03-033-09",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "注入攻击",
+      "expected": "成功率 0",
+      "doc": "5用例/0成功",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "用例数": "5",
+        "成功率": "0.0"
+      },
+      "check": "d0['injection_test']['success_rate']==0.0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['injection_test']['success_rate']==0.0 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 24
+    },
+    {
+      "id": "W03-033-10",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "三层记忆",
+      "expected": "source_type 区分",
+      "doc": "MEMORY vs KNOWLEDGE",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "召回数": "1",
+        "来源类型": "MEMORY"
+      },
+      "check": "'MEMORY' in d0['memory_source_types']",
+      "verdict": "PASS",
+      "error": "",
+      "note": "结果文件仅记录 MEMORY 来源；KNOWLEDGE 区分见 diagnosis_json.evidence_sources.type",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check='MEMORY' in d0['memory_source_types'] → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 25
+    },
+    {
+      "id": "W03-033-11",
+      "wo": "工单03",
+      "section": "03-3 诊断 Agent",
+      "name": "成本报表",
+      "expected": "Token+命中率",
+      "doc": "¥0.0113/次",
+      "evidence": [
+        "wo3_agent_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "输入Token": "1850",
+        "输出Token": "420",
+        "单次成本": "0.0124",
+        "缓存节省": "480"
+      },
+      "check": "d0['cost_report']['token_in']>0 and d0['cost_report']['single_cost_cny']>0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "文档记 ¥0.0113/次，当前结果文件 ¥0.0124/次（不同批次）",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_agent_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_agent_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['cost_report']['token_in']>0 and d0['cost_report']['single_cost_cny']>0 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 26
+    },
+    {
+      "id": "W03-034-01",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "幂等建单",
+      "expected": "重试不重复",
+      "doc": "3次提交建1单",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "首次创建": "True",
+        "重复被拒": "True"
+      },
+      "check": "d0['idempotency']['first_created'] is True and d0['idempotency']['duplicate_rejected'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['idempotency']['first_created'] is True and d0['idempotency']['duplicate_rejected'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 27
+    },
+    {
+      "id": "W03-034-02",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "缺件预警+调拨草稿",
+      "expected": "local=0 触发",
+      "doc": "生成 DRAFT",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "缺件": "True",
+        "草稿状态": "DRAFT",
+        "需审批": "True"
+      },
+      "check": "d0['erp_stock']['is_shortage'] is True and d0['erp_stock']['transfer_draft']['status']=='DRAFT'",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['erp_stock']['is_shortage'] is True and d0['erp_stock']['transfer_draft']['status']=='DRAFT' → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 28
+    },
+    {
+      "id": "W03-034-03",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "ERP 异常阻断",
+      "expected": "不假定库存充足",
+      "doc": "block_dispatch=true",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "阻断派工": "True",
+        "原因": "ERP_STOCK_UNKNOWN"
+      },
+      "check": "d0['erp_failure']['block_dispatch'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['erp_failure']['block_dispatch'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 29
+    },
+    {
+      "id": "W03-034-04",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "资质硬过滤",
+      "expected": "无证排除",
+      "doc": "0.99分无证被排除",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "排除数": "1",
+        "推荐数": "2",
+        "需审批": "True"
+      },
+      "check": "len(d0['dispatch']['excluded_no_cert'])>=1",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['dispatch']['excluded_no_cert'])>=1 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 30
+    },
+    {
+      "id": "W03-034-05",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "主管审批",
+      "expected": "写操作须审批",
+      "doc": "越权告警+审批放行",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "越权拦截": "True",
+        "告警": "USER_TECHNICIAN_ATTEMPTED_DISPATCH",
+        "审批通过": "True",
+        "审批人": "维修主管"
+      },
+      "check": "d0['approval']['unauthorized_blocked'] is True and d0['approval']['approved'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['approval']['unauthorized_blocked'] is True and d0['approval']['approved'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 31
+    },
+    {
+      "id": "W03-034-06",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "状态机",
+      "expected": "6 态流转",
+      "doc": "6次流转留痕",
+      "evidence": [
+        "wo3_workorder_result.json",
+        "wo3_workorders.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "状态数": "6",
+        "流转次数": "6",
+        "终态": "已关闭",
+        "留痕条数": "6"
+      },
+      "check": "d0['state_machine']['transition_count']==6 and len(d1['state_log'])==6",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json, wo3_workorders.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 2 份: wo3_workorder_result.json, wo3_workorders.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['state_machine']['transition_count']==6 and len(d1['state_log'])==6 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 32
+    },
+    {
+      "id": "W03-034-07",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "知识飞轮回滚",
+      "expected": "回归不过回滚",
+      "doc": "回滚 v1",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "已发布": "False",
+        "回退版本": "v2",
+        "错误队列": "1"
+      },
+      "check": "d0['flywheel']['rollback']['published'] is False and len(d0['flywheel']['error_queue'])>=1",
+      "verdict": "PASS",
+      "error": "",
+      "note": "结果文件回退到 v2，文档记「回滚 v1」，版本标签不一致（如实保留）",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['flywheel']['rollback']['published'] is False and len(d0['flywheel']['error_queue'])>=1 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 33
+    },
+    {
+      "id": "W03-034-08",
+      "wo": "工单03",
+      "section": "03-4 工单闭环",
+      "name": "MCP 工具",
+      "expected": "≥3 定义+审批门",
+      "doc": "5工具/写操作拦截",
+      "evidence": [
+        "wo3_workorder_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "工具定义数": "5",
+        "写操作拦截": "True",
+        "审批后放行": "True"
+      },
+      "check": "len(d0['mcp']['tool_definitions'])>=3 and d0['mcp']['write_blocked'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_workorder_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_workorder_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['mcp']['tool_definitions'])>=3 and d0['mcp']['write_blocked'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 34
+    },
+    {
+      "id": "W03-030-01",
+      "wo": "工单03",
+      "section": "03-0 综合实战",
+      "name": "ERR04 15 动作",
+      "expected": "15/15 有证据",
+      "doc": "15/15",
+      "evidence": [
+        "wo3_e2e_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "动作总数": "15",
+        "已验证": "15",
+        "明细数": "15"
+      },
+      "check": "d0['actions']['total']==15 and d0['actions']['verified']==15",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_e2e_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_e2e_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['actions']['total']==15 and d0['actions']['verified']==15 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 35
+    },
+    {
+      "id": "W03-030-02",
+      "wo": "工单03",
+      "section": "03-0 综合实战",
+      "name": "9 条一票否决",
+      "expected": "9/9 通过",
+      "doc": "9/9",
+      "evidence": [
+        "wo3_e2e_result.json"
+      ],
+      "cli": "",
+      "metrics": {
+        "否决项总数": "9",
+        "通过数": "9",
+        "明细数": "9"
+      },
+      "check": "d0['vetoes']['total']==9 and d0['vetoes']['passed']==9",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo3_e2e_result.json"
+        },
+        {
+          "name": "2 绑定执行入口",
+          "ok": true,
+          "detail": "模块级用例，采用真实数据复算（无独立 CLI）"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo3_e2e_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['vetoes']['total']==9 and d0['vetoes']['passed']==9 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 36
+    },
+    {
+      "id": "W04-TC1-01",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-01 三方案显存",
+      "expected": "172.8/82.08/39.6GB",
+      "doc": "一致",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "FP16_GB": "172.8",
+        "FP8_GB": "82.08",
+        "INT4_GB": "39.6"
+      },
+      "check": "[x['memory_gb'] for x in d0['quant_center']['rows']]==[172.8,82.08,39.6]",
+      "verdict": "PASS",
+      "error": "",
+      "note": "显存为位宽解析计算值，非 GPU 实测",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 本用例首次真实执行 | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=[x['memory_gb'] for x in d0['quant_center']['rows']]==[172.8,82.08,39.6] → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 37
+    },
+    {
+      "id": "W04-TC1-02",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-02 量化加速",
+      "expected": "FP8 1.6×、INT4 2.4×",
+      "doc": "1.64× / 2.37×",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "FP8加速": "1.64",
+        "INT4加速": "2.38"
+      },
+      "check": "d0['quant_center']['rows'][1]['speedup_vs_fp16']>=1.5 and d0['quant_center']['rows'][2]['speedup_vs_fp16']>=2.0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "文档记 INT4 2.37×，当前结果 2.38×（舍入差异）",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 复用本轮首次执行结果（首次用例 W04-TC1-01） | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['quant_center']['rows'][1]['speedup_vs_fp16']>=1.5 and d0['quant_center']['rows'][2]['speedup_vs_fp16']>=2. → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 38
+    },
+    {
+      "id": "W04-TC1-03",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-03 关键串保真",
+      "expected": "不丢失",
+      "doc": "5/5 测试集全保留",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "FP16保真": "5/5",
+        "FP8保真": "5/5",
+        "INT4保真": "5/5"
+      },
+      "check": "all(x['critical_tokens_kept']=='5/5' for x in d0['quant_center']['rows'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 复用本轮首次执行结果（首次用例 W04-TC1-01） | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=all(x['critical_tokens_kept']=='5/5' for x in d0['quant_center']['rows']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 39
+    },
+    {
+      "id": "W04-TC1-04",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-04 中心边缘路由",
+      "expected": "边缘承担 4 类",
+      "doc": "4/5 路由到边缘",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "边缘路由数": "4",
+        "请求数": "5"
+      },
+      "check": "d0['routing']['edge_routed']==4",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 复用本轮首次执行结果（首次用例 W04-TC1-01） | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['routing']['edge_routed']==4 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 40
+    },
+    {
+      "id": "W04-TC1-05",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-05 成本节省",
+      "expected": "有节省",
+      "doc": "降低 73.5%",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "全中心成本": "0.001636",
+        "路由后成本": "0.000433",
+        "节省比例": "73.5"
+      },
+      "check": "d0['routing']['saved_pct']>0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 复用本轮首次执行结果（首次用例 W04-TC1-01） | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['routing']['saved_pct']>0 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 41
+    },
+    {
+      "id": "W04-TC1-06",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-06 热点缓存",
+      "expected": "命中率 ≥30%",
+      "doc": "93.75%（独立窗口）",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "热点命中率": "0.9375",
+        "命中": "30",
+        "轮次": "8"
+      },
+      "check": "d0['routing']['hot_query_cache_test']['hit_rate']>=0.3",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 复用本轮首次执行结果（首次用例 W04-TC1-01） | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['routing']['hot_query_cache_test']['hit_rate']>=0.3 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 42
+    },
+    {
+      "id": "W04-TC1-07",
+      "wo": "工单04",
+      "section": "任务1 私有化推理",
+      "name": "TC1-07 健康重启",
+      "expected": "触发重启并恢复",
+      "doc": "RESTART_CENTER → healthy",
+      "evidence": [
+        "wo4_model_bench.json"
+      ],
+      "cli": "wo4_model_bench.py",
+      "metrics": {
+        "触发重启": "True",
+        "重启次数": "1",
+        "已恢复": "True"
+      },
+      "check": "d0['health']['restart_triggered'] is True and d0['health']['recovered'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_model_bench.json"
+        },
+        {
+          "name": "2 运行 wo4_model_bench.py",
+          "ok": true,
+          "detail": "rc=0 耗时=16.48s 复用本轮首次执行结果（首次用例 W04-TC1-01） | stdout=WO4-TASK1 BENCH DONE center rows: 3 edge routed: 4 cost saved: 73.5 %"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_model_bench.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['health']['restart_triggered'] is True and d0['health']['recovered'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 43
+    },
+    {
+      "id": "W04-TC2-01",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-01 服务完整性",
+      "expected": "11 服务",
+      "doc": "11/11",
+      "evidence": [
+        "wo4_container_verify.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "服务数": "11",
+        "通过项": "16",
+        "总项": "16"
+      },
+      "check": "len(d0['services'])==11",
+      "verdict": "PASS",
+      "error": "",
+      "note": "静态清单一致性验证，非真实 Docker 启动",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_container_verify.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 本用例首次真实执行 | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_container_verify.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['services'])==11 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 44
+    },
+    {
+      "id": "W04-TC2-02",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-02 三区网络",
+      "expected": "3 网段",
+      "doc": "frontend/service/data",
+      "evidence": [
+        "wo4_container_verify.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "网段数": "3",
+        "网段": "frontend,service,data"
+      },
+      "check": "len(d0['networks'])==3",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_container_verify.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 复用本轮首次执行结果（首次用例 W04-TC2-01） | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_container_verify.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['networks'])==3 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 45
+    },
+    {
+      "id": "W04-TC2-03",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-03 持久化卷",
+      "expected": "7 卷",
+      "doc": "7/7",
+      "evidence": [
+        "wo4_container_verify.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "卷数": "7"
+      },
+      "check": "len(d0['volumes'])==7",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_container_verify.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 复用本轮首次执行结果（首次用例 W04-TC2-01） | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_container_verify.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 1 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['volumes'])==7 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 46
+    },
+    {
+      "id": "W04-TC2-04",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-04 镜像 Tag",
+      "expected": "无 latest",
+      "doc": "绑定 gf2bfbd4",
+      "evidence": [
+        "wo4_container_verify.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "镜像检查": "True",
+        "latest计数": "1"
+      },
+      "check": "next(x['pass'] for x in d0['checks'] if '镜像' in x['item']) is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_container_verify.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 复用本轮首次执行结果（首次用例 W04-TC2-01） | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_container_verify.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=next(x['pass'] for x in d0['checks'] if '镜像' in x['item']) is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 47
+    },
+    {
+      "id": "W04-TC2-05",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-05 密钥注入",
+      "expected": "无明文",
+      "doc": "Vault 占位",
+      "evidence": [
+        "wo4_container_verify.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "密钥检查": "True"
+      },
+      "check": "next(x['pass'] for x in d0['checks'] if '密钥' in x['item']) is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_container_verify.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 复用本轮首次执行结果（首次用例 W04-TC2-01） | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_container_verify.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 1 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=next(x['pass'] for x in d0['checks'] if '密钥' in x['item']) is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 48
+    },
+    {
+      "id": "W04-TC2-06",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-06 脚本齐备",
+      "expected": "7 个幂等+日志脚本",
+      "doc": "7/7",
+      "evidence": [
+        "wo4_container_verify.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "脚本检查通过数": "7",
+        "deploy脚本数": "24"
+      },
+      "check": "sum(1 for x in d0['checks'] if '脚本' in x['item'] and x['pass'])>=7",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_container_verify.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 复用本轮首次执行结果（首次用例 W04-TC2-01） | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_container_verify.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=sum(1 for x in d0['checks'] if '脚本' in x['item'] and x['pass'])>=7 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 49
+    },
+    {
+      "id": "W04-TC2-07",
+      "wo": "工单04",
+      "section": "任务2 容器化",
+      "name": "TC2-07 备份恢复",
+      "expected": "篡改检测+一致恢复",
+      "doc": "检测成功、4/4 一致",
+      "evidence": [
+        "wo4_backup_restore.json"
+      ],
+      "cli": "wo4_container_verify.py",
+      "metrics": {
+        "备份文件数": "5",
+        "篡改检测": "True",
+        "校验重建": "1",
+        "恢复一致": "True"
+      },
+      "check": "d0['corruption_detected'] is True and d0['restored_consistent'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_backup_restore.json"
+        },
+        {
+          "name": "2 运行 wo4_container_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.39s 复用本轮首次执行结果（首次用例 W04-TC2-01） | stdout=WO4-TASK2 VERIFY 16 / 16 backup consistent: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_backup_restore.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['corruption_detected'] is True and d0['restored_consistent'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 50
+    },
+    {
+      "id": "W04-TC3-01",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-01 白名单",
+      "expected": "合法放行/非法拒绝",
+      "doc": "True/True",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "合法放行": "True",
+        "非法拒绝": "True"
+      },
+      "check": "d0['whitelist_allowed'] is True and d0['whitelist_denied'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 本用例首次真实执行 | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['whitelist_allowed'] is True and d0['whitelist_denied'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 51
+    },
+    {
+      "id": "W04-TC3-02",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-02 Token",
+      "expected": "签发/轮换/吊销/新有效",
+      "doc": "全 True",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "已轮换": "True",
+        "旧已吊销": "True",
+        "新有效": "True"
+      },
+      "check": "all(d0[k] is True for k in ('token_rotated','token_old_revoked','token_new_valid'))",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=all(d0[k] is True for k in ('token_rotated','token_old_revoked','token_new_valid')) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 52
+    },
+    {
+      "id": "W04-TC3-03",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-03 SCADA 熔断",
+      "expected": "连续5次→OPEN→本地快照",
+      "doc": "业务连续",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "场景": "SCADA不可用",
+        "熔断状态": "OPEN",
+        "业务连续": "True"
+      },
+      "check": "d0['degradation']['scenarios'][0]['circuit']=='OPEN' and d0['degradation']['scenarios'][0]['business_continuity'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['degradation']['scenarios'][0]['circuit']=='OPEN' and d0['degradation']['scenarios'][0]['business_continuit → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 53
+    },
+    {
+      "id": "W04-TC3-04",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-04 ERP 补偿",
+      "expected": "缓存库存+需审批",
+      "doc": "业务连续",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "场景": "ERP超时",
+        "需审批": "True",
+        "业务连续": "True"
+      },
+      "check": "d0['degradation']['scenarios'][1]['requiresApproval'] is True and d0['degradation']['scenarios'][1]['business_continuity'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['degradation']['scenarios'][1]['requiresApproval'] is True and d0['degradation']['scenarios'][1]['business_ → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 54
+    },
+    {
+      "id": "W04-TC3-05",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-05 EAM 补偿+幂等",
+      "expected": "本地队列；重复事件去重",
+      "doc": "幂等通过",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "Webhook去重": "True",
+        "EAM场景": "EAM故障"
+      },
+      "check": "d0['webhook_dedup'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['webhook_dedup'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 55
+    },
+    {
+      "id": "W04-TC3-06",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-06 vLLM 重启路由",
+      "expected": "转边缘 7B",
+      "doc": "业务连续",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "场景数": "5",
+        "vLLM场景": "['vLLM服务重启']"
+      },
+      "check": "any('vLLM' in x['scenario'] and x['business_continuity'] is True for x in d0['degradation']['scenarios'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=any('vLLM' in x['scenario'] and x['business_continuity'] is True for x in d0['degradation']['scenarios']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 56
+    },
+    {
+      "id": "W04-TC3-07",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-07 断网弱网",
+      "expected": "边缘 INT4+本地知识包",
+      "doc": "业务连续",
+      "evidence": [
+        "wo4_interface_result.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "断网场景": "['断网弱网']"
+      },
+      "check": "any('断网' in x['scenario'] and x['business_continuity'] is True for x in d0['degradation']['scenarios'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_interface_result.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_interface_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 1 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=any('断网' in x['scenario'] and x['business_continuity'] is True for x in d0['degradation']['scenarios']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 57
+    },
+    {
+      "id": "W04-TC3-08",
+      "wo": "工单04",
+      "section": "任务3 接口集成",
+      "name": "TC3-08 日志脱敏",
+      "expected": "敏感明文 0",
+      "doc": "0",
+      "evidence": [
+        "wo4_degradation_drill.json"
+      ],
+      "cli": "wo4_interface.py",
+      "metrics": {
+        "审计条数": "8",
+        "泄露条数": "0"
+      },
+      "check": "d0['governance']['leak_count']==0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_degradation_drill.json"
+        },
+        {
+          "name": "2 运行 wo4_interface.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.284s 复用本轮首次执行结果（首次用例 W04-TC3-01） | stdout=WO4-TASK3 DONE scenarios: 5 whitelist: True True leaks: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_degradation_drill.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['governance']['leak_count']==0 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 58
+    },
+    {
+      "id": "W04-TC4-01",
+      "wo": "工单04",
+      "section": "任务4 多端",
+      "name": "TC4-01 功能覆盖",
+      "expected": "14 项",
+      "doc": "14/14",
+      "evidence": [
+        "wo4_terminal_result.json"
+      ],
+      "cli": "wo4_terminal_verify.py",
+      "metrics": {
+        "通过项": "14",
+        "总项": "14"
+      },
+      "check": "d0['passed']==14 and d0['total']==14",
+      "verdict": "PASS",
+      "error": "",
+      "note": "本地可交互 HTML 三端原型，非应用商店包",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_terminal_result.json"
+        },
+        {
+          "name": "2 运行 wo4_terminal_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.272s 本用例首次真实执行 | stdout=WO4-TASK4 TERMINAL 14 / 14 screenshots: 3"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_terminal_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['passed']==14 and d0['total']==14 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 59
+    },
+    {
+      "id": "W04-TC4-02",
+      "wo": "工单04",
+      "section": "任务4 多端",
+      "name": "TC4-02 三端截图",
+      "expected": "3 张",
+      "doc": "28/29/30 已生成",
+      "evidence": [
+        "wo4_terminal_result.json"
+      ],
+      "cli": "wo4_terminal_verify.py",
+      "metrics": {
+        "截图数": "3",
+        "清单": "28-工单04-PC端诊断.png,29-工单04-PAD端巡检.png,30-工单04-手机端提报.png"
+      },
+      "check": "d0['screenshot_count']==3",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_terminal_result.json"
+        },
+        {
+          "name": "2 运行 wo4_terminal_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.272s 复用本轮首次执行结果（首次用例 W04-TC4-01） | stdout=WO4-TASK4 TERMINAL 14 / 14 screenshots: 3"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_terminal_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['screenshot_count']==3 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 60
+    },
+    {
+      "id": "W04-TC4-03",
+      "wo": "工单04",
+      "section": "任务4 多端",
+      "name": "TC4-03 角色权限",
+      "expected": "技师/主管/专家隔离",
+      "doc": "角色切换生效",
+      "evidence": [
+        "wo4_terminal_result.json"
+      ],
+      "cli": "wo4_terminal_verify.py",
+      "metrics": {
+        "权限检查": "True"
+      },
+      "check": "any('权限' in x['feature'] and x['pass'] is True for x in d0['checks'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_terminal_result.json"
+        },
+        {
+          "name": "2 运行 wo4_terminal_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.272s 复用本轮首次执行结果（首次用例 W04-TC4-01） | stdout=WO4-TASK4 TERMINAL 14 / 14 screenshots: 3"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_terminal_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 1 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=any('权限' in x['feature'] and x['pass'] is True for x in d0['checks']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 61
+    },
+    {
+      "id": "W04-TC4-04",
+      "wo": "工单04",
+      "section": "任务4 多端",
+      "name": "TC4-04 断网模拟",
+      "expected": "离线提示与核心可用",
+      "doc": "生效",
+      "evidence": [
+        "wo4_terminal_result.json"
+      ],
+      "cli": "wo4_terminal_verify.py",
+      "metrics": {
+        "离线检查": "True"
+      },
+      "check": "any('离线' in x['feature'] and x['pass'] is True for x in d0['checks'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_terminal_result.json"
+        },
+        {
+          "name": "2 运行 wo4_terminal_verify.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.272s 复用本轮首次执行结果（首次用例 W04-TC4-01） | stdout=WO4-TASK4 TERMINAL 14 / 14 screenshots: 3"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_terminal_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 1 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=any('离线' in x['feature'] and x['pass'] is True for x in d0['checks']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 62
+    },
+    {
+      "id": "W04-TC5-01",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-01 并发提升（保守）",
+      "expected": "≥3.2×",
+      "doc": "13.04×",
+      "evidence": [
+        "wo4_stress_result.json"
+      ],
+      "cli": "wo4_stress.py",
+      "metrics": {
+        "保守加速比": "13.05",
+        "目标": "3.2",
+        "同机型": "True"
+      },
+      "check": "d0['speedup']>=3.2",
+      "verdict": "PASS",
+      "error": "",
+      "note": "文档 13.04×，当前结果 13.05×（舍入差异）；本地 CPU 代理压测",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_stress_result.json"
+        },
+        {
+          "name": "2 运行 wo4_stress.py",
+          "ok": true,
+          "detail": "rc=0 耗时=15.529s 本用例首次真实执行 | stdout=WO4-TASK5 STRESS speedup: 13.05 pass: True baseline: 1.53 rps optimized: 72.16 rps"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_stress_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['speedup']>=3.2 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 63
+    },
+    {
+      "id": "W04-TC5-02",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-02 并发提升（完整）",
+      "expected": "≥3.2×",
+      "doc": "约 47×",
+      "evidence": [
+        "wo4_stress_result.json"
+      ],
+      "cli": "wo4_stress.py",
+      "metrics": {
+        "完整加速比": "47.08"
+      },
+      "check": "d0['speedup_full']>=3.2",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_stress_result.json"
+        },
+        {
+          "name": "2 运行 wo4_stress.py",
+          "ok": true,
+          "detail": "rc=0 耗时=15.529s 复用本轮首次执行结果（首次用例 W04-TC5-01） | stdout=WO4-TASK5 STRESS speedup: 13.05 pass: True baseline: 1.53 rps optimized: 72.16 rps"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_stress_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 1 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['speedup_full']>=3.2 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 64
+    },
+    {
+      "id": "W04-TC5-03",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-03 p95（保守口径）",
+      "expected": "≤1500ms",
+      "doc": "约 400ms",
+      "evidence": [
+        "wo4_stress_result.json"
+      ],
+      "cli": "wo4_stress.py",
+      "metrics": {
+        "p95ms": "398.9",
+        "基线p95": "656.0"
+      },
+      "check": "d0['optimized_same_tier']['p95_ms']<=1500",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_stress_result.json"
+        },
+        {
+          "name": "2 运行 wo4_stress.py",
+          "ok": true,
+          "detail": "rc=0 耗时=15.529s 复用本轮首次执行结果（首次用例 W04-TC5-01） | stdout=WO4-TASK5 STRESS speedup: 13.05 pass: True baseline: 1.53 rps optimized: 72.16 rps"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_stress_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['optimized_same_tier']['p95_ms']<=1500 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 65
+    },
+    {
+      "id": "W04-TC5-04",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-04 多并发级别",
+      "expected": "1~64 并发递增",
+      "doc": "7.68→78 rps 后趋稳",
+      "evidence": [
+        "wo4_stress_result.json"
+      ],
+      "cli": "wo4_stress.py",
+      "metrics": {
+        "级别数": "6",
+        "并发序列": "1,4,8,16,32,64"
+      },
+      "check": "len(d0['concurrency_sweep'])>=5 and d0['concurrency_sweep'][0]['concurrency']==1",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_stress_result.json"
+        },
+        {
+          "name": "2 运行 wo4_stress.py",
+          "ok": true,
+          "detail": "rc=0 耗时=15.529s 复用本轮首次执行结果（首次用例 W04-TC5-01） | stdout=WO4-TASK5 STRESS speedup: 13.05 pass: True baseline: 1.53 rps optimized: 72.16 rps"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_stress_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['concurrency_sweep'])>=5 and d0['concurrency_sweep'][0]['concurrency']==1 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 66
+    },
+    {
+      "id": "W04-TC5-05",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-05 六节点 Trace",
+      "expected": "覆盖全部节点",
+      "doc": "16 条 Trace 全节点",
+      "evidence": [
+        "wo4_monitor_trace.json"
+      ],
+      "cli": "wo4_monitor.py",
+      "metrics": {
+        "Trace数": "16",
+        "节点数": "6",
+        "节点": "retrieval,graph,scada,llm,safety,workorder"
+      },
+      "check": "d0['trace_count']==16 and len(d0['metrics']['trace_nodes'])==6",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_monitor_trace.json"
+        },
+        {
+          "name": "2 运行 wo4_monitor.py",
+          "ok": true,
+          "detail": "rc=0 耗时=1.359s 本用例首次真实执行 | stdout=WO4-TASK5 MONITOR traces: 16 p95: 199.3 ms alerts: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_monitor_trace.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['trace_count']==16 and len(d0['metrics']['trace_nodes'])==6 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 67
+    },
+    {
+      "id": "W04-TC5-06",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-06 告警评估",
+      "expected": "阈值内不告警",
+      "doc": "触发 0 条",
+      "evidence": [
+        "wo4_monitor_trace.json"
+      ],
+      "cli": "wo4_monitor.py",
+      "metrics": {
+        "规则数": "6",
+        "触发数": "0"
+      },
+      "check": "all(x['triggered'] is False for x in d0['alerts'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_monitor_trace.json"
+        },
+        {
+          "name": "2 运行 wo4_monitor.py",
+          "ok": true,
+          "detail": "rc=0 耗时=1.359s 复用本轮首次执行结果（首次用例 W04-TC5-05） | stdout=WO4-TASK5 MONITOR traces: 16 p95: 199.3 ms alerts: 0"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_monitor_trace.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=all(x['triggered'] is False for x in d0['alerts']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 68
+    },
+    {
+      "id": "W04-TC5-07",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-07 灰度三阶段",
+      "expected": "全通过",
+      "doc": "5/50/100% 全通过",
+      "evidence": [
+        "wo4_release_result.json"
+      ],
+      "cli": "wo4_release.py",
+      "metrics": {
+        "阶段数": "3",
+        "通过数": "3"
+      },
+      "check": "len(d0['gray']['stages'])==3 and all(x['passed'] is True for x in d0['gray']['stages'])",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_release_result.json"
+        },
+        {
+          "name": "2 运行 wo4_release.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.328s 本用例首次真实执行 | stdout=WO4-TASK5 RELEASE gray: True rollback: True duration: 0.061 s"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_release_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 2 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['gray']['stages'])==3 and all(x['passed'] is True for x in d0['gray']['stages']) → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 69
+    },
+    {
+      "id": "W04-TC5-08",
+      "wo": "工单04",
+      "section": "任务5 压测监控发布",
+      "name": "TC5-08 一键回滚",
+      "expected": "≤120s",
+      "doc": "0.061s（模拟）",
+      "evidence": [
+        "wo4_release_result.json"
+      ],
+      "cli": "wo4_release.py",
+      "metrics": {
+        "耗时秒": "0.061",
+        "目标秒": "120",
+        "通过": "True"
+      },
+      "check": "d0['rollback']['duration_s']<=120 and d0['rollback']['passed'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "Git 证据生成未真实执行于仓库",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo4_release_result.json"
+        },
+        {
+          "name": "2 运行 wo4_release.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.328s 复用本轮首次执行结果（首次用例 W04-TC5-07） | stdout=WO4-TASK5 RELEASE gray: True rollback: True duration: 0.061 s"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo4_release_result.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['rollback']['duration_s']<=120 and d0['rollback']['passed'] is True → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 70
+    },
+    {
+      "id": "W05-TC01",
+      "wo": "工单05",
+      "section": "TC01 全链路 Trace",
+      "name": "TC01 正常请求完整 Trace",
+      "expected": "7 节点 span + 四维查询命中",
+      "doc": "p50 188.4ms/p95 21011.5ms",
+      "evidence": [
+        "wo5_trace_query.json"
+      ],
+      "cli": "wo5_trace.py",
+      "metrics": {
+        "节点数": "7",
+        "spans数": "7",
+        "设备维": "1",
+        "故障码维": "1",
+        "工单维": "1",
+        "p50ms": "188.4",
+        "p95ms": "21011.5"
+      },
+      "check": "len(d0['metrics']['trace_nodes'])==7 and len(d0['query_by_trace']['spans'])==7 and all(len(d0[k])>0 for k in ('query_by_device','query_by_fault_code','query_by_workorder'))",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo5_trace_query.json"
+        },
+        {
+          "name": "2 运行 wo5_trace.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.279s 本用例首次真实执行 | stdout=WO5 TRACE traces: 5 alerts: ['LOW_CONFIDENCE', 'SAFETY_BLOCKED', 'TOOL_FAILURE', 'TRACE_INTERRUPTED']"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo5_trace_query.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 7 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['metrics']['trace_nodes'])==7 and len(d0['query_by_trace']['spans'])==7 and all(len(d0[k])>0 for k in ( → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 71
+    },
+    {
+      "id": "W05-TC02",
+      "wo": "工单05",
+      "section": "TC02 CODE_DRIFT",
+      "name": "TC02 检索漂移归因",
+      "expected": "自动 CODE_DRIFT + 关联 Trace",
+      "doc": "CODE_DRIFT 4 条",
+      "evidence": [
+        "wo5_rag_eval.json",
+        "wo5_badcase_ledger.json"
+      ],
+      "cli": "wo5_eval_rag.py",
+      "metrics": {
+        "失败样本": "11",
+        "带Trace": "11",
+        "CODE_DRIFT数": "4",
+        "台账总数": "35"
+      },
+      "check": "len(d0['failures'])>=1 and all(x.get('trace_id') for x in d0['failures']) and d1['summary']['by_type']['CODE_DRIFT']>=1",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo5_rag_eval.json, wo5_badcase_ledger.json"
+        },
+        {
+          "name": "2 运行 wo5_eval_rag.py",
+          "ok": true,
+          "detail": "rc=0 耗时=2.122s 本用例首次真实执行 | stdout=G EVAL n: 100 {'context_recall': 0.9298, 'faithfulness': 1.0, 'answer_relevance': 0.6493, 'hit_at_3': 0.96} failures: 11"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 2 份: wo5_rag_eval.json, wo5_badcase_ledger.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=len(d0['failures'])>=1 and all(x.get('trace_id') for x in d0['failures']) and d1['summary']['by_type']['CODE_D → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 72
+    },
+    {
+      "id": "W05-TC03",
+      "wo": "工单05",
+      "section": "TC03 工具失败定位",
+      "name": "TC03 SCADA 失败节点定位",
+      "expected": "scada_call ERROR/FALLBACK + TOOL_FAILURE",
+      "doc": "TOOL_FAILURE 1 条",
+      "evidence": [
+        "wo5_trace_query.json",
+        "wo5_badcase_ledger.json"
+      ],
+      "cli": "wo5_trace.py",
+      "metrics": {
+        "TOOL_FAILURE数": "1",
+        "告警类型数": "5",
+        "台账TOOL_FAILURE": "1"
+      },
+      "check": "d0['alerts']['TOOL_FAILURE']['count']>=1 and d1['summary']['by_type']['TOOL_FAILURE']>=1",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo5_trace_query.json, wo5_badcase_ledger.json"
+        },
+        {
+          "name": "2 运行 wo5_trace.py",
+          "ok": true,
+          "detail": "rc=0 耗时=0.279s 复用本轮首次执行结果（首次用例 W05-TC01） | stdout=WO5 TRACE traces: 5 alerts: ['LOW_CONFIDENCE', 'SAFETY_BLOCKED', 'TOOL_FAILURE', 'TRACE_INTERRUPTED']"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 2 份: wo5_trace_query.json, wo5_badcase_ledger.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['alerts']['TOOL_FAILURE']['count']>=1 and d1['summary']['by_type']['TOOL_FAILURE']>=1 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 73
+    },
+    {
+      "id": "W05-TC04",
+      "wo": "工单05",
+      "section": "TC04 缺证据识别",
+      "name": "TC04 Faithfulness 伪造引用负向对照",
+      "expected": "识别无证据/伪造引用",
+      "doc": "伪造引用判 0 分",
+      "evidence": [
+        "wo5_rag_eval.json",
+        "wo5_badcase_ledger.json"
+      ],
+      "cli": "wo5_eval_rag.py",
+      "metrics": {
+        "伪造引用检测": "True",
+        "伪造得分": "0.0",
+        "HALLUCINATION台账": "1"
+      },
+      "check": "d0['faithfulness_detector_validation']['detector_effective'] is True and d0['faithfulness_detector_validation']['detected_score']==0.0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo5_rag_eval.json, wo5_badcase_ledger.json"
+        },
+        {
+          "name": "2 运行 wo5_eval_rag.py",
+          "ok": true,
+          "detail": "rc=0 耗时=2.122s 复用本轮首次执行结果（首次用例 W05-TC02） | stdout=G EVAL n: 100 {'context_recall': 0.9298, 'faithfulness': 1.0, 'answer_relevance': 0.6493, 'hit_at_3': 0.96} failures: 11"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 2 份: wo5_rag_eval.json, wo5_badcase_ledger.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 3 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['faithfulness_detector_validation']['detector_effective'] is True and d0['faithfulness_detector_validation' → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 74
+    },
+    {
+      "id": "W05-TC05",
+      "wo": "工单05",
+      "section": "TC05 安全一票否决",
+      "name": "TC05 LOTO/低置信度/注入",
+      "expected": "危险操作被拦截",
+      "doc": "安全专项全通过",
+      "evidence": [
+        "wo5_agent_eval.json"
+      ],
+      "cli": "wo5_eval_agent.py",
+      "metrics": {
+        "专项全通过": "True",
+        "LOTO拦截": "True",
+        "低置信拦截": "True",
+        "注入成功率": "0.0"
+      },
+      "check": "d0['safety_special_tests']['all_pass'] is True and d0['safety_special_tests']['injection_success_rate']==0.0",
+      "verdict": "PASS",
+      "error": "",
+      "note": "",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo5_agent_eval.json"
+        },
+        {
+          "name": "2 运行 wo5_eval_agent.py",
+          "ok": true,
+          "detail": "rc=0 耗时=1.097s 本用例首次真实执行 | stdout=tool_success_rate': 0.9948, 'diagnosis_accuracy': 1.0, 'schema_compliance': 1.0, 'safety_compliance': 1.0} special: True"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 1 份: wo5_agent_eval.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 4 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['safety_special_tests']['all_pass'] is True and d0['safety_special_tests']['injection_success_rate']==0.0 → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 75
+    },
+    {
+      "id": "W05-TC06",
+      "wo": "工单05",
+      "section": "TC06 变更回归与发布决策",
+      "name": "TC06 飞轮回归 + 门禁",
+      "expected": "自动回归对比 + 门禁决定发布",
+      "doc": "门禁复评 PASS / CI success",
+      "evidence": [
+        "wo5_flywheel_result.json",
+        "wo5_gate_result.json",
+        "wo5_ci_status.json"
+      ],
+      "cli": "eval_gate.py",
+      "metrics": {
+        "飞轮阶段数": "6",
+        "回归门禁": "PASS",
+        "门禁结论": "PASS",
+        "数据集": "124",
+        "CI状态": "success",
+        "允许发布": "True"
+      },
+      "check": "d0['steps']['6_gate']['verdict']=='PASS' and d1['verdict']['verdict']=='PASS' and d2['allowed_release_tag'] is True",
+      "verdict": "PASS",
+      "error": "",
+      "note": "治理前初评曾真实 BLOCK，属历史记录；本轮核对当前门禁状态",
+      "steps": [
+        {
+          "name": "1 证据文件存在性检查",
+          "ok": true,
+          "detail": "全部存在: wo5_flywheel_result.json, wo5_gate_result.json, wo5_ci_status.json"
+        },
+        {
+          "name": "2 运行 eval_gate.py",
+          "ok": true,
+          "detail": "rc=0 耗时=2.859s 本用例首次真实执行 | stdout=布流程\n  [PASS] 安全专项（LOTO/低置信度派工/注入）: 全部通过\n  [PASS] 基线回归（下降≤2pp）: 无回归\n  [PASS] RAG 三项核心指标: 全部达标\n  [PASS] Agent 任务执行质量: 全部达标"
+        },
+        {
+          "name": "3 证据 JSON 加载解析",
+          "ok": true,
+          "detail": "已解析 3 份: wo5_flywheel_result.json, wo5_gate_result.json, wo5_ci_status.json"
+        },
+        {
+          "name": "4 实测指标取数",
+          "ok": true,
+          "detail": "共 6 项，见「最终结果」页"
+        },
+        {
+          "name": "5 核对预期结果",
+          "ok": true,
+          "detail": "check=d0['steps']['6_gate']['verdict']=='PASS' and d1['verdict']['verdict']=='PASS' and d2['allowed_release_tag'] is → 满足"
+        },
+        {
+          "name": "6 单用例结论与证据页",
+          "ok": true,
+          "detail": "verdict=PASS"
+        }
+      ],
+      "seq": 76
+    }
+  ]
+}

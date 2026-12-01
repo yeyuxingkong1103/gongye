@@ -104,15 +104,21 @@ class GraphQueryDataset:
 class GraphQueryEvaluator:
     """执行全量查询，分别统计主集正确率、负向拒答率、变体鲁棒性。"""
 
-    def __init__(self, graph: dict = None, metrics: Metrics = None) -> None:
-        """参数 graph: 图谱字典（默认从磁盘加载）；metrics: 指标聚合器。"""
+    def __init__(self, graph: dict = None, metrics: Metrics = None,
+                 engine=None) -> None:
+        """参数 graph: 图谱字典（默认从磁盘加载）；metrics: 指标聚合器；
+        engine: 可选真实图查询引擎（None = 内存倒排代理，保持既有行为
+        逐字不变；由 wo3_real_backends 注入时走真实 Neo4j Cypher）。
+        """
         self.graph = graph or JsonIO.load(GRAPH)
-        self.engine = GraphQueryEngine(self.graph)
+        self.engine = engine if engine is not None else GraphQueryEngine(self.graph)
         self.dataset = GraphQueryDataset(self.graph)
         self.metrics = metrics or Metrics()
 
-    def run(self) -> dict:
-        """执行评测并落盘 JSON。返回: 含分组指标与逐条记录的汇总字典。"""
+    def run(self, persist: bool = True) -> dict:
+        """执行评测；persist=True 时落盘既有基线 JSON（默认行为不变）。
+        返回: 含分组指标与逐条记录的汇总字典。
+        """
         records = []
         for r in self.dataset.rows():
             pred = self.engine.query(r["qtype"], r["arg"])
@@ -124,9 +130,12 @@ class GraphQueryEvaluator:
         var = self.metrics.summarize([r for r in records if r["group"] == "variant"])
         hallucinated = sum(1 for r in records
                            if r["group"] == "negative" and r["predicted"] != ["NOT_FOUND"])
+        # 真实引擎注入时如实标注后端标识，绝不把真实库结果冒充内存代理基线
+        engine_id = getattr(self.engine, "backend_id",
+                            "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J")
         report = {
             "schema": "p0.graph_query_eval/v1",
-            "engine": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J",
+            "engine": engine_id,
             "source": "test/data/wo3_ke_graph.json（131 facts / 183 entities）",
             "relation_distribution": {rel: sum(1 for f in self.graph["facts"]
                                                if f["relation"] == rel)
@@ -144,13 +153,17 @@ class GraphQueryEvaluator:
             },
             "records": records,
             "limitations": [
-                "无真实 Neo4j / Cypher；查询为内存倒排代理",
+                ("真实 Neo4j Cypher 参数化查询；精确 name 匹配对表述扰动零容错"
+                 if engine_id.startswith("REAL_") else
+                 "无真实 Neo4j / Cypher；查询为内存倒排代理"),
                 "主集由 facts 自身生成，用于检验查询链路正确性与不编造，不代表真实自然语言问答",
                 "variant 组含刻意不可规范化的表述，用于暴露边界，不计入主结论",
                 "工单03-0「图纸识别≥95%」「诊断准确率≥90%」不在本评测范围，列 P1",
             ],
         }
-        JsonIO.dump(OUT, report)
+        # 仅默认路径落盘既有基线；注入真实引擎的回归验证不覆盖历史文件
+        if persist:
+            JsonIO.dump(OUT, report)
         return report
 
 

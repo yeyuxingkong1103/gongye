@@ -1,0 +1,202 @@
+{
+  "schema": "t09.d2_product_integration/v1",
+  "generated_at": "2026-12-01T18:08:39",
+  "scope": "D2：产品正式接入真实库后端（可配置、默认等价代理）",
+  "default_path": {
+    "config": {
+      "vector_backend": "proxy",
+      "graph_backend": "proxy",
+      "milvus_base": "http://127.0.0.1:19531",
+      "milvus_collection": "wo3_ir_hnsw_1024",
+      "neo4j_base": "http://127.0.0.1:7474",
+      "neo4j_user": "neo4j",
+      "neo4j_match_field": "name",
+      "neo4j_password_set": false,
+      "enabled_any": false
+    },
+    "factory": {
+      "dense": null,
+      "graph_engine": null
+    },
+    "retriever": {
+      "dense_class": "DenseIndex",
+      "is_local_proxy": true
+    },
+    "graph": {
+      "engine": "GraphQueryEngine",
+      "engine_id": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J"
+    },
+    "ir": {
+      "hit_at_3": 0.96,
+      "baseline": 0.96,
+      "delta": 0.0
+    },
+    "graph_metrics": {
+      "main_accuracy": 1.0,
+      "baseline": 1.0,
+      "negative_reject": 1.0,
+      "variant_accuracy": 0.8702
+    },
+    "dataset_equal": true,
+    "records_equal": true
+  },
+  "real_vector_path": {
+    "config": {
+      "vector_backend": "milvus",
+      "graph_backend": "proxy",
+      "milvus_base": "http://127.0.0.1:19531",
+      "milvus_collection": "d2_wo3_product_hnsw",
+      "neo4j_base": "http://127.0.0.1:7474",
+      "neo4j_user": "neo4j",
+      "neo4j_match_field": "name",
+      "neo4j_password_set": false,
+      "enabled_any": true
+    },
+    "dense_class": "MilvusDenseBackend",
+    "build": {
+      "row_count": 228,
+      "steps": [
+        {
+          "step": "create_hnsw",
+          "http": 200,
+          "code": 0
+        },
+        {
+          "step": "insert_0",
+          "http": 200,
+          "code": 0,
+          "rows": 50
+        },
+        {
+          "step": "insert_50",
+          "http": 200,
+          "code": 0,
+          "rows": 50
+        },
+        {
+          "step": "insert_100",
+          "http": 200,
+          "code": 0,
+          "rows": 50
+        },
+        {
+          "step": "insert_150",
+          "http": 200,
+          "code": 0,
+          "rows": 50
+        },
+        {
+          "step": "insert_200",
+          "http": 200,
+          "code": 0,
+          "rows": 28
+        }
+      ],
+      "dim": 1024
+    },
+    "ir": {
+      "hit_at_3": 0.96,
+      "hits": 96,
+      "latency": {
+        "p50_ms": 7.745,
+        "p95_ms": 19.262,
+        "count": 100
+      }
+    },
+    "ann_latency_ms": {
+      "p50": 6.783,
+      "mean": 8.02,
+      "count": 100
+    },
+    "cleanup": {
+      "http": 200,
+      "code": 0,
+      "cleaned": true
+    },
+    "others_before": [
+      "rag_kbs",
+      "rag_memories",
+      "rag_chunks",
+      "rag_docs"
+    ],
+    "others_after": [
+      "rag_chunks",
+      "rag_docs",
+      "rag_kbs",
+      "rag_memories"
+    ],
+    "others_unchanged": true
+  },
+  "real_graph_path": {
+    "load": {
+      "cypher_lines": 131,
+      "submitted_ok": 131,
+      "batch_errors": [],
+      "source": "design\\wo3_knowledge_graph.cypher"
+    },
+    "strict_config": {
+      "vector_backend": "proxy",
+      "graph_backend": "neo4j",
+      "milvus_base": "http://127.0.0.1:19531",
+      "milvus_collection": "wo3_ir_hnsw_1024",
+      "neo4j_base": "http://127.0.0.1:7477",
+      "neo4j_user": "neo4j",
+      "neo4j_match_field": "name",
+      "neo4j_password_set": true,
+      "enabled_any": true
+    },
+    "strict": {
+      "engine": "REAL_NEO4J_5_PARAMETERIZED_CYPHER",
+      "dataset": {
+        "main": 134,
+        "negative": 8,
+        "variant": 131,
+        "total": 273
+      },
+      "main_accuracy": 0.9925,
+      "negative_reject_accuracy": 1.0,
+      "negative_hallucination_count": 0,
+      "variant_accuracy": 0.0076
+    },
+    "norm": {
+      "engine": "REAL_NEO4J_5_PARAMETERIZED_CYPHER",
+      "dataset": {
+        "main": 134,
+        "negative": 8,
+        "variant": 131,
+        "total": 273
+      },
+      "main_accuracy": 0.9925,
+      "negative_reject_accuracy": 1.0,
+      "negative_hallucination_count": 0,
+      "variant_accuracy": 0.8626
+    },
+    "strict_cypher_calls": 273,
+    "norm_cypher_calls": 273
+  },
+  "container": {
+    "name": "d2_neo4j_product",
+    "image": "neo4j:5-community",
+    "ports": "7477/7690",
+    "ensure": {
+      "rc": 0,
+      "container_id": "410bf048faf7731affdcb9d8"
+    },
+    "ready": {
+      "ready": true,
+      "attempt": 4
+    },
+    "cleanup": {
+      "removed": true,
+      "label_verified": true
+    }
+  },
+  "verdict": "D2_PRODUCT_BACKEND_INTEGRATED",
+  "boundaries": [
+    "产品代码仅新增可选注入参数与真实后端模块，默认路径与既有代理逐字一致",
+    "真实 Milvus 使用他人 rag-milvus 健康实例的隔离 collection，测完 drop",
+    "真实 Neo4j 为一次性隔离容器 + 运行时随机口令，测完按 label 校验清理",
+    "回归验证 persist=False，不覆盖既有基线 JSON（历史不重写）",
+    "Cypher 资产 tail 60 字符截断缺陷本轮未修复，如实随结果暴露，留待优化阶段"
+  ]
+}
