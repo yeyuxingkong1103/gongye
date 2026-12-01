@@ -1,0 +1,135 @@
+{
+  "trace_id": "aed3cf51a97840458167666b8d41eabf",
+  "total_ms": 67,
+  "total_tokens": 1466,
+  "meta": {
+    "session_id": "a38529c9120f",
+    "device_id": "EQ-PORT-CRANE-03",
+    "query": "主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员",
+    "started_at": "2026-11-28T10:35:49+0800",
+    "injection_removed": [],
+    "retrieval_detail": {
+      "cache_hit": true,
+      "config_version": "retrieval-v1.2.0"
+    }
+  },
+  "spans": [
+    {
+      "span_id": "a780bb18d63846b6",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "input",
+      "start_ms": 1795833349895,
+      "end_ms": 1795833349895,
+      "status": "ok",
+      "tokens_in": 61,
+      "tokens_out": 0,
+      "evidence": "主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "122e7713af21426a",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "rewrite",
+      "start_ms": 1795833349901,
+      "end_ms": 1795833349901,
+      "status": "ok",
+      "tokens_in": 61,
+      "tokens_out": 64,
+      "evidence": "entities=['变频器加速运行过电流故障', 'ERR04 / IGBT']",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "be72a7ebe2064678",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "retrieve",
+      "start_ms": 1795833349905,
+      "end_ms": 1795833349905,
+      "status": "ok",
+      "tokens_in": 61,
+      "tokens_out": 701,
+      "evidence": "top3=['CH-081ac6226406ac-C1', 'CH-f081f18c87cca8-C0', 'CH-e92091bee76b49-C0']",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "9b4a334115154fc4",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "scada",
+      "start_ms": 1795833349909,
+      "end_ms": 1795833349946,
+      "status": "ok",
+      "tokens_in": 0,
+      "tokens_out": 392,
+      "evidence": "points=4, alarms=1",
+      "error": "",
+      "duration_ms": 37
+    },
+    {
+      "span_id": "b64d92b98be24264",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "fuse",
+      "start_ms": 1795833349949,
+      "end_ms": 1795833349949,
+      "status": "ok",
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "evidence": "facts=6",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "01c328dde1dc42c8",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "reason",
+      "start_ms": 1795833349952,
+      "end_ms": 1795833349952,
+      "status": "ok",
+      "tokens_in": 0,
+      "tokens_out": 126,
+      "evidence": "candidates=2",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "92cb7755523f4396",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "safety",
+      "start_ms": 1795833349955,
+      "end_ms": 1795833349955,
+      "status": "ok",
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "evidence": "合格",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "e5fb5605b1f94895",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "confidence",
+      "start_ms": 1795833349958,
+      "end_ms": 1795833349958,
+      "status": "ok",
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "evidence": "confidence=0.308",
+      "error": "",
+      "duration_ms": 0
+    },
+    {
+      "span_id": "62f1bb12f98e4a58",
+      "trace_id": "aed3cf51a97840458167666b8d41eabf",
+      "name": "review",
+      "start_ms": 1795833349962,
+      "end_ms": 1795833349962,
+      "status": "interrupt",
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "evidence": "置信度 0.308 < 0.75; SCADA 数据为 MOCK 仿真，派工须人工确认",
+      "error": "",
+      "duration_ms": 0
+    }
+  ]
+}

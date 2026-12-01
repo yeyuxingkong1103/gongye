@@ -1,0 +1,60 @@
+{
+  "commit_sha": "local-workbuddy-20261130",
+  "dataset_size": 205,
+  "config_version": "retrieval-v1.2.0",
+  "schemes": {
+    "fixed": {
+      "Hit@3": 0.4829,
+      "Recall@3": 0.4829,
+      "MRR": 0.3935,
+      "p50_ms": 0.07,
+      "p95_ms": 0.1,
+      "defects": {
+        "CHUNK_BROKEN": 106
+      },
+      "elapsed_s": 0.12
+    },
+    "anchor": {
+      "Hit@3": 0.6439,
+      "Recall@3": 0.6439,
+      "MRR": 0.5846,
+      "p50_ms": 0.07,
+      "p95_ms": 0.09,
+      "defects": {
+        "CHUNK_BROKEN": 70,
+        "NO_ACTION": 3
+      },
+      "elapsed_s": 0.11
+    },
+    "parent_child": {
+      "Hit@3": 0.7073,
+      "Recall@3": 0.7073,
+      "MRR": 0.6667,
+      "p50_ms": 0.08,
+      "p95_ms": 0.1,
+      "defects": {
+        "CHUNK_BROKEN": 57,
+        "NO_ACTION": 3
+      },
+      "elapsed_s": 0.19
+    },
+    "hybrid": {
+      "Hit@3": 0.9317,
+      "Recall@3": 0.9317,
+      "MRR": 0.8976,
+      "p50_ms": 1.62,
+      "p95_ms": 1.96,
+      "defects": {
+        "CHUNK_BROKEN": 7,
+        "NO_ACTION": 7
+      },
+      "elapsed_s": 0.37
+    }
+  },
+  "requirement": {
+    "工单03-2": "Top-3 ≥ 91.7%",
+    "工单05": "Context Recall/Faithfulness/Answer Relevance 同时达标"
+  },
+  "result": "hybrid Hit@3=0.9317 达成工单03-2硬指标；Ragas 三指标生产环境待接入实测",
+  "source": "测试/reports/eval_summary.json"
+}

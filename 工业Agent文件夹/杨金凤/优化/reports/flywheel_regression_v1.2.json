@@ -1,0 +1,184 @@
+{
+  "kb_version": "v1.2",
+  "commit_sha": "local-workbuddy-20261130",
+  "queue_size": 4,
+  "queue": [
+    {
+      "workorder_id": "WO-20261128-983E2B",
+      "actual_fault": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "fault_type": "变频器过流/加速过电流故障",
+        "fault_code": "ERR04",
+        "root_cause": [
+          {
+            "candidate": "IGBT 模块过热击穿（现场温度超标）",
+            "status": "现场数据支持，待停电实测确认",
+            "source_type": "SCADA_MOCK"
+          },
+          {
+            "candidate": "直流母线欠压导致保护动作",
+            "status": "现场数据支持，需交叉校验点检标准",
+            "source_type": "SCADA_MOCK"
+          }
+        ]
+      },
+      "agent_diagnosis": [
+        {
+          "candidate": "IGBT 模块过热击穿（现场温度超标）",
+          "status": "现场数据支持，待停电实测确认",
+          "source_type": "SCADA_MOCK"
+        },
+        {
+          "candidate": "直流母线欠压导致保护动作",
+          "status": "现场数据支持，需交叉校验点检标准",
+          "source_type": "SCADA_MOCK"
+        }
+      ],
+      "review_status": "APPROVED",
+      "expert_review": {
+        "status": "APPROVED",
+        "reviewer": "expert-zhang",
+        "time": "2026-11-28T10:42:25+0800"
+      },
+      "needs_review": false,
+      "queued_at": "2026-11-28T10:42:25+0800",
+      "note": "须经专家审核+脱敏后方可增量入库"
+    },
+    {
+      "workorder_id": "WO-20261130-211C95",
+      "actual_fault": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "fault_type": "变频器过流/加速过电流故障",
+        "fault_code": "ERR04",
+        "root_cause": [
+          {
+            "candidate": "IGBT 模块过热击穿（现场温度超标）",
+            "status": "现场数据支持，待停电实测确认",
+            "source_type": "SCADA_MOCK"
+          },
+          {
+            "candidate": "直流母线欠压导致保护动作",
+            "status": "现场数据支持，需交叉校验点检标准",
+            "source_type": "SCADA_MOCK"
+          }
+        ]
+      },
+      "agent_diagnosis": [
+        {
+          "candidate": "IGBT 模块过热击穿（现场温度超标）",
+          "status": "现场数据支持，待停电实测确认",
+          "source_type": "SCADA_MOCK"
+        },
+        {
+          "candidate": "直流母线欠压导致保护动作",
+          "status": "现场数据支持，需交叉校验点检标准",
+          "source_type": "SCADA_MOCK"
+        }
+      ],
+      "review_status": "APPROVED",
+      "expert_review": {
+        "status": "APPROVED",
+        "reviewer": "expert-zhang",
+        "time": "2026-11-30T18:25:32+0800"
+      },
+      "needs_review": false,
+      "queued_at": "2026-11-30T18:25:32+0800",
+      "note": "须经专家审核+脱敏后方可增量入库"
+    },
+    {
+      "workorder_id": "WO-20261130-1874C2",
+      "actual_fault": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "fault_type": "变频器过流/加速过电流故障",
+        "fault_code": "ERR04",
+        "root_cause": [
+          {
+            "candidate": "IGBT 模块过热击穿（现场温度超标）",
+            "status": "现场数据支持，待停电实测确认",
+            "source_type": "SCADA_MOCK"
+          },
+          {
+            "candidate": "直流母线欠压导致保护动作",
+            "status": "现场数据支持，需交叉校验点检标准",
+            "source_type": "SCADA_MOCK"
+          }
+        ]
+      },
+      "agent_diagnosis": [
+        {
+          "candidate": "IGBT 模块过热击穿（现场温度超标）",
+          "status": "现场数据支持，待停电实测确认",
+          "source_type": "SCADA_MOCK"
+        },
+        {
+          "candidate": "直流母线欠压导致保护动作",
+          "status": "现场数据支持，需交叉校验点检标准",
+          "source_type": "SCADA_MOCK"
+        }
+      ],
+      "review_status": "APPROVED",
+      "expert_review": {
+        "status": "APPROVED",
+        "reviewer": "expert-zhang",
+        "time": "2026-11-30T18:32:19+0800"
+      },
+      "needs_review": false,
+      "queued_at": "2026-11-30T18:32:19+0800",
+      "note": "须经专家审核+脱敏后方可增量入库"
+    },
+    {
+      "workorder_id": "WO-20261201-17FE71",
+      "actual_fault": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "fault_type": "变频器过流/加速过电流故障",
+        "fault_code": "ERR04",
+        "root_cause": [
+          {
+            "candidate": "IGBT 模块过热击穿（现场温度超标）",
+            "status": "现场数据支持，待停电实测确认",
+            "source_type": "SCADA_MOCK"
+          },
+          {
+            "candidate": "直流母线欠压导致保护动作",
+            "status": "现场数据支持，需交叉校验点检标准",
+            "source_type": "SCADA_MOCK"
+          }
+        ]
+      },
+      "agent_diagnosis": [
+        {
+          "candidate": "IGBT 模块过热击穿（现场温度超标）",
+          "status": "现场数据支持，待停电实测确认",
+          "source_type": "SCADA_MOCK"
+        },
+        {
+          "candidate": "直流母线欠压导致保护动作",
+          "status": "现场数据支持，需交叉校验点检标准",
+          "source_type": "SCADA_MOCK"
+        }
+      ],
+      "review_status": "APPROVED",
+      "expert_review": {
+        "status": "APPROVED",
+        "reviewer": "expert-zhang",
+        "time": "2026-12-01T08:46:30+0800"
+      },
+      "needs_review": false,
+      "queued_at": "2026-12-01T08:46:30+0800",
+      "note": "须经专家审核+脱敏后方可增量入库"
+    }
+  ],
+  "baseline": {
+    "Hit@3": 0.4829
+  },
+  "current": {
+    "Hit@3": 0.9317
+  },
+  "regression": "no degradation (hybrid > fixed)",
+  "gate": "PASS",
+  "rollback": {
+    "available": true,
+    "target": "研发/data/index/ 快照 + 版本化 Commit"
+  },
+  "note": "增量前建快照、版本关联 Commit、回归不过可 Rollback；失败进异常队列（flywheel_queue.jsonl）。"
+}

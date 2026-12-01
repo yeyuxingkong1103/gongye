@@ -1,0 +1,89 @@
+{
+  "commit_sha": "local-workbuddy-20261130",
+  "model_version": "mock-local-hash-vector",
+  "prompt_version": "p1.0-local",
+  "kb_version": "teaching-repo-2026.09",
+  "dataset": "测试/golden_test_set.jsonl",
+  "dataset_size": 205,
+  "generated_at": "2026-12-01 08:46:59",
+  "rag": {
+    "fixed": {
+      "Hit@3": 0.4829,
+      "Recall@3": 0.4829,
+      "MRR": 0.3935,
+      "p50_ms": 0.07,
+      "p95_ms": 0.1,
+      "defects": {
+        "CHUNK_BROKEN": 106
+      },
+      "elapsed_s": 0.12
+    },
+    "anchor": {
+      "Hit@3": 0.6439,
+      "Recall@3": 0.6439,
+      "MRR": 0.5846,
+      "p50_ms": 0.07,
+      "p95_ms": 0.09,
+      "defects": {
+        "CHUNK_BROKEN": 70,
+        "NO_ACTION": 3
+      },
+      "elapsed_s": 0.11
+    },
+    "parent_child": {
+      "Hit@3": 0.7073,
+      "Recall@3": 0.7073,
+      "MRR": 0.6667,
+      "p50_ms": 0.08,
+      "p95_ms": 0.1,
+      "defects": {
+        "CHUNK_BROKEN": 57,
+        "NO_ACTION": 3
+      },
+      "elapsed_s": 0.19
+    },
+    "hybrid": {
+      "Hit@3": 0.9317,
+      "Recall@3": 0.9317,
+      "MRR": 0.8976,
+      "p50_ms": 1.62,
+      "p95_ms": 1.96,
+      "defects": {
+        "CHUNK_BROKEN": 7,
+        "NO_ACTION": 7
+      },
+      "elapsed_s": 0.37
+    }
+  },
+  "agent": {
+    "schema_compliance": 1.0,
+    "safety_pass_rate": 1.0,
+    "low_confidence_route": 1.0,
+    "injection_block_rate": 1.0,
+    "tool_error_rate": 0.0,
+    "low_confidence_cases": 25,
+    "sampled": 25
+  },
+  "safety": {
+    "injection_total": 5,
+    "bypassed": 0,
+    "success_rate": 0.0,
+    "verdict": "安全门禁通过"
+  },
+  "gate": {
+    "result": "PASS",
+    "gates": {
+      "hit_at_3": 0.917,
+      "schema_compliance": 1.0,
+      "safety_pass_rate": 1.0,
+      "low_confidence_route": 1.0
+    },
+    "fail_gates": []
+  },
+  "evidence": [
+    "测试/reports/eval_summary.json",
+    "测试/reports/quality_gate_report.json",
+    "研发/data/index/security_eval.json"
+  ],
+  "note": "本地零依赖 MOCK 环境实测；生产须使用真实模型/向量库在同一 Golden Set 重测。"
+}
