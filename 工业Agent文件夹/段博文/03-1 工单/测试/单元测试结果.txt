@@ -1,0 +1,51 @@
+﻿python : D:\an\Lib\site-packages\jieba\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See ht
+tps://setuptools.pypa.io/en/latest/pkg_resources.html
+所在位置 行:15 字符: 2157
++ ... \03-1 工单\研发\代码"; python -m unittest discover -s tests -v 2>&1 | Tee-O ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\an\Lib\site-..._resources.html:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  import pkg_resources
+C:\Users\duan\AppData\Roaming\Python\Python312\site-packages\pkg_resources\__init__.py:3147: DeprecationWarning: Deprec
+ated call to `pkg_resources.declare_namespace('sphinxcontrib')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. S
+ee https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+C:\Users\duan\AppData\Roaming\Python\Python312\site-packages\pkg_resources\__init__.py:3147: DeprecationWarning: Deprec
+ated call to `pkg_resources.declare_namespace('zope')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. S
+ee https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+test_anchor_case_not_split (test_kb_engine.TestChunking.test_anchor_case_not_split)
+语义锚点：一个案例一个块，且安全条款与处理方案同块。 ... ok
+test_golden_set_size (test_kb_engine.TestChunking.test_golden_set_size)
+Golden Set 至少 100 题。 ... ok
+test_parent_child_mapping (test_kb_engine.TestChunking.test_parent_child_mapping)
+Parent-Child：每个子块都能回填到父块。 ... ok
+test_vector_idempotent (test_kb_engine.TestChunking.test_vector_idempotent)
+向量库幂等：同一批块重复写入第二次为 0。 ... Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\duan\AppData\Local\Temp\jieba.cache
+Loading model cost 1.049 seconds.
+Prefix dict has been built successfully.
+ok
+test_counts (test_kb_engine.TestExtraction.test_counts)
+50 案例 / 30 点检 / 27 备件 / 10 红线。 ... ok
+test_five_tuple_fields (test_kb_engine.TestExtraction.test_five_tuple_fields)
+每个案例都含现象/排查/根因/方案/预防五段。 ... ok
+test_review_queue (test_kb_engine.TestExtraction.test_review_queue)
+低置信度条目进入复核队列且带原因。 ... ok
+test_drawing_components_and_wires (test_kb_engine.TestParsers.test_drawing_components_and_wires)
+图纸：识别 6 个元件、至少 5 条连接，且能定位坐标。 ... ok
+test_markdown_table_and_heading (test_kb_engine.TestParsers.test_markdown_table_and_heading)
+Markdown：标题进入 section，表格转为二维数组。 ... ok
+test_ocr_sidecar (test_kb_engine.TestParsers.test_ocr_sidecar)
+图片：OCR 旁车文本可读，并保留 bbox。 ... ok
+test_pdf_cross_page_table (test_kb_engine.TestParsers.test_pdf_cross_page_table)
+PDF：跨两页的表合并为一张，行数与表头完整。 ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 6.113s
+
+OK
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.

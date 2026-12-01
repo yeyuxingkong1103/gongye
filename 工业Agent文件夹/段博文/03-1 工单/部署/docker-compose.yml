@@ -1,0 +1,152 @@
+name: kb-03-1
+
+# 启动核心服务：docker compose up -d
+# 同时启动 Milvus（可选）：docker compose --profile milvus up -d
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: 部署/Dockerfile
+    container_name: kb03-app
+    ports:
+      - "8031:8031"
+    environment:
+      KB_STORE_MODE: service
+      KB_DATA_DIR: /app/data
+      KB_MYSQL_DSN: mysql+pymysql://kb:kb_pass_2026@mysql:3306/industrial_kb?charset=utf8mb4
+      KB_MONGO_URI: mongodb://mongo:27017
+      KB_MONGO_DB: industrial_kb
+      KB_REDIS_URL: redis://redis:6379/0
+      KB_NEO4J_URI: bolt://neo4j:7687
+      KB_PARSE_CONCURRENCY: "4"
+    volumes:
+      - ../研发/代码/data:/app/data
+      - app_logs:/app/logs
+    depends_on:
+      mysql:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8.0
+    container_name: kb03-mysql
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pass_2026
+      MYSQL_DATABASE: industrial_kb
+      MYSQL_USER: kb
+      MYSQL_PASSWORD: kb_pass_2026
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-ukb", "-pkb_pass_2026"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:6.0
+    container_name: kb03-mongo
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: kb03-redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6380:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  neo4j:
+    image: neo4j:5-community
+    container_name: kb03-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/neo4j_pass_2026
+      NEO4J_PLUGINS: '["apoc"]'
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j_data:/data
+      - ../研发/代码/data/graph:/import/graph:ro
+    restart: unless-stopped
+
+  # ---------- Milvus 可选栈（--profile milvus） ----------
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.5
+    container_name: kb03-etcd
+    profiles: ["milvus"]
+    environment:
+      ETCD_AUTO_COMPACTION_MODE: revision
+      ETCD_AUTO_COMPACTION_RETENTION: "1000"
+      ETCD_QUOTA_BACKEND_BYTES: "4294967296"
+    command: etcd -advertise-client-urls=http://127.0.0.1:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd
+    volumes:
+      - etcd_data:/etcd
+    restart: unless-stopped
+
+  minio:
+    image: minio/minio:RELEASE.2024-05-10T01-41-38Z
+    container_name: kb03-minio
+    profiles: ["milvus"]
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    command: minio server /minio_data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/minio_data
+    restart: unless-stopped
+
+  milvus:
+    image: milvusdb/milvus:v2.4.5
+    container_name: kb03-milvus
+    profiles: ["milvus"]
+    command: ["milvus", "run", "standalone"]
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    volumes:
+      - milvus_data:/var/lib/milvus
+    depends_on:
+      - etcd
+      - minio
+    restart: unless-stopped
+
+volumes:
+  mysql_data:
+  mongo_data:
+  redis_data:
+  neo4j_data:
+  etcd_data:
+  minio_data:
+  milvus_data:
+  app_logs:

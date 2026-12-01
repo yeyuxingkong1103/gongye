@@ -1,0 +1,5 @@
+# 开发与测试依赖（运行依赖见 requirements.txt）
+-r requirements.txt
+pytest>=8.0
+playwright>=1.44
+matplotlib>=3.9

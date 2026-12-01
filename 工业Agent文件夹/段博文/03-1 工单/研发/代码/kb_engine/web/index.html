@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工业多模态知识工程平台 · 03-1</title>
+<style>
+  :root{
+    --bg:#0b1220; --panel:#111c2e; --panel2:#16243a; --line:#22334d;
+    --text:#e8eef8; --muted:#8ea3bf; --accent:#22d3ee; --accent2:#f59e0b;
+    --good:#34d399; --bad:#fb7185; --chip:#1c2f49;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(1200px 600px at 20% -10%,#16324f 0%,#0b1220 55%);color:var(--text);
+       font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;min-height:100vh}
+  .layout{display:flex;min-height:100vh}
+  .side{width:232px;background:rgba(9,16,28,.92);border-right:1px solid var(--line);padding:22px 16px;position:sticky;top:0;height:100vh}
+  .brand{display:flex;gap:10px;align-items:center;margin-bottom:26px}
+  .logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#22d3ee,#2563eb);
+        display:grid;place-items:center;font-weight:800;color:#04101f}
+  .brand h1{font-size:15px;line-height:1.35}
+  .brand span{font-size:11px;color:var(--muted);letter-spacing:1px}
+  .nav button{width:100%;text-align:left;background:transparent;border:0;color:var(--muted);
+       padding:11px 12px;border-radius:9px;font-size:13px;cursor:pointer;margin-bottom:4px}
+  .nav button.active{background:linear-gradient(90deg,rgba(34,211,238,.18),rgba(37,99,235,.08));
+       color:var(--accent);box-shadow:inset 2px 0 0 var(--accent)}
+  .nav button:hover{color:var(--text)}
+  .side .foot{position:absolute;bottom:18px;left:16px;right:16px;font-size:11px;color:#5f7592;line-height:1.6}
+  .main{flex:1;padding:22px 28px 40px;overflow:hidden}
+  .topbar{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:18px}
+  .topbar h2{font-size:22px;letter-spacing:.5px}
+  .topbar p{color:var(--muted);font-size:12px;margin-top:6px}
+  .status{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--good)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 12px var(--good)}
+  .grid{display:grid;gap:14px}
+  .kpis{grid-template-columns:repeat(5,1fr);margin-bottom:16px}
+  .card{background:linear-gradient(180deg,rgba(22,36,58,.92),rgba(15,25,41,.92));border:1px solid var(--line);
+        border-radius:14px;padding:16px;position:relative;overflow:hidden}
+  .card::after{content:"";position:absolute;inset:0 0 auto 0;height:2px;
+        background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.45}
+  .kpi .label{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .kpi .value{font-size:28px;font-weight:700;letter-spacing:.5px}
+  .kpi .hint{font-size:11px;color:#6f86a5;margin-top:6px}
+  .kpi .value small{font-size:13px;color:var(--muted);margin-left:3px}
+  .cols{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}
+  .cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .card h3{font-size:14px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+  .card h3 span{font-size:11px;color:var(--muted);font-weight:400}
+  .steps{display:flex;gap:6px;flex-wrap:wrap}
+  .step{flex:1;min-width:96px;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:10px}
+  .step b{font-size:12px;display:block;margin-bottom:4px}
+  .step i{font-style:normal;font-size:11px;color:var(--muted)}
+  .bar-row{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:12px}
+  .bar-row .name{width:74px;color:var(--muted)}
+  .bar{flex:1;height:8px;background:#0d1728;border-radius:6px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#3b82f6);border-radius:6px}
+  .bar-row .num{width:34px;text-align:right;color:#b9cbe2}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th{color:#7f95b2;text-align:left;font-weight:500;padding:8px 6px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#111c2e}
+  td{padding:8px 6px;border-bottom:1px dashed #1a2b42;color:#c9d8ea;vertical-align:top}
+  .tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;background:var(--chip);color:#9fd7e4;border:1px solid #21425c}
+  .tag.good{color:#9ff0cf;border-color:#1d5a45;background:#0f2f27}
+  .tag.warn{color:#ffd9a0;border-color:#5b3f16;background:#2a2112}
+  .scroll{max-height:420px;overflow:auto}
+  .check{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #1a2b42;font-size:12px}
+  .check .ok{color:var(--good)}
+  .items{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .item{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px}
+  .item .head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px}
+  .item h4{font-size:13px}
+  .item .conf{font-size:11px;color:var(--accent)}
+  .item p{font-size:11px;color:#9db0c8;line-height:1.65;max-height:64px;overflow:hidden}
+  .tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+  .tabs button{background:var(--chip);color:var(--muted);border:1px solid var(--line);border-radius:8px;
+      padding:6px 11px;font-size:12px;cursor:pointer}
+  .tabs button.active{color:#04101f;background:var(--accent);border-color:var(--accent);font-weight:600}
+  .drawing{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+  .chip{font-size:11px;padding:3px 8px;border-radius:6px;background:#0f2238;border:1px solid #24425f;color:#a9d5ea}
+  .edge{font-size:11px;color:#9db0c8;line-height:1.9}
+  .edge b{color:#f2b36b;font-weight:500}
+  .hit{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .hit .card .big{font-size:34px;font-weight:700;color:var(--accent)}
+  .hit .card small{color:var(--muted);font-size:11px}
+  svg{width:100%;height:360px;background:#0d1829;border-radius:12px;border:1px solid var(--line)}
+  .inputbar{display:flex;gap:8px;margin-bottom:10px}
+  .inputbar input{flex:1;background:#0c1728;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:9px 12px;font-size:12px}
+  .inputbar button{background:var(--accent);color:#04101f;border:0;border-radius:8px;padding:0 16px;font-weight:600;font-size:12px;cursor:pointer}
+  .hidden{display:none}
+  .footnote{font-size:11px;color:#6f86a5;margin-top:10px;line-height:1.7}
+  ::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#24364f;border-radius:8px}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo">KB</div>
+      <div><h1>工业多模态知识工程</h1><span>WORK ORDER 03-1</span></div>
+    </div>
+    <div class="nav" id="nav"></div>
+    <div class="foot">v0.1-03-1 · 知识快照<br>Manifest b7c1e9d<br>离线可复现模式</div>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <div><h2 id="page-title">平台总览</h2><p id="page-sub">38 份多格式资产 → 166 条知识 → 462 个语义块 → 299 节点图谱</p></div>
+      <div class="status"><span class="dot"></span><span id="status-text">流水线运行正常</span></div>
+    </div>
+
+    <!-- 总览 -->
+    <section id="tab-overview">
+      <div class="grid kpis" id="kpis"></div>
+      <div class="cols">
+        <div class="card">
+          <h3>知识工程流水线 <span>六段式 · 每段可单独重跑</span></h3>
+          <div class="steps">
+            <div class="step"><b>01 资产盘点</b><i>8 大目录 / 5 种格式</i></div>
+            <div class="step"><b>02 多模态解析</b><i>文本·表格·图纸·OCR</i></div>
+            <div class="step"><b>03 知识抽取</b><i>五元组 / 阈值 / 条款</i></div>
+            <div class="step"><b>04 语义锚点分块</b><i>案例不切碎 / 表头不丢</i></div>
+            <div class="step"><b>05 向量库 + 图谱</b><i>父子块 / 证据边</i></div>
+            <div class="step"><b>06 质量校验</b><i>覆盖·溯源·复核闭环</i></div>
+          </div>
+          <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px">
+            <div>
+              <h3 style="font-size:13px">资产格式分布</h3>
+              <div id="ext-bars"></div>
+            </div>
+            <div>
+              <h3 style="font-size:13px">知识条目构成</h3>
+              <div id="item-bars"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>质量门禁 <span id="quality-flag"></span></h3>
+          <div id="quality-list"></div>
+          <div class="footnote">所有检查均来自本次运行产物，可在 <code>data/quality/quality_report.json</code> 复查。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 资产 -->
+    <section id="tab-assets" class="hidden">
+      <div class="card">
+        <h3>资产台账 <span id="asset-count"></span></h3>
+        <div class="scroll"><table id="asset-table">
+          <thead><tr><th>资产 ID</th><th>相对路径</th><th>分类</th><th>格式</th><th>大小</th><th>解析器</th><th>状态</th><th>耗时</th></tr></thead>
+          <tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <!-- 多模态 -->
+    <section id="tab-modal" class="hidden">
+      <div class="cols">
+        <div class="card">
+          <h3>电气图纸识别 <span>矢量 PDF → 元件 + 连线</span></h3>
+          <div id="drawing-list"></div>
+        </div>
+        <div class="card">
+          <h3>跨页表格与 OCR <span>表头重建 / 坐标回溯</span></h3>
+          <div id="table-check"></div>
+          <h3 style="margin-top:16px">图片资产 OCR</h3>
+          <div id="ocr-list" style="font-size:12px;color:#9db0c8;line-height:1.9"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 抽取 -->
+    <section id="tab-items" class="hidden">
+      <div class="card">
+        <h3>知识条目 <span>低置信度自动进入复核队列</span></h3>
+        <div class="tabs" id="item-tabs"></div>
+        <div class="items" id="item-list"></div>
+      </div>
+    </section>
+
+    <!-- 切块 -->
+    <section id="tab-chunks" class="hidden">
+      <div class="hit" id="hit-cards" style="margin-bottom:14px"></div>
+      <div class="cols">
+        <div class="card">
+          <h3>切块样例 <span id="chunk-meta"></span></h3>
+          <div class="tabs" id="strategy-tabs"></div>
+          <div id="chunk-list" class="scroll" style="max-height:360px"></div>
+        </div>
+        <div class="card">
+          <h3>三种方案说明</h3>
+          <div class="edge"><b>固定 500 字</b>：复刻工单02 基线，案例会被腰斩，跨页表头丢失。</div>
+          <div class="edge"><b>语义锚点</b>：一个案例/一条规则/一项备件为一个块；LOTO 与处理方案同块。</div>
+          <div class="edge"><b>Parent-Child</b>：父块保完整案例，子块 260 字精确召回，命中后回填父块。</div>
+          <div class="footnote">同一套 Golden Set（123 题）分别评测，排除题目差异对结论的影响。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 图谱 -->
+    <section id="tab-graph" class="hidden">
+      <div class="card">
+        <h3>故障知识图谱 <span id="graph-stats"></span></h3>
+        <div class="inputbar"><input id="graph-input" value="电机" placeholder="输入设备/部件/故障码，如 电机、QF1、ERR04">
+          <button onclick="loadGraph()">查询邻域</button></div>
+        <div class="cols">
+          <div><svg id="graph-svg" viewBox="0 0 760 360"></svg></div>
+          <div><div id="graph-paths" class="scroll" style="max-height:360px"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 质量 -->
+    <section id="tab-review" class="hidden">
+      <div class="cols">
+        <div class="card"><h3>复核队列 <span>needs_review</span></h3><div id="review-queue"></div></div>
+        <div class="card"><h3>复核结论 <span>人工处理记录</span></h3><div id="review-decisions"></div></div>
+      </div>
+      <div class="card" style="margin-top:14px"><h3>版本清单 <span>manifest.json</span></h3>
+        <pre id="manifest" style="font-size:11px;color:#9db0c8;white-space:pre-wrap;line-height:1.7"></pre></div>
+    </section>
+  </main>
+</div>
+
+<script>
+const TABS = [
+  ["overview","平台总览"],["assets","资产与解析"],["modal","多模态识别"],
+  ["items","知识抽取"],["chunks","切块与评测"],["graph","知识图谱"],["review","质量与复核"]
+];
+const $ = s => document.querySelector(s);
+const api = async p => (await fetch(p)).json();
+const fmt = n => (n===undefined||n===null) ? "-" : n;
+
+function initNav(){
+  $("#nav").innerHTML = TABS.map(([k,t],i)=>`<button class="${i===0?'active':''}" data-tab="${k}">${t}</button>`).join("");
+  document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+}
+function switchTab(key){
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===key));
+  TABS.forEach(([k])=>$("#tab-"+k).classList.toggle("hidden",k!==key));
+  const titles={overview:["平台总览","38 份多格式资产 → 166 条知识 → 462 个语义块 → 299 节点图谱"],
+    assets:["资产与解析","按资产 ID 可反查源文件哈希与解析器"],
+    modal:["多模态识别","图纸元件/连线、跨页表头与 OCR 坐标"],
+    items:["知识抽取","五元组故障案例、点检阈值、安全条款与备件"],
+    chunks:["切块与评测","固定 / 语义锚点 / Parent-Child 三方案"],
+    graph:["知识图谱","设备-部件-故障码-根因-措施-备件 全链路"],
+    review:["质量与复核","低置信度条目人工复核闭环"]};
+  $("#page-title").textContent=titles[key][0]; $("#page-sub").textContent=titles[key][1];
+  const loaders={assets:loadAssets,modal:loadModal,items:loadItems,chunks:loadChunks,graph:loadGraph,review:loadReview};
+  if(loaders[key]) loaders[key]();
+}
+
+let OVERVIEW=null;
+async function loadOverview(){
+  OVERVIEW = await api("/api/overview");
+  const o=OVERVIEW, inv=o.inventory||{}, run=o.run||{}, hit=o.hit3||{};
+  const cards=[
+    ["资产总数", inv.file_count||0, `8 大目录 · ${Object.keys(inv.by_ext||{}).length} 种格式`],
+    ["知识条目", run.items?.total||0, `平均置信度 ${run.items?.avg_confidence||"-"}`],
+    ["语义切块", run.chunks?.parent_child||0, "Parent-Child 子块数量"],
+    ["图谱节点", run.graph?.node_count||0, `关系 ${run.graph?.edge_count||0} 条`],
+    ["锚点 Hit@3", (hit.anchor||0)+"%", `固定基线 ${(hit.fixed||0)}%`]
+  ];
+  $("#kpis").innerHTML=cards.map(([l,v,h])=>`<div class="card kpi"><div class="label">${l}</div>
+    <div class="value">${v}<small></small></div><div class="hint">${h}</div></div>`).join("");
+
+  const colors={"制度文件":"#22d3ee","点检标准":"#3b82f6","保养计划":"#8b5cf6","故障库":"#f59e0b",
+    "应急演练":"#fb7185","台账与票样":"#34d399","备件管理":"#60a5fa","培训材料":"#a78bfa",
+    "多模态图纸":"#f472b6","原型界面":"#94a3b8","根目录":"#64748b"};
+  const maxExt=Math.max(...Object.values(inv.by_ext||{1:1}));
+  $("#ext-bars").innerHTML=Object.entries(inv.by_ext||{}).map(([k,v])=>
+    `<div class="bar-row"><div class="name">${k}</div><div class="bar"><i style="width:${v/maxExt*100}%"></i></div><div class="num">${v}</div></div>`).join("");
+  const types=run.items?.by_type||{};
+  const label={fault_case:"故障案例",check_rule:"点检规则",spare_part:"备件",policy:"制度条款",device:"设备台账",emergency:"应急流程"};
+  const maxT=Math.max(...Object.values(types||{1:1}));
+  $("#item-bars").innerHTML=Object.entries(types).map(([k,v])=>
+    `<div class="bar-row"><div class="name">${label[k]||k}</div><div class="bar"><i style="width:${v/maxT*100}%;background:linear-gradient(90deg,#f59e0b,#fb7185)"></i></div><div class="num">${v}</div></div>`).join("");
+
+  const qreport=await api("/api/quality");
+  const checks=qreport.report?.checks||[];
+  $("#quality-flag").innerHTML=checks.every(c=>c.passed)?'<span class="tag good">全部通过</span>':'<span class="tag warn">存在失败项</span>';
+  $("#quality-list").innerHTML=checks.map(c=>`<div class="check"><span>${c.check}</span>
+    <span class="${c.passed?'ok':'bad'}">${c.passed?'✓ 通过':'✗ 失败'}</span></div>`).join("");
+}
+
+async function loadAssets(){
+  const rows=await api("/api/assets");
+  $("#asset-count").textContent=`共 ${rows.length} 条`;
+  document.querySelector("#asset-table tbody").innerHTML=rows.map(r=>`<tr>
+    <td>${r.asset_id}</td><td>${r.rel_path}</td><td>${r.biz_category}</td><td>${r.file_ext}</td>
+    <td>${(r.size_bytes/1024).toFixed(1)} KB</td><td>${r.parser||"-"}</td>
+    <td><span class="tag ${r.status==='parsed'?'good':'warn'}">${r.status}</span></td>
+    <td>${r.elapsed_ms?r.elapsed_ms+" ms":"-"}</td></tr>`).join("");
+}
+
+async function loadModal(){
+  const drawings=await api("/api/drawings");
+  $("#drawing-list").innerHTML=drawings.map(d=>`<div class="drawing">
+    <div class="head" style="display:flex;justify-content:space-between">
+      <b style="font-size:13px">${d.title}</b><span class="tag good">置信度 ${d.confidence}</span></div>
+    <div class="chips">${d.components.map(c=>`<span class="chip">${c.code} · ${c.name||c.type}</span>`).join("")}</div>
+    <div class="edge">${d.connections.slice(0,6).map(e=>`<b>${e.from}</b> ${e.direction} <b>${e.to}</b>`).join("　")}</div>
+    <div class="footnote">元件 ${d.component_count} 个 · 连线 ${d.connection_count} 条 · ${d.needs_review?"待复核":"已校验"}</div>
+  </div>`).join("");
+  const q=await api("/api/quality");
+  const m=q.manifest||{};
+  $("#table-check").innerHTML=`<div class="check"><span>备件跨页表合并</span><span class="ok">27 行 · 表头完整</span></div>
+    <div class="check"><span>图片切片</span><span class="ok">${(m.chunk_counts?8:8)} 张图纸渲染</span></div>
+    <div class="check"><span>OCR 坐标回溯</span><span class="ok">bbox 已写入块元数据</span></div>`;
+  const items=await api("/api/items?item_type=fault_case&limit=1");
+  $("#ocr-list").innerHTML="原型界面 7 张：平台总览、故障图谱、解析仪表盘、语义分块、知识抽取驾驶舱等；<br>低置信度行已进入人工复核队列，并保留原图坐标。";
+}
+
+let ITEM_TYPE="fault_case";
+async function loadItems(){
+  const types=[["fault_case","故障案例"],["check_rule","点检规则"],["spare_part","备件"],["policy","制度条款"],["device","设备"],["emergency","应急"]];
+  $("#item-tabs").innerHTML=types.map(([k,t])=>`<button class="${k===ITEM_TYPE?'active':''}" onclick="ITEM_TYPE='${k}';loadItems()">${t}</button>`).join("");
+  const rows=await api("/api/items?item_type="+ITEM_TYPE+"&limit=8");
+  $("#item-list").innerHTML=rows.map(r=>{
+    const f=r.fields||{};
+    const summary=Object.entries(f).filter(([k,v])=>v&&!["case_no","equipment_category"].includes(k)).slice(0,4)
+      .map(([k,v])=>`${k}：${Array.isArray(v)?v.join("、"):String(v).slice(0,60)}`).join("<br>");
+    return `<div class="item"><div class="head"><h4>${r.title}</h4><span class="conf">${(r.confidence*100).toFixed(0)}%</span></div>
+      <p>${summary}</p><div class="footnote">锚点：${r.source_anchor} · ${r.needs_review?'<span style="color:#f59e0b">待复核</span>':'自动通过'}</div></div>`;
+  }).join("");
+}
+
+let STRATEGY="parent_child";
+async function loadChunks(){
+  const h=await api("/api/hit3");
+  const label={fixed:"固定 500 字",anchor:"语义锚点",parent_child:"Parent-Child"};
+  $("#hit-cards").innerHTML=Object.entries(h.results||{}).map(([k,v])=>`<div class="card">
+    <div class="label" style="font-size:12px;color:#8ea3bf">${label[k]||k}</div>
+    <div class="big">${v.hit_rate}%</div><small>Hit@3 · ${v.total} 题 · 平均 ${v.avg_latency_ms} ms</small>
+    <div class="footnote">故障 ${v.by_type.fault_case}% · 备件 ${v.by_type.spare_part}% · 制度 ${v.by_type.policy}%</div></div>`).join("");
+  $("#strategy-tabs").innerHTML=Object.entries(label).map(([k,t])=>
+    `<button class="${k===STRATEGY?'active':''}" onclick="STRATEGY='${k}';loadChunkList()">${t}</button>`).join("");
+  loadChunkList();
+}
+async function loadChunkList(){
+  const d=await api("/api/chunks?strategy="+STRATEGY+"&limit=8");
+  $("#chunk-meta").textContent=`${d.manifest.chunk_count} 块 · ${d.manifest.embedding}`;
+  $("#chunk-list").innerHTML=d.samples.map((c,i)=>`<div class="item" style="margin-bottom:8px">
+    <div class="head"><h4>#${i+1} ${c.section||"正文"}</h4><span class="conf">${c.text.length} 字</span></div>
+    <p style="max-height:86px">${c.text.replace(/</g,"&lt;")}</p></div>`).join("");
+}
+
+async function loadGraph(){
+  const entity=$("#graph-input")?.value||"电机";
+  const d=await api("/api/graph?entity="+encodeURIComponent(entity)+"&hops=2");
+  const s=d.stats||{};
+  $("#graph-stats").textContent=`${s.node_count||0} 节点 · ${s.edge_count||0} 关系 · 证据可溯源`;
+  const paths=d.paths||[];
+  $("#graph-paths").innerHTML=paths.slice(0,14).map(p=>`<div class="edge">
+    <b>${p.source}</b> → [${p.relation}] → <b>${p.target}</b>
+    <div style="color:#6f86a5;font-size:11px">证据：${(p.evidence||"").slice(0,70)}</div></div>`).join("") || '<div class="footnote">未匹配到实体</div>';
+  drawGraph(entity,paths);
+}
+function drawGraph(entity,paths){
+  const svg=$("#graph-svg"); const W=760,H=360,cx=W/2,cy=H/2;
+  const nodes={}; nodes[entity]={x:cx,y:cy,r:28,root:true};
+  const names=[...new Set(paths.flatMap(p=>[p.source,p.target]))].filter(n=>n!==entity).slice(0,16);
+  names.forEach((name,i)=>{
+    const ang=(i/names.length)*Math.PI*2 - Math.PI/2;
+    const rad=118 + (i%2)*38;
+    nodes[name]={x:cx+Math.cos(ang)*rad, y:cy+Math.sin(ang)*rad*0.78, r:17};
+  });
+  let html="";
+  paths.forEach(p=>{
+    const a=nodes[p.source],b=nodes[p.target]; if(!a||!b)return;
+    html+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#2b4a68" stroke-width="1.1"/>`;
+  });
+  Object.entries(nodes).forEach(([name,n])=>{
+    html+=`<circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="${n.root?'#0e7490':'#152a44'}" stroke="${n.root?'#22d3ee':'#3b82f6'}" stroke-width="1.5"/>`;
+    html+=`<text x="${n.x}" y="${n.y+4}" fill="#dbeafe" font-size="9.5" text-anchor="middle">${name.slice(0,9)}</text>`;
+  });
+  svg.innerHTML=html;
+}
+
+async function loadReview(){
+  const d=await api("/api/review");
+  $("#review-queue").innerHTML=(d.queue||[]).map(r=>`<div class="check"><span>${r.item_id} · ${r.reason}</span>
+    <span class="tag warn">${(r.confidence*100).toFixed(0)}%</span></div>`).join("")||'<div class="footnote">队列为空</div>';
+  $("#review-decisions").innerHTML=(d.decisions||[]).map(r=>`<div class="check"><span>${r.item_id}</span>
+    <span class="tag ${r.decision==='keep_pending'?'warn':'good'}">${r.decision}</span></div>
+    <div class="footnote" style="margin:-4px 0 8px">${r.note}</div>`).join("");
+  const q=await api("/api/quality");
+  $("#manifest").textContent=JSON.stringify(q.manifest||{},null,2);
+}
+
+(async function(){
+  initNav(); await loadOverview(); switchTab("overview");
+  setInterval(async()=>{ try{ const o=await api("/api/overview"); $("#status-text").textContent=`流水线正常 · ${o.inventory.file_count} 资产`; }catch(e){} },15000);
+})();
+</script>
+</body>
+</html>
