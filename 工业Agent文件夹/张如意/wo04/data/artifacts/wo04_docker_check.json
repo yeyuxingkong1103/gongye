@@ -2,24 +2,24 @@
   "module": "wo04",
   "generated": {
     "written": [
-      "D:\\实训一\\工单\\1\\wo04\\docker\\docker-compose.yml",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.fastapi",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.langgraph",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.vllm",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.frontend",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\healthcheck.sh",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\start.sh",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\stop.sh",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\backup.sh",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\restore.sh",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\nginx\\nginx.conf",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\.env.example",
-      "D:\\实训一\\工单\\1\\wo04\\docker\\requirements.lock"
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\docker-compose.yml",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\Dockerfile.fastapi",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\Dockerfile.langgraph",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\Dockerfile.vllm",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\Dockerfile.frontend",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\scripts\\healthcheck.sh",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\scripts\\start.sh",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\scripts\\stop.sh",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\scripts\\backup.sh",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\scripts\\restore.sh",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\nginx\\nginx.conf",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\.env.example",
+      "D:\\实训一\\工单\\工业设备\\wo04\\docker\\requirements.lock"
     ],
     "count": 13
   },
   "validation": {
-    "file": "D:\\实训一\\工单\\1\\wo04\\docker\\docker-compose.yml",
+    "file": "D:\\实训一\\工单\\工业设备\\wo04\\docker\\docker-compose.yml",
     "exists": true,
     "parser": "PyYAML.safe_load",
     "yaml_valid": true,

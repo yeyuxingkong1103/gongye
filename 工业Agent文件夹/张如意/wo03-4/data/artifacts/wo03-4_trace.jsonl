@@ -118,3 +118,9 @@
 {"trace_id": "WO-20261201-036", "stages": ["review"], "data_status": "MOCK"}
 {"trace_id": "blocked", "stages": ["workorder"], "data_status": "MOCK"}
 {"trace_id": "WO-20261201-037", "stages": ["erp"], "data_status": "MOCK"}
+{"trace_id": "WO-20261201-045", "stages": ["review"], "data_status": "MOCK"}
+{"trace_id": "blocked", "stages": ["workorder"], "data_status": "MOCK"}
+{"trace_id": "WO-20261201-046", "stages": ["erp"], "data_status": "MOCK"}
+{"trace_id": "WO-20261201-054", "stages": ["review"], "data_status": "MOCK"}
+{"trace_id": "blocked", "stages": ["workorder"], "data_status": "MOCK"}
+{"trace_id": "WO-20261201-055", "stages": ["erp"], "data_status": "MOCK"}

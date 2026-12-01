@@ -18,6 +18,7 @@
 | #12 | fix/verify-gate | develop | 回归入口/Schema 转义/真实 Git SHA | aae2a37 | wo03-4+wo05 回归 |
 | #13 | docs/final-evidence | develop | 最终报告、评测产物与过程证据 | 4458ae2 | 全量回归 + CI + 门禁 |
 | #release | develop | main | v1.0 发布合并 | 59f0abc | 发布后 9/9 + 门禁 PASS |
+| #14 | feature/02-official-stack | main | 工单02 正式栈 bge-large + Milvus Lite | a16b8b9 | wo02 13 项 + 全量 121 项 + 门禁 PASS |
 
 ## 合并命令模板
 ```bash

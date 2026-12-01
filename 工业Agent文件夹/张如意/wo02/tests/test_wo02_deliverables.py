@@ -66,23 +66,27 @@ def test_streamlit_app_and_screenshot_exist():
     app = DELIVERY / "app_mvp_debugger.py"
     assert app.exists()
     src = app.read_text(encoding="utf-8")
-    for k in ["st.columns(2", "mark_badcase", "PRESET_BADCASES", "Cosine"]:
+    for k in ["st.columns(2", "mark_badcase", "PRESET_BADCASES", "Cosine", "OfficialRAG", "bge-large"]:
         assert k in src
     assert (DOCS / "白盒工作台截图.png").exists()
     assert (DOCS / "白盒工作台截图.png").stat().st_size > 20000
+    assert (DOCS / "白盒工作台-正式栈截图-标注.png").exists()
+    assert (DOCS / "白盒工作台-正式栈截图-标注.png").stat().st_size > 20000
 
 
 def test_report_has_20plus_badcases_and_three_defects():
-    from build_report import build_all
-    out = build_all()
-    assert out["badcases"] >= 20
-    assert all(out["counts"][k] > 0 for k in ("CODE_DRIFT", "CHUNK_BROKEN", "NO_ACTION"))
-    assert sum(out["counts"].values()) == out["badcases"]
+    # 只校验已归档的正式栈报告，避免测试重写报告/加载大模型
+    report = json.loads((ART / "wo02_badcase_report.json").read_text(encoding="utf-8"))
+    counts = report["counts"]
+    assert sum(counts.values()) >= 20
+    assert all(counts[k] > 0 for k in ("CODE_DRIFT", "CHUNK_BROKEN", "NO_ACTION"))
+    assert len(report["items"]) == sum(counts.values())
     wb = load_workbook(DOCS / "WO-002-REPORT.xlsx")
     assert {"基线指标", "Badcase明细", "三类缺陷量化", "03改造映射与实测"} <= set(wb.sheetnames)
     assert wb["Badcase明细"].max_row - 1 >= 20
     pdf = fitz.open(DOCS / "WO-002-REPORT.pdf")
     txt = "".join(p.get_text() for p in pdf)
-    for k in ["CODE_DRIFT", "CHUNK_BROKEN", "NO_ACTION", "77/100", "78.0%"]:
+    for k in ["CODE_DRIFT", "CHUNK_BROKEN", "NO_ACTION", "78/100", "0.78",
+              "bge-large", "Milvus"]:
         assert k in txt, k
     assert len(pdf) >= 3

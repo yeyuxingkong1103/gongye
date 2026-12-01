@@ -5546,152 +5546,152 @@
   ],
   "auto_badcases": [
     {
-      "badcase_id": "BC-6420C367",
+      "badcase_id": "BC-9CB6C0C4",
       "test_id": "GOLDEN-010",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-D102A6E9",
+      "badcase_id": "BC-9752368E",
       "test_id": "GOLDEN-032",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-04087797",
+      "badcase_id": "BC-7743A663",
       "test_id": "GOLDEN-033",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-0F47961D",
+      "badcase_id": "BC-331C14C8",
       "test_id": "GOLDEN-034",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-1DF9EE6F",
+      "badcase_id": "BC-10EBD199",
       "test_id": "GOLDEN-043",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-033C591A",
+      "badcase_id": "BC-4A536278",
       "test_id": "GOLDEN-045",
       "type": "NO_ACTION"
     },
     {
-      "badcase_id": "BC-2650CBEB",
+      "badcase_id": "BC-9FD63653",
       "test_id": "GOLDEN-047",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-531053BB",
+      "badcase_id": "BC-683138F4",
       "test_id": "GOLDEN-048",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-4CB51EDA",
+      "badcase_id": "BC-1F14405C",
       "test_id": "GOLDEN-051",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-46BA99B1",
+      "badcase_id": "BC-6ADA2CD8",
       "test_id": "GOLDEN-052",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-D349AEB8",
+      "badcase_id": "BC-11E381F4",
       "test_id": "GOLDEN-053",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-FF429D5A",
+      "badcase_id": "BC-009FCC3B",
       "test_id": "GOLDEN-054",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-8190BC90",
+      "badcase_id": "BC-FAC06899",
       "test_id": "GOLDEN-055",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-0CB15F67",
+      "badcase_id": "BC-22F105C6",
       "test_id": "GOLDEN-057",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-E322A6D1",
+      "badcase_id": "BC-7AED1BAB",
       "test_id": "GOLDEN-058",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-F3367FAB",
+      "badcase_id": "BC-C1B99E49",
       "test_id": "GOLDEN-059",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-60997B32",
+      "badcase_id": "BC-BE41013E",
       "test_id": "GOLDEN-060",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-8A5BB2F1",
+      "badcase_id": "BC-0292AD13",
       "test_id": "GOLDEN-061",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-49FFF22A",
+      "badcase_id": "BC-23DC0471",
       "test_id": "GOLDEN-062",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-773DCB93",
+      "badcase_id": "BC-5B6689FC",
       "test_id": "GOLDEN-063",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-9CFEE6C6",
+      "badcase_id": "BC-FC9CDC90",
       "test_id": "GOLDEN-064",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-4F8A7399",
+      "badcase_id": "BC-CACE675D",
       "test_id": "GOLDEN-065",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-E34D0DB5",
+      "badcase_id": "BC-D70B0D51",
       "test_id": "GOLDEN-066",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-45AAA45F",
+      "badcase_id": "BC-459D0771",
       "test_id": "GOLDEN-067",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-E15E4099",
+      "badcase_id": "BC-9AF0F515",
       "test_id": "GOLDEN-068",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-CBE072F2",
+      "badcase_id": "BC-8AA1F505",
       "test_id": "GOLDEN-069",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-0D6CF66F",
+      "badcase_id": "BC-2372C800",
       "test_id": "GOLDEN-070",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-9E4A1349",
+      "badcase_id": "BC-5E581B69",
       "test_id": "GOLDEN-079",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-F06B2846",
+      "badcase_id": "BC-E814118D",
       "test_id": "GOLDEN-098",
       "type": "CODE_DRIFT"
     },
     {
-      "badcase_id": "BC-E42592A6",
+      "badcase_id": "BC-6BD49371",
       "test_id": "GOLDEN-100",
       "type": "CODE_DRIFT"
     }

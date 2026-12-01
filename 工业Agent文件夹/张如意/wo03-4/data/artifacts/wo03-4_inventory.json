@@ -24,8 +24,8 @@
       "attempts": 1,
       "data_status": "MOCK",
       "source": "ERP(MOCK)",
-      "timestamp": "2026-12-01T09:12:54+08:00",
-      "latency_ms": 0.64,
+      "timestamp": "2026-12-01T18:39:28+08:00",
+      "latency_ms": 0.762,
       "concurrency": 4
     },
     {
@@ -62,15 +62,15 @@
       "attempts": 1,
       "data_status": "MOCK",
       "source": "ERP(MOCK)",
-      "timestamp": "2026-12-01T09:12:54+08:00",
-      "latency_ms": 0.779,
+      "timestamp": "2026-12-01T18:39:28+08:00",
+      "latency_ms": 0.914,
       "concurrency": 4
     }
   ],
   "part_count": 2,
   "concurrency": 8,
-  "p95_ms": 0.779,
-  "total_ms": 0.842,
+  "p95_ms": 0.914,
+  "total_ms": 0.971,
   "blocked": true,
   "shortage_count": 1,
   "data_status": "MOCK"

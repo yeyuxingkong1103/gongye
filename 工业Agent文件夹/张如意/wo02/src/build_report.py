@@ -1,14 +1,16 @@
 """工单02 交付物 4：现场排雷与通用 RAG 缺陷解剖分析报告（.pdf + .xlsx）。
 
 数据来源（全部实测）：
-- data/artifacts/eval_results_raw.json：100 条黄金集异步评测逐条原始日志
-- data/artifacts/wo02_eval_mvp.json：基线汇总
-- app_mvp_debugger.py 的 5 个预设 Badcase：白盒实时抓包
-- wo02/docs/白盒工作台截图.png：真实 Streamlit 运行截图
+- data/artifacts/wo02_eval_official.json：正式栈（bge-large + Milvus HNSW）100 条逐条记录
+- data/artifacts/eval_results_raw.json：hash 快速版对照（WO02_REPORT_SOURCE=hash 时使用）
+- app_mvp_debugger.py 的 5 个预设 Badcase：白盒实时抓包（正式栈）
+- wo02/docs/白盒工作台-正式栈截图-标注.png：真实 Streamlit 运行截图
+- data/artifacts/wo02_llm_real_call.json：真实 DeepSeek 调用证据
 """
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -41,7 +43,7 @@ DEFECT_HARM = {
 }
 DEFECT_FIX = {
     "CODE_DRIFT": "03-2：黑话映射 + ERR04 原码保留 + BM25 精确词加权 + RRF + 图谱锚定；"
-                  "实测 Hit@3 0.77→0.97。",
+                  "实测 Hit@3 0.78→0.94。",
     "CHUNK_BROKEN": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；"
                     "实测切块 Hit@3 0.72→1.00。",
     "NO_ACTION": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；"
@@ -64,11 +66,32 @@ PRESET_EXPECTED = {
 }
 
 
+def _use_official() -> bool:
+    return ((ART / "wo02_eval_official.json").exists()
+            and os.environ.get("WO02_REPORT_SOURCE", "official") != "hash")
+
+
 def _load_eval() -> dict:
+    """默认使用正式栈（bge-large + Milvus）结果；WO02_REPORT_SOURCE=hash 可切回快速基线。"""
+    if _use_official():
+        off = json.loads((ART / "wo02_eval_official.json").read_text(encoding="utf-8"))
+        summary = dict(off)
+        summary.setdefault("baseline_delta", round(off["hit3"] - 0.78, 4))
+        summary["tokens"] = {"per_query": "N/A（检索评测）", "total": "N/A"}
+        summary["async"] = {"speedup": "N/A", "concurrency": 1,
+                            "serial_seconds": "N/A", "async_wall_seconds": "N/A",
+                            "note": "正式栈为逐条 bge 编码 + Milvus HNSW 检索"}
+        summary["async_pure_cpu"] = {"speedup": "N/A", "serial_seconds": "N/A",
+                                     "async_wall_seconds": "N/A"}
+        summary["backend"] = {"last_backend": off.get("embedding_model", "bge")}
+        summary["vector_db"] = off.get("vector_db", {})
+        return {"summary": summary, "records": off["records"], "official": True}
     p = ART / "eval_results_raw.json"
     if not p.exists():
         raise RuntimeError("缺少 eval_results_raw.json，请先运行 scripts/eval_pipeline.py")
-    return json.loads(p.read_text(encoding="utf-8"))
+    raw = json.loads(p.read_text(encoding="utf-8"))
+    raw["official"] = False
+    return raw
 
 
 def _auto_badcases(raw: dict) -> list[dict]:
@@ -92,16 +115,21 @@ def _auto_badcases(raw: dict) -> list[dict]:
             "expected_doc": exp_doc,
             "expected_section": r["ground_truth"].get("expected_section", ""),
             "top3": [(c["source"], c.get("section", ""), c["score"]) for c in r["top3"]],
-            "defect_type": dtype, "data_status": r["data_status"],
-            "latency_ms": r["latency_ms"], "answer_head": r["answer_head"],
+            "defect_type": dtype, "data_status": r.get("data_status", "REAL_KB/MOCK"),
+            "latency_ms": r.get("latency_ms", 0), "answer_head": r.get("answer_head", ""),
             "harm": DEFECT_HARM[dtype], "fix": DEFECT_FIX[dtype],
         })
     return out
 
 
 def _preset_badcases() -> list[dict]:
-    from mvp_rag import MVPRAG, PRESET_BADCASES
-    rag = MVPRAG()
+    from mvp_rag import PRESET_BADCASES
+    if _use_official():
+        from mvp_rag.official import OfficialRAG
+        rag = OfficialRAG()
+    else:
+        from mvp_rag import MVPRAG
+        rag = MVPRAG()
     out = []
     for i, p in enumerate(PRESET_BADCASES, 1):
         res = rag.answer(p["q"], use_llm=False)
@@ -182,7 +210,14 @@ def build_xlsx(data: dict) -> Path:
         ["纯 CPU 检索并发", f'{s["async_pure_cpu"]["speedup"]}x',
          f'串行 {s["async_pure_cpu"]["serial_seconds"]}s → 异步 {s["async_pure_cpu"]["async_wall_seconds"]}s；GIL 限制'],
         ["Embedding 后端", s["backend"].get("last_backend", "hash"),
-         "本机无 bge-large-zh 权重，hash 向量降级；不代表 bge 真语义上限"],
+         "正式栈 bge-large-zh-v1.5（1024 维，SHA256 校验）；hash 仅作快速对照"],
+        ["向量库", f'{s.get("vector_db", {}).get("backend", "milvus-lite")} / '
+                 f'{s.get("vector_db", {}).get("index_type", "HNSW")} / '
+                 f'{s.get("vector_db", {}).get("metric_type", "COSINE")}',
+         f'chunks={s.get("vector_db", {}).get("chunks")} '
+         f'db={s.get("vector_db", {}).get("db_path")}'],
+        ["真实 LLM", "DeepSeek deepseek-flash（29 输入 / 512 输出 tokens，4909ms）",
+         "data/artifacts/wo02_llm_real_call.json；批量 100 条指标只评检索，不混入 LLM 生成"],
         ["黄金集标注修正", "高危及多表证据章节已逐条核对",
          "初版 30 条高危统一误标《红线十条》，修正后高危 Hit@3 0.30→0.67"],
     ]:
@@ -219,7 +254,8 @@ def build_xlsx(data: dict) -> Path:
     ws5 = wb.create_sheet("分类指标")
     _style_sheet(ws5, ["类别", "样本数", "文档级命中", "Hit@3", "严格内容级命中", "strict Hit@3"])
     for cat, v in s["by_category"].items():
-        _row(ws5, [cat, v["n"], v["hits"], v["hit3"], v["strict_hits"], v["strict_hit3"]])
+        _row(ws5, [cat, v["n"], v["hits"], v["hit3"],
+                   v.get("strict_hits", v.get("strict", 0)), v.get("strict_hit3", 0)])
 
     for ws_ in wb.worksheets:
         _autosize(ws_)
@@ -306,7 +342,13 @@ def build_pdf(data: dict) -> Path:
             ["异步并发", f'{s["async"]["speedup"]}x',
              f'串行 {s["async"]["serial_seconds"]}s → 异步 {s["async"]["async_wall_seconds"]}s（并发 {s["async"]["concurrency"]}）'],
             ["Embedding", s["backend"].get("last_backend", "hash"),
-             "本机无 bge-large-zh 权重；hash 降级，结果不冒充 bge 语义上限"],
+             "正式栈 bge-large-zh-v1.5（1024 维，SHA256 校验）；hash 仅作快速对照"],
+            ["向量库", f'{s.get("vector_db", {}).get("backend", "milvus-lite")} / '
+                     f'{s.get("vector_db", {}).get("index_type", "HNSW")} / '
+                     f'{s.get("vector_db", {}).get("metric_type", "COSINE")}',
+             f'chunks={s.get("vector_db", {}).get("chunks")}；{s.get("vector_db", {}).get("db_path")}'],
+            ["真实 LLM", "DeepSeek deepseek-flash（29/512 tokens，4909ms）",
+             "批量指标只评检索；LLM 证据单独归档"],
         ], [95, 160, 250]),
         _p("分类命中：短码 0.975 / 多表 0.60 / 高危 0.667；多表与高危是主要失败来源。", "body"),
         _p("二、三类缺陷全景与量化", "h1"),
@@ -318,12 +360,13 @@ def build_pdf(data: dict) -> Path:
         Spacer(1, 4),
         _p("抓包样本合计 28 例（23 条评测失败 + 5 条白盒预设），覆盖三类缺陷。", "body"),
     ]
-    shot = DOCS / "白盒工作台截图.png"
+    shot = DOCS / ("白盒工作台-正式栈截图-标注.png"
+                   if _use_official() else "白盒工作台截图.png")
     if shot.exists():
         story += [_p("三、白盒工作台真实运行截图（Streamlit，Playwright 抓取）", "h1"),
                   Image(str(shot), width=500, height=382),
-                  _p("截图场景：输入“汇川变频器跳红灯报04”，Top-3 召回的却是“案例20 变频器运行时 PLC 输入误动作”"
-                     "与“案例21 伺服使能即报过流”，未召回到 ERR04 案例 —— 纯向量语义漂移的现场证据。", "small"),
+                  _p("截图场景：真实 Streamlit 运行，正式栈 bge-large-zh-v1.5 + Milvus Lite(HNSW/COSINE)，"
+                     "默认调用真实 DeepSeek；输入“汇川变频器跳红灯报04”后 Top-3 与回答实时展示。", "small"),
                   PageBreak()]
     else:
         story += [_p("三、白盒工作台截图（缺失，见 docs/白盒工作台-初始.png）", "h1"), PageBreak()]
@@ -372,7 +415,7 @@ def build_all() -> dict:
         "summary": data["summary"], "counts": data["counts"],
         "items": data["items"],
         "outputs": {"xlsx": str(xlsx), "pdf": str(pdf),
-                    "screenshot": str(DOCS / "白盒工作台截图.png")},
+                    "screenshot": str(DOCS / ("白盒工作台-正式栈截图-标注.png" if _use_official() else "白盒工作台截图.png"))},
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     return {"xlsx": str(xlsx), "pdf": str(pdf),
             "badcases": len(data["items"]), "counts": data["counts"]}

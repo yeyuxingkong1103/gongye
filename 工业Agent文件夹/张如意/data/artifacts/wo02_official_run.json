@@ -1,0 +1,85 @@
+{
+  "app": "app_mvp_debugger.py",
+  "command": "streamlit run app_mvp_debugger.py --server.port 8501 --server.headless true",
+  "health_endpoint": "http://localhost:8501/_stcore/health",
+  "health_response": "ok",
+  "page_title": "工业故障诊断 MVP 白盒调试台",
+  "verified_at": "2026-12-01T18:24:43+08:00",
+  "embedding_model": "D:/zg6/bge-large-zh-v1.5",
+  "embedding_dim": 1024,
+  "embedding_weight": {
+    "file": "pytorch_model.bin",
+    "bytes": 1302220525,
+    "sha256": "bf84a56fb045c24e090495195584a3922c3e4204107f0bba8b79c11f67a207f2",
+    "sha256_verified": true
+  },
+  "vector_db": {
+    "backend": "milvus-lite",
+    "db_path": "C:\\Users\\xiaoyi\\.wo02_vectordb\\wo02_milvus.db",
+    "collection": "wo02_chunks",
+    "embedding_model": "D:\\zg6\\bge-large-zh-v1.5",
+    "dim": 1024,
+    "chunks": 147,
+    "metric_type": "COSINE",
+    "index_type": "HNSW",
+    "hnsw_params": {
+      "M": 16,
+      "efConstruction": 200
+    },
+    "created_at": "2026-12-01T18:20:47+08:00",
+    "query_prefix": true,
+    "embed_seconds": 6.2,
+    "source": "wo02 official MVP stack"
+  },
+  "official_eval": {
+    "hit3": 0.78,
+    "hits": 78,
+    "dataset_size": 100,
+    "strict_hit3": 0.62,
+    "hard_failure_rate": 0.22,
+    "baseline_in_band": true,
+    "by_category": {
+      "短码/元器件": {
+        "n": 40,
+        "hits": 40,
+        "strict": 38,
+        "hit3": 1.0,
+        "strict_hit3": 0.95
+      },
+      "多表多参数": {
+        "n": 30,
+        "hits": 23,
+        "strict": 12,
+        "hit3": 0.7667,
+        "strict_hit3": 0.4
+      },
+      "高危停机/应急": {
+        "n": 30,
+        "hits": 15,
+        "strict": 12,
+        "hit3": 0.5,
+        "strict_hit3": 0.4
+      }
+    },
+    "latency_ms": {
+      "mean": 59.08,
+      "p50": 59.21,
+      "p95": 65.35,
+      "max": 66.24,
+      "note": "单条 Query 的 bge 编码 + Milvus HNSW 检索"
+    },
+    "embedding_model": "bge:D:\\zg6\\bge-large-zh-v1.5"
+  },
+  "real_llm": {
+    "model": "deepseek-flash",
+    "prompt_tokens": 29,
+    "completion_tokens": 512,
+    "latency_ms": 4909,
+    "verified_at": "2026-12-01T18:24:42+08:00"
+  },
+  "screenshots": [
+    "wo02/docs/白盒工作台-正式栈-初始.png",
+    "wo02/docs/白盒工作台-正式栈截图.png"
+  ],
+  "note": "截图来自真实运行中的 Streamlit；回答为真实 DeepSeek 调用（非离线降级）。"
+}

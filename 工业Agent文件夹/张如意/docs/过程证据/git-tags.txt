@@ -4,3 +4,5 @@ v0.3-03-3       工单03-3 验收通过：Schema 100%，注入 0/6，低置信�
 v0.4-03-4       工单03-4 验收通过：六要素 18/18，幂等，越权 4/4 拒绝，MCP 动态发现
 v1.0-release    v1.0 发布：9 工单模块、118 项回归全绿、质量门禁 PASS、本地 CI PASS
 v1.0.1          v1.0.1：发布后复测证据与 manifest/门禁 Commit 绑定
+v1.0.2          v1.0.2：Git/PR/CI 过程证据最终归档
+v1.1.0          v1.1.0：工单02 正式栈 bge-large-zh-v1.5 + Milvus Lite HNSW，Hit@3 0.78，真实 DeepSeek

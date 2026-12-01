@@ -57,9 +57,9 @@ delivery/（最终交付为 1/ 目录下同一结构）
 
 | 工单 | 指标 | 实测 |
 |---|---|---|
-| 总回归 | pytest | **9/9 目录通过，118 项断言，0 skip/xfail** |
-| 02 | 纯 Dense 基线 Hit@3 | **0.77（77/100，78.0%±2.0% 区间内）**；严格内容级 0.64；硬性失败 23% |
-| 02 | 缺陷抓包 | 28 例（CODE_DRIFT 3 / CHUNK_BROKEN 18 / NO_ACTION 7），真实 Streamlit 截图 |
+| 总回归 | pytest | **9/9 目录通过，121 项断言，0 skip/xfail** |
+| 02 | 正式栈 Hit@3（bge-large + Milvus HNSW） | **0.78（78/100，78.0%±2.0% 区间内）**；严格 0.62；硬性失败 22%；真实 DeepSeek |
+| 02 | 缺陷抓包 | 27 例（CODE_DRIFT 2 / CHUNK_BROKEN 14 / NO_ACTION 11），正式栈真实截图 + 真实 LLM |
 | 03-1 | 切块对比 Hit@3 | 固定 0.72 → 锚点 **1.00** / Parent-Child **1.00**；17 文档 manifest + 快照回滚 |
 | 03-2 | 增强检索 | Hit@3 **0.78 → 0.94**（目标 ≥0.917）；MRR 0.683→0.785；Token **↓50%** |
 | 03-3 | 诊断 Agent | Schema 合规 100%；注入 6 条成功率 **0**；低置信 <0.75 100% 转人工；多 Agent 2 次 Handoff |
@@ -72,7 +72,7 @@ delivery/（最终交付为 1/ 目录下同一结构）
 ## 四、强制交付物索引（节选）
 
 - 工单01：`wo01/deliverables/` 四件套（ROI 报告 PDF+XLSX、数据源清册 XLSX+JSON、56 组黑话词典、PRD MD+PDF）。
-- 工单02：`wo02/src/mvp_rag/`、`data/golden_qa_v1.jsonl`、`scripts/eval_pipeline.py`、`wo02/docs/WO-002-REPORT.pdf/.xlsx`、`wo02/docs/白盒工作台截图.png`。
+- 工单02：`wo02/src/mvp_rag/{official,vector_store,pipeline}.py`、`wo02/src/eval_official.py`、`data/golden_qa_v1.jsonl`、`wo02/docs/WO-002-REPORT.pdf/.xlsx`、`wo02/docs/白盒工作台-正式栈截图-标注.png`、`data/artifacts/{wo02_eval_official,wo02_official_run,wo02_llm_real_call}.json`。
 - 工单03-1：`wo03-1/manifest.json`、`wo03-1/data/snapshots/{v1,v2}/`、`wo03-1_snapshot_rollback.json`。
 - 工单03-2：`configs/retrieval/*.yaml`、`wo03-2/data/artifacts/wo03-2_compare.json`。
 - 工单03-3：`wo03-3/src/multi_agent.py`、`wo03-3_architecture_comparison.json`、`MODEL_PROMPT_MATRIX.md`。
@@ -84,12 +84,13 @@ delivery/（最终交付为 1/ 目录下同一结构）
 ## 五、诚实降级清单（未实测项）
 
 1. **Scada-LTS 未本地化部署**：本机无 Java/Maven；接口契约/示例/Mock 响应已交付，标 MOCK。
-2. **Qwen-72B / vLLM / FP16-FP8-INT4 / 并发 3.2 倍**：RTX4060 8GB 无法承载 72B；交付选型矩阵、量化方案、Compose/压测框架与本地模拟数字，不伪造 GPU 性能。
+2. **Qwen-72B / vLLM / FP16-FP8-INT4 / 并发 3.2 倍**：RTX4060 8GB 无法承载 72B；交付选型矩阵、量化方案、Compose/压测框架与本地模拟数字，不伪造 GPU 性能。工单02 的 bge-large-zh-v1.5 已本地部署并实测，与此项无关。
 3. **Docker 未起容器**：daemon 未启动；8 服务 Compose、Dockerfile、脚本已做静态校验。
-4. **MySQL/MongoDB/Redis/Neo4j/Milvus/Qdrant 未连真实服务**：分别以 SQLite/JSON/字典/内存图/hash 向量降级并标注。
+4. **数据库**：MySQL/MongoDB/Redis/Neo4j 与独立 Milvus/Qdrant 集群未接入（SQLite/JSON/字典/内存图降级）；**工单02 已用 Milvus Lite 嵌入式 + HNSW/COSINE 落盘实测**，但不是独立集群。
 5. **MinerU / Qwen-VL / OCR 未真跑**：教学库均为 Markdown，无真实图纸/跨页表格样例。
 6. **GitHub Actions 未云端执行**：交付 workflow 与本地等价执行器（真实跑通，日志在案）；PR 为本地 Git flow 合并记录。
 7. **多端商店上线未做**：单文件响应式前端覆盖 PC/PAD/手机，未打包上架。
 8. **Ragas/Langfuse/LangSmith/OpenTelemetry 未接入真实平台**：以确定性代理实现并标注选型说明。
+9. **Milvus Lite 是官方嵌入式版本，不是独立 Milvus/Qdrant 集群**；HNSW/COSINE 已实测。bge-large 权重 1.24GB 不入 Git；批量 100 条指标只评检索，真实 DeepSeek 仅在工作台留证。
 
 详见 `docs/总验收报告.md` 与各工单 `docs/02-测试结果.md`。

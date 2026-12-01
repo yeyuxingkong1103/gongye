@@ -61,5 +61,5 @@
     "intact": true,
     "note": "按标题/表格行边界切块，LOTO 表格行整行不拆；两策略本次均完整（诚实记录），anchor 额外保证表头随表格行留存。"
   },
-  "elapsed_seconds": 0.86
+  "elapsed_seconds": 0.83
 }

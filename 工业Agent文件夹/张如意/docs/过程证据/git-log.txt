@@ -1,4 +1,7 @@
-af4d94d (HEAD -> main, tag: v1.0.1) test(release): v1.0 发布后复测 9/9、门禁 PASS 与发布记录归档 (#release)
+a16b8b9 (HEAD -> main, tag: v1.1.0) Merge PR #14: feat(wo02) 正式栈 bge-large + Milvus Lite (#02)
+b48919b (feature/02-official-stack) feat(wo02): 正式栈 bge-large-zh-v1.5 + Milvus Lite HNSW/COSINE，Hit@3 0.78，真实 DeepSeek (#02)
+1a423ce (tag: v1.0.2) docs(evidence): 归档 v1.0.1 的 Git 日志/分支图/Tag 证据 (#release)
+af4d94d (tag: v1.0.1) test(release): v1.0 发布后复测 9/9、门禁 PASS 与发布记录归档 (#release)
 59f0abc (tag: v1.0-release) Merge release: 工业设备故障智能诊断与工单管理 Agent v1.0 (#release)
 4458ae2 (develop) Merge PR #13: docs 最终报告与过程证据归档 (#all)
 b644dbc (docs/final-evidence) docs: 总验收报告、工单原文索引与过程证据（Git/PR/评审/安全自查） (#all)

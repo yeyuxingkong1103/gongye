@@ -1,7 +1,7 @@
 {
   "mode": "local",
   "passed": true,
-  "executed_at": "2026-12-01T09:08:12+08:00",
+  "executed_at": "2026-12-01T18:39:36+08:00",
   "python": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
   "steps": [
     {
@@ -9,7 +9,7 @@
       "command": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m compileall -q common server scripts wo01 wo02 wo03-1 wo03-2 wo03-3 wo03-4 wo03-0 wo04 wo05",
       "returncode": 0,
       "ok": true,
-      "elapsed_s": 0.16,
+      "elapsed_s": 0.21,
       "tail": []
     },
     {
@@ -17,16 +17,16 @@
       "command": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe run_all_tests.py",
       "returncode": 0,
       "ok": true,
-      "elapsed_s": 67.35,
+      "elapsed_s": 29.49,
       "tail": [
-        "[PASS] wo03-2     attempts=1 last_rc=0 (15.1s)",
-        "[PASS] wo03-3     attempts=1 last_rc=0 (4.9s)",
-        "[PASS] wo03-4     attempts=1 last_rc=0 (4.3s)",
-        "[PASS] wo03-0     attempts=1 last_rc=0 (2.7s)",
-        "[PASS] wo04       attempts=1 last_rc=0 (3.6s)",
-        "[PASS] wo05       attempts=1 last_rc=0 (7.5s)",
+        "[PASS] wo03-2     attempts=1 last_rc=0 (8.0s)",
+        "[PASS] wo03-3     attempts=1 last_rc=0 (2.3s)",
+        "[PASS] wo03-4     attempts=1 last_rc=0 (1.9s)",
+        "[PASS] wo03-0     attempts=1 last_rc=0 (1.4s)",
+        "[PASS] wo04       attempts=1 last_rc=0 (2.0s)",
+        "[PASS] wo05       attempts=1 last_rc=0 (2.9s)",
         "",
-        "汇总 9/9 通过 -> D:\\实训一\\工单\\1\\data\\artifacts\\test_results.json"
+        "汇总 9/9 通过 -> D:\\实训一\\工单\\工业设备\\data\\artifacts\\test_results.json"
       ]
     },
     {
@@ -34,7 +34,7 @@
       "command": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe wo05/src/eval_gate.py --dataset data/artifacts/wo02_golden.jsonl --mode full",
       "returncode": 0,
       "ok": true,
-      "elapsed_s": 3.49,
+      "elapsed_s": 1.19,
       "tail": [
         "  agent_tool_success_rate          = 1.0000",
         "  agent_structured_compliance_rate = 1.0000",
@@ -42,7 +42,7 @@
         "�Զ� Badcase: 30  �ۼ� Badcase: 30",
         "----------------------------------------------------------------",
         "�����Ž�: PASS (ͨ��)",
-        "����: D:\\ʵѵһ\\����\\1\\data\\artifacts\\wo05_eval_report.json",
+        "����: D:\\ʵѵһ\\����\\��ҵ�豸\\data\\artifacts\\wo05_eval_report.json",
         "================================================================"
       ]
     }

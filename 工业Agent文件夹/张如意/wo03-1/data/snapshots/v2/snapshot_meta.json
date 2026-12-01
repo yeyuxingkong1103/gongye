@@ -1,18 +1,18 @@
 {
   "label": "v2",
   "version": "v0.1-03-1",
-  "commit_sha": "59f0abcfdccdf34935be98e123079c9855d53fe8",
-  "created_at": "2026-12-01T09:13:33+08:00",
+  "commit_sha": "1a423ce45b016494c11f49d80e71e663b6244016",
+  "created_at": "2026-12-01T18:39:16+08:00",
   "files": [
     {
       "name": "wo03-1_inventory.json",
-      "bytes": 9884,
-      "sha256": "77796a0a3d58ce8827c14a730ca58228ca308c319d858139845c9a5360fe59ee"
+      "bytes": 9885,
+      "sha256": "40b6b6d86c30f1797818e1a7b06cd99b8471caddffe977181afc9bfce647e8dc"
     },
     {
       "name": "wo03-1_chunk_compare.json",
       "bytes": 2071,
-      "sha256": "e8877acdb558f2d2e67314a98b0bb3a985bbd5e9c33a08d8265f0591e44d11a8"
+      "sha256": "2fb267cdec7dc6481d68eab4c99a08b34d02623b431a2c092e4105a7338cc4e0"
     },
     {
       "name": "wo03-1_entities.json",
@@ -30,5 +30,5 @@
       "sha256": "3a1c685c0be9aa16eecc9be6a07205ff500de0d3f12e12d6f45c9a189790832a"
     }
   ],
-  "manifest_sha256": "1e416755dea4faac56006c0421b7d10ae30941c799effeea5729b71a6c3c77d9"
+  "manifest_sha256": "c1cafdf4aa20aea24ecb50eb6ddb2589fc2303f5bb8837432c72d9c9d1c781b4"
 }

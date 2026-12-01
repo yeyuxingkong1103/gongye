@@ -47,7 +47,7 @@
     }
   ],
   "generated": {
-    "dir": "D:\\实训一\\工单\\1\\wo04\\ci",
+    "dir": "D:\\实训一\\工单\\工业设备\\wo04\\ci",
     "files": [
       "CHANGELOG.template.md",
       "canary-record.md",

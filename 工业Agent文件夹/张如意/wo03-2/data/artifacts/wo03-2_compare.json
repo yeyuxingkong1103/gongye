@@ -23,15 +23,15 @@
   "target_met": true,
   "latency_ms": {
     "samples": 30,
-    "p50": 15.35,
-    "p95": 19.01,
+    "p50": 15.64,
+    "p95": 19.94,
     "note": "30条单请求逐条测双路并发时延；已预热jieba，排除100路批处理排队效应"
   },
   "config_version": {
     "index": "hybrid-v1.1-20261201",
     "rewrite": "rewrite-v1-20261127"
   },
-  "git_commit": "4adfe3317680cdb6c16321ce2ab831171ad932f8",
+  "git_commit": "1a423ce45b016494c11f49d80e71e663b6244016",
   "embedding_note": "hash 字符向量为降级 embedding，非 bge-large-zh（本机无本地模型）",
   "records": [
     {

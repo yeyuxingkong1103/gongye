@@ -10,6 +10,7 @@
 """
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -29,8 +30,16 @@ DEFECTS = [
 ]
 
 
-@st.cache_resource(show_spinner="正在装载 MVP 知识库（固定切块+Dense 索引）…")
-def get_rag() -> MVPRAG:
+OFFICIAL_MODEL = Path("D:/zg6/bge-large-zh-v1.5/pytorch_model.bin")
+USE_OFFICIAL = os.environ.get("WO02_OFFICIAL", "1") == "1" and OFFICIAL_MODEL.exists()
+
+
+@st.cache_resource(show_spinner="正在装载正式栈：bge-large-zh-v1.5 + Milvus Lite(HNSW)…")
+def get_rag():
+    """优先正式栈（bge-large + Milvus）；模型缺失时回退 hash/内存快速版。"""
+    if USE_OFFICIAL:
+        from mvp_rag.official import OfficialRAG
+        return OfficialRAG()
     return MVPRAG()
 
 
@@ -47,12 +56,20 @@ def main() -> None:
     st.title("工业故障诊断 MVP · 白盒调试工作台")
     rag = get_rag()
     info = rag.stats()
+    vd = info.get("vector_db", {})
     st.caption(
         f"基线策略：固定切块 {info['chunk_size']}/{info['overlap']} · Dense-only Top-{info['top_k']} · "
         f"chunks={info['chunks']} · docs={info['docs']} · backend={info['backend']}"
     )
-    st.warning("口径提示：本工作台为工单02通用 RAG 基线，故意不做黑话增强/混合检索/图谱/安全拦截；"
-               "所有 ERR04 等母胎短码为 MOCK 扩展，教学知识库无对应原文。", icon="⚠️")
+    if vd:
+        st.caption(
+            f"向量库：{vd.get('backend')} · 索引 {vd.get('index_type')} / {vd.get('metric_type')} · "
+            f"模型 {Path(str(vd.get('embedding_model', ''))).name} · dim={vd.get('dim')} · "
+            f"chunks={vd.get('chunks')} · db={vd.get('db_path')}"
+        )
+    st.warning("口径提示：工单02 基线只做 Dense-only Top-3，不引入黑话增强/混合检索/图谱/安全拦截；"
+               "正式栈为 bge-large-zh-v1.5 + Milvus Lite(HNSW)；所有 ERR04 等母胎短码为 MOCK 扩展，"
+               "教学知识库无对应原文。", icon="⚠️")
 
     left, right = st.columns(2, gap="large")
 
@@ -61,7 +78,8 @@ def main() -> None:
         st.text_area("故障描述 / 提问", key="query_input", height=90,
                      placeholder="例如：主起升汇川变频器跳红灯报04，设备启动不了，帮我查一下原因")
         c1, c2 = st.columns([1, 1])
-        use_llm = c1.toggle("调用真实 DeepSeek（需环境变量）", value=False,
+        use_llm = c1.toggle("调用真实 DeepSeek（需环境变量）",
+                            value=bool(os.environ.get("DEEPSEEK_API_KEY")),
                             help="默认离线确定性回答，避免演示依赖网络；开启后是真调用并计 Token。")
         if c2.button("🔍 开始诊断", type="primary", use_container_width=True):
             q = st.session_state.query_input.strip()

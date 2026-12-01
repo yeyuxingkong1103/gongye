@@ -61,10 +61,10 @@
     "intact": true,
     "note": "按标题/表格行边界切块，LOTO 表格行整行不拆；两策略本次均完整（诚实记录），anchor 额外保证表头随表格行留存。"
   },
-  "elapsed_seconds": 0.86,
+  "elapsed_seconds": 0.83,
   "_simulated_increment": {
     "strategy": "vector-update-v2",
     "ok": true
   },
-  "_mutated_at": "2026-12-01T09:13:33+08:00"
+  "_mutated_at": "2026-12-01T18:39:16+08:00"
 }

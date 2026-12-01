@@ -13,3 +13,14 @@
 | 部署物 | 代码+配置+报告；容器镜像未构建（daemon 未启动，方案与脚本已交付） |
 | 回滚 | `git checkout <上一 Tag>` + `wo04/docker/scripts/restore.sh`；详见 wo04/docs/04-运维手册.md |
 | 已知限制 | Scada-LTS/Docker/GPU/真实数据库/GitHub 云端 CI 未实测，已在总报告列明 |
+
+## v1.1.0 正式栈升级（2026-12-01）
+
+| 项 | 内容 |
+|---|---|
+| Tag | **v1.1.0** |
+| 合并提交 | a16b8b9（PR #14） |
+| 变更 | 工单02 补全 bge-large-zh-v1.5 权重（1.24GB，SHA256 校验）→ Milvus Lite HNSW/COSINE → 真实 DeepSeek 调用留证 |
+| 指标 | Hit@3 **0.78（78/100，78±2 区间内）**；严格 0.62；失败 22%；p50 59.21ms |
+| 验证 | wo02 13 项、全量 121 项、门禁 PASS、本地 CI PASS |
+| 说明 | Milvus Lite 为官方嵌入式，非独立集群；批量指标只评检索，LLM 证据单独归档 |
