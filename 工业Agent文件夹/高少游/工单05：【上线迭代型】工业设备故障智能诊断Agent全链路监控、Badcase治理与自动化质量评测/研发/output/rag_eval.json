@@ -1,0 +1,9 @@
+{
+  "samples": 122,
+  "metrics": {
+    "context_recall": 95.1,
+    "context_precision": 91.8,
+    "faithfulness": 100.0,
+    "answer_relevancy": 89.3
+  }
+}

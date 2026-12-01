@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>工业设备故障智能诊断Agent研发</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Microsoft YaHei","Segoe UI",Arial,sans-serif;background:#eef1f6;color:#243447;width:1440px;height:900px;overflow:hidden}
+.app{display:flex;width:1440px;height:900px}
+.side{width:230px;background:linear-gradient(180deg,#12314f,#0c2237);color:#cfe0f1;padding:26px 18px;flex:none}
+.brand{font-size:19px;font-weight:700;color:#fff;line-height:1.4;margin-bottom:6px}
+.sub{font-size:11px;color:#8fb3d1;margin-bottom:26px}
+.nav div{padding:10px 12px;border-radius:8px;font-size:13px;margin-bottom:6px;color:#a9c6de}
+.nav div.on{background:#2e75b6;color:#fff;font-weight:600}
+.foot{position:absolute;bottom:22px;left:20px;font-size:10px;color:#6f93b3}
+.main{flex:1;padding:26px 32px;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #d7e1ec;padding-bottom:14px;margin-bottom:18px}
+h1{font-size:23px;color:#1f4e79}
+.tag{font-size:12px;color:#6b7f93;margin-top:6px}
+.wotag{background:#fff;border:1px solid #cfdcea;color:#2e75b6;border-radius:16px;padding:6px 14px;font-size:12px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}
+.card{background:#fff;border-radius:12px;padding:16px 18px;box-shadow:0 2px 8px rgba(28,61,90,.07);border-left:4px solid #2e75b6}
+.card .k{font-size:12px;color:#7287a0;margin-bottom:8px}
+.card .v{font-size:26px;font-weight:700;color:#1f4e79}
+.card .s{font-size:11px;color:#8fa3b8;margin-top:6px}
+.panel{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 2px 8px rgba(28,61,90,.07);margin-bottom:16px}
+.panel h2{font-size:15px;color:#1f4e79;margin-bottom:12px;padding-left:9px;border-left:4px solid #2e75b6}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:#f1f6fb;color:#38597a;text-align:left;padding:9px 10px;font-weight:600;border-bottom:1px solid #dbe6f1}
+td{padding:9px 10px;border-bottom:1px solid #edf2f7;color:#33475b}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;padding:2px 9px;border-radius:10px;font-size:11px;background:#e2efda;color:#38761d}
+.pill.warn{background:#fde9d9;color:#b45309}
+.pill.info{background:#dbe9f7;color:#1f4e79}
+.grid2{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mod{background:#f7fafd;border:1px solid #dbe6f1;border-radius:10px;padding:13px 14px}
+.mod b{font-size:13px;color:#1f4e79;display:block;margin-bottom:5px}
+.mod span{font-size:11.5px;color:#5d7288;line-height:1.55}
+.bar{height:9px;background:#e6edf5;border-radius:5px;overflow:hidden;margin-top:7px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#4a90d9,#2e75b6)}
+.layer{display:flex;gap:12px;margin-bottom:11px}
+.layer .ln{width:120px;background:#12314f;color:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:600;padding:12px 6px}
+.layer .lc{flex:1;display:flex;gap:10px}
+.layer .lc span{flex:1;background:#f1f6fb;border:1px solid #d5e3f1;border-radius:8px;padding:12px 8px;text-align:center;font-size:12px;color:#38597a}
+.trace{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:12px}
+.trace .nm{width:150px;color:#38597a;font-weight:600}
+.trace .du{width:64px;text-align:right;color:#7287a0}
+.trace .bar2{flex:1;height:12px;background:#eef3f8;border-radius:6px;overflow:hidden}
+.trace .bar2 i{display:block;height:100%;background:#7fb0dd}
+.big{font-size:15px;line-height:1.85;color:#2c3e50}
+.note{background:#f7fafd;border-left:3px solid #7fb0dd;padding:10px 14px;font-size:12px;color:#54697f;line-height:1.7;border-radius:0 8px 8px 0}
+.kv{display:flex;justify-content:space-between;font-size:12.5px;padding:8px 0;border-bottom:1px dashed #e3ebf3}
+.kv b{color:#1f4e79}
+</style></head>
+<body><div class="app">
+<div class="side"><div class="brand">IFD-Agent</div><div class="sub">工业设备故障智能诊断</div>
+<div class="nav"><div class="on">01 主界面</div><div class="">02 核心能力</div><div class="">03 证据链</div><div class="">04 Trace</div><div class="">05 评测指标</div><div class="">06 数据表</div><div class="">07 异常引导</div><div class="">08 架构</div></div><div class="foot">工单03-3｜智能化实现型·子工单</div></div>
+<div class="main"><div class="top"><div><h1>工业设备故障智能诊断Agent研发</h1><div class="tag">状态机管流程、工具管事实、证据管结论：5 个节点、3 个工具、4 道安全闸，诊断可回放、可接管。</div></div>
+<div class="wotag">工单03-3</div></div>
+
+<div class="cards"><div class="card"><div class="k">置信度</div><div class="v">0.883</div><div class="s">≥0.65</div></div><div class="card"><div class="k">低置信转人工</div><div class="v">是</div><div class="s">联动</div></div><div class="card"><div class="k">SCADA 降级</div><div class="v">已降级</div><div class="s">回缓存</div></div><div class="card"><div class="k">断点恢复</div><div class="v">step 5</div><div class="s">可续跑</div></div></div>
+<div class="grid2">
+<div class="panel"><h2>现场问题受理</h2>
+<div class="kv"><span>设备</span><b>EQ-PORT-CRANE-03 港口门机 3 号主起升</b></div>
+<div class="kv"><span>问题描述</span><b>门机主起升 ERR04，母线电压 486V，轴承温度 72℃，如何处理？</b></div>
+<div class="kv"><span>安全状态</span><b>高压作业 · LOTO 已校验</b></div>
+<div class="note" style="margin-top:12px">系统已完成术语归一、双路召回与证据融合，输出候选故障、置信度与下一步动作。</div>
+<h2 style="margin-top:16px">诊断结论</h2>
+<div class="big">最可能故障：<b>ERR04 变频器加速过流</b>（IGBT 模块击穿，占案例 62%）<br>处置建议：按证据链步骤排查，涉及高压先完成 LOTO 五步<br>置信度：<b>0.88</b>（阈值 0.65）</div>
+</div>
+<div class="panel"><h2>本次调用</h2><div class="trace"><div class="nm">受理与建档</div><div class="bar2"><i style="width:13%"></i></div><div class="du">25 ms</div><div>OK</div></div><div class="trace"><div class="nm">症状归一</div><div class="bar2"><i style="width:4%"></i></div><div class="du">8 ms</div><div>OK</div></div><div class="trace"><div class="nm">检索取证</div><div class="bar2"><i style="width:15%"></i></div><div class="du">28 ms</div><div>OK</div></div><div class="trace"><div class="nm">SCADA 取证</div><div class="bar2"><i style="width:100%"></i></div><div class="du">180 ms</div><div>OK</div></div><div class="trace"><div class="nm">证据融合</div><div class="bar2"><i style="width:4%"></i></div><div class="du">7 ms</div><div>OK</div></div><div class="trace"><div class="nm">置信度</div><div class="bar2"><i style="width:4%"></i></div><div class="du">3 ms</div><div>OK</div></div><div class="trace"><div class="nm">安全校验</div><div class="bar2"><i style="width:4%"></i></div><div class="du">5 ms</div><div>OK</div></div><div class="trace"><div class="nm">生成结论</div><div class="bar2"><i style="width:6%"></i></div><div class="du">12 ms</div><div>OK</div></div>
+<div class="note" style="margin-top:8px">Agent 的可信度来自约束：能做什么由状态机定，结论由证据定，能不能执行由安全规则定。</div></div>
+</div>
+</div></div></body></html>

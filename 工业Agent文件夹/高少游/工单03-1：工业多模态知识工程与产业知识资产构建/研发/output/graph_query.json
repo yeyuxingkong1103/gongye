@@ -1,0 +1,74 @@
+{
+  "entity": "ERR04",
+  "hops": 2,
+  "paths": [
+    [
+      {
+        "from": "ERR04",
+        "rel": "belongs_to_family",
+        "to": "变频器",
+        "confidence": 0.95,
+        "source": "SEC-故障码对照表"
+      }
+    ],
+    [
+      {
+        "from": "ERR04",
+        "rel": "implies_component",
+        "to": "IGBT 模块",
+        "confidence": 0.86,
+        "source": "SEC-故障码对照表"
+      },
+      {
+        "from": "IGBT 模块",
+        "rel": "uses_spare",
+        "to": "SP-INV-IGBT-03",
+        "confidence": 0.92,
+        "source": "SEC-备件对照表"
+      }
+    ],
+    [
+      {
+        "from": "ERR04",
+        "rel": "implies_component",
+        "to": "驱动板",
+        "confidence": 0.86,
+        "source": "SEC-故障码对照表"
+      },
+      {
+        "from": "驱动板",
+        "rel": "uses_spare",
+        "to": "SP-INV-DRV-02",
+        "confidence": 0.92,
+        "source": "SEC-备件对照表"
+      }
+    ],
+    [
+      {
+        "from": "ERR04",
+        "rel": "implies_component",
+        "to": "IGBT 模块",
+        "confidence": 0.86,
+        "source": "SEC-故障码对照表"
+      }
+    ],
+    [
+      {
+        "from": "ERR04",
+        "rel": "implies_component",
+        "to": "驱动板",
+        "confidence": 0.86,
+        "source": "SEC-故障码对照表"
+      }
+    ],
+    [
+      {
+        "from": "ERR04",
+        "rel": "implies_component",
+        "to": "电机绝缘",
+        "confidence": 0.86,
+        "source": "SEC-故障码对照表"
+      }
+    ]
+  ]
+}

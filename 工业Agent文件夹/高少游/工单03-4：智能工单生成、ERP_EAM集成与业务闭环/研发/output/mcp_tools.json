@@ -1,0 +1,133 @@
+{
+  "tools": [
+    {
+      "name": "query_equipment",
+      "description": "查询设备台账与关键度",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "asset_id"
+        ]
+      }
+    },
+    {
+      "name": "query_spare",
+      "description": "查询备件库存（只读）",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "material_no": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "material_no"
+        ]
+      }
+    },
+    {
+      "name": "dispatch_order",
+      "description": "向 EAM 派发工单（写操作，需幂等键）",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "order_no": {
+            "type": "string"
+          },
+          "asset_id": {
+            "type": "string"
+          },
+          "assignee_group": {
+            "type": "string"
+          },
+          "idempotency_key": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "order_no",
+          "asset_id",
+          "assignee_group"
+        ]
+      }
+    }
+  ],
+  "tools_list": {
+    "tools": [
+      {
+        "name": "query_equipment",
+        "description": "查询设备台账与关键度",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "asset_id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "asset_id"
+          ]
+        }
+      },
+      {
+        "name": "query_spare",
+        "description": "查询备件库存（只读）",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "material_no": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "material_no"
+          ]
+        }
+      },
+      {
+        "name": "dispatch_order",
+        "description": "向 EAM 派发工单（写操作，需幂等键）",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "order_no": {
+              "type": "string"
+            },
+            "asset_id": {
+              "type": "string"
+            },
+            "assignee_group": {
+              "type": "string"
+            },
+            "idempotency_key": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "order_no",
+            "asset_id",
+            "assignee_group"
+          ]
+        }
+      }
+    ]
+  },
+  "call_equipment": {
+    "asset_name": "港口门机 3 号主起升",
+    "criticality": "A",
+    "line": "港口物流"
+  },
+  "bad_params": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "error": {
+      "code": -32602,
+      "message": "invalid params"
+    }
+  }
+}

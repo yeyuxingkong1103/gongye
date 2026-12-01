@@ -1,0 +1,398 @@
+{
+  "summary": {
+    "dataset_v1": "122 条（50 短码/元器件，36 多表多参数，36 高危应急）",
+    "hit_rule": "Top-3 证据命中：章节标题命中或关键实体≥2；基线/三方案采用严格源文档口径；高危类采用安全文档白名单口径",
+    "results": [
+      {
+        "scheme": "fixed-dense",
+        "samples": 122,
+        "hit_at_3": 77.9,
+        "by_category": {
+          "短码/元器件": {
+            "hit": 50,
+            "n": 50,
+            "rate": 100.0
+          },
+          "多表多参数": {
+            "hit": 24,
+            "n": 36,
+            "rate": 66.7
+          },
+          "高危应急": {
+            "hit": 21,
+            "n": 36,
+            "rate": 58.3
+          }
+        },
+        "p50_latency_ms": 0.9,
+        "p95_latency_ms": 1.2,
+        "avg_context_chars": 1475.0,
+        "avg_context_tokens": 922.0
+      },
+      {
+        "scheme": "anchor-dense",
+        "samples": 122,
+        "hit_at_3": 78.7,
+        "by_category": {
+          "短码/元器件": {
+            "hit": 50,
+            "n": 50,
+            "rate": 100.0
+          },
+          "多表多参数": {
+            "hit": 25,
+            "n": 36,
+            "rate": 69.4
+          },
+          "高危应急": {
+            "hit": 21,
+            "n": 36,
+            "rate": 58.3
+          }
+        },
+        "p50_latency_ms": 0.6,
+        "p95_latency_ms": 1.0,
+        "avg_context_chars": 771.8,
+        "avg_context_tokens": 482.0
+      },
+      {
+        "scheme": "parent-dense",
+        "samples": 122,
+        "hit_at_3": 81.1,
+        "by_category": {
+          "短码/元器件": {
+            "hit": 50,
+            "n": 50,
+            "rate": 100.0
+          },
+          "多表多参数": {
+            "hit": 28,
+            "n": 36,
+            "rate": 77.8
+          },
+          "高危应急": {
+            "hit": 21,
+            "n": 36,
+            "rate": 58.3
+          }
+        },
+        "p50_latency_ms": 0.8,
+        "p95_latency_ms": 1.1,
+        "avg_context_chars": 2658.6,
+        "avg_context_tokens": 1662.0
+      },
+      {
+        "scheme": "parent-hybrid-routing",
+        "samples": 122,
+        "hit_at_3": 88.5,
+        "by_category": {
+          "短码/元器件": {
+            "hit": 45,
+            "n": 50,
+            "rate": 90.0
+          },
+          "多表多参数": {
+            "hit": 27,
+            "n": 36,
+            "rate": 75.0
+          },
+          "高危应急": {
+            "hit": 36,
+            "n": 36,
+            "rate": 100.0
+          }
+        },
+        "p50_latency_ms": 3.4,
+        "p95_latency_ms": 5.2,
+        "avg_context_chars": 1947.9,
+        "avg_context_tokens": 1217.0
+      },
+      {
+        "scheme": "hybrid+rerank",
+        "samples": 122,
+        "hit_at_3": 95.1,
+        "by_category": {
+          "短码/元器件": {
+            "hit": 50,
+            "n": 50,
+            "rate": 100.0
+          },
+          "多表多参数": {
+            "hit": 30,
+            "n": 36,
+            "rate": 83.3
+          },
+          "高危应急": {
+            "hit": 36,
+            "n": 36,
+            "rate": 100.0
+          }
+        },
+        "p50_latency_ms": 20.2,
+        "p95_latency_ms": 30.2,
+        "avg_context_chars": 1853.1,
+        "avg_context_tokens": 1158.0
+      }
+    ],
+    "token_cost": {
+      "naive_fixed_top5_chars": 2443.5,
+      "hybrid_parent_top3_chars": 1853.1,
+      "saving_percent": 24.2
+    },
+    "reranker": {
+      "type": "HeuristicReranker（RRF归一+字粒度覆盖率+LCS）",
+      "fallback": "超过 200ms 自动降级为未重排结果",
+      "weight": {
+        "rrf": 0.3,
+        "coverage": 0.45,
+        "lcs": 0.25
+      }
+    }
+  },
+  "scheme": "hybrid+rerank",
+  "hit_at_3": 95.1,
+  "token_saving": 24.2,
+  "latency": {
+    "p95_ms": 30.2,
+    "batch_ms": 120.5
+  },
+  "reranker": {
+    "calls": 10,
+    "degraded": 0,
+    "last_latency_ms": 10.06,
+    "timeout_ms": 200
+  },
+  "cache": {
+    "queries": 10,
+    "hits": 0,
+    "hit_rate": 0.0
+  },
+  "samples": [
+    {
+      "query": "变频器 ERR04 加速过流怎么排查",
+      "normalized": "变频器 VFD VFD器 ERR04 加速过电流 OC怎么排查",
+      "codes": [
+        "ERR04"
+      ],
+      "top3": [
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 20",
+          "score": 0.4443
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 31",
+          "score": 0.4103
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 08",
+          "score": 0.3824
+        }
+      ]
+    },
+    {
+      "query": "高压柜 LOTO 五步是什么",
+      "normalized": "高压柜 LOTO 五步是什么",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "新员工电气安全培训大纲.md",
+          "section": "第 3 课时：两票三制与停送电/检修作业（45 分钟）",
+          "score": 0.547
+        },
+        {
+          "doc": "电气设备应急预案.md",
+          "section": "电气设备应急预案",
+          "score": 0.4333
+        },
+        {
+          "doc": "电气安全红线十条.md",
+          "section": "电气安全红线十条（一页纸）",
+          "score": 0.3789
+        }
+      ]
+    },
+    {
+      "query": "日点检表母线电压正常范围",
+      "normalized": "日日常点检表直流母线电压 UDC正常范围",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "日点检表.md",
+          "section": "一、配电柜（低压配电柜 / 动力柜）",
+          "score": 0.8107
+        },
+        {
+          "doc": "日点检表.md",
+          "section": "三、PLC 控制柜",
+          "score": 0.665
+        },
+        {
+          "doc": "日点检表.md",
+          "section": "二、电机（三相异步电机 / 变频电机）",
+          "score": 0.5999
+        }
+      ]
+    },
+    {
+      "query": "备件 IGBT 库存还有多少",
+      "normalized": "备品备件 IGBT 功率模块 安全库存还有多少",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "备件安全库存表.md",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.4235
+        },
+        {
+          "doc": "MTTR与MTBF月度统计示例.md",
+          "section": "三、KPI 复算（可加法验证）",
+          "score": 0.3264
+        },
+        {
+          "doc": "电机烧毁应急演练方案.md",
+          "section": "六、备件调用流程",
+          "score": 0.2917
+        }
+      ]
+    },
+    {
+      "query": "PLC 报 SF 红灯怎么处理",
+      "normalized": "可编程控制器 PLC 报 SF 红灯怎么处理",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "新员工电气安全培训大纲.md",
+          "section": "第 4 课时：点检实务与故障上报（45 分钟）",
+          "score": 0.4788
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 11",
+          "score": 0.4527
+        },
+        {
+          "doc": "备件安全库存表.md",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.4443
+        }
+      ]
+    },
+    {
+      "query": "电机轴承温度多少算异常",
+      "normalized": "电机轴承温度多少算异常",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 04",
+          "score": 0.6614
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 08",
+          "score": 0.5177
+        },
+        {
+          "doc": "年度保养计划.md",
+          "section": "四、预防性更换周期表",
+          "score": 0.5104
+        }
+      ]
+    },
+    {
+      "query": "门机报 ERR04 要换什么件",
+      "normalized": "门机变频器 VFD VFD器加速过电流 OC ERR04 要换什么件",
+      "codes": [
+        "ERR04"
+      ],
+      "top3": [
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 11",
+          "score": 0.4182
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 04",
+          "score": 0.3216
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 20",
+          "score": 0.3192
+        }
+      ]
+    },
+    {
+      "query": "总线 BF 灯亮怎么查",
+      "normalized": "现场总线 BF 灯亮怎么查",
+      "codes": [
+        "BF"
+      ],
+      "top3": [
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 11",
+          "score": 0.4482
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 31",
+          "score": 0.4118
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 17",
+          "score": 0.3432
+        }
+      ]
+    },
+    {
+      "query": "编码器数据跳变原因",
+      "normalized": "编码器 ENC数据跳变原因",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 44",
+          "score": 0.7632
+        },
+        {
+          "doc": "备件安全库存表.md",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.5521
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 25",
+          "score": 0.4971
+        }
+      ]
+    },
+    {
+      "query": "变频器过热如何处理",
+      "normalized": "变频器 VFD VFD器过热 OH如何处理",
+      "codes": [],
+      "top3": [
+        {
+          "doc": "MTTR与MTBF月度统计示例.md",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.5823
+        },
+        {
+          "doc": "50个故障案例库.md",
+          "section": "案例 20",
+          "score": 0.524
+        },
+        {
+          "doc": "备件安全库存表.md",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.4958
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+output/*.log
+data/knowledge_base/**/.DS_Store
+.env
+monitoring/grafana/data/

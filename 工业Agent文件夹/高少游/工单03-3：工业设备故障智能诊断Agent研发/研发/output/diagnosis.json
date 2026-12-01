@@ -1,0 +1,173 @@
+{
+  "case": {
+    "session_id": "S-bbf0b782",
+    "asset_id": "EQ-PORT-CRANE-03",
+    "symptom": "门机主起升报 ERR04，母线电压 486V，轴承温度 72℃",
+    "candidates": [
+      {
+        "fault_code": "ERR04",
+        "cause": "IGBT 模块击穿",
+        "confidence": 0.99
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "retrieval",
+        "ref": "50个故障案例库.md#案例 22",
+        "content": "《50个故障案例库》### 案例 22｜减速时直流母线过压\n- **现象**：大惯量负载快速减速时报母线过压（OV / A.320 类）。\n- **排查步骤**：①驱动器监视母线电压曲线，确认发生在减速段；②检查减速时间与减速曲线设置；③检查内置/外置制动电阻阻值、接线及回路熔丝/接触器；④测进线电压是否偏高（>420",
+        "score": 0.41,
+        "degraded": false
+      },
+      {
+        "kind": "retrieval",
+        "ref": "50个故障案例库.md#案例 04",
+        "content": "《50个故障案例库》### 案例 04｜电机轴承温度过高\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）；③检查补脂记录与脂型号是否混用；④检查联轴器对中与皮带张紧",
+        "score": 0.383,
+        "degraded": false
+      },
+      {
+        "kind": "retrieval",
+        "ref": "50个故障案例库.md#案例 08",
+        "content": "《50个故障案例库》### 案例 08｜变频电机轴承频繁损坏（电蚀）\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n-",
+        "score": 0.305,
+        "degraded": false
+      },
+      {
+        "kind": "tool",
+        "ref": "EQ-PORT-CRANE-03/UDC",
+        "content": "母线电压 486V",
+        "score": 0.86,
+        "degraded": false
+      }
+    ],
+    "confidence": 0.883,
+    "need_human": false,
+    "next_action": "更换 SP-INV-IGBT-03 并复测母线电压",
+    "safety": {
+      "pass": false,
+      "results": [
+        {
+          "rule": "SAFE-01",
+          "ok": false,
+          "missing": [
+            "装设接地线",
+            "挂牌上锁"
+          ],
+          "message": "高压作业必须完成 LOTO 五步"
+        }
+      ],
+      "todo": [
+        "装设接地线",
+        "挂牌上锁"
+      ]
+    }
+  },
+  "low_confidence": {
+    "session_id": "S-ca005875",
+    "asset_id": "EQ-MET-FAN-02",
+    "symptom": "设备有异响",
+    "candidates": [
+      {
+        "fault_code": "UNKNOWN",
+        "cause": "证据不足",
+        "confidence": 0.2
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "retrieval",
+        "ref": "年度保养计划.md#四、预防性更换周期表",
+        "content": "《年度保养计划》## 四、预防性更换周期表\n> 原则：**到期即换、不听\"还能用\"**；更换需领用备件并在台账登记，旧件做标记回收（防止混用）。\n\n| 序号 | 更换对象 | 更换周期 | 更换判据（先到为准） | 数量/年（示例） |\n|---|---|---|---|---|\n| 1 | 电机轴承润滑脂 | 6 个",
+        "score": 0.787,
+        "degraded": false
+      },
+      {
+        "kind": "retrieval",
+        "ref": "周点检表.md#周点检项目（12 项）",
+        "content": "《周点检表》## 周点检项目（12 项）\n| 序号 | 点检项目 | 点检方法 | 标准值 / 判定标准 | 周期 | 实测值 | 判定 |\n|---|---|---|---|---|---|---|\n| 1 | **接地电阻测量** | 断开设备电源，用接地电阻测试仪（三极法）测 PE 干线及重点设备接地端子；雨季前",
+        "score": 0.642,
+        "degraded": false
+      },
+      {
+        "kind": "retrieval",
+        "ref": "50个故障案例库.md#案例 05",
+        "content": "《50个故障案例库》### 案例 05｜电机振动超标\n- **现象**：电机机身振动速度 >4.5mm/s，地脚处手感明显，联接件有异响。\n- **排查步骤**：①振动笔分别测驱动端、非驱动端、地脚三处并记录频谱特征；②检查地脚螺栓与垫片；③脱开负载空载运行，判断振源在电机还是负载；④检查皮带轮/联轴器是否松动、平衡块",
+        "score": 0.587,
+        "degraded": false
+      },
+      {
+        "kind": "tool",
+        "ref": "EQ-MET-FAN-02/UDC",
+        "content": "母线电压 486V",
+        "score": 0.86,
+        "degraded": false
+      }
+    ],
+    "confidence": 0.42,
+    "need_human": true,
+    "next_action": "按案例步骤排查",
+    "safety": {
+      "pass": false,
+      "results": [
+        {
+          "rule": "SAFE-01",
+          "ok": false,
+          "missing": [
+            "停电",
+            "验电",
+            "放电",
+            "装设接地线",
+            "挂牌上锁"
+          ],
+          "message": "高压作业必须完成 LOTO 五步"
+        }
+      ],
+      "todo": [
+        "停电",
+        "验电",
+        "放电",
+        "装设接地线",
+        "挂牌上锁"
+      ]
+    }
+  },
+  "scada_fallback": [
+    {
+      "kind": "tool",
+      "ref": "EQ-PORT-CRANE-03/UDC",
+      "content": "缓存母线电压 486.0V",
+      "score": 0.55,
+      "degraded": true,
+      "cached_at": "2026-11-27T08:31:00+08:00"
+    }
+  ],
+  "resume": {
+    "step": 5,
+    "trace": [
+      {
+        "name": "tool",
+        "detail": "step 3",
+        "ms": 0.0,
+        "status": "OK"
+      },
+      {
+        "name": "fuse",
+        "detail": "step 4",
+        "ms": 0.0,
+        "status": "OK"
+      },
+      {
+        "name": "conclude",
+        "detail": "完成",
+        "ms": 0.0,
+        "status": "OK"
+      }
+    ]
+  },
+  "memory": {
+    "short": 2,
+    "episodic": 2,
+    "long_facts": 1,
+    "kb_version": "v20261127"
+  }
+}

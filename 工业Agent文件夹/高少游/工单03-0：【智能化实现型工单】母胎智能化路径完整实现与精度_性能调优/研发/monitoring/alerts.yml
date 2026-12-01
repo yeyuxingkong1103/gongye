@@ -1,0 +1,41 @@
+groups:
+  - name: ifd-agent
+    rules:
+      - alert: ApiHighLatency
+        expr: histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m])) > 3
+        for: 5m
+        labels: { severity: P1 }
+        annotations: { summary: "API P95 超过 3s" }
+      - alert: ApiErrorRate
+        expr: rate(http_requests_total{status=~"5.."}[5m]) / rate(http_requests_total[5m]) > 0.02
+        for: 3m
+        labels: { severity: P1 }
+        annotations: { summary: "5xx 错误率超过 2%" }
+      - alert: GpuMemoryHigh
+        expr: nvidia_gpu_memory_used_bytes / nvidia_gpu_memory_total_bytes > 0.85
+        for: 10m
+        labels: { severity: P2 }
+        annotations: { summary: "显存水位超过 85%" }
+      - alert: QueueBacklog
+        expr: inference_queue_size > 50
+        for: 2m
+        labels: { severity: P2 }
+        annotations: { summary: "推理队列积压" }
+      - alert: RetrievalSlow
+        expr: histogram_quantile(0.95, rate(retrieval_duration_seconds_bucket[5m])) > 0.2
+        for: 5m
+        labels: { severity: P2 }
+        annotations: { summary: "检索 P95 超过 200ms" }
+      - alert: SafetyBlocked
+        expr: increase(safety_block_total[10m]) > 10
+        for: 1m
+        labels: { severity: P1 }
+        annotations: { summary: "安全拦截次数异常" }
+      - alert: ToolTimeout
+        expr: increase(tool_timeout_total[5m]) > 5
+        labels: { severity: P2 }
+        annotations: { summary: "工具超时次数异常" }
+      - alert: GateFailed
+        expr: quality_gate_result == 0
+        labels: { severity: P0 }
+        annotations: { summary: "质量门禁失败，禁止发布" }

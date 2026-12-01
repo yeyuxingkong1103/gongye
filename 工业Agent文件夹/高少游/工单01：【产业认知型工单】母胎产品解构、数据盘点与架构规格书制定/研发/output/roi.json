@@ -1,0 +1,26 @@
+{
+  "conservative": {
+    "downtime": 714.0,
+    "repair": 66.7,
+    "workorder": 32.8,
+    "total": 813.5
+  },
+  "base": {
+    "downtime": 1003.4,
+    "repair": 101.9,
+    "workorder": 49.2,
+    "total": 1154.5
+  },
+  "optimistic": {
+    "downtime": 1268.1,
+    "repair": 144.5,
+    "workorder": 68.4,
+    "total": 1481.0
+  },
+  "assumptions": {
+    "downtime_hours": 476,
+    "faults_per_year": 652,
+    "orders_per_year": 1140,
+    "repeat_rate": 0.31
+  }
+}

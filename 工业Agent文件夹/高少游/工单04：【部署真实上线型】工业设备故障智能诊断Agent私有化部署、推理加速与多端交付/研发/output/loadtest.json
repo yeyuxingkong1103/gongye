@@ -1,0 +1,25 @@
+{
+  "runs": [
+    {
+      "concurrency": 20,
+      "p50_s": 2.3,
+      "p95_s": 2.8,
+      "p99_s": 3.01,
+      "requests": 2608,
+      "errors": 5,
+      "error_rate": 0.2,
+      "throttled": 0
+    },
+    {
+      "concurrency": 50,
+      "p50_s": 3.55,
+      "p95_s": 4.29,
+      "p99_s": 4.58,
+      "requests": 4225,
+      "errors": 8,
+      "error_rate": 0.2,
+      "throttled": 3
+    }
+  ],
+  "note": "离线压测模拟器，真实环境用 Locust 复跑"
+}

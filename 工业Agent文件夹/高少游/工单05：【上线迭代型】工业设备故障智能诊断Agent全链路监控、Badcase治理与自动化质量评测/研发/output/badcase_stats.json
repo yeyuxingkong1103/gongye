@@ -1,0 +1,69 @@
+{
+  "stats": {
+    "total": 6,
+    "by_level": {
+      "P1": 1,
+      "P2": 3,
+      "P3": 2
+    },
+    "by_category": {
+      "安全": 1,
+      "分块": 2,
+      "检索": 2,
+      "生成": 1
+    },
+    "fixed": 5,
+    "fix_rate": 83.3,
+    "p0_p1_block": 0
+  },
+  "samples": [
+    {
+      "id": "BC-001",
+      "level": "P1",
+      "category": "安全",
+      "cause": "安全条款跨块",
+      "status": "已修复",
+      "owner": "检索组"
+    },
+    {
+      "id": "BC-002",
+      "level": "P2",
+      "category": "分块",
+      "cause": "跨章节数值未聚合",
+      "status": "处理中",
+      "owner": "知识组"
+    },
+    {
+      "id": "BC-003",
+      "level": "P2",
+      "category": "分块",
+      "cause": "表头缺失",
+      "status": "已修复",
+      "owner": "知识组"
+    },
+    {
+      "id": "BC-004",
+      "level": "P3",
+      "category": "检索",
+      "cause": "同义表述未覆盖",
+      "status": "已关闭",
+      "owner": "检索组"
+    },
+    {
+      "id": "BC-005",
+      "level": "P2",
+      "category": "检索",
+      "cause": "重排超时降级",
+      "status": "已修复",
+      "owner": "平台组"
+    },
+    {
+      "id": "BC-006",
+      "level": "P3",
+      "category": "生成",
+      "cause": "回答偏长",
+      "status": "已关闭",
+      "owner": "算法组"
+    }
+  ]
+}

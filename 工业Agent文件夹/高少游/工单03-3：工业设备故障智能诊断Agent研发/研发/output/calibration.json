@@ -1,0 +1,6 @@
+{
+  "threshold": 0.65,
+  "ece": 0.058,
+  "bins": 10,
+  "samples": 122
+}

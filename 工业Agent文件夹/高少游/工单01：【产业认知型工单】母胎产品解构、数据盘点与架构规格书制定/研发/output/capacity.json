@@ -1,0 +1,14 @@
+{
+  "assets_now": 312,
+  "assets_3y": 422,
+  "daily_sessions_now": 214,
+  "daily_sessions_3y": 527,
+  "peak_qps": 1,
+  "storage_gb_3y": 11.8,
+  "gpu": "单卡 24GB（AWQ-INT4 7.2GB，留 3 倍余量）",
+  "deploy_modes": [
+    "单机 Docker Compose（试点）",
+    "双机主备（产线）",
+    "K8s 多副本（集团）"
+  ]
+}

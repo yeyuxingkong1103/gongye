@@ -1,0 +1,44 @@
+services:
+  vllm:
+    image: vllm/vllm-openai:v0.6.4
+    command: >
+      --model /models/qwen2.5-14b-awq --quantization awq --dtype half
+      --max-model-len 8192 --gpu-memory-utilization 0.85 --max-num-seqs 20
+    volumes: ["./models:/models:ro"]
+    ports: ["8001:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: 1, capabilities: [gpu] }]
+
+  api:
+    build: .
+    image: ifd-agent:latest
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes: ["./data:/app/data:ro", "./output:/app/output"]
+    depends_on: [vllm, redis]
+    restart: unless-stopped
+
+  web:
+    image: nginx:1.27-alpine
+    ports: ["8080:80"]
+    volumes: ["./web/dist:/usr/share/nginx/html:ro"]
+    depends_on: [api]
+
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--maxmemory", "512mb", "--maxmemory-policy", "allkeys-lru"]
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alerts.yml:/etc/prometheus/alerts.yml:ro
+    ports: ["9090:9090"]
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    environment: { GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_PASSWORD:-admin}" }
+    ports: ["3000:3000"]
+    depends_on: [prometheus]

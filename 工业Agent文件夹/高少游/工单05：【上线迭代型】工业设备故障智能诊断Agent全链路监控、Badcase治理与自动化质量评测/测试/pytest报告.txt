@@ -1,0 +1,6 @@
+命令：python -m pytest -q
+目录：研发/
+退出码：0
+
+......                                                                   [100%]
+6 passed in 0.54s

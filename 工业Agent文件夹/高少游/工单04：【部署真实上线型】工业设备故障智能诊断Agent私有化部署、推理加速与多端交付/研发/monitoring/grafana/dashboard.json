@@ -1,0 +1,45 @@
+{
+  "annotations": {
+    "list": []
+  },
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "QPS",
+      "targets": [
+        {
+          "expr": "rate(http_requests_total[1m])"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "P95 延迟",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m]))"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "显存水位",
+      "targets": [
+        {
+          "expr": "nvidia_gpu_memory_used_bytes / nvidia_gpu_memory_total_bytes"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "质量门禁",
+      "targets": [
+        {
+          "expr": "quality_gate_result"
+        }
+      ]
+    }
+  ],
+  "title": "IFD-Agent 运维看板",
+  "schemaVersion": 39
+}

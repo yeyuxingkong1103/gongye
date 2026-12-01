@@ -1,0 +1,83 @@
+{
+  "total": 140,
+  "valid": 137,
+  "invalid": 3,
+  "integrity": 97.9,
+  "bad": [
+    {
+      "asset_id": "门机三号",
+      "point_code": "UDC-001",
+      "ts": "2026-11-27T08:01:00+08:00",
+      "value": null,
+      "unit": "伏",
+      "range": [
+        0,
+        600
+      ],
+      "quality": "GOOD",
+      "errors": [
+        "missing:value",
+        "unit:not_allowed"
+      ]
+    },
+    {
+      "asset_id": "门机三号",
+      "point_code": "UDC-002",
+      "ts": "2026-11-27T08:02:00+08:00",
+      "value": 488,
+      "unit": "V",
+      "range": [
+        600,
+        0
+      ],
+      "quality": "GOOD",
+      "errors": [
+        "range:invalid",
+        "value:out_of_range"
+      ]
+    },
+    {
+      "asset_id": "门机三号",
+      "point_code": "UDC-003",
+      "ts": "2026-11-27T08:03:00+08:00",
+      "value": null,
+      "unit": "V",
+      "range": [
+        0,
+        600
+      ],
+      "quality": "OK",
+      "errors": [
+        "missing:value",
+        "quality:invalid"
+      ]
+    }
+  ],
+  "contracts": {
+    "SCADA": {
+      "protocol": "OPC UA / MQTT",
+      "mode": "read",
+      "timeout_ms": 2000
+    },
+    "ERP": {
+      "protocol": "REST/OAuth2",
+      "mode": "read",
+      "timeout_ms": 3000
+    },
+    "EAM": {
+      "protocol": "REST/mTLS",
+      "mode": "read_write",
+      "timeout_ms": 5000
+    },
+    "MES": {
+      "protocol": "Kafka",
+      "mode": "read",
+      "timeout_ms": 3000
+    },
+    "HISTORIAN": {
+      "protocol": "SQL/JDBC",
+      "mode": "read",
+      "timeout_ms": 5000
+    }
+  }
+}

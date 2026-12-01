@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "scheme": "固定分块",
+      "chunks": 147,
+      "avg_chars": 468.2,
+      "case_chunks": 0,
+      "cases_complete": 21,
+      "hit_at_3": 77.9
+    },
+    {
+      "scheme": "语义锚点",
+      "chunks": 342,
+      "avg_chars": 219.4,
+      "case_chunks": 50,
+      "cases_complete": 50,
+      "hit_at_3": 78.7
+    },
+    {
+      "scheme": "Parent-Child",
+      "chunks": 515,
+      "avg_chars": 244.0,
+      "case_chunks": 148,
+      "cases_complete": 50,
+      "hit_at_3": 81.1
+    }
+  ],
+  "note": "Hit@3 口径见 eval_summary.json"
+}

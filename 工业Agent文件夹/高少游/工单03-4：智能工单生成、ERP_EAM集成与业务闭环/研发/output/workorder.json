@@ -1,0 +1,99 @@
+{
+  "order": {
+    "order_no": "WO-20261127-0001",
+    "session_id": "S-20261127-0033",
+    "asset_id": "EQ-PORT-CRANE-03",
+    "fault_code": "ERR04",
+    "priority": "P2",
+    "safety_brief": "高压作业：停电、验电、放电、装设接地线、挂牌上锁",
+    "spare_parts": [
+      {
+        "material_no": "SP-INV-IGBT-03",
+        "qty": 1
+      }
+    ],
+    "assignee_group": "电气一班",
+    "status": "待接单",
+    "idempotency_key": "c916f08d0ef3bfa8eca7a2d3fb73cdaa",
+    "erp_ref": "",
+    "created_at": 1795778294.0405362
+  },
+  "idempotency": {
+    "attempts": 3,
+    "unique_orders": 1,
+    "duplicated": [
+      true,
+      true
+    ]
+  },
+  "erp": {
+    "normal": {
+      "stock_qty": 2,
+      "safety_stock": 1,
+      "lead_days": 45,
+      "supplier": "S-01",
+      "material_no": "SP-INV-IGBT-03",
+      "stale": false,
+      "latency_ms": 0.0
+    },
+    "degraded": {
+      "stock_qty": 2,
+      "safety_stock": 1,
+      "lead_days": 45,
+      "supplier": "S-01",
+      "material_no": "SP-INV-IGBT-03",
+      "stale": true,
+      "latency_ms": 0.0
+    }
+  },
+  "eam": {
+    "receipt": {
+      "order_no": "WO-20261127-0001",
+      "asset_id": "EQ-PORT-CRANE-03",
+      "group": "电气一班",
+      "receipt_no": "REC-9AE7E",
+      "status": "待接单",
+      "ts": "2026-11-27T19:18:14+08:00",
+      "duplicated": false
+    },
+    "reconcile": {
+      "found": true,
+      "status": "待接单",
+      "receipt_no": "REC-9AE7E"
+    }
+  },
+  "review": {
+    "level": "高",
+    "need_review": true,
+    "sla_hours": 2,
+    "reason": "高压/高处作业或低置信"
+  },
+  "illegal_transition": "待接单 -> 已关闭 非法",
+  "flywheel": {
+    "stats": {
+      "live": 0,
+      "candidate": 1,
+      "snapshots": 0
+    },
+    "rolled_back": true
+  },
+  "audit": [
+    {
+      "action": "create",
+      "order_no": "WO-20261127-0001",
+      "ts": 1795778294.0405362
+    },
+    {
+      "action": "transit",
+      "order_no": "WO-20261127-0001",
+      "from": "待审核",
+      "to": "待派工"
+    },
+    {
+      "action": "transit",
+      "order_no": "WO-20261127-0001",
+      "from": "待派工",
+      "to": "待接单"
+    }
+  ]
+}

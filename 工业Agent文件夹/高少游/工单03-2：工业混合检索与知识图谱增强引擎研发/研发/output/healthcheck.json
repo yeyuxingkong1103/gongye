@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "name": "knowledge_base",
+      "ok": true,
+      "detail": "17 docs"
+    },
+    {
+      "name": "golden_set",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "output_dir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "demo_pages",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "pass": true
+}

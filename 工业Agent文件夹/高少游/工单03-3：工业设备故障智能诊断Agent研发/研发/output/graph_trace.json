@@ -1,0 +1,30 @@
+{
+  "nodes": [
+    "normalize",
+    "retrieve",
+    "tool",
+    "fuse",
+    "conclude"
+  ],
+  "max_steps": 8,
+  "trace": [
+    {
+      "name": "tool",
+      "detail": "step 3",
+      "ms": 0.0,
+      "status": "OK"
+    },
+    {
+      "name": "fuse",
+      "detail": "step 4",
+      "ms": 0.0,
+      "status": "OK"
+    },
+    {
+      "name": "conclude",
+      "detail": "完成",
+      "ms": 0.0,
+      "status": "OK"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "trace_id": "8f3c2a91d7e04b55",
+  "tree": [
+    {
+      "span_id": "s1",
+      "parent_id": null,
+      "name": "diagnose",
+      "duration_ms": 6700,
+      "children": [
+        {
+          "span_id": "s2",
+          "parent_id": "s1",
+          "name": "retrieval.hybrid",
+          "duration_ms": 4820,
+          "children": [
+            {
+              "span_id": "s4",
+              "parent_id": "s2",
+              "name": "rerank",
+              "duration_ms": 2200,
+              "children": [],
+              "self_ms": 2200
+            }
+          ],
+          "self_ms": 2620
+        },
+        {
+          "span_id": "s3",
+          "parent_id": "s1",
+          "name": "tool.scada",
+          "duration_ms": 1860,
+          "children": [],
+          "self_ms": 1860
+        },
+        {
+          "span_id": "s5",
+          "parent_id": "s1",
+          "name": "fusion",
+          "duration_ms": 12,
+          "children": [],
+          "self_ms": 12
+        },
+        {
+          "span_id": "s6",
+          "parent_id": "s1",
+          "name": "gate",
+          "duration_ms": 8,
+          "children": [],
+          "self_ms": 8
+        }
+      ],
+      "self_ms": 0
+    }
+  ],
+  "slowest": [
+    {
+      "span_id": "s2",
+      "name": "retrieval.hybrid",
+      "duration_ms": 4820,
+      "self_ms": 2620
+    },
+    {
+      "span_id": "s4",
+      "name": "rerank",
+      "duration_ms": 2200,
+      "self_ms": 2200
+    },
+    {
+      "span_id": "s3",
+      "name": "tool.scada",
+      "duration_ms": 1860,
+      "self_ms": 1860
+    },
+    {
+      "span_id": "s5",
+      "name": "fusion",
+      "duration_ms": 12,
+      "self_ms": 12
+    },
+    {
+      "span_id": "s6",
+      "name": "gate",
+      "duration_ms": 8,
+      "self_ms": 8
+    }
+  ]
+}

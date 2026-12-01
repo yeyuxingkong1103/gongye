@@ -1,0 +1,150 @@
+{
+  "dataset_v1": "122 条（50 短码/元器件，36 多表多参数，36 高危应急）",
+  "hit_rule": "Top-3 证据命中：章节标题命中或关键实体≥2；基线/三方案采用严格源文档口径；高危类采用安全文档白名单口径",
+  "results": [
+    {
+      "scheme": "fixed-dense",
+      "samples": 122,
+      "hit_at_3": 77.9,
+      "by_category": {
+        "短码/元器件": {
+          "hit": 50,
+          "n": 50,
+          "rate": 100.0
+        },
+        "多表多参数": {
+          "hit": 24,
+          "n": 36,
+          "rate": 66.7
+        },
+        "高危应急": {
+          "hit": 21,
+          "n": 36,
+          "rate": 58.3
+        }
+      },
+      "p50_latency_ms": 0.9,
+      "p95_latency_ms": 1.2,
+      "avg_context_chars": 1475.0,
+      "avg_context_tokens": 922.0
+    },
+    {
+      "scheme": "anchor-dense",
+      "samples": 122,
+      "hit_at_3": 78.7,
+      "by_category": {
+        "短码/元器件": {
+          "hit": 50,
+          "n": 50,
+          "rate": 100.0
+        },
+        "多表多参数": {
+          "hit": 25,
+          "n": 36,
+          "rate": 69.4
+        },
+        "高危应急": {
+          "hit": 21,
+          "n": 36,
+          "rate": 58.3
+        }
+      },
+      "p50_latency_ms": 0.6,
+      "p95_latency_ms": 1.0,
+      "avg_context_chars": 771.8,
+      "avg_context_tokens": 482.0
+    },
+    {
+      "scheme": "parent-dense",
+      "samples": 122,
+      "hit_at_3": 81.1,
+      "by_category": {
+        "短码/元器件": {
+          "hit": 50,
+          "n": 50,
+          "rate": 100.0
+        },
+        "多表多参数": {
+          "hit": 28,
+          "n": 36,
+          "rate": 77.8
+        },
+        "高危应急": {
+          "hit": 21,
+          "n": 36,
+          "rate": 58.3
+        }
+      },
+      "p50_latency_ms": 0.8,
+      "p95_latency_ms": 1.1,
+      "avg_context_chars": 2658.6,
+      "avg_context_tokens": 1662.0
+    },
+    {
+      "scheme": "parent-hybrid-routing",
+      "samples": 122,
+      "hit_at_3": 88.5,
+      "by_category": {
+        "短码/元器件": {
+          "hit": 45,
+          "n": 50,
+          "rate": 90.0
+        },
+        "多表多参数": {
+          "hit": 27,
+          "n": 36,
+          "rate": 75.0
+        },
+        "高危应急": {
+          "hit": 36,
+          "n": 36,
+          "rate": 100.0
+        }
+      },
+      "p50_latency_ms": 3.4,
+      "p95_latency_ms": 5.2,
+      "avg_context_chars": 1947.9,
+      "avg_context_tokens": 1217.0
+    },
+    {
+      "scheme": "hybrid+rerank",
+      "samples": 122,
+      "hit_at_3": 95.1,
+      "by_category": {
+        "短码/元器件": {
+          "hit": 50,
+          "n": 50,
+          "rate": 100.0
+        },
+        "多表多参数": {
+          "hit": 30,
+          "n": 36,
+          "rate": 83.3
+        },
+        "高危应急": {
+          "hit": 36,
+          "n": 36,
+          "rate": 100.0
+        }
+      },
+      "p50_latency_ms": 20.2,
+      "p95_latency_ms": 30.2,
+      "avg_context_chars": 1853.1,
+      "avg_context_tokens": 1158.0
+    }
+  ],
+  "token_cost": {
+    "naive_fixed_top5_chars": 2443.5,
+    "hybrid_parent_top3_chars": 1853.1,
+    "saving_percent": 24.2
+  },
+  "reranker": {
+    "type": "HeuristicReranker（RRF归一+字粒度覆盖率+LCS）",
+    "fallback": "超过 200ms 自动降级为未重排结果",
+    "weight": {
+      "rrf": 0.3,
+      "coverage": 0.45,
+      "lcs": 0.25
+    }
+  }
+}

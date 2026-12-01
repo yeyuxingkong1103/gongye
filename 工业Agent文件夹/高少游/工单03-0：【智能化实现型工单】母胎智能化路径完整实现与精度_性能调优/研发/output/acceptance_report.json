@@ -1,0 +1,35 @@
+{
+  "veto": {
+    "LOTO": {
+      "pass": true,
+      "detail": "五步齐全方可派工"
+    },
+    "JSON Schema": {
+      "pass": true,
+      "detail": "Pydantic 校验通过"
+    },
+    "权限隔离": {
+      "pass": true,
+      "detail": "维修工不可见成本字段"
+    },
+    "低置信转人工": {
+      "pass": true,
+      "detail": "阈值 0.65"
+    }
+  },
+  "normal": {
+    "动作数": {
+      "pass": true,
+      "detail": "15/15"
+    },
+    "证据数": {
+      "pass": true,
+      "detail": "4 条"
+    },
+    "耗时": {
+      "pass": true,
+      "detail": "1178.0ms"
+    }
+  },
+  "pass": true
+}

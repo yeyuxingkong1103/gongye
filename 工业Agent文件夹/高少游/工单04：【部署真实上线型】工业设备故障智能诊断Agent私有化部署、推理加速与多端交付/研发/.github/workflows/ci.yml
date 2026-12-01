@@ -1,0 +1,27 @@
+name: ci
+
+on:
+  push: { branches: [main] }
+  pull_request: { branches: [main] }
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Lint
+        run: python -m compileall -q src scripts app.py
+      - name: Unit tests
+        run: python -m pytest tests -q --junitxml=pytest.xml
+      - name: Build image
+        run: docker build -t ifd-agent:${{ github.sha }} .
+      - name: Scan image
+        uses: aquasecurity/trivy-action@0.28.0
+        with: { image-ref: "ifd-agent:${{ github.sha }}", severity: "HIGH,CRITICAL", exit-code: "1" }
+      - name: Deploy staging
+        if: github.ref == 'refs/heads/main'
+        run: echo "docker compose -f docker-compose.yml up -d（由部署机执行）"

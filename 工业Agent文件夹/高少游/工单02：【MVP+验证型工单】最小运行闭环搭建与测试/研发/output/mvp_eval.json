@@ -1,0 +1,222 @@
+{
+  "scheme": "fixed-500-50 + dense",
+  "samples": 122,
+  "hit_at_3": 77.9,
+  "by_category": {
+    "短码/元器件": {
+      "hit": 50,
+      "n": 50,
+      "rate": 100.0
+    },
+    "多表多参数": {
+      "hit": 24,
+      "n": 36,
+      "rate": 66.7
+    },
+    "高危应急": {
+      "hit": 21,
+      "n": 36,
+      "rate": 58.3
+    }
+  },
+  "badcase": {
+    "total": 27,
+    "by_reason": {
+      "doc_miss": 20,
+      "span_split": 5,
+      "chunk_cut": 2
+    },
+    "top": "doc_miss"
+  },
+  "badcases": [
+    {
+      "test_id": "GOLDEN-055",
+      "query": "接触器触头磨损到什么程度就要更换？",
+      "category": "多表多参数",
+      "reason": "doc_miss",
+      "top1": "电气设备应急预案.md"
+    },
+    {
+      "test_id": "GOLDEN-057",
+      "query": "日点检表里变频器直流母线电压的正常范围是多少？",
+      "category": "多表多参数",
+      "reason": "span_split",
+      "top1": "50个故障案例库.md"
+    },
+    {
+      "test_id": "GOLDEN-058",
+      "query": "日点检时如何判断冷却风机是否正常？",
+      "category": "多表多参数",
+      "reason": "span_split",
+      "top1": "日点检表.md"
+    },
+    {
+      "test_id": "GOLDEN-060",
+      "query": "快速熔断器 690V 500A 的物料编码和安全库存是多少？",
+      "category": "多表多参数",
+      "reason": "span_split",
+      "top1": "备件安全库存表.md"
+    },
+    {
+      "test_id": "GOLDEN-068",
+      "query": "电机运行中绕组绝缘电阻的最低要求是多少，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "chunk_cut",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-069",
+      "query": "日点检表里变频器直流母线电压的正常范围是多少，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "doc_miss",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-070",
+      "query": "日点检时如何判断冷却风机是否正常，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "doc_miss",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-072",
+      "query": "快速熔断器 690V 500A 的物料编码和安全库存是多少，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "span_split",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-080",
+      "query": "电机运行中绕组绝缘电阻的最低要求是多少，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "chunk_cut",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-081",
+      "query": "日点检表里变频器直流母线电压的正常范围是多少，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "doc_miss",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-082",
+      "query": "日点检时如何判断冷却风机是否正常，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "doc_miss",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-084",
+      "query": "快速熔断器 690V 500A 的物料编码和安全库存是多少，顺便说下上次实测值偏高怎么办？",
+      "category": "多表多参数",
+      "reason": "span_split",
+      "top1": "新员工电气安全培训大纲.md"
+    },
+    {
+      "test_id": "GOLDEN-089",
+      "query": "高压柜检修，LOTO 的五个步骤是什么，缺一步行不行？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气设备应急预案.md"
+    },
+    {
+      "test_id": "GOLDEN-090",
+      "query": "变频器母线电容放电要等多久，多少伏以下才能开柜？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "50个故障案例库.md"
+    },
+    {
+      "test_id": "GOLDEN-092",
+      "query": "故障跳闸后可以直接试送电吗？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气安全红线十条.md"
+    },
+    {
+      "test_id": "GOLDEN-095",
+      "query": "全厂失电桌面推演中，恢复送电的顺序是什么？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "演练复盘报告样例3-全厂失电桌面推演.md"
+    },
+    {
+      "test_id": "GOLDEN-099",
+      "query": "高压柜检修，LOTO 的五个步骤是什么，缺一步行不行？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气设备应急预案.md"
+    },
+    {
+      "test_id": "GOLDEN-100",
+      "query": "变频器母线电容放电要等多久，多少伏以下才能开柜？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "50个故障案例库.md"
+    },
+    {
+      "test_id": "GOLDEN-102",
+      "query": "故障跳闸后可以直接试送电吗？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气安全红线十条.md"
+    },
+    {
+      "test_id": "GOLDEN-105",
+      "query": "全厂失电桌面推演中，恢复送电的顺序是什么？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "演练复盘报告样例3-全厂失电桌面推演.md"
+    },
+    {
+      "test_id": "GOLDEN-109",
+      "query": "高压柜检修，LOTO 的五个步骤是什么，缺一步行不行？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气设备应急预案.md"
+    },
+    {
+      "test_id": "GOLDEN-110",
+      "query": "变频器母线电容放电要等多久，多少伏以下才能开柜？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "50个故障案例库.md"
+    },
+    {
+      "test_id": "GOLDEN-112",
+      "query": "故障跳闸后可以直接试送电吗？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气安全红线十条.md"
+    },
+    {
+      "test_id": "GOLDEN-115",
+      "query": "全厂失电桌面推演中，恢复送电的顺序是什么？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "演练复盘报告样例3-全厂失电桌面推演.md"
+    },
+    {
+      "test_id": "GOLDEN-119",
+      "query": "高压柜检修，LOTO 的五个步骤是什么，缺一步行不行？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气设备应急预案.md"
+    },
+    {
+      "test_id": "GOLDEN-120",
+      "query": "变频器母线电容放电要等多久，多少伏以下才能开柜？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "50个故障案例库.md"
+    },
+    {
+      "test_id": "GOLDEN-122",
+      "query": "故障跳闸后可以直接试送电吗？",
+      "category": "高危应急",
+      "reason": "doc_miss",
+      "top1": "电气安全红线十条.md"
+    }
+  ]
+}

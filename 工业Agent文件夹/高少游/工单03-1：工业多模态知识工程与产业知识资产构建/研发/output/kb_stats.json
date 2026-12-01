@@ -1,0 +1,37 @@
+{
+  "docs": 17,
+  "chars": 62405,
+  "fixed_chunks": 147,
+  "anchor_chunks": 342,
+  "parent_chunks": 515,
+  "child_chunks": 341,
+  "cases": 50,
+  "parse": {
+    "total": 17,
+    "done": 17,
+    "failed": 0
+  },
+  "triples": {
+    "triples": 819,
+    "relations": {
+      "belongs_to": 17,
+      "contains_section": 187,
+      "mentions_component": 14,
+      "has_title": 50,
+      "from_doc": 50,
+      "applies_to": 50,
+      "has_step": 231,
+      "has_prevention": 50,
+      "mentions_symptom": 127,
+      "involves_component": 8,
+      "uses_spare": 14,
+      "requires_step": 5,
+      "belongs_to_family": 5,
+      "implies_component": 11
+    },
+    "entities": 734,
+    "avg_confidence": 0.869
+  },
+  "graph_paths_from_ERR04": 6,
+  "build_seconds": 0.1
+}

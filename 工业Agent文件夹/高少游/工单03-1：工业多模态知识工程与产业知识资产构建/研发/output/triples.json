@@ -1,0 +1,5735 @@
+[
+  {
+    "head": "年度保养计划.md",
+    "relation": "belongs_to",
+    "tail": "保养计划",
+    "source_chunk": "DOC-64d592050b",
+    "confidence": 1.0
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "年度保养计划（1—12 月）",
+    "source_chunk": "SEC-64d592050b-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "一、全年任务总览表",
+    "source_chunk": "SEC-64d592050b-7",
+    "confidence": 0.98
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "二、春检内容（4 月，雨汛前）",
+    "source_chunk": "SEC-64d592050b-24",
+    "confidence": 0.98
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "三、秋检内容（10 月，入冬前）",
+    "source_chunk": "SEC-64d592050b-34",
+    "confidence": 0.98
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "四、预防性更换周期表",
+    "source_chunk": "SEC-64d592050b-44",
+    "confidence": 0.98
+  },
+  {
+    "head": "四、预防性更换周期表",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-64d592050b-44",
+    "confidence": 0.8
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "五、保养工时测算示例（模拟测算）",
+    "source_chunk": "SEC-64d592050b-69",
+    "confidence": 0.98
+  },
+  {
+    "head": "年度保养计划.md",
+    "relation": "contains_section",
+    "tail": "六、计划执行与考核",
+    "source_chunk": "SEC-64d592050b-79",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气安全红线十条.md",
+    "relation": "belongs_to",
+    "tail": "制度文件",
+    "source_chunk": "DOC-28be30ad65",
+    "confidence": 1.0
+  },
+  {
+    "head": "电气安全红线十条.md",
+    "relation": "contains_section",
+    "tail": "电气安全红线十条（一页纸）",
+    "source_chunk": "SEC-28be30ad65-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "belongs_to",
+    "tail": "制度文件",
+    "source_chunk": "DOC-633651f788",
+    "confidence": 1.0
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "电气设备管理制度汇编",
+    "source_chunk": "SEC-633651f788-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第一章 设备台账管理制度",
+    "source_chunk": "SEC-633651f788-9",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第一条 目的",
+    "source_chunk": "SEC-633651f788-11",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第二条 范围",
+    "source_chunk": "SEC-633651f788-14",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第三条 职责",
+    "source_chunk": "SEC-633651f788-17",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第四条 台账内容",
+    "source_chunk": "SEC-633651f788-22",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第五条 建立与更新",
+    "source_chunk": "SEC-633651f788-27",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第六条 使用与考核",
+    "source_chunk": "SEC-633651f788-33",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第七条 附则",
+    "source_chunk": "SEC-633651f788-38",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第二章 检修作业票制度",
+    "source_chunk": "SEC-633651f788-43",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第一条 目的",
+    "source_chunk": "SEC-633651f788-45",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第二条 适用范围",
+    "source_chunk": "SEC-633651f788-48",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第三条 作业票分类",
+    "source_chunk": "SEC-633651f788-51",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第四条 办票流程",
+    "source_chunk": "SEC-633651f788-56",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第五条 安全措施要求",
+    "source_chunk": "SEC-633651f788-62",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第六条 延期与终结",
+    "source_chunk": "SEC-633651f788-67",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第七条 考核",
+    "source_chunk": "SEC-633651f788-72",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第三章 停送电操作票制度",
+    "source_chunk": "SEC-633651f788-77",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第一条 目的",
+    "source_chunk": "SEC-633651f788-79",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第二条 适用范围",
+    "source_chunk": "SEC-633651f788-82",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第三条 操作票填写",
+    "source_chunk": "SEC-633651f788-85",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第四条 操作执行",
+    "source_chunk": "SEC-633651f788-91",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第五条 停送电安全要点",
+    "source_chunk": "SEC-633651f788-97",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第六条 监督与归档",
+    "source_chunk": "SEC-633651f788-103",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第四章 外来施工安全管理规定",
+    "source_chunk": "SEC-633651f788-111",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第一条 目的",
+    "source_chunk": "SEC-633651f788-113",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第二条 资质与协议",
+    "source_chunk": "SEC-633651f788-116",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第三条 入场管理",
+    "source_chunk": "SEC-633651f788-120",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第四条 作业管控",
+    "source_chunk": "SEC-633651f788-125",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第五条 监督与考核",
+    "source_chunk": "SEC-633651f788-132",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "第六条 验收与离场",
+    "source_chunk": "SEC-633651f788-137",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备管理制度汇编.md",
+    "relation": "contains_section",
+    "tail": "附则",
+    "source_chunk": "SEC-633651f788-144",
+    "confidence": 0.98
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "belongs_to",
+    "tail": "台账与票样",
+    "source_chunk": "DOC-0743b9ef45",
+    "confidence": 1.0
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "contains_section",
+    "tail": "MTTR / MTBF 月度统计（示例）",
+    "source_chunk": "SEC-0743b9ef45-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "contains_section",
+    "tail": "一、统计口径",
+    "source_chunk": "SEC-0743b9ef45-6",
+    "confidence": 0.98
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "contains_section",
+    "tail": "二、示例月度统计表（2025 年 8 月，示例）",
+    "source_chunk": "SEC-0743b9ef45-17",
+    "confidence": 0.98
+  },
+  {
+    "head": "二、示例月度统计表（2025 年 8 月，示例）",
+    "relation": "mentions_component",
+    "tail": "终端电阻",
+    "source_chunk": "SEC-0743b9ef45-17",
+    "confidence": 0.8
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "contains_section",
+    "tail": "三、KPI 复算（可加法验证）",
+    "source_chunk": "SEC-0743b9ef45-40",
+    "confidence": 0.98
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "contains_section",
+    "tail": "四、单张工单 MTTR 构成示例（WX-2508-04，合计 2.5h = 150 min）",
+    "source_chunk": "SEC-0743b9ef45-54",
+    "confidence": 0.98
+  },
+  {
+    "head": "MTTR与MTBF月度统计示例.md",
+    "relation": "contains_section",
+    "tail": "五、修订记录",
+    "source_chunk": "SEC-0743b9ef45-67",
+    "confidence": 0.98
+  },
+  {
+    "head": "作业票与操作票票样.md",
+    "relation": "belongs_to",
+    "tail": "台账与票样",
+    "source_chunk": "DOC-52041956f8",
+    "confidence": 1.0
+  },
+  {
+    "head": "作业票与操作票票样.md",
+    "relation": "contains_section",
+    "tail": "检修作业票 / 停送电操作票 票样",
+    "source_chunk": "SEC-52041956f8-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "作业票与操作票票样.md",
+    "relation": "contains_section",
+    "tail": "样式一：检修作业票（二类票，示例填写）",
+    "source_chunk": "SEC-52041956f8-8",
+    "confidence": 0.98
+  },
+  {
+    "head": "作业票与操作票票样.md",
+    "relation": "contains_section",
+    "tail": "样式二：停送电操作票（示例填写）",
+    "source_chunk": "SEC-52041956f8-29",
+    "confidence": 0.98
+  },
+  {
+    "head": "点检记录台账示例.md",
+    "relation": "belongs_to",
+    "tail": "台账与票样",
+    "source_chunk": "DOC-612d5a7435",
+    "confidence": 1.0
+  },
+  {
+    "head": "点检记录台账示例.md",
+    "relation": "contains_section",
+    "tail": "点检记录台账（示例）",
+    "source_chunk": "SEC-612d5a7435-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "点检记录台账示例.md",
+    "relation": "contains_section",
+    "tail": "一、日点检记录示例（2025-08-02 早班）",
+    "source_chunk": "SEC-612d5a7435-6",
+    "confidence": 0.98
+  },
+  {
+    "head": "点检记录台账示例.md",
+    "relation": "contains_section",
+    "tail": "二、周点检数据台账示例（节选：接地电阻与绝缘趋势）",
+    "source_chunk": "SEC-612d5a7435-27",
+    "confidence": 0.98
+  },
+  {
+    "head": "设备台账示例.md",
+    "relation": "belongs_to",
+    "tail": "台账与票样",
+    "source_chunk": "DOC-2a16ca4e61",
+    "confidence": 1.0
+  },
+  {
+    "head": "设备台账示例.md",
+    "relation": "contains_section",
+    "tail": "设备台账（示例）",
+    "source_chunk": "SEC-2a16ca4e61-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "设备台账示例.md",
+    "relation": "contains_section",
+    "tail": "一、静态信息表（示例节选 6 条）",
+    "source_chunk": "SEC-2a16ca4e61-7",
+    "confidence": 0.98
+  },
+  {
+    "head": "设备台账示例.md",
+    "relation": "contains_section",
+    "tail": "二、动态信息表（以 EJ2-A01-M-003 为例）",
+    "source_chunk": "SEC-2a16ca4e61-20",
+    "confidence": 0.98
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "belongs_to",
+    "tail": "培训材料",
+    "source_chunk": "DOC-64e8f4131a",
+    "confidence": 1.0
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "contains_section",
+    "tail": "新员工电气安全培训大纲（4 课时）",
+    "source_chunk": "SEC-64e8f4131a-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "contains_section",
+    "tail": "第 1 课时：电气安全基础与危险识别（45 分钟）",
+    "source_chunk": "SEC-64e8f4131a-11",
+    "confidence": 0.98
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "contains_section",
+    "tail": "第 2 课时：触电急救与个人防护（45 分钟）",
+    "source_chunk": "SEC-64e8f4131a-36",
+    "confidence": 0.98
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "contains_section",
+    "tail": "第 3 课时：两票三制与停送电/检修作业（45 分钟）",
+    "source_chunk": "SEC-64e8f4131a-61",
+    "confidence": 0.98
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "contains_section",
+    "tail": "第 4 课时：点检实务与故障上报（45 分钟）",
+    "source_chunk": "SEC-64e8f4131a-86",
+    "confidence": 0.98
+  },
+  {
+    "head": "新员工电气安全培训大纲.md",
+    "relation": "contains_section",
+    "tail": "附：培训组织与效果评估",
+    "source_chunk": "SEC-64e8f4131a-111",
+    "confidence": 0.98
+  },
+  {
+    "head": "备件安全库存表.md",
+    "relation": "belongs_to",
+    "tail": "备件管理",
+    "source_chunk": "DOC-9cbe2b9641",
+    "confidence": 1.0
+  },
+  {
+    "head": "备件安全库存表.md",
+    "relation": "contains_section",
+    "tail": "备件安全库存表",
+    "source_chunk": "SEC-9cbe2b9641-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "备件安全库存表.md",
+    "relation": "contains_section",
+    "tail": "一、备件安全库存总表（27 项）",
+    "source_chunk": "SEC-9cbe2b9641-7",
+    "confidence": 0.98
+  },
+  {
+    "head": "一、备件安全库存总表（27 项）",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9cbe2b9641-7",
+    "confidence": 0.8
+  },
+  {
+    "head": "备件安全库存表.md",
+    "relation": "contains_section",
+    "tail": "二、库存管理规则",
+    "source_chunk": "SEC-9cbe2b9641-43",
+    "confidence": 0.98
+  },
+  {
+    "head": "备件安全库存表.md",
+    "relation": "contains_section",
+    "tail": "三、常用备件消耗统计（示例，用于动态修订安全线）",
+    "source_chunk": "SEC-9cbe2b9641-51",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "belongs_to",
+    "tail": "应急演练",
+    "source_chunk": "DOC-00da36cbed",
+    "confidence": 1.0
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "演练复盘报告样例 1：电机烧毁应急演练（现场实战）",
+    "source_chunk": "SEC-00da36cbed-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "一、演练概况",
+    "source_chunk": "SEC-00da36cbed-10",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "二、时间线记录与 MTTR 构成复算",
+    "source_chunk": "SEC-00da36cbed-21",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "三、亮点（做得好的 3 条）",
+    "source_chunk": "SEC-00da36cbed-37",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "四、问题与不足（对照评估表逐条）",
+    "source_chunk": "SEC-00da36cbed-43",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "五、预案与资源改进",
+    "source_chunk": "SEC-00da36cbed-51",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "六、经验反馈",
+    "source_chunk": "SEC-00da36cbed-58",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "七、签审",
+    "source_chunk": "SEC-00da36cbed-63",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例1-电机烧毁.md",
+    "relation": "contains_section",
+    "tail": "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+    "source_chunk": "SEC-00da36cbed-69",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "belongs_to",
+    "tail": "应急演练",
+    "source_chunk": "DOC-f4951a33c6",
+    "confidence": 1.0
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "演练复盘报告样例 2：PLC 掉站应急演练（现场实战）",
+    "source_chunk": "SEC-f4951a33c6-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "一、演练概况",
+    "source_chunk": "SEC-f4951a33c6-10",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "二、时间线记录与 MTTR 构成复算",
+    "source_chunk": "SEC-f4951a33c6-21",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "三、亮点（做得好的 3 条）",
+    "source_chunk": "SEC-f4951a33c6-37",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "四、问题与不足（对照评估表逐条）",
+    "source_chunk": "SEC-f4951a33c6-43",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "五、预案与资源改进",
+    "source_chunk": "SEC-f4951a33c6-52",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "六、经验反馈",
+    "source_chunk": "SEC-f4951a33c6-59",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "七、签审",
+    "source_chunk": "SEC-f4951a33c6-64",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例2-PLC掉站.md",
+    "relation": "contains_section",
+    "tail": "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+    "source_chunk": "SEC-f4951a33c6-70",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "belongs_to",
+    "tail": "应急演练",
+    "source_chunk": "DOC-8067b6d06f",
+    "confidence": 1.0
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "演练复盘报告样例 3：全厂失电应急演练（桌面推演）",
+    "source_chunk": "SEC-8067b6d06f-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "一、演练概况",
+    "source_chunk": "SEC-8067b6d06f-10",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "二、时间线记录与 MTTR 构成复算",
+    "source_chunk": "SEC-8067b6d06f-22",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "三、亮点（做得好的 3 条）",
+    "source_chunk": "SEC-8067b6d06f-37",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "四、问题与不足（对照评估表逐条）",
+    "source_chunk": "SEC-8067b6d06f-43",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "五、预案与资源改进",
+    "source_chunk": "SEC-8067b6d06f-51",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "六、经验反馈",
+    "source_chunk": "SEC-8067b6d06f-58",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "七、签审",
+    "source_chunk": "SEC-8067b6d06f-63",
+    "confidence": 0.98
+  },
+  {
+    "head": "演练复盘报告样例3-全厂失电桌面推演.md",
+    "relation": "contains_section",
+    "tail": "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）",
+    "source_chunk": "SEC-8067b6d06f-69",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "belongs_to",
+    "tail": "应急演练",
+    "source_chunk": "DOC-bfb3a3cf34",
+    "confidence": 1.0
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "电机烧毁应急演练方案",
+    "source_chunk": "SEC-bfb3a3cf34-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "一、演练基本信息",
+    "source_chunk": "SEC-bfb3a3cf34-8",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "二、组织机构与职责",
+    "source_chunk": "SEC-bfb3a3cf34-18",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "三、报警流程（发现→确认→上报→启动）",
+    "source_chunk": "SEC-bfb3a3cf34-30",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "四、演练脚本（时间轴）",
+    "source_chunk": "SEC-bfb3a3cf34-49",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "五、抢修步骤标准（作业要点）",
+    "source_chunk": "SEC-bfb3a3cf34-69",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "六、备件调用流程",
+    "source_chunk": "SEC-bfb3a3cf34-78",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "七、安全注意事项（红线）",
+    "source_chunk": "SEC-bfb3a3cf34-86",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "八、演练评估标准（100 分）",
+    "source_chunk": "SEC-bfb3a3cf34-94",
+    "confidence": 0.98
+  },
+  {
+    "head": "电机烧毁应急演练方案.md",
+    "relation": "contains_section",
+    "tail": "九、复盘报告模板",
+    "source_chunk": "SEC-bfb3a3cf34-108",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "belongs_to",
+    "tail": "应急演练",
+    "source_chunk": "DOC-1e2c42ba3d",
+    "confidence": 1.0
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "电气设备应急预案",
+    "source_chunk": "SEC-1e2c42ba3d-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "一、应急组织机构与职责",
+    "source_chunk": "SEC-1e2c42ba3d-12",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "二、响应分级",
+    "source_chunk": "SEC-1e2c42ba3d-28",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "三、报警与启动程序",
+    "source_chunk": "SEC-1e2c42ba3d-38",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "四、现场处置程序（分情景）",
+    "source_chunk": "SEC-1e2c42ba3d-46",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《电机烧毁应急演练方案》）",
+    "source_chunk": "SEC-1e2c42ba3d-48",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "4.2 人身触电",
+    "source_chunk": "SEC-1e2c42ba3d-52",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "4.3 电气火灾",
+    "source_chunk": "SEC-1e2c42ba3d-56",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+    "source_chunk": "SEC-1e2c42ba3d-60",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "4.5 全厂失电/变压器故障（秋检第二次演练情景，见复盘样例 3）",
+    "source_chunk": "SEC-1e2c42ba3d-64",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "4.6 工业网络瘫痪（对应故障库案例 34/36/39）",
+    "source_chunk": "SEC-1e2c42ba3d-68",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "五、恢复送电与复产步骤（通用收尾）",
+    "source_chunk": "SEC-1e2c42ba3d-72",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "六、应急保障",
+    "source_chunk": "SEC-1e2c42ba3d-82",
+    "confidence": 0.98
+  },
+  {
+    "head": "电气设备应急预案.md",
+    "relation": "contains_section",
+    "tail": "七、附则",
+    "source_chunk": "SEC-1e2c42ba3d-89",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "belongs_to",
+    "tail": "故障库",
+    "source_chunk": "DOC-9b33851f29",
+    "confidence": 1.0
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "50 个工厂常见电气故障案例库",
+    "source_chunk": "SEC-9b33851f29-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "快速检索索引",
+    "source_chunk": "SEC-9b33851f29-7",
+    "confidence": 0.98
+  },
+  {
+    "head": "快速检索索引",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9b33851f29-7",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "第一类：电机故障（案例 01—10）",
+    "source_chunk": "SEC-9b33851f29-37",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 01｜电机启动即跳闸",
+    "source_chunk": "SEC-9b33851f29-39",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 02｜电机缺相运行",
+    "source_chunk": "SEC-9b33851f29-46",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 03｜三相电流不平衡",
+    "source_chunk": "SEC-9b33851f29-53",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 04｜电机轴承温度过高",
+    "source_chunk": "SEC-9b33851f29-60",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 05｜电机振动超标",
+    "source_chunk": "SEC-9b33851f29-67",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 06｜绕组绝缘电阻偏低",
+    "source_chunk": "SEC-9b33851f29-74",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 07｜星三角启动切换瞬间跳闸",
+    "source_chunk": "SEC-9b33851f29-81",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "source_chunk": "SEC-9b33851f29-88",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 09｜电机接线盒端子烧黑",
+    "source_chunk": "SEC-9b33851f29-95",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 10｜绕线式电机集电环冒火花",
+    "source_chunk": "SEC-9b33851f29-102",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "第二类：PLC 故障（案例 11—20）",
+    "source_chunk": "SEC-9b33851f29-113",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 11｜CPU 报 SF/ERR 红灯停机",
+    "source_chunk": "SEC-9b33851f29-115",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 12｜PLC 数字量输出点不动作",
+    "source_chunk": "SEC-9b33851f29-122",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 13｜PLC 数字量输入信号丢失",
+    "source_chunk": "SEC-9b33851f29-129",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 14｜PLC 掉电后数据丢失",
+    "source_chunk": "SEC-9b33851f29-136",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 15｜模拟量输入漂移跳变",
+    "source_chunk": "SEC-9b33851f29-143",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 16｜PLC 扫描周期过长",
+    "source_chunk": "SEC-9b33851f29-150",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 17｜扩展模块无法识别",
+    "source_chunk": "SEC-9b33851f29-157",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 18｜输出公共端熔丝熔断整排失效",
+    "source_chunk": "SEC-9b33851f29-164",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 19｜PLC 柜高温频繁重启",
+    "source_chunk": "SEC-9b33851f29-171",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 20｜变频器运行时 PLC 输入误动作",
+    "source_chunk": "SEC-9b33851f29-178",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "第三类：伺服系统故障（案例 21—30）",
+    "source_chunk": "SEC-9b33851f29-189",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 21｜伺服使能即报过流",
+    "source_chunk": "SEC-9b33851f29-191",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 22｜减速时直流母线过压",
+    "source_chunk": "SEC-9b33851f29-198",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 22｜减速时直流母线过压",
+    "relation": "mentions_component",
+    "tail": "制动单元",
+    "source_chunk": "SEC-9b33851f29-198",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 23｜伺服报欠压",
+    "source_chunk": "SEC-9b33851f29-205",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 24｜伺服过载/过热",
+    "source_chunk": "SEC-9b33851f29-212",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 25｜编码器报警",
+    "source_chunk": "SEC-9b33851f29-219",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 25｜编码器报警",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9b33851f29-219",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 26｜伺服飞车",
+    "source_chunk": "SEC-9b33851f29-226",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 26｜伺服飞车",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9b33851f29-226",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 27｜定位精度超差",
+    "source_chunk": "SEC-9b33851f29-233",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 27｜定位精度超差",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9b33851f29-233",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 28｜伺服低速抖动异响",
+    "source_chunk": "SEC-9b33851f29-240",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 29｜再生电阻过热烧毁",
+    "source_chunk": "SEC-9b33851f29-247",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 30｜使能即报过载且电机不转",
+    "source_chunk": "SEC-9b33851f29-254",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "第四类：工业通讯故障（案例 31—40）",
+    "source_chunk": "SEC-9b33851f29-265",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 31｜PROFIBUS 从站周期性掉站",
+    "source_chunk": "SEC-9b33851f29-267",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 31｜PROFIBUS 从站周期性掉站",
+    "relation": "mentions_component",
+    "tail": "终端电阻",
+    "source_chunk": "SEC-9b33851f29-267",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 32｜PROFINET 通讯中断",
+    "source_chunk": "SEC-9b33851f29-274",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 33｜Modbus RTU 通讯超时",
+    "source_chunk": "SEC-9b33851f29-281",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 33｜Modbus RTU 通讯超时",
+    "relation": "mentions_component",
+    "tail": "终端电阻",
+    "source_chunk": "SEC-9b33851f29-281",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 34｜上位机与 PLC 以太网丢包",
+    "source_chunk": "SEC-9b33851f29-288",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 35｜总线传输模拟量偶发跳满量程",
+    "source_chunk": "SEC-9b33851f29-295",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 36｜核心交换机故障整网瘫痪",
+    "source_chunk": "SEC-9b33851f29-302",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 37｜光纤链路告警时通时断",
+    "source_chunk": "SEC-9b33851f29-309",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 38｜RS485 中继器损坏远端失联",
+    "source_chunk": "SEC-9b33851f29-316",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 39｜网络广播风暴致采集中断",
+    "source_chunk": "SEC-9b33851f29-323",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 40｜新增远程 IO 站无法组态",
+    "source_chunk": "SEC-9b33851f29-330",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "第五类：传感器故障（案例 41—50）",
+    "source_chunk": "SEC-9b33851f29-341",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 41｜接近开关误动作",
+    "source_chunk": "SEC-9b33851f29-343",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 42｜光电开关漏检",
+    "source_chunk": "SEC-9b33851f29-350",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 43｜增量编码器丢脉冲",
+    "source_chunk": "SEC-9b33851f29-357",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 43｜增量编码器丢脉冲",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9b33851f29-357",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 44｜绝对值编码器数据跳变",
+    "source_chunk": "SEC-9b33851f29-364",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 44｜绝对值编码器数据跳变",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-9b33851f29-364",
+    "confidence": 0.8
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 45｜温度显示异常",
+    "source_chunk": "SEC-9b33851f29-371",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 46｜压力变送器零点漂移",
+    "source_chunk": "SEC-9b33851f29-378",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 47｜液位开关误报水泵频繁启停",
+    "source_chunk": "SEC-9b33851f29-385",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 48｜安全光幕误触发停机",
+    "source_chunk": "SEC-9b33851f29-392",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 49｜称重传感器读数漂移",
+    "source_chunk": "SEC-9b33851f29-399",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例 50｜限位开关不复位",
+    "source_chunk": "SEC-9b33851f29-406",
+    "confidence": 0.98
+  },
+  {
+    "head": "50个故障案例库.md",
+    "relation": "contains_section",
+    "tail": "案例库维护记录",
+    "source_chunk": "SEC-9b33851f29-417",
+    "confidence": 0.98
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_title",
+    "tail": "电机启动即跳闸",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 01",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 01",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_step",
+    "tail": "①测回路三相电压是否缺相、偏低",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_step",
+    "tail": "②停电测电机绕组直流电阻，三相不平衡应 <5%",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_step",
+    "tail": "③打开接线盒检查有无烧焦、进水痕迹",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_step",
+    "tail": "④500V 兆欧表测绕组对地绝缘",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_step",
+    "tail": "⑤核对断路器整定值与电机额定电流是否匹配。",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 01",
+    "relation": "has_prevention",
+    "tail": "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 01",
+    "relation": "mentions_symptom",
+    "tail": "按下启动按钮",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 01",
+    "relation": "mentions_symptom",
+    "tail": "主回路断路器立即",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 01",
+    "relation": "mentions_symptom",
+    "tail": "电机未转动或刚转",
+    "source_chunk": "ANC-9b33851f29-01",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_title",
+    "tail": "电机缺相运行",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 02",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 02",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_step",
+    "tail": "①测三相电流确认缺相相别",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_step",
+    "tail": "②检查熔断器、断路器该相",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_step",
+    "tail": "③停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_step",
+    "tail": "④测电机接线盒端子三相电压",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_step",
+    "tail": "⑤检查电缆中间接头。",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 02",
+    "relation": "has_prevention",
+    "tail": "接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 02",
+    "relation": "mentions_symptom",
+    "tail": "转速下降",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 02",
+    "relation": "mentions_symptom",
+    "tail": "机身快速发热",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 02",
+    "relation": "mentions_symptom",
+    "tail": "钳形表测三相电流",
+    "source_chunk": "ANC-9b33851f29-02",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 03",
+    "relation": "has_title",
+    "tail": "三相电流不平衡",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 03",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 03",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 03",
+    "relation": "has_step",
+    "tail": "①钳形表分别测 U/V/W 电流",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 03",
+    "relation": "has_step",
+    "tail": "②测电源侧三相电压不平衡度（应 <2%）",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 03",
+    "relation": "has_step",
+    "tail": "③停电测绕组直流电阻排除匝间问题",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 03",
+    "relation": "has_step",
+    "tail": "④红外测温检查各接线端子。",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 03",
+    "relation": "has_prevention",
+    "tail": "端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 03",
+    "relation": "mentions_symptom",
+    "tail": "运行电流三相不平",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 03",
+    "relation": "mentions_symptom",
+    "tail": "电机温升偏高",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 03",
+    "relation": "mentions_symptom",
+    "tail": "伴轻微电磁噪声",
+    "source_chunk": "ANC-9b33851f29-03",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_title",
+    "tail": "电机轴承温度过高",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 04",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 04",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_step",
+    "tail": "①红外测温定位驱动端/非驱动端",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_step",
+    "tail": "②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_step",
+    "tail": "③检查补脂记录与脂型号是否混用",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_step",
+    "tail": "④检查联轴器对中与皮带张紧力",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_step",
+    "tail": "⑤盘车检查预紧力。",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 04",
+    "relation": "has_prevention",
+    "tail": "按 2000h 定量补脂并做记录；年度保养做激光对中复校。",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 04",
+    "relation": "mentions_symptom",
+    "tail": "轴承座温度",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 04",
+    "relation": "mentions_symptom",
+    "tail": "且持续上升",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 04",
+    "relation": "mentions_symptom",
+    "tail": "润滑脂变稀外溢",
+    "source_chunk": "ANC-9b33851f29-04",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 05",
+    "relation": "has_title",
+    "tail": "电机振动超标",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 05",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 05",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 05",
+    "relation": "has_step",
+    "tail": "①振动笔分别测驱动端、非驱动端、地脚三处并记录频谱特征",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 05",
+    "relation": "has_step",
+    "tail": "②检查地脚螺栓与垫片",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 05",
+    "relation": "has_step",
+    "tail": "③脱开负载空载运行，判断振源在电机还是负载",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 05",
+    "relation": "has_step",
+    "tail": "④检查皮带轮/联轴器是否松动、平衡块脱落。",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 05",
+    "relation": "has_prevention",
+    "tail": "振动纳入日检手感+月度数值测量，建立振动趋势台账。",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 05",
+    "relation": "mentions_symptom",
+    "tail": "电机机身振动速度",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 05",
+    "relation": "mentions_symptom",
+    "tail": "地脚处手感明显",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 05",
+    "relation": "mentions_symptom",
+    "tail": "联接件有异响",
+    "source_chunk": "ANC-9b33851f29-05",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 06",
+    "relation": "has_title",
+    "tail": "绕组绝缘电阻偏低",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 06",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 06",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 06",
+    "relation": "has_step",
+    "tail": "①解开电缆分别摇电机侧、电缆侧，定位低绝缘段",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 06",
+    "relation": "has_step",
+    "tail": "②打开接线盒检查是否受潮、积水",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 06",
+    "relation": "has_step",
+    "tail": "③核对停用时长",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 06",
+    "relation": "has_step",
+    "tail": "④擦拭瓷壳与接线板污湿后复测。",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 06",
+    "relation": "has_prevention",
+    "tail": "停用电机每周空载运行 30min 驱潮；雨季前专项摇测。",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 06",
+    "relation": "mentions_symptom",
+    "tail": "周检摇测绝缘电阻",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 06",
+    "relation": "mentions_symptom",
+    "tail": "电机外观有凝露",
+    "source_chunk": "ANC-9b33851f29-06",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 07",
+    "relation": "has_title",
+    "tail": "星三角启动切换瞬间跳闸",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 07",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 07",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 07",
+    "relation": "has_step",
+    "tail": "①检查星三角切换时间继电器整定（一般 8～10s）",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 07",
+    "relation": "has_step",
+    "tail": "②检查星点接触器与主接触器的电气/机械互锁",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 07",
+    "relation": "has_step",
+    "tail": "③录波或钳形表观察切换瞬间电流冲击",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 07",
+    "relation": "has_step",
+    "tail": "④核对绕组六个端子 U1U2/V1V2/W1W2 接线。",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 07",
+    "relation": "has_prevention",
+    "tail": "时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 07",
+    "relation": "mentions_symptom",
+    "tail": "星形降压启动正常",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 07",
+    "relation": "mentions_symptom",
+    "tail": "切换至三角运行瞬",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 07",
+    "relation": "mentions_symptom",
+    "tail": "间断路器跳闸",
+    "source_chunk": "ANC-9b33851f29-07",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 08",
+    "relation": "has_title",
+    "tail": "变频电机轴承频繁损坏（电蚀）",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 08",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 08",
+    "relation": "applies_to",
+    "tail": "变频器",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 08",
+    "relation": "has_step",
+    "tail": "①查变频器载波频率设置是否过高",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 08",
+    "relation": "has_step",
+    "tail": "②核对电机是否配置绝缘轴承或轴接地电刷",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 08",
+    "relation": "has_step",
+    "tail": "③检查电机电缆屏蔽层是否两端可靠接地",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 08",
+    "relation": "has_step",
+    "tail": "④示波器/轴电压表测轴电压。",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 08",
+    "relation": "has_prevention",
+    "tail": "变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 08",
+    "relation": "mentions_symptom",
+    "tail": "变频驱动电机半年",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 08",
+    "relation": "mentions_symptom",
+    "tail": "内两次轴承损坏",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 08",
+    "relation": "mentions_symptom",
+    "tail": "解体检查滚道呈",
+    "source_chunk": "ANC-9b33851f29-08",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 09",
+    "relation": "has_title",
+    "tail": "电机接线盒端子烧黑",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 09",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 09",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 09",
+    "relation": "has_step",
+    "tail": "①红外测温确认发热点",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 09",
+    "relation": "has_step",
+    "tail": "②停电打开接线盒检查端子氧化与压接情况",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 09",
+    "relation": "has_step",
+    "tail": "③微欧计/双臂电桥测接触电阻",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 09",
+    "relation": "has_step",
+    "tail": "④核对线鼻子规格与螺栓等级。",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 09",
+    "relation": "has_prevention",
+    "tail": "端子红外测温纳入周检；检修后一律力矩紧固并做标记线。",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 09",
+    "relation": "mentions_symptom",
+    "tail": "日检闻到焦糊味",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 09",
+    "relation": "mentions_symptom",
+    "tail": "接线盒内一相端子",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 09",
+    "relation": "mentions_symptom",
+    "tail": "绝缘碳化发黑",
+    "source_chunk": "ANC-9b33851f29-09",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 10",
+    "relation": "has_title",
+    "tail": "绕线式电机集电环冒火花",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 10",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 10",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 10",
+    "relation": "has_step",
+    "tail": "①测碳刷弹簧压力（应为 15～25kPa 且各刷均匀）",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 10",
+    "relation": "has_step",
+    "tail": "②核对碳刷牌号是否与原厂一致、长度是否 <1/2",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 10",
+    "relation": "has_step",
+    "tail": "③检查集电环表面粗糙度、椭圆度与烧蚀麻点",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 10",
+    "relation": "has_step",
+    "tail": "④检查刷握与集电环间隙是否偏斜。",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 10",
+    "relation": "has_prevention",
+    "tail": "月检碳刷长度与压力；保持集电环与刷握清洁无油污。",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 10",
+    "relation": "mentions_symptom",
+    "tail": "绕线式电机集电环",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 10",
+    "relation": "mentions_symptom",
+    "tail": "表面冒火花",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 10",
+    "relation": "mentions_symptom",
+    "tail": "碳刷磨损快",
+    "source_chunk": "ANC-9b33851f29-10",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_title",
+    "tail": "CPU 报 SF/ERR 红灯停机",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 11",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 11",
+    "relation": "applies_to",
+    "tail": "变频器",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_step",
+    "tail": "①编程软件连 CPU 读诊断缓冲区，确定首故障",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_step",
+    "tail": "②逐个检查模块/从站是否有红色故障标识",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_step",
+    "tail": "③检查 CPU 风扇与柜内温度",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_step",
+    "tail": "④检查存储卡是否松动/报写保护",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_step",
+    "tail": "⑤测 CPU 供电电压。",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 11",
+    "relation": "has_prevention",
+    "tail": "远程站电源接入 UPS；总线掉站诊断报警上传 MES 提前预警。",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 11",
+    "relation": "mentions_symptom",
+    "tail": "设备联锁停机",
+    "source_chunk": "ANC-9b33851f29-11",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_title",
+    "tail": "PLC 数字量输出点不动作",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 12",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 12",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_step",
+    "tail": "①万用表测输出端子对公共端电压（应有 24V/220V）",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_step",
+    "tail": "②检查输出组公共端 COM 及组熔丝",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_step",
+    "tail": "③在端子排短接验证外部执行回路好坏",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_step",
+    "tail": "④编程软件强制输出 ON，观察通道灯与电压",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_step",
+    "tail": "⑤判断是否继电器型输出触点失效。",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 12",
+    "relation": "has_prevention",
+    "tail": "高频动作负载一律经中间继电器；备一块同型号输出模块。",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 12",
+    "relation": "mentions_symptom",
+    "tail": "程序中输出线圈已",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 12",
+    "relation": "mentions_symptom",
+    "tail": "但现场接触器不吸",
+    "source_chunk": "ANC-9b33851f29-12",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_title",
+    "tail": "PLC 数字量输入信号丢失",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 13",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 13",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_step",
+    "tail": "①在现场端短接信号线与 0V，看输入灯是否亮（区分现场/柜内）",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_step",
+    "tail": "②测输入通道端子电压（应≈24V）",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_step",
+    "tail": "③二线制传感器检查剩余电流是否使输入处于临界",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_step",
+    "tail": "④测电缆通断（重点拖链段）",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_step",
+    "tail": "⑤把信号线换到备用通道交叉验证。",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 13",
+    "relation": "has_prevention",
+    "tail": "拖链电缆按弯曲寿命选型（≥500 万次）；布线预留 20% 备芯。",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 13",
+    "relation": "mentions_symptom",
+    "tail": "现场限位开关动作",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 13",
+    "relation": "mentions_symptom",
+    "tail": "对应输入指示灯不",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 13",
+    "relation": "mentions_symptom",
+    "tail": "程序读不到信号",
+    "source_chunk": "ANC-9b33851f29-13",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 14",
+    "relation": "has_title",
+    "tail": "PLC 掉电后数据丢失",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 14",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 14",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 14",
+    "relation": "has_step",
+    "tail": "①检查 CPU 电池状态位/告警历史",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 14",
+    "relation": "has_step",
+    "tail": "②上电状态测电池电压（<2.8V 判失效）",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 14",
+    "relation": "has_step",
+    "tail": "③核对停电时长是否超出电容+电池保持能力",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 14",
+    "relation": "has_step",
+    "tail": "④比对最近程序与数据备份时间。",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 14",
+    "relation": "has_prevention",
+    "tail": "电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 14",
+    "relation": "mentions_symptom",
+    "tail": "车间停电再来电",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 14",
+    "relation": "mentions_symptom",
+    "tail": "保持型数据",
+    "source_chunk": "ANC-9b33851f29-14",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_title",
+    "tail": "模拟量输入漂移跳变",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 15",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 15",
+    "relation": "applies_to",
+    "tail": "变频器",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_step",
+    "tail": "①信号发生器分别注入 4/8/12/16/20mA 标准信号看读数",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_step",
+    "tail": "②检查信号电缆屏蔽层接地方式（应单端接地）",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_step",
+    "tail": "③检查信号线与动力电缆是否同槽敷设",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_step",
+    "tail": "④检查变送器供电纹波",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_step",
+    "tail": "⑤与完好通道对调模块接线定位漂移源。",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 15",
+    "relation": "has_prevention",
+    "tail": "施工规范规定信号/动力分层敷设；AI 信号纳入趋势监控自动报警。",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 15",
+    "relation": "mentions_symptom",
+    "tail": "通道读数无规律跳",
+    "source_chunk": "ANC-9b33851f29-15",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 16",
+    "relation": "has_title",
+    "tail": "PLC 扫描周期过长",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 16",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 16",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 16",
+    "relation": "has_step",
+    "tail": "①在线监视当前/最大扫描时间",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 16",
+    "relation": "has_step",
+    "tail": "②分段使能程序块，定位耗时块",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 16",
+    "relation": "has_step",
+    "tail": "③检查主循环中是否有大数据量 DB 拷贝、字符串处理",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 16",
+    "relation": "has_step",
+    "tail": "④检查通讯任务是否同步调用（如 Modbus 库阻塞）。",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 16",
+    "relation": "has_prevention",
+    "tail": "程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 16",
+    "relation": "mentions_symptom",
+    "tail": "设备动作迟缓",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 16",
+    "relation": "mentions_symptom",
+    "tail": "急停响应慢",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 16",
+    "relation": "mentions_symptom",
+    "tail": "偶发看门狗超时错",
+    "source_chunk": "ANC-9b33851f29-16",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 17",
+    "relation": "has_title",
+    "tail": "扩展模块无法识别",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 17",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 17",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 17",
+    "relation": "has_step",
+    "tail": "①断电重插总线连接器并检查到位卡扣",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 17",
+    "relation": "has_step",
+    "tail": "②测背板总线供电电压",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 17",
+    "relation": "has_step",
+    "tail": "③逐级单模块上电定位故障模块",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 17",
+    "relation": "has_step",
+    "tail": "④核对硬件组态与实际模块订货号、地址是否一致。",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 17",
+    "relation": "has_prevention",
+    "tail": "控制柜防护等级（IP54）年检；柜顶严禁开孔走线。",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 17",
+    "relation": "mentions_symptom",
+    "tail": "访问错误",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 17",
+    "relation": "mentions_symptom",
+    "tail": "一排扩展模块全部",
+    "source_chunk": "ANC-9b33851f29-17",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 18",
+    "relation": "has_title",
+    "tail": "输出公共端熔丝熔断整排失效",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 18",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 18",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 18",
+    "relation": "has_step",
+    "tail": "①测该组 COM 端电压（应为 0V 或 24V 视类型）",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 18",
+    "relation": "has_step",
+    "tail": "②检查输出分组熔丝/微型断路器",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 18",
+    "relation": "has_step",
+    "tail": "③分路断开后摇测外部回路绝缘，定位短路支路",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 18",
+    "relation": "has_step",
+    "tail": "④检查执行元件（电磁阀线圈）电阻。",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 18",
+    "relation": "has_prevention",
+    "tail": "每组输出分路加熔丝保护；电磁阀线圈并联压敏电阻吸收浪涌。",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 18",
+    "relation": "mentions_symptom",
+    "tail": "通道指示灯正常但",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 18",
+    "relation": "mentions_symptom",
+    "tail": "外部执行元件全部",
+    "source_chunk": "ANC-9b33851f29-18",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_title",
+    "tail": "PLC 柜高温频繁重启",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 19",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 19",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_step",
+    "tail": "①记录柜内温度（点检温度计/测温枪）",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_step",
+    "tail": "②检查柜顶风扇运转与滤网堵塞",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_step",
+    "tail": "③检查柜用空调/热交换器制冷效果",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_step",
+    "tail": "④检查 CPU 模块风扇",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_step",
+    "tail": "⑤核对负载率与散热冗余。",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 19",
+    "relation": "has_prevention",
+    "tail": "柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防更换。",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 19",
+    "relation": "mentions_symptom",
+    "tail": "夏季午后",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 19",
+    "relation": "mentions_symptom",
+    "tail": "反复重启",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 19",
+    "relation": "mentions_symptom",
+    "tail": "故障时间集中在",
+    "source_chunk": "ANC-9b33851f29-19",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_title",
+    "tail": "变频器运行时 PLC 输入误动作",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 20",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 20",
+    "relation": "applies_to",
+    "tail": "变频器",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_step",
+    "tail": "①示波器观察 24V 电源纹波（应 <5%）",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_step",
+    "tail": "②检查变频器输入侧是否装交流电抗器/EMI 滤波器",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_step",
+    "tail": "③检查接地系统连接与接地电阻",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_step",
+    "tail": "④检查双线制传感器剩余电流",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_step",
+    "tail": "⑤临时停变频器验证相关性。",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 20",
+    "relation": "has_prevention",
+    "tail": "变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 20",
+    "relation": "mentions_symptom",
+    "tail": "变频器一启动",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 20",
+    "relation": "mentions_symptom",
+    "tail": "部分输入点误动作",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 20",
+    "relation": "mentions_symptom",
+    "tail": "高速计数乱跳",
+    "source_chunk": "ANC-9b33851f29-20",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_title",
+    "tail": "伺服使能即报过流",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 21",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 21",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_step",
+    "tail": "①记录报警代码与历史频次",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_step",
+    "tail": "②拆除电机动力线后再使能驱动器——若不报警则故障在电机/电缆侧",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_step",
+    "tail": "③摇测电机绝缘及相间电阻",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_step",
+    "tail": "④检查动力电缆绝缘破皮（重点拖链入口、穿板处）",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_step",
+    "tail": "⑤盘车检查机械是否堵转。",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 21",
+    "relation": "has_prevention",
+    "tail": "电缆穿金属件处一律加护口；日检目视电缆外观。",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 21",
+    "relation": "mentions_symptom",
+    "tail": "伺服驱动器一使能",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 21",
+    "relation": "mentions_symptom",
+    "tail": "就跳过流报警",
+    "source_chunk": "ANC-9b33851f29-21",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 22",
+    "relation": "has_title",
+    "tail": "减速时直流母线过压",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 22",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 22",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 22",
+    "relation": "involves_component",
+    "tail": "制动单元",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.9
+  },
+  {
+    "head": "制动单元",
+    "relation": "uses_spare",
+    "tail": "SP-BRK-UNIT-02",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 22",
+    "relation": "has_step",
+    "tail": "①驱动器监视母线电压曲线，确认发生在减速段",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 22",
+    "relation": "has_step",
+    "tail": "②检查减速时间与减速曲线设置",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 22",
+    "relation": "has_step",
+    "tail": "③检查内置/外置制动电阻阻值、接线及回路熔丝/接触器",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 22",
+    "relation": "has_step",
+    "tail": "④测进线电压是否偏高（>420V）。",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 22",
+    "relation": "has_prevention",
+    "tail": "母线电压纳入趋势监视；制动电阻温度纳入点检。",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 22",
+    "relation": "mentions_symptom",
+    "tail": "大惯量负载快速减",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 22",
+    "relation": "mentions_symptom",
+    "tail": "速时报母线过压",
+    "source_chunk": "ANC-9b33851f29-22",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 23",
+    "relation": "has_title",
+    "tail": "伺服报欠压",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 23",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 23",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 23",
+    "relation": "has_step",
+    "tail": "①测驱动器三相进线电压及瞬间跌落",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 23",
+    "relation": "has_step",
+    "tail": "②检查主回路熔断器（含半熔：阻值增大）",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 23",
+    "relation": "has_step",
+    "tail": "③目视母线电解电容有无鼓包漏液",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 23",
+    "relation": "has_step",
+    "tail": "④核对伺服变压器容量与线径。",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 23",
+    "relation": "has_prevention",
+    "tail": "熔断器年检测温+目视；驱动器 5 年返厂评估电容。",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 23",
+    "relation": "mentions_symptom",
+    "tail": "伺服运行中报欠压",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 23",
+    "relation": "mentions_symptom",
+    "tail": "偶发接触器吸合异",
+    "source_chunk": "ANC-9b33851f29-23",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_title",
+    "tail": "伺服过载/过热",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 24",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 24",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_step",
+    "tail": "①驱动器面板看实时负载率（应 <80%）",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_step",
+    "tail": "②手动盘车检查丝杠、导轨是否卡滞",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_step",
+    "tail": "③检查抱闸是否未完全打开（电流异常偏大+低速时更明显）",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_step",
+    "tail": "④检查电机散热片积尘与风扇",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_step",
+    "tail": "⑤校核电机容量与负载惯量比（应 <10）。",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 24",
+    "relation": "has_prevention",
+    "tail": "负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁。",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 24",
+    "relation": "mentions_symptom",
+    "tail": "运行中报电机过载",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 24",
+    "relation": "mentions_symptom",
+    "tail": "电机外壳烫手",
+    "source_chunk": "ANC-9b33851f29-24",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_title",
+    "tail": "编码器报警",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 25",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 25",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 25",
+    "relation": "involves_component",
+    "tail": "编码器",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.9
+  },
+  {
+    "head": "编码器",
+    "relation": "uses_spare",
+    "tail": "SP-ENC-ABS-02",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_step",
+    "tail": "①检查电机端编码器插头是否松动、进油进水氧化",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_step",
+    "tail": "②测编码器电缆通断与屏蔽",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_step",
+    "tail": "③检查编码器线是否与动力线同槽敷设",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_step",
+    "tail": "④用备用线临时跨接验证",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_step",
+    "tail": "⑤交换同型号电机编码器定位坏件。",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 25",
+    "relation": "has_prevention",
+    "tail": "插头密封纳入点检；编码器线独立金属管敷设。",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 25",
+    "relation": "mentions_symptom",
+    "tail": "伺服报编码器断线",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 25",
+    "relation": "mentions_symptom",
+    "tail": "通讯错误",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 25",
+    "relation": "mentions_symptom",
+    "tail": "编码器类代码",
+    "source_chunk": "ANC-9b33851f29-25",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_title",
+    "tail": "伺服飞车",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 26",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 26",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 26",
+    "relation": "involves_component",
+    "tail": "编码器",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.9
+  },
+  {
+    "head": "编码器",
+    "relation": "uses_spare",
+    "tail": "SP-ENC-ABS-02",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_step",
+    "tail": "①检查编码器电池与绝对位置数据有效性",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_step",
+    "tail": "②检查反馈线焊点与屏蔽",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_step",
+    "tail": "③核对驱动器与电机相序/代码匹配",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_step",
+    "tail": "④检查速度/转矩给定模拟量线路有无窜入干扰",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_step",
+    "tail": "⑤检查接地系统。",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 26",
+    "relation": "has_prevention",
+    "tail": "编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 26",
+    "relation": "mentions_symptom",
+    "tail": "使能瞬间电机高速",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 26",
+    "relation": "mentions_symptom",
+    "tail": "撞限位后急停报警",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 26",
+    "relation": "mentions_symptom",
+    "tail": "非常危险",
+    "source_chunk": "ANC-9b33851f29-26",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_title",
+    "tail": "定位精度超差",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 27",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 27",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 27",
+    "relation": "involves_component",
+    "tail": "编码器",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.9
+  },
+  {
+    "head": "编码器",
+    "relation": "uses_spare",
+    "tail": "SP-ENC-ABS-02",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_step",
+    "tail": "①激光干涉仪/球杆仪测定位误差曲线",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_step",
+    "tail": "②检查丝杠背隙、联轴器与胀套是否打滑（做标记线观察）",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_step",
+    "tail": "③核对驱动器增益与前馈参数是否被改动",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_step",
+    "tail": "④检查导轨磨损与爬行",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_step",
+    "tail": "⑤检查编码器联轴器同心度。",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 27",
+    "relation": "has_prevention",
+    "tail": "关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 27",
+    "relation": "mentions_symptom",
+    "tail": "机械手重复定位精",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 27",
+    "relation": "mentions_symptom",
+    "tail": "产品尺寸波动",
+    "source_chunk": "ANC-9b33851f29-27",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 28",
+    "relation": "has_title",
+    "tail": "伺服低速抖动异响",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 28",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 28",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 28",
+    "relation": "has_step",
+    "tail": "①查看增益、滤波器参数有无改动",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 28",
+    "relation": "has_step",
+    "tail": "②检查机械联接刚性（键、联轴器、轴承座螺栓）",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 28",
+    "relation": "has_step",
+    "tail": "③空载分离电机与机械验证振源",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 28",
+    "relation": "has_step",
+    "tail": "④用驱动器频响功能测机械共振点。",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 28",
+    "relation": "has_prevention",
+    "tail": "机械改造后必须做频率响应整定；建立参数版本备份库。",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 28",
+    "relation": "mentions_symptom",
+    "tail": "低速进给时电机抖",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 28",
+    "relation": "mentions_symptom",
+    "tail": "加工表面出现振纹",
+    "source_chunk": "ANC-9b33851f29-28",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 29",
+    "relation": "has_title",
+    "tail": "再生电阻过热烧毁",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 29",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 29",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 29",
+    "relation": "has_step",
+    "tail": "①断电测再生电阻阻值与对地绝缘",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 29",
+    "relation": "has_step",
+    "tail": "②按工况核算回馈功率与电阻占空比是否超配",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 29",
+    "relation": "has_step",
+    "tail": "③检查驱动器\"电阻占空比\"参数设定",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 29",
+    "relation": "has_step",
+    "tail": "④检查电阻通风与积尘。",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 29",
+    "relation": "has_prevention",
+    "tail": "工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 29",
+    "relation": "mentions_symptom",
+    "tail": "电阻外壳变色",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 29",
+    "relation": "mentions_symptom",
+    "tail": "最终烧断开路",
+    "source_chunk": "ANC-9b33851f29-29",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_title",
+    "tail": "使能即报过载且电机不转",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 30",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 30",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_step",
+    "tail": "①断电手动盘车确认机械无卡滞",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_step",
+    "tail": "②测抱闸线圈供电电压与整流器输出",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_step",
+    "tail": "③检查抱闸开启延时参数",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_step",
+    "tail": "④测电机三相电阻平衡",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_step",
+    "tail": "⑤测驱动器 U/V/W 输出电压。",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 30",
+    "relation": "has_prevention",
+    "tail": "抱闸整流器纳入备件清单；抱闸开启反馈做使能互锁。",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 30",
+    "relation": "mentions_symptom",
+    "tail": "伺服一使能即报过",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 30",
+    "relation": "mentions_symptom",
+    "tail": "电机纹丝不动",
+    "source_chunk": "ANC-9b33851f29-30",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_title",
+    "tail": "PROFIBUS 从站周期性掉站",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 31",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 31",
+    "relation": "applies_to",
+    "tail": "变频器",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 31",
+    "relation": "involves_component",
+    "tail": "终端电阻",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.9
+  },
+  {
+    "head": "终端电阻",
+    "relation": "uses_spare",
+    "tail": "SP-BUS-TERM-01",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_step",
+    "tail": "①读 OB86/诊断缓冲区统计掉站时刻与从站号",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_step",
+    "tail": "②测总线 A/B 线对地直流电压（终端电阻 ON、总线空闲时参考：B 线约 +3",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_step",
+    "tail": "以现场实测与厂商手册为准）与终端电阻位置（只有首末端 ON）",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_step",
+    "tail": "③检查 DP 头屏蔽层压接",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_step",
+    "tail": "④排查同槽干扰源（变频电缆、焊接设备）",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_step",
+    "tail": "⑤逐段隔离定位故障段。",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 31",
+    "relation": "has_prevention",
+    "tail": "通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 31",
+    "relation": "mentions_symptom",
+    "tail": "从站每天掉站",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 31",
+    "relation": "mentions_symptom",
+    "tail": "复位后恢复",
+    "source_chunk": "ANC-9b33851f29-31",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_title",
+    "tail": "PROFINET 通讯中断",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 32",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 32",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_step",
+    "tail": "①读 PLC 端口诊断确定断点位置",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_step",
+    "tail": "②检查交换机端口指示",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_step",
+    "tail": "③网线测试仪查通断/线序/长度",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_step",
+    "tail": "④检查 RJ45 水晶头氧化松动",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_step",
+    "tail": "⑤重点检查拖链内网线弯曲疲劳点。",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 32",
+    "relation": "has_prevention",
+    "tail": "拖链内必须用高柔性工控网线；交换机预留备用端口做跳接预案。",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 32",
+    "relation": "mentions_symptom",
+    "tail": "通讯中断",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 32",
+    "relation": "mentions_symptom",
+    "tail": "设备掉站",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 32",
+    "relation": "mentions_symptom",
+    "tail": "设备停机",
+    "source_chunk": "ANC-9b33851f29-32",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_title",
+    "tail": "Modbus RTU 通讯超时",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 33",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 33",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 33",
+    "relation": "involves_component",
+    "tail": "终端电阻",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.9
+  },
+  {
+    "head": "终端电阻",
+    "relation": "uses_spare",
+    "tail": "SP-BUS-TERM-01",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_step",
+    "tail": "①检查各从站 A/B 线是否接反、485 公共地是否连接",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_step",
+    "tail": "②核对全部站点波特率/校验位/停止位/站地址一致",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_step",
+    "tail": "③检查总线首末端 120Ω 终端电阻",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_step",
+    "tail": "④计算轮询从站数与响应超时是否匹配",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_step",
+    "tail": "⑤检查总线与动力线距离。",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 33",
+    "relation": "has_prevention",
+    "tail": "485 网络组态图归档；新增站点走变更单并同步更新组态图。",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 33",
+    "relation": "mentions_symptom",
+    "tail": "上位机循环读取仪",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 33",
+    "relation": "mentions_symptom",
+    "tail": "时好时坏",
+    "source_chunk": "ANC-9b33851f29-33",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_title",
+    "tail": "上位机与 PLC 以太网丢包",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 34",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 34",
+    "relation": "applies_to",
+    "tail": "PLC",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_step",
+    "tail": "①长时间 ping 统计丢包率与时延抖动",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_step",
+    "tail": "②读交换机端口错误计数（CRC/FCS 错误）",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_step",
+    "tail": "③检查光口收发光功率",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_step",
+    "tail": "④排查 IP 冲突（ping 空闲 IP 应无响应）",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_step",
+    "tail": "⑤用抓包工具统计广播流量占比。",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 34",
+    "relation": "has_prevention",
+    "tail": "生产网络管理制度宣贯+端口安全策略；网络拓扑图归档。",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 34",
+    "relation": "mentions_symptom",
+    "tail": "数据刷新偶尔卡顿",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 34",
+    "relation": "mentions_symptom",
+    "tail": "偶发通讯超时",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 34",
+    "relation": "mentions_symptom",
+    "tail": "但设备不停机",
+    "source_chunk": "ANC-9b33851f29-34",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 35",
+    "relation": "has_title",
+    "tail": "总线传输模拟量偶发跳满量程",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 35",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 35",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 35",
+    "relation": "has_step",
+    "tail": "①总线诊断工具抓包统计 CRC 校验错误",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 35",
+    "relation": "has_step",
+    "tail": "②检查总线电缆屏蔽与接地",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 35",
+    "relation": "has_step",
+    "tail": "③检查从站供电电压跌落",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 35",
+    "relation": "has_step",
+    "tail": "④比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 35",
+    "relation": "has_prevention",
+    "tail": "大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 35",
+    "relation": "mentions_symptom",
+    "tail": "经总线传输的温度",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 35",
+    "relation": "mentions_symptom",
+    "tail": "压力值偶尔瞬间跳",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 35",
+    "relation": "mentions_symptom",
+    "tail": "到满量程又恢复",
+    "source_chunk": "ANC-9b33851f29-35",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_title",
+    "tail": "核心交换机故障整网瘫痪",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 36",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 36",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_step",
+    "tail": "①看核心交换机电源指示与告警干接点",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_step",
+    "tail": "②分段拔下联口定位广播风暴或环路",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_step",
+    "tail": "③测交换机供电电压与 UPS 输出",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_step",
+    "tail": "④检查机柜温度与风扇",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_step",
+    "tail": "⑤用备用交换机替换验证（导入配置备份）。",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 36",
+    "relation": "has_prevention",
+    "tail": "交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列入《年度保养计划》周",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 36",
+    "relation": "mentions_symptom",
+    "tail": "车间整段网络瘫痪",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 36",
+    "relation": "mentions_symptom",
+    "tail": "采集中断",
+    "source_chunk": "ANC-9b33851f29-36",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 37",
+    "relation": "has_title",
+    "tail": "光纤链路告警时通时断",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 37",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 37",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 37",
+    "relation": "has_step",
+    "tail": "①光功率计测两端收光功率并与竣工值比对（衰耗增量 >3dB 即异常）",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 37",
+    "relation": "has_step",
+    "tail": "②检查法兰/尾纤端面清洁（端面检测仪/放大镜）",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 37",
+    "relation": "has_step",
+    "tail": "③检查走线弯曲半径是否过小（应 ≥30mm）",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 37",
+    "relation": "has_step",
+    "tail": "④打开熔接盒检查熔点与余纤盘绕。",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 37",
+    "relation": "has_prevention",
+    "tail": "光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 37",
+    "relation": "mentions_symptom",
+    "tail": "跨车间光纤链路周",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 37",
+    "relation": "mentions_symptom",
+    "tail": "期性告警",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 37",
+    "relation": "mentions_symptom",
+    "tail": "雨天加重",
+    "source_chunk": "ANC-9b33851f29-37",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 38",
+    "relation": "has_title",
+    "tail": "RS485 中继器损坏远端失联",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 38",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 38",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 38",
+    "relation": "has_step",
+    "tail": "①测中继器供电电压",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 38",
+    "relation": "has_step",
+    "tail": "②旁路（短接）中继器试验远端是否恢复",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 38",
+    "relation": "has_step",
+    "tail": "③测中继器两侧总线电平",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 38",
+    "relation": "has_step",
+    "tail": "④检查室外立杆线路与外壳有无雷击痕迹。",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 38",
+    "relation": "has_prevention",
+    "tail": "室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 38",
+    "relation": "mentions_symptom",
+    "tail": "总线上远端",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 38",
+    "relation": "mentions_symptom",
+    "tail": "台仪表全部失联",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 38",
+    "relation": "mentions_symptom",
+    "tail": "近端从站通信正常",
+    "source_chunk": "ANC-9b33851f29-38",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 39",
+    "relation": "has_title",
+    "tail": "网络广播风暴致采集中断",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 39",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 39",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 39",
+    "relation": "has_step",
+    "tail": "①端口镜像抓包统计广播包占比（正常 <20%）",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 39",
+    "relation": "has_step",
+    "tail": "②按二分法逐段拔线定位环路点",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 39",
+    "relation": "has_step",
+    "tail": "③检查现场是否私接傻瓜交换机",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 39",
+    "relation": "has_step",
+    "tail": "④核对各交换机生成树（STP/RSTP）配置。",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 39",
+    "relation": "has_prevention",
+    "tail": "网络接入管理制度与培训；交换机闲置端口默认 shutdown。",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 39",
+    "relation": "mentions_symptom",
+    "tail": "数据采集中断",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 39",
+    "relation": "mentions_symptom",
+    "tail": "交换机所有端口灯",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 39",
+    "relation": "mentions_symptom",
+    "tail": "网络严重卡顿",
+    "source_chunk": "ANC-9b33851f29-39",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_title",
+    "tail": "新增远程 IO 站无法组态",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 40",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 40",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_step",
+    "tail": "①核对 GSDML/GSD 文件版本与工程库一致",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_step",
+    "tail": "②核对设备名称（Device Name）/IP 与组态完全一致（大小写敏感）",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_step",
+    "tail": "③用组态工具搜索在线设备读实际名称",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_step",
+    "tail": "④检查从站自身供电与拨码地址",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_step",
+    "tail": "⑤直连笔记本与从站交叉验证。",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 40",
+    "relation": "has_prevention",
+    "tail": "建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一致性核对\"必检项。",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 40",
+    "relation": "mentions_symptom",
+    "tail": "站始终报",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 40",
+    "relation": "mentions_symptom",
+    "tail": "找不到设备",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 40",
+    "relation": "mentions_symptom",
+    "tail": "无法下载组态",
+    "source_chunk": "ANC-9b33851f29-40",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_title",
+    "tail": "接近开关误动作",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 41",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 41",
+    "relation": "applies_to",
+    "tail": "变频器",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_step",
+    "tail": "①统计误动作与振动/变频启动时刻相关性",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_step",
+    "tail": "②清理感应面吸附的金属切削屑",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_step",
+    "tail": "③检查检测距离是否调至临界（接近额定 Sn）",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_step",
+    "tail": "④检查屏蔽与接地",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_step",
+    "tail": "⑤更换同型号验证。",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 41",
+    "relation": "has_prevention",
+    "tail": "机加工线传感器纳入周清洁；检测距离写入点检表。",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 41",
+    "relation": "mentions_symptom",
+    "tail": "无金属物经过",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 41",
+    "relation": "mentions_symptom",
+    "tail": "接近开关仍偶发导",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 41",
+    "relation": "mentions_symptom",
+    "tail": "收到假信号",
+    "source_chunk": "ANC-9b33851f29-41",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_title",
+    "tail": "光电开关漏检",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 42",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 42",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_step",
+    "tail": "①清洁发射/接收透镜",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_step",
+    "tail": "②用对光卡纸检查光轴对准",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_step",
+    "tail": "③检查灵敏度电位器是否被误调至临界",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_step",
+    "tail": "④核对工件表面颜色/反光率变化（换料后）",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_step",
+    "tail": "⑤检查背景物反光干扰。",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 42",
+    "relation": "has_prevention",
+    "tail": "透镜纳入日检清洁；换产品型号时重新标定光电参数。",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 42",
+    "relation": "mentions_symptom",
+    "tail": "工件通过但光电开",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 42",
+    "relation": "mentions_symptom",
+    "tail": "关偶发无输出",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 42",
+    "relation": "mentions_symptom",
+    "tail": "造成漏计数",
+    "source_chunk": "ANC-9b33851f29-42",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_title",
+    "tail": "增量编码器丢脉冲",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 43",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 43",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 43",
+    "relation": "involves_component",
+    "tail": "编码器",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.9
+  },
+  {
+    "head": "编码器",
+    "relation": "uses_spare",
+    "tail": "SP-ENC-ABS-02",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_step",
+    "tail": "①示波器看 A/B/Z 波形幅值（应 ≈24V 方波）与 90° 相位差",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_step",
+    "tail": "②检查屏蔽层接地与干扰源",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_step",
+    "tail": "③检查编码器联轴器/胀紧套是否打滑",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_step",
+    "tail": "④核对高速计数器滤波/抗干扰设置",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_step",
+    "tail": "⑤测编码器供电纹波。",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 43",
+    "relation": "has_prevention",
+    "tail": "编码器电缆与动力电缆分离敷设；供电纹波 <5%；每月做定位精度比对。",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 43",
+    "relation": "mentions_symptom",
+    "tail": "定位累计偏差越来",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 43",
+    "relation": "mentions_symptom",
+    "tail": "回零后正常",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 43",
+    "relation": "mentions_symptom",
+    "tail": "运行越久偏得越多",
+    "source_chunk": "ANC-9b33851f29-43",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 44",
+    "relation": "has_title",
+    "tail": "绝对值编码器数据跳变",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 44",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 44",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 44",
+    "relation": "involves_component",
+    "tail": "编码器",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.9
+  },
+  {
+    "head": "编码器",
+    "relation": "uses_spare",
+    "tail": "SP-ENC-ABS-02",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.93
+  },
+  {
+    "head": "案例 44",
+    "relation": "has_step",
+    "tail": "①读编码器电池告警位",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 44",
+    "relation": "has_step",
+    "tail": "②测电池电压",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 44",
+    "relation": "has_step",
+    "tail": "③排查传输干扰（同丢脉冲方法）",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 44",
+    "relation": "has_step",
+    "tail": "④核对多圈圈数是否超量程溢出。",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 44",
+    "relation": "has_prevention",
+    "tail": "绝对值编码器电池 2 年强制更换；电压纳入趋势监视。",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 44",
+    "relation": "mentions_symptom",
+    "tail": "多圈绝对位置数据",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 44",
+    "relation": "mentions_symptom",
+    "tail": "偶发跳变",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 44",
+    "relation": "mentions_symptom",
+    "tail": "位置非法",
+    "source_chunk": "ANC-9b33851f29-44",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_title",
+    "tail": "温度显示异常",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 45",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 45",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_step",
+    "tail": "①区分传感器/线路/模块：标准电阻法——在模块端子接入 100.00Ω 标准电阻",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_step",
+    "tail": "将通道输入三线短接后应显示**量程下限或短路/欠量程报警**，以此区分断线（显示",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_step",
+    "tail": "注意：**短接后显室温附近是热电偶回路的判法，不适用于热电阻（PT100）**",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_step",
+    "tail": "②万用表测 PT100 阻值与温度对照（0℃=100Ω，每 +1℃ 约 +0.3",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_step",
+    "tail": "③检查三线制补偿线三根是否都接牢",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_step",
+    "tail": "④热电偶回路检查补偿导线型号极性（热电偶短接即构成测温结点、显示室温附近，该判法",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 45",
+    "relation": "has_prevention",
+    "tail": "端子紧固纳入周检；温度仪表年度校验。",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 45",
+    "relation": "mentions_symptom",
+    "tail": "温度显示",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 45",
+    "relation": "mentions_symptom",
+    "tail": "满量程或乱码跳变",
+    "source_chunk": "ANC-9b33851f29-45",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 46",
+    "relation": "has_title",
+    "tail": "压力变送器零点漂移",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 46",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 46",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 46",
+    "relation": "has_step",
+    "tail": "①泄压后对空罐读零点",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 46",
+    "relation": "has_step",
+    "tail": "②毫安表串入回路测输出（空载应 4.00mA）",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 46",
+    "relation": "has_step",
+    "tail": "③检查取样管是否堵塞、截止阀状态",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 46",
+    "relation": "has_step",
+    "tail": "④检查安装姿态与膜片有无变形损伤。",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 46",
+    "relation": "has_prevention",
+    "tail": "压力表按半年周期校验；超压工况（水锤）记录并评估。",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 46",
+    "relation": "mentions_symptom",
+    "tail": "管路已泄压排空",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 46",
+    "relation": "mentions_symptom",
+    "tail": "变送器仍显示",
+    "source_chunk": "ANC-9b33851f29-46",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_title",
+    "tail": "液位开关误报水泵频繁启停",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 47",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 47",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_step",
+    "tail": "①就地磁翻板液位计比对实际液位",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_step",
+    "tail": "②检查浮球开关摆动是否卡滞",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_step",
+    "tail": "③剖开电缆检查进水",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_step",
+    "tail": "④检查控制逻辑液位延时参数",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_step",
+    "tail": "⑤检查液面涡流/泡沫影响。",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 47",
+    "relation": "has_prevention",
+    "tail": "液位开关季度检查清洗；水泵启停逻辑统一加延时。",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 47",
+    "relation": "mentions_symptom",
+    "tail": "水池液位正常但报",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 47",
+    "relation": "mentions_symptom",
+    "tail": "水泵频繁启停",
+    "source_chunk": "ANC-9b33851f29-47",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_title",
+    "tail": "安全光幕误触发停机",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 48",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 48",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_step",
+    "tail": "①读光幕自诊断代码（对准/污染/串扰）",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_step",
+    "tail": "②清洁发射/接收器镜面",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_step",
+    "tail": "③检查支架振动与对准角度",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_step",
+    "tail": "④检查光幕对面/侧面新增反光面（不锈钢护罩、镜面板）",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_step",
+    "tail": "⑤检查屏蔽线与接地。",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 48",
+    "relation": "has_prevention",
+    "tail": "光幕周围工艺变更需做安全评估；镜面纳入周清洁；保留遮挡试验记录。",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 48",
+    "relation": "mentions_symptom",
+    "tail": "无人遮光",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 48",
+    "relation": "mentions_symptom",
+    "tail": "安全光幕偶发报错",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 48",
+    "relation": "mentions_symptom",
+    "tail": "使设备急停",
+    "source_chunk": "ANC-9b33851f29-48",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_title",
+    "tail": "称重传感器读数漂移",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 49",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 49",
+    "relation": "applies_to",
+    "tail": "配电",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_step",
+    "tail": "①标准砝码做四角误差与线性检定",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_step",
+    "tail": "②检查秤台限位螺栓是否顶死、有无物料卡在秤台与框架间",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_step",
+    "tail": "③检查传感器电缆与接线盒进水受潮",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_step",
+    "tail": "④测激励电压与各传感器 mV 输出",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_step",
+    "tail": "⑤检查接地与静电。",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 49",
+    "relation": "has_prevention",
+    "tail": "称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入岗位规程。",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 49",
+    "relation": "mentions_symptom",
+    "tail": "秤台空载显示每天",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 49",
+    "relation": "mentions_symptom",
+    "tail": "漂移数公斤",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 49",
+    "relation": "mentions_symptom",
+    "tail": "去皮后缓慢变化",
+    "source_chunk": "ANC-9b33851f29-49",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_title",
+    "tail": "限位开关不复位",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 50",
+    "relation": "from_doc",
+    "tail": "50个故障案例库.md",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 1.0
+  },
+  {
+    "head": "案例 50",
+    "relation": "applies_to",
+    "tail": "电机",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.85
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_step",
+    "tail": "①手动按动摆杆用万用表测通断",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_step",
+    "tail": "②检查摆杆/滚轮是否被油泥粘死、扭簧疲劳断裂",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_step",
+    "tail": "③检查触点组件有无熔焊",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_step",
+    "tail": "④检查防水圈老化与内部进油",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_step",
+    "tail": "⑤测量动作位置是否偏移。",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.82
+  },
+  {
+    "head": "案例 50",
+    "relation": "has_prevention",
+    "tail": "原点/限位开关月度手动动作试验；油污区域选用密封型开关。",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.8
+  },
+  {
+    "head": "案例 50",
+    "relation": "mentions_symptom",
+    "tail": "机械回原点后原点",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 50",
+    "relation": "mentions_symptom",
+    "tail": "开关仍保持亮",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.7
+  },
+  {
+    "head": "案例 50",
+    "relation": "mentions_symptom",
+    "tail": "回原点失败",
+    "source_chunk": "ANC-9b33851f29-50",
+    "confidence": 0.7
+  },
+  {
+    "head": "周点检表.md",
+    "relation": "belongs_to",
+    "tail": "点检标准",
+    "source_chunk": "DOC-fabb8f5759",
+    "confidence": 1.0
+  },
+  {
+    "head": "周点检表.md",
+    "relation": "contains_section",
+    "tail": "电气设备周点检表",
+    "source_chunk": "SEC-fabb8f5759-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "周点检表.md",
+    "relation": "contains_section",
+    "tail": "表头信息",
+    "source_chunk": "SEC-fabb8f5759-8",
+    "confidence": 0.98
+  },
+  {
+    "head": "周点检表.md",
+    "relation": "contains_section",
+    "tail": "周点检项目（12 项）",
+    "source_chunk": "SEC-fabb8f5759-16",
+    "confidence": 0.98
+  },
+  {
+    "head": "周点检表.md",
+    "relation": "contains_section",
+    "tail": "周点检轮换说明",
+    "source_chunk": "SEC-fabb8f5759-35",
+    "confidence": 0.98
+  },
+  {
+    "head": "周点检表.md",
+    "relation": "contains_section",
+    "tail": "异常处理闭环",
+    "source_chunk": "SEC-fabb8f5759-41",
+    "confidence": 0.98
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "belongs_to",
+    "tail": "点检标准",
+    "source_chunk": "DOC-496c5fd016",
+    "confidence": 1.0
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "电气设备日点检表",
+    "source_chunk": "SEC-496c5fd016-1",
+    "confidence": 0.98
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "表头信息",
+    "source_chunk": "SEC-496c5fd016-8",
+    "confidence": 0.98
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "一、配电柜（低压配电柜 / 动力柜）",
+    "source_chunk": "SEC-496c5fd016-16",
+    "confidence": 0.98
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "二、电机（三相异步电机 / 变频电机）",
+    "source_chunk": "SEC-496c5fd016-27",
+    "confidence": 0.98
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "三、PLC 控制柜",
+    "source_chunk": "SEC-496c5fd016-38",
+    "confidence": 0.98
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "四、伺服驱动器",
+    "source_chunk": "SEC-496c5fd016-49",
+    "confidence": 0.98
+  },
+  {
+    "head": "四、伺服驱动器",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-496c5fd016-49",
+    "confidence": 0.8
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "五、传感器（接近/光电/编码器/过程仪表）",
+    "source_chunk": "SEC-496c5fd016-60",
+    "confidence": 0.98
+  },
+  {
+    "head": "五、传感器（接近/光电/编码器/过程仪表）",
+    "relation": "mentions_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-496c5fd016-60",
+    "confidence": 0.8
+  },
+  {
+    "head": "日点检表.md",
+    "relation": "contains_section",
+    "tail": "异常记录与闭环",
+    "source_chunk": "SEC-496c5fd016-73",
+    "confidence": 0.98
+  },
+  {
+    "head": "LOTO",
+    "relation": "requires_step",
+    "tail": "停电",
+    "source_chunk": "SEC-红线十条",
+    "confidence": 0.99
+  },
+  {
+    "head": "LOTO",
+    "relation": "requires_step",
+    "tail": "验电",
+    "source_chunk": "SEC-红线十条",
+    "confidence": 0.99
+  },
+  {
+    "head": "LOTO",
+    "relation": "requires_step",
+    "tail": "放电",
+    "source_chunk": "SEC-红线十条",
+    "confidence": 0.99
+  },
+  {
+    "head": "LOTO",
+    "relation": "requires_step",
+    "tail": "装设接地线",
+    "source_chunk": "SEC-红线十条",
+    "confidence": 0.99
+  },
+  {
+    "head": "LOTO",
+    "relation": "requires_step",
+    "tail": "挂牌上锁",
+    "source_chunk": "SEC-红线十条",
+    "confidence": 0.99
+  },
+  {
+    "head": "ERR04",
+    "relation": "belongs_to_family",
+    "tail": "变频器",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.95
+  },
+  {
+    "head": "ERR04",
+    "relation": "implies_component",
+    "tail": "IGBT 模块",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "IGBT 模块",
+    "relation": "uses_spare",
+    "tail": "SP-INV-IGBT-03",
+    "source_chunk": "SEC-备件对照表",
+    "confidence": 0.92
+  },
+  {
+    "head": "ERR04",
+    "relation": "implies_component",
+    "tail": "驱动板",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "驱动板",
+    "relation": "uses_spare",
+    "tail": "SP-INV-DRV-02",
+    "source_chunk": "SEC-备件对照表",
+    "confidence": 0.92
+  },
+  {
+    "head": "ERR04",
+    "relation": "implies_component",
+    "tail": "电机绝缘",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "ERR02",
+    "relation": "belongs_to_family",
+    "tail": "变频器",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.95
+  },
+  {
+    "head": "ERR02",
+    "relation": "implies_component",
+    "tail": "制动单元",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "制动单元",
+    "relation": "uses_spare",
+    "tail": "SP-BRK-UNIT-02",
+    "source_chunk": "SEC-备件对照表",
+    "confidence": 0.92
+  },
+  {
+    "head": "ERR02",
+    "relation": "implies_component",
+    "tail": "母线电容",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "ERR21",
+    "relation": "belongs_to_family",
+    "tail": "变频器",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.95
+  },
+  {
+    "head": "ERR21",
+    "relation": "implies_component",
+    "tail": "编码器",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "编码器",
+    "relation": "uses_spare",
+    "tail": "SP-ENC-ABS-02",
+    "source_chunk": "SEC-备件对照表",
+    "confidence": 0.92
+  },
+  {
+    "head": "ERR21",
+    "relation": "implies_component",
+    "tail": "屏蔽电缆",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "ERR22",
+    "relation": "belongs_to_family",
+    "tail": "变频器",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.95
+  },
+  {
+    "head": "ERR22",
+    "relation": "implies_component",
+    "tail": "冷却风机",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "冷却风机",
+    "relation": "uses_spare",
+    "tail": "SP-FAN-24V-01",
+    "source_chunk": "SEC-备件对照表",
+    "confidence": 0.92
+  },
+  {
+    "head": "ERR22",
+    "relation": "implies_component",
+    "tail": "散热风道",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "BF",
+    "relation": "belongs_to_family",
+    "tail": "现场总线",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.95
+  },
+  {
+    "head": "BF",
+    "relation": "implies_component",
+    "tail": "终端电阻",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  },
+  {
+    "head": "终端电阻",
+    "relation": "uses_spare",
+    "tail": "SP-BUS-TERM-01",
+    "source_chunk": "SEC-备件对照表",
+    "confidence": 0.92
+  },
+  {
+    "head": "BF",
+    "relation": "implies_component",
+    "tail": "屏蔽接地",
+    "source_chunk": "SEC-故障码对照表",
+    "confidence": 0.86
+  }
+]

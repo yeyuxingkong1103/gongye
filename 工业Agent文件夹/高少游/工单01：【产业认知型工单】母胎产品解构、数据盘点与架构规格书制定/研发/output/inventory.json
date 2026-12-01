@@ -1,0 +1,3008 @@
+{
+  "summary": {
+    "assets": 312,
+    "by_line": {
+      "PORT": 148,
+      "MINE": 96,
+      "MET": 68
+    },
+    "by_criticality": {
+      "A": 38,
+      "B": 121,
+      "C": 153
+    },
+    "by_type": {
+      "变频器": 105,
+      "PLC 控制柜": 103,
+      "现场传感器": 104
+    }
+  },
+  "assets": [
+    {
+      "asset_id": "EQ-PORT-变频-001",
+      "asset_name": "港口变频器1号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2014-01-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-002",
+      "asset_name": "港口PLC 控制柜2号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-003",
+      "asset_name": "港口现场传感器3号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-004",
+      "asset_name": "港口变频器4号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-005",
+      "asset_name": "港口PLC 控制柜5号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-006",
+      "asset_name": "港口现场传感器6号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-007",
+      "asset_name": "港口变频器7号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-008",
+      "asset_name": "港口PLC 控制柜8号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-009",
+      "asset_name": "港口现场传感器9号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-010",
+      "asset_name": "港口变频器10号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-011",
+      "asset_name": "港口PLC 控制柜11号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-012",
+      "asset_name": "港口现场传感器12号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-013",
+      "asset_name": "港口变频器13号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-014",
+      "asset_name": "港口PLC 控制柜14号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-015",
+      "asset_name": "港口现场传感器15号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-016",
+      "asset_name": "港口变频器16号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-017",
+      "asset_name": "港口PLC 控制柜17号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-018",
+      "asset_name": "港口现场传感器18号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2022-06-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-019",
+      "asset_name": "港口变频器19号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-020",
+      "asset_name": "港口PLC 控制柜20号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-021",
+      "asset_name": "港口现场传感器21号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-022",
+      "asset_name": "港口变频器22号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-023",
+      "asset_name": "港口PLC 控制柜23号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-024",
+      "asset_name": "港口现场传感器24号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-025",
+      "asset_name": "港口变频器25号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-026",
+      "asset_name": "港口PLC 控制柜26号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-027",
+      "asset_name": "港口现场传感器27号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-028",
+      "asset_name": "港口变频器28号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-029",
+      "asset_name": "港口PLC 控制柜29号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-030",
+      "asset_name": "港口现场传感器30号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-031",
+      "asset_name": "港口变频器31号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-032",
+      "asset_name": "港口PLC 控制柜32号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-033",
+      "asset_name": "港口现场传感器33号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-034",
+      "asset_name": "港口变频器34号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-035",
+      "asset_name": "港口PLC 控制柜35号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2021-11-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-036",
+      "asset_name": "港口现场传感器36号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "A",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-037",
+      "asset_name": "港口变频器37号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "A",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-038",
+      "asset_name": "港口PLC 控制柜38号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "A",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-039",
+      "asset_name": "港口现场传感器39号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-040",
+      "asset_name": "港口变频器40号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-041",
+      "asset_name": "港口PLC 控制柜41号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-042",
+      "asset_name": "港口现场传感器42号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-043",
+      "asset_name": "港口变频器43号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-044",
+      "asset_name": "港口PLC 控制柜44号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-045",
+      "asset_name": "港口现场传感器45号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-046",
+      "asset_name": "港口变频器46号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-047",
+      "asset_name": "港口PLC 控制柜47号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-048",
+      "asset_name": "港口现场传感器48号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-049",
+      "asset_name": "港口变频器49号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-050",
+      "asset_name": "港口PLC 控制柜50号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-051",
+      "asset_name": "港口现场传感器51号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-052",
+      "asset_name": "港口变频器52号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-04-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-053",
+      "asset_name": "港口PLC 控制柜53号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-054",
+      "asset_name": "港口现场传感器54号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-055",
+      "asset_name": "港口变频器55号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-056",
+      "asset_name": "港口PLC 控制柜56号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-057",
+      "asset_name": "港口现场传感器57号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-058",
+      "asset_name": "港口变频器58号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-059",
+      "asset_name": "港口PLC 控制柜59号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-060",
+      "asset_name": "港口现场传感器60号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-061",
+      "asset_name": "港口变频器61号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-062",
+      "asset_name": "港口PLC 控制柜62号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-063",
+      "asset_name": "港口现场传感器63号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-064",
+      "asset_name": "港口变频器64号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-065",
+      "asset_name": "港口PLC 控制柜65号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-066",
+      "asset_name": "港口现场传感器66号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-067",
+      "asset_name": "港口变频器67号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-068",
+      "asset_name": "港口PLC 控制柜68号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-069",
+      "asset_name": "港口现场传感器69号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-09-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-070",
+      "asset_name": "港口变频器70号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-071",
+      "asset_name": "港口PLC 控制柜71号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-072",
+      "asset_name": "港口现场传感器72号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-073",
+      "asset_name": "港口变频器73号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-074",
+      "asset_name": "港口PLC 控制柜74号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-075",
+      "asset_name": "港口现场传感器75号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-076",
+      "asset_name": "港口变频器76号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-077",
+      "asset_name": "港口PLC 控制柜77号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-078",
+      "asset_name": "港口现场传感器78号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-079",
+      "asset_name": "港口变频器79号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-080",
+      "asset_name": "港口PLC 控制柜80号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-081",
+      "asset_name": "港口现场传感器81号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-082",
+      "asset_name": "港口变频器82号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-083",
+      "asset_name": "港口PLC 控制柜83号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-084",
+      "asset_name": "港口现场传感器84号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-085",
+      "asset_name": "港口变频器85号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-086",
+      "asset_name": "港口PLC 控制柜86号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-02-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-087",
+      "asset_name": "港口现场传感器87号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-088",
+      "asset_name": "港口变频器88号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-089",
+      "asset_name": "港口PLC 控制柜89号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-090",
+      "asset_name": "港口现场传感器90号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-091",
+      "asset_name": "港口变频器91号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-092",
+      "asset_name": "港口PLC 控制柜92号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-093",
+      "asset_name": "港口现场传感器93号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-094",
+      "asset_name": "港口变频器94号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-095",
+      "asset_name": "港口PLC 控制柜95号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-096",
+      "asset_name": "港口现场传感器96号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-097",
+      "asset_name": "港口变频器97号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-098",
+      "asset_name": "港口PLC 控制柜98号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-099",
+      "asset_name": "港口现场传感器99号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-100",
+      "asset_name": "港口变频器100号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-101",
+      "asset_name": "港口PLC 控制柜101号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-102",
+      "asset_name": "港口现场传感器102号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-103",
+      "asset_name": "港口变频器103号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-07-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-104",
+      "asset_name": "港口PLC 控制柜104号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-105",
+      "asset_name": "港口现场传感器105号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-106",
+      "asset_name": "港口变频器106号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-107",
+      "asset_name": "港口PLC 控制柜107号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-108",
+      "asset_name": "港口现场传感器108号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-109",
+      "asset_name": "港口变频器109号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-110",
+      "asset_name": "港口PLC 控制柜110号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-111",
+      "asset_name": "港口现场传感器111号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-112",
+      "asset_name": "港口变频器112号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-113",
+      "asset_name": "港口PLC 控制柜113号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-114",
+      "asset_name": "港口现场传感器114号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-115",
+      "asset_name": "港口变频器115号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-116",
+      "asset_name": "港口PLC 控制柜116号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-117",
+      "asset_name": "港口现场传感器117号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-118",
+      "asset_name": "港口变频器118号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-119",
+      "asset_name": "港口PLC 控制柜119号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-120",
+      "asset_name": "港口现场传感器120号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-12-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-121",
+      "asset_name": "港口变频器121号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-122",
+      "asset_name": "港口PLC 控制柜122号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-123",
+      "asset_name": "港口现场传感器123号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-124",
+      "asset_name": "港口变频器124号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-125",
+      "asset_name": "港口PLC 控制柜125号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-126",
+      "asset_name": "港口现场传感器126号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-127",
+      "asset_name": "港口变频器127号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-128",
+      "asset_name": "港口PLC 控制柜128号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-129",
+      "asset_name": "港口现场传感器129号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-130",
+      "asset_name": "港口变频器130号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-131",
+      "asset_name": "港口PLC 控制柜131号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-132",
+      "asset_name": "港口现场传感器132号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-133",
+      "asset_name": "港口变频器133号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-134",
+      "asset_name": "港口PLC 控制柜134号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-135",
+      "asset_name": "港口现场传感器135号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-136",
+      "asset_name": "港口变频器136号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-137",
+      "asset_name": "港口PLC 控制柜137号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-05-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-138",
+      "asset_name": "港口现场传感器138号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-139",
+      "asset_name": "港口变频器139号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-140",
+      "asset_name": "港口PLC 控制柜140号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-141",
+      "asset_name": "港口现场传感器141号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-142",
+      "asset_name": "港口变频器142号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-143",
+      "asset_name": "港口PLC 控制柜143号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-144",
+      "asset_name": "港口现场传感器144号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-145",
+      "asset_name": "港口变频器145号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-PL-146",
+      "asset_name": "港口PLC 控制柜146号",
+      "line_code": "PORT",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-现场-147",
+      "asset_name": "港口现场传感器147号",
+      "line_code": "PORT",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-PORT-变频-148",
+      "asset_name": "港口变频器148号",
+      "line_code": "PORT",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-001",
+      "asset_name": "矿山现场传感器1号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-002",
+      "asset_name": "矿山变频器2号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-003",
+      "asset_name": "矿山PLC 控制柜3号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-004",
+      "asset_name": "矿山现场传感器4号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-005",
+      "asset_name": "矿山变频器5号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-006",
+      "asset_name": "矿山PLC 控制柜6号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2014-10-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-007",
+      "asset_name": "矿山现场传感器7号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-008",
+      "asset_name": "矿山变频器8号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-009",
+      "asset_name": "矿山PLC 控制柜9号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "B",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-010",
+      "asset_name": "矿山现场传感器10号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "B",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-011",
+      "asset_name": "矿山变频器11号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "B",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-012",
+      "asset_name": "矿山PLC 控制柜12号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-013",
+      "asset_name": "矿山现场传感器13号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-014",
+      "asset_name": "矿山变频器14号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-015",
+      "asset_name": "矿山PLC 控制柜15号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-016",
+      "asset_name": "矿山现场传感器16号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-017",
+      "asset_name": "矿山变频器17号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-018",
+      "asset_name": "矿山PLC 控制柜18号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-019",
+      "asset_name": "矿山现场传感器19号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-020",
+      "asset_name": "矿山变频器20号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-021",
+      "asset_name": "矿山PLC 控制柜21号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-022",
+      "asset_name": "矿山现场传感器22号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-023",
+      "asset_name": "矿山变频器23号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-03-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-024",
+      "asset_name": "矿山PLC 控制柜24号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-025",
+      "asset_name": "矿山现场传感器25号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-026",
+      "asset_name": "矿山变频器26号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-027",
+      "asset_name": "矿山PLC 控制柜27号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-028",
+      "asset_name": "矿山现场传感器28号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-029",
+      "asset_name": "矿山变频器29号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-030",
+      "asset_name": "矿山PLC 控制柜30号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-031",
+      "asset_name": "矿山现场传感器31号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-032",
+      "asset_name": "矿山变频器32号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-033",
+      "asset_name": "矿山PLC 控制柜33号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-034",
+      "asset_name": "矿山现场传感器34号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-035",
+      "asset_name": "矿山变频器35号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-036",
+      "asset_name": "矿山PLC 控制柜36号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-037",
+      "asset_name": "矿山现场传感器37号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-038",
+      "asset_name": "矿山变频器38号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-039",
+      "asset_name": "矿山PLC 控制柜39号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-040",
+      "asset_name": "矿山现场传感器40号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-08-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-041",
+      "asset_name": "矿山变频器41号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-042",
+      "asset_name": "矿山PLC 控制柜42号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-043",
+      "asset_name": "矿山现场传感器43号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-044",
+      "asset_name": "矿山变频器44号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-045",
+      "asset_name": "矿山PLC 控制柜45号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-046",
+      "asset_name": "矿山现场传感器46号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-047",
+      "asset_name": "矿山变频器47号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-048",
+      "asset_name": "矿山PLC 控制柜48号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-049",
+      "asset_name": "矿山现场传感器49号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-050",
+      "asset_name": "矿山变频器50号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-051",
+      "asset_name": "矿山PLC 控制柜51号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-052",
+      "asset_name": "矿山现场传感器52号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-053",
+      "asset_name": "矿山变频器53号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-054",
+      "asset_name": "矿山PLC 控制柜54号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-055",
+      "asset_name": "矿山现场传感器55号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-056",
+      "asset_name": "矿山变频器56号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-057",
+      "asset_name": "矿山PLC 控制柜57号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-01-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-058",
+      "asset_name": "矿山现场传感器58号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-059",
+      "asset_name": "矿山变频器59号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-060",
+      "asset_name": "矿山PLC 控制柜60号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-061",
+      "asset_name": "矿山现场传感器61号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-062",
+      "asset_name": "矿山变频器62号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-063",
+      "asset_name": "矿山PLC 控制柜63号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-064",
+      "asset_name": "矿山现场传感器64号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-065",
+      "asset_name": "矿山变频器65号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-066",
+      "asset_name": "矿山PLC 控制柜66号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-067",
+      "asset_name": "矿山现场传感器67号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-068",
+      "asset_name": "矿山变频器68号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-069",
+      "asset_name": "矿山PLC 控制柜69号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-070",
+      "asset_name": "矿山现场传感器70号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-071",
+      "asset_name": "矿山变频器71号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-072",
+      "asset_name": "矿山PLC 控制柜72号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-073",
+      "asset_name": "矿山现场传感器73号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-074",
+      "asset_name": "矿山变频器74号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-06-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-075",
+      "asset_name": "矿山PLC 控制柜75号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-076",
+      "asset_name": "矿山现场传感器76号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-077",
+      "asset_name": "矿山变频器77号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-078",
+      "asset_name": "矿山PLC 控制柜78号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-079",
+      "asset_name": "矿山现场传感器79号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-080",
+      "asset_name": "矿山变频器80号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-081",
+      "asset_name": "矿山PLC 控制柜81号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-082",
+      "asset_name": "矿山现场传感器82号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-083",
+      "asset_name": "矿山变频器83号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-084",
+      "asset_name": "矿山PLC 控制柜84号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-085",
+      "asset_name": "矿山现场传感器85号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-086",
+      "asset_name": "矿山变频器86号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-087",
+      "asset_name": "矿山PLC 控制柜87号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-088",
+      "asset_name": "矿山现场传感器88号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-089",
+      "asset_name": "矿山变频器89号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-090",
+      "asset_name": "矿山PLC 控制柜90号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-091",
+      "asset_name": "矿山现场传感器91号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-11-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-092",
+      "asset_name": "矿山变频器92号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-093",
+      "asset_name": "矿山PLC 控制柜93号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-现场-094",
+      "asset_name": "矿山现场传感器94号",
+      "line_code": "MINE",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-变频-095",
+      "asset_name": "矿山变频器95号",
+      "line_code": "MINE",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MINE-PL-096",
+      "asset_name": "矿山PLC 控制柜96号",
+      "line_code": "MINE",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-001",
+      "asset_name": "冶金现场传感器1号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-002",
+      "asset_name": "冶金变频器2号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-003",
+      "asset_name": "冶金PLC 控制柜3号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-004",
+      "asset_name": "冶金现场传感器4号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-005",
+      "asset_name": "冶金变频器5号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-006",
+      "asset_name": "冶金PLC 控制柜6号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-007",
+      "asset_name": "冶金现场传感器7号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-008",
+      "asset_name": "冶金变频器8号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-009",
+      "asset_name": "冶金PLC 控制柜9号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-010",
+      "asset_name": "冶金现场传感器10号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-011",
+      "asset_name": "冶金变频器11号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-012",
+      "asset_name": "冶金PLC 控制柜12号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-04-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MET-现场-013",
+      "asset_name": "冶金现场传感器13号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-014",
+      "asset_name": "冶金变频器14号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-015",
+      "asset_name": "冶金PLC 控制柜15号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-016",
+      "asset_name": "冶金现场传感器16号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-017",
+      "asset_name": "冶金变频器17号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-018",
+      "asset_name": "冶金PLC 控制柜18号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-019",
+      "asset_name": "冶金现场传感器19号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-020",
+      "asset_name": "冶金变频器20号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-021",
+      "asset_name": "冶金PLC 控制柜21号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-022",
+      "asset_name": "冶金现场传感器22号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-023",
+      "asset_name": "冶金变频器23号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-024",
+      "asset_name": "冶金PLC 控制柜24号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-025",
+      "asset_name": "冶金现场传感器25号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-026",
+      "asset_name": "冶金变频器26号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-027",
+      "asset_name": "冶金PLC 控制柜27号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-028",
+      "asset_name": "冶金现场传感器28号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-029",
+      "asset_name": "冶金变频器29号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-09-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MET-PL-030",
+      "asset_name": "冶金PLC 控制柜30号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-031",
+      "asset_name": "冶金现场传感器31号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-032",
+      "asset_name": "冶金变频器32号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-033",
+      "asset_name": "冶金PLC 控制柜33号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-034",
+      "asset_name": "冶金现场传感器34号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-035",
+      "asset_name": "冶金变频器35号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-036",
+      "asset_name": "冶金PLC 控制柜36号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-037",
+      "asset_name": "冶金现场传感器37号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-038",
+      "asset_name": "冶金变频器38号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-039",
+      "asset_name": "冶金PLC 控制柜39号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-040",
+      "asset_name": "冶金现场传感器40号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-041",
+      "asset_name": "冶金变频器41号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-042",
+      "asset_name": "冶金PLC 控制柜42号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-043",
+      "asset_name": "冶金现场传感器43号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-044",
+      "asset_name": "冶金变频器44号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-045",
+      "asset_name": "冶金PLC 控制柜45号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-046",
+      "asset_name": "冶金现场传感器46号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-02-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MET-变频-047",
+      "asset_name": "冶金变频器47号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-048",
+      "asset_name": "冶金PLC 控制柜48号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-049",
+      "asset_name": "冶金现场传感器49号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-050",
+      "asset_name": "冶金变频器50号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-051",
+      "asset_name": "冶金PLC 控制柜51号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-07-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-052",
+      "asset_name": "冶金现场传感器52号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-053",
+      "asset_name": "冶金变频器53号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-054",
+      "asset_name": "冶金PLC 控制柜54号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-055",
+      "asset_name": "冶金现场传感器55号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-056",
+      "asset_name": "冶金变频器56号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-12-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-057",
+      "asset_name": "冶金PLC 控制柜57号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-01-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-058",
+      "asset_name": "冶金现场传感器58号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-02-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-059",
+      "asset_name": "冶金变频器59号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-03-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-060",
+      "asset_name": "冶金PLC 控制柜60号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2020-04-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-061",
+      "asset_name": "冶金现场传感器61号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2021-05-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-062",
+      "asset_name": "冶金变频器62号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2022-06-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-063",
+      "asset_name": "冶金PLC 控制柜63号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2014-07-01",
+      "status": "检修"
+    },
+    {
+      "asset_id": "EQ-MET-现场-064",
+      "asset_name": "冶金现场传感器64号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2015-08-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-065",
+      "asset_name": "冶金变频器65号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2016-09-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-PL-066",
+      "asset_name": "冶金PLC 控制柜66号",
+      "line_code": "MET",
+      "asset_type": "PLC 控制柜",
+      "criticality": "C",
+      "install_date": "2017-10-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-现场-067",
+      "asset_name": "冶金现场传感器67号",
+      "line_code": "MET",
+      "asset_type": "现场传感器",
+      "criticality": "C",
+      "install_date": "2018-11-01",
+      "status": "运行"
+    },
+    {
+      "asset_id": "EQ-MET-变频-068",
+      "asset_name": "冶金变频器68号",
+      "line_code": "MET",
+      "asset_type": "变频器",
+      "criticality": "C",
+      "install_date": "2019-12-01",
+      "status": "运行"
+    }
+  ],
+  "docs": {
+    "docs": [
+      {
+        "doc_name": "年度保养计划.md",
+        "category": "保养计划",
+        "chars": 3543,
+        "sections": 7,
+        "tables": 3,
+        "cases": 0,
+        "source_hash": "76650176cd7f7ca8"
+      },
+      {
+        "doc_name": "电气安全红线十条.md",
+        "category": "制度文件",
+        "chars": 967,
+        "sections": 1,
+        "tables": 1,
+        "cases": 0,
+        "source_hash": "3959296a543eebeb"
+      },
+      {
+        "doc_name": "电气设备管理制度汇编.md",
+        "category": "制度文件",
+        "chars": 3618,
+        "sections": 32,
+        "tables": 0,
+        "cases": 0,
+        "source_hash": "3a4798f1432de9a5"
+      },
+      {
+        "doc_name": "MTTR与MTBF月度统计示例.md",
+        "category": "台账与票样",
+        "chars": 3268,
+        "sections": 6,
+        "tables": 5,
+        "cases": 0,
+        "source_hash": "8b93a697c19da892"
+      },
+      {
+        "doc_name": "作业票与操作票票样.md",
+        "category": "台账与票样",
+        "chars": 1791,
+        "sections": 3,
+        "tables": 4,
+        "cases": 0,
+        "source_hash": "6f34a623616d4a89"
+      },
+      {
+        "doc_name": "点检记录台账示例.md",
+        "category": "台账与票样",
+        "chars": 1475,
+        "sections": 3,
+        "tables": 3,
+        "cases": 0,
+        "source_hash": "5f98f353f2bdc062"
+      },
+      {
+        "doc_name": "设备台账示例.md",
+        "category": "台账与票样",
+        "chars": 1842,
+        "sections": 3,
+        "tables": 2,
+        "cases": 0,
+        "source_hash": "52695795861cf94b"
+      },
+      {
+        "doc_name": "新员工电气安全培训大纲.md",
+        "category": "培训材料",
+        "chars": 3989,
+        "sections": 6,
+        "tables": 5,
+        "cases": 0,
+        "source_hash": "abba4de72745cae1"
+      },
+      {
+        "doc_name": "备件安全库存表.md",
+        "category": "备件管理",
+        "chars": 3527,
+        "sections": 4,
+        "tables": 2,
+        "cases": 0,
+        "source_hash": "9c0144dbce536568"
+      },
+      {
+        "doc_name": "演练复盘报告样例1-电机烧毁.md",
+        "category": "应急演练",
+        "chars": 2623,
+        "sections": 9,
+        "tables": 4,
+        "cases": 0,
+        "source_hash": "253f6c4b09b400cb"
+      },
+      {
+        "doc_name": "演练复盘报告样例2-PLC掉站.md",
+        "category": "应急演练",
+        "chars": 2492,
+        "sections": 9,
+        "tables": 4,
+        "cases": 0,
+        "source_hash": "2f0f71e8ea14f7a4"
+      },
+      {
+        "doc_name": "演练复盘报告样例3-全厂失电桌面推演.md",
+        "category": "应急演练",
+        "chars": 2594,
+        "sections": 9,
+        "tables": 4,
+        "cases": 0,
+        "source_hash": "42a0010847f668ea"
+      },
+      {
+        "doc_name": "电机烧毁应急演练方案.md",
+        "category": "应急演练",
+        "chars": 4409,
+        "sections": 10,
+        "tables": 5,
+        "cases": 0,
+        "source_hash": "dc15d5f5e1f0b60d"
+      },
+      {
+        "doc_name": "电气设备应急预案.md",
+        "category": "应急演练",
+        "chars": 3726,
+        "sections": 14,
+        "tables": 2,
+        "cases": 0,
+        "source_hash": "fc84f97e454f02ae"
+      },
+      {
+        "doc_name": "50个故障案例库.md",
+        "category": "故障库",
+        "chars": 16281,
+        "sections": 58,
+        "tables": 2,
+        "cases": 50,
+        "source_hash": "6a411c7891eddbe4"
+      },
+      {
+        "doc_name": "周点检表.md",
+        "category": "点检标准",
+        "chars": 2653,
+        "sections": 5,
+        "tables": 3,
+        "cases": 0,
+        "source_hash": "9d2714d3055b6a7f"
+      },
+      {
+        "doc_name": "日点检表.md",
+        "category": "点检标准",
+        "chars": 3607,
+        "sections": 8,
+        "tables": 7,
+        "cases": 0,
+        "source_hash": "e069b101e00a541d"
+      }
+    ],
+    "doc_count": 17,
+    "case_count": 50,
+    "total_chars": 62405,
+    "category_count": 8
+  },
+  "equipment_priority": [
+    {
+      "asset_id": "EQ-PORT-CRANE-03",
+      "reason": "A 类 + ERR04 历史 4 次",
+      "priority": 1
+    },
+    {
+      "asset_id": "EQ-MINE-HOIST-01",
+      "reason": "A 类 + 过卷保护",
+      "priority": 2
+    },
+    {
+      "asset_id": "EQ-MET-FAN-02",
+      "reason": "B 类 + 轴承劣化",
+      "priority": 3
+    }
+  ]
+}

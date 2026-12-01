@@ -1,0 +1,167 @@
+{
+  "trace": [
+    {
+      "name": "受理问题",
+      "detail": "门机 ERR04 综合案例",
+      "ms": 40,
+      "status": "OK"
+    },
+    {
+      "name": "会话建档",
+      "detail": "session=S-20261127-0031",
+      "ms": 12,
+      "status": "OK"
+    },
+    {
+      "name": "黑话改写",
+      "detail": "报 ERR04→变频器加速过流",
+      "ms": 8,
+      "status": "OK"
+    },
+    {
+      "name": "混合检索",
+      "detail": "Dense+BM25+RRF，Top3",
+      "ms": 26,
+      "status": "OK"
+    },
+    {
+      "name": "图谱扩展",
+      "detail": "IGBT→驱动板→备件（2 跳）",
+      "ms": 34,
+      "status": "OK"
+    },
+    {
+      "name": "重排",
+      "detail": "Top10→Top3",
+      "ms": 21,
+      "status": "OK"
+    },
+    {
+      "name": "SCADA 取证",
+      "detail": "母线电压 486V / GOOD",
+      "ms": 180,
+      "status": "OK"
+    },
+    {
+      "name": "证据融合",
+      "detail": "4 条证据",
+      "ms": 9,
+      "status": "OK"
+    },
+    {
+      "name": "安全校验",
+      "detail": "LOTO 五步 / 高压隔离 → 补办后通过",
+      "ms": 6,
+      "status": "RESOLVED",
+      "missing": [
+        "装设接地线",
+        "挂牌上锁"
+      ]
+    },
+    {
+      "name": "置信度评估",
+      "detail": "0.86 ≥ 0.65",
+      "ms": 4,
+      "status": "OK"
+    },
+    {
+      "name": "生成诊断",
+      "detail": "JSON Schema 校验通过",
+      "ms": 15,
+      "status": "OK"
+    },
+    {
+      "name": "备件校验",
+      "detail": "SP-INV-IGBT-03 库存 2 件",
+      "ms": 95,
+      "status": "OK"
+    },
+    {
+      "name": "工单生成",
+      "detail": "WO-20261127-0001",
+      "ms": 22,
+      "status": "OK"
+    },
+    {
+      "name": "专家审核",
+      "detail": "低风险自动通过",
+      "ms": 60,
+      "status": "OK"
+    },
+    {
+      "name": "知识沉淀",
+      "detail": "案例草稿入候选区",
+      "ms": 18,
+      "status": "OK"
+    }
+  ],
+  "blocked": false,
+  "result": {
+    "session_id": "S-20261127-0031",
+    "asset_id": "EQ-PORT-CRANE-03",
+    "symptom": "港口门机 3 号主起升变频器报 ERR04，母线电压 486V，如何处理？",
+    "candidates": [
+      {
+        "fault_code": "ERR04",
+        "cause": "IGBT 模块击穿",
+        "confidence": 0.62
+      },
+      {
+        "fault_code": "ERR04",
+        "cause": "驱动板供电异常",
+        "confidence": 0.24
+      },
+      {
+        "fault_code": "ERR04",
+        "cause": "电机绝缘下降",
+        "confidence": 0.14
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "retrieval",
+        "ref": "50个故障案例库.md",
+        "content": "《50个故障案例库》### 案例 22｜减速时直流母线过压\n- **现象**：大惯量负载快速减速时报母线过压（OV / A.320 类）。\n- **排查步骤**：①驱动器监视母线电压曲线，确认发生在减速段；②检查减速时间与减速曲线设置；③检",
+        "score": 0.087
+      },
+      {
+        "kind": "retrieval",
+        "ref": "50个故障案例库.md",
+        "content": "《50个故障案例库》### 案例 31｜PROFIBUS 从站周期性掉站\n- **现象**：某 DP 从站每天掉站 1～2 次，CPU 报 OB86 中断，复位后恢复。\n- **排查步骤**：①读 OB86/诊断缓冲区统计掉站时刻与从站号；",
+        "score": 0.075
+      },
+      {
+        "kind": "tool",
+        "ref": "SCADA/UDC",
+        "content": "母线电压 486V（额定 510V）",
+        "score": 0.86
+      },
+      {
+        "kind": "case",
+        "ref": "案例库先验",
+        "content": "ERR04 案例中 IGBT 击穿占 62%",
+        "score": 0.78
+      }
+    ],
+    "need_human": false,
+    "safety_checks": [
+      "LOTO 五步"
+    ],
+    "next_action": "更换 SP-INV-IGBT-03 并复测母线电压",
+    "confidence": 0.86
+  },
+  "order_no": "WO-20261127-0001",
+  "loto": {
+    "pass": true,
+    "results": [
+      {
+        "rule": "SAFE-01",
+        "ok": true,
+        "missing": [],
+        "message": "高压柜内作业必须完成 LOTO 五步后方可派工"
+      }
+    ],
+    "todo": []
+  },
+  "elapsed_ms": 1178.0
+}
