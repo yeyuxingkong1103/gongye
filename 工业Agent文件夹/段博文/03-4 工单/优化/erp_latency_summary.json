@@ -1,0 +1,9 @@
+{
+  "rounds": 5,
+  "serial_p50_ms": 124.28,
+  "serial_p95_ms": 160.06,
+  "concurrent_p50_ms": 31.07,
+  "concurrent_p95_ms": 31.48,
+  "p95_improvement_pct": 0.8295,
+  "note": "教学 Mock 固定 20ms 网关延迟；并发度上限 6，见 config.ERP_CONCURRENCY"
+}

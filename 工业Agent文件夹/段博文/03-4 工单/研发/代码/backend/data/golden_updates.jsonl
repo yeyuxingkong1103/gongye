@@ -1,0 +1,4 @@
+{"query": "港口门机03号报 ERR04（加速运行过电流）。SCADA 显示输出电流 168A、IGBT 温度 82℃，均超过预警值。候选根因按证据支持度排序：IGBT 模块异常、电机或电缆对地短路、机械卡阻。", "expected_fault_code": "ERR04", "source": "CASE-fc87e4c2"}
+{"query": "港口门机03号报 ERR04（加速运行过电流）。SCADA 显示输出电流 168A、IGBT 温度 82℃，均超过预警值。候选根因按证据支持度排序：IGBT 模块异常、电机或电缆对地短路、机械卡阻。", "expected_fault_code": "ERR04", "source": "CASE-d9b1341e"}
+{"query": "港口门机03号报 ERR04（加速运行过电流）。SCADA 显示输出电流 168A、IGBT 温度 82℃，均超过预警值。候选根因按证据支持度排序：IGBT 模块异常、电机或电缆对地短路、机械卡阻。", "expected_fault_code": "ERR04", "source": "CASE-9dc9dbdc"}
+{"query": "港口门机03号报 ERR04（加速运行过电流）。SCADA 显示输出电流 168A、IGBT 温度 82℃，均超过预警值。候选根因按证据支持度排序：IGBT 模块异常、电机或电缆对地短路、机械卡阻。", "expected_fault_code": "ERR04", "source": "CASE-4f78674a"}

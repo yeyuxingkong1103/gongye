@@ -1,0 +1,9 @@
+[
+  {
+    "case_id": "CASE-4f78674a",
+    "entity_id": "EQ-PORT-CRANE-03",
+    "text": "ERR04 加速运行过电流 IGBT 功率模块或驱动板异常",
+    "memory_type": "KNOWLEDGE",
+    "version": "KV-20261127-185923"
+  }
+]

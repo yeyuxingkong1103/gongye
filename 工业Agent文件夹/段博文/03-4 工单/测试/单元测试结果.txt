@@ -1,0 +1,29 @@
+﻿# 03-4 智能工单管理 Agent · 单元测试结果
+# 命令：python -m pytest -v
+# 环境：Windows 11 / Python 3.12 / pytest
+# 时间：2026-11-27
+# ------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.7.0 -- D:\an\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Homework\tests\工单\工业Agent工单成品\03-4 工单\研发\代码\backend
+plugins: anyio-4.15.1, langsmith-0.14.7, locust-2.46.7, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 14 items
+
+tests/test_erp_mcp.py::test_erp_shortage_and_transfer_draft PASSED       [  7%]
+tests/test_erp_mcp.py::test_erp_failure_returns_unknown PASSED           [ 14%]
+tests/test_erp_mcp.py::test_dispatch_excludes_unqualified PASSED         [ 21%]
+tests/test_erp_mcp.py::test_mcp_tools_discovery_and_schema PASSED        [ 28%]
+tests/test_erp_mcp.py::test_mcp_write_requires_approval PASSED           [ 35%]
+tests/test_erp_mcp.py::test_mcp_invalid_arguments PASSED                 [ 42%]
+tests/test_erp_mcp.py::test_router_selection_comparison PASSED           [ 50%]
+tests/test_workorder.py::test_create_order_with_spares_and_dispatch PASSED [ 57%]
+tests/test_workorder.py::test_idempotent_create PASSED                   [ 64%]
+tests/test_workorder.py::test_intercept_missing_evidence PASSED          [ 71%]
+tests/test_workorder.py::test_intercept_safety_failure PASSED            [ 78%]
+tests/test_workorder.py::test_illegal_transition_rejected PASSED         [ 85%]
+tests/test_workorder.py::test_dispatch_requires_qualification_and_permission PASSED [ 92%]
+tests/test_workorder.py::test_full_loop_and_knowledge_publish PASSED     [100%]
+
+============================= 14 passed in 2.18s ==============================

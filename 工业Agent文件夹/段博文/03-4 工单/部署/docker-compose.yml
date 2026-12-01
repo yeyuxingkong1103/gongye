@@ -1,0 +1,68 @@
+name: workorder-03-4
+
+# 默认：应用使用 SQLite + 内存 + JSON 文档，直接 docker compose up -d
+# 需要外部中间件（仅占位，当前版本未强制依赖）：docker compose --profile infra up -d
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: 部署/Dockerfile
+    container_name: workorder034-app
+    ports:
+      - "8024:8024"
+    environment:
+      APP_PORT: "8024"
+      ERP_TIMEOUT_MS: "1000"
+      EAM_MAX_RETRY: "3"
+      MYSQL_URL: mysql://workorder:workorder@mysql:3306/workorder?charset=utf8mb4
+      REDIS_URL: redis://redis:6379/0
+      MONGO_URL: mongodb://mongo:27017
+    volumes:
+      - ../研发/代码/backend/data:/code/backend/data
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8.0
+    container_name: workorder034-mysql
+    profiles: ["infra"]
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: workorder
+      MYSQL_USER: workorder
+      MYSQL_PASSWORD: workorder
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: workorder034-redis
+    profiles: ["infra"]
+    ports:
+      - "6382:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:6.0
+    container_name: workorder034-mongo
+    profiles: ["infra"]
+    ports:
+      - "27020:27017"
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+volumes:
+  mysql_data:
+  redis_data:
+  mongo_data:

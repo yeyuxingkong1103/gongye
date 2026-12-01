@@ -1,0 +1,279 @@
+{
+  "workorder_id": "WO-202611271859151980",
+  "events": [
+    {
+      "type": "STATUS_CHANGED",
+      "from": "",
+      "to": "待审批",
+      "operator": "03-3 诊断Agent",
+      "reason": "诊断结果生成工单",
+      "timestamp": "2026-11-27T18:59:15.273143"
+    },
+    {
+      "type": "STATUS_CHANGED",
+      "from": "待审批",
+      "to": "已派工",
+      "operator": "王主管",
+      "reason": "主管审批派工并同步 EAM",
+      "timestamp": "2026-11-27T18:59:17.951311"
+    },
+    {
+      "type": "STATUS_CHANGED",
+      "from": "已派工",
+      "to": "维修中",
+      "operator": "王强",
+      "reason": "到场开始维修",
+      "timestamp": "2026-11-27T18:59:20.795681"
+    },
+    {
+      "type": "STATUS_CHANGED",
+      "from": "维修中",
+      "to": "待审核",
+      "operator": "王强",
+      "reason": "维修完成提交审核",
+      "timestamp": "2026-11-27T18:59:20.919432"
+    },
+    {
+      "type": "STATUS_CHANGED",
+      "from": "待审核",
+      "to": "已关闭",
+      "operator": "李专家",
+      "reason": "专家审核通过，工单关闭",
+      "timestamp": "2026-11-27T18:59:23.440731"
+    }
+  ],
+  "document": {
+    "workorder_id": "WO-202611271859151980",
+    "workorder_no": "WO-20261127-001",
+    "source_diagnosis_id": "DIA-20261127-0001",
+    "trace_id": "trace-demo-err04",
+    "device_id": "EQ-PORT-CRANE-03",
+    "device_name": "港口门机03号",
+    "site": "East_China",
+    "site_name": "East_China",
+    "fault_code": "ERR04",
+    "fault_type": "加速运行过电流",
+    "severity": "P1",
+    "confidence": 0.96,
+    "diagnosis_summary": "港口门机03号报 ERR04（加速运行过电流）。SCADA 显示输出电流 168A、IGBT 温度 82℃，均超过预警值。候选根因按证据支持度排序：IGBT 模块异常、电机或电缆对地短路、机械卡阻。",
+    "root_causes": [
+      {
+        "candidate": "IGBT 功率模块或驱动板异常",
+        "status": "待检测确认",
+        "support_evidence": [
+          "案例 21",
+          "案例 24"
+        ],
+        "verification": "断电验电后检测 IGBT 模块及驱动板"
+      },
+      {
+        "candidate": "电机绕组或动力电缆对地短路",
+        "status": "待检测确认",
+        "support_evidence": [
+          "案例 21"
+        ],
+        "verification": "拆除动力线空载使能并摇测绝缘"
+      },
+      {
+        "candidate": "机械负载卡阻或抱闸未完全打开",
+        "status": "待现场核验",
+        "support_evidence": [
+          "案例 24"
+        ],
+        "verification": "断电挂牌后手动盘车检查制动器间隙"
+      }
+    ],
+    "evidence_count": 3,
+    "evidence_digest": [
+      "E1-001:50个故障案例库.md",
+      "E3-A01:Scada-LTS",
+      "E3-P02:Scada-LTS"
+    ],
+    "spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "name": "IGBT 功率模块组件（教学编码）",
+        "quantity": 1,
+        "local_stock": 0,
+        "safety_stock": 2,
+        "is_shortage": true,
+        "bin_location": null,
+        "cross_warehouse": [
+          {
+            "site": "South_China",
+            "stock": 12,
+            "eta_days": 1.5
+          },
+          {
+            "site": "Southwest",
+            "stock": 4,
+            "eta_days": 2.5
+          }
+        ],
+        "stock_status": "SHORTAGE",
+        "stock_data_status": "MOCK",
+        "source": "ERP(Mock)",
+        "checked_at": "2026-11-27T18:59:15.227044"
+      }
+    ],
+    "transfer_drafts": [
+      {
+        "transfer_id": "TR-20261127185915",
+        "part_no": "SP-INV-IGBT-03",
+        "part_name": "IGBT 功率模块组件（教学编码）",
+        "quantity": 1,
+        "from_site": "South_China",
+        "to_site": "East_China",
+        "eta_days": 1.5,
+        "status": "DRAFT",
+        "requires_approval": true,
+        "data_status": "MOCK",
+        "created_at": "2026-11-27T18:59:15.229164"
+      }
+    ],
+    "dispatch": {
+      "required_skill": "具备低压电气作业资质、熟悉变频器调试的维修人员",
+      "required_certifications": [
+        "低压电工作业证"
+      ],
+      "recommended": [
+        {
+          "technician_id": "T-1001",
+          "name": "王强",
+          "site": "East_China",
+          "skills": [
+            "变频器",
+            "电气维修",
+            "PLC"
+          ],
+          "certifications": [
+            "低压电工作业证",
+            "高处作业证"
+          ],
+          "experience_years": 8,
+          "current_load": "1/3",
+          "score": 0.8833,
+          "breakdown": {
+            "S_skill": 1.0,
+            "E_experience": 0.8,
+            "W_workload": 0.667,
+            "L_location": 1.0
+          },
+          "reason": "技能匹配度 100%、经验 8 年、负荷 1/3、证书齐全"
+        },
+        {
+          "technician_id": "T-1002",
+          "name": "李敏",
+          "site": "East_China",
+          "skills": [
+            "电气维修",
+            "电机"
+          ],
+          "certifications": [
+            "低压电工作业证"
+          ],
+          "experience_years": 5,
+          "current_load": "2/3",
+          "score": 0.7417,
+          "breakdown": {
+            "S_skill": 1.0,
+            "E_experience": 0.5,
+            "W_workload": 0.333,
+            "L_location": 1.0
+          },
+          "reason": "技能匹配度 100%、经验 5 年、负荷 2/3、证书齐全"
+        }
+      ],
+      "approved_by": "王主管",
+      "approved_at": "2026-11-27T18:59:17.859679",
+      "assignee": "王强",
+      "assignee_id": "T-1001"
+    },
+    "safety": {
+      "passed": true,
+      "violations": [],
+      "requires_approval": true,
+      "loto_steps": [
+        "按照电气安全红线执行停电、验电、放电、挂接地线、挂牌上锁（LOTO），并断开上一级电源"
+      ]
+    },
+    "repair_steps": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行停电、验电、放电、挂接地线、挂牌上锁（LOTO），并断开上一级电源",
+        "safety_note": "由具备电气作业资质的人员执行"
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "读取变频器故障记录与 SCADA 历史曲线，记录故障码与频次",
+        "safety_note": ""
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "检测确认「IGBT 功率模块或驱动板异常」：断电验电后拆开变频器检测模块与驱动板",
+        "safety_note": ""
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "更换经检测确认损坏的部件，备件型号与库存须由 ERP 核验后再领用",
+        "safety_note": ""
+      }
+    ],
+    "status": "已关闭",
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "created_at": "2026-11-27T18:59:15.211752",
+    "updated_at": "2026-11-27T18:59:23.380037",
+    "created_by": "03-3 诊断Agent",
+    "eam_workorder_no": "EAM202611270001",
+    "erp_request_id": null,
+    "feedback": {
+      "actual_fault": {
+        "fault_type": "加速运行过电流",
+        "confirmed_root_cause": "IGBT 功率模块或驱动板异常"
+      },
+      "repair_record": {
+        "actual_steps": [
+          "停电、验电、放电、挂接地线、挂牌上锁",
+          "拆检 IGBT 模块与驱动板",
+          "更换功率模块组件",
+          "恢复送电，空载试运行 30 分钟"
+        ],
+        "actual_spares": [
+          {
+            "part_no": "SP-INV-IGBT-03",
+            "qty": 1
+          }
+        ],
+        "actual_hours": 2.5
+      },
+      "trial_run_result": "空载试运行 30 分钟，电流 96A、温度 68℃，正常",
+      "photos": [
+        "IMG_IGBT_01.jpg",
+        "IMG_CABINET_02.jpg"
+      ],
+      "reports": [],
+      "technician_feedback": "建议每季度清理柜内滤网并复紧动力电缆",
+      "submitted_at": "2026-11-27T18:59:20.802261"
+    },
+    "expert_review": {
+      "status": "APPROVED",
+      "decision": "approve",
+      "reviewer": "李专家",
+      "comment": "根因明确、步骤完整、试运行数据正常，同意归档",
+      "timestamp": "2026-11-27T18:59:23.357948",
+      "mismatch_with_agent": false,
+      "agent_candidates": [
+        "IGBT 功率模块或驱动板异常",
+        "电机绕组或动力电缆对地短路",
+        "机械负载卡阻或抱闸未完全打开"
+      ]
+    },
+    "knowledge_version": "KV-20261127-185923"
+  },
+  "updated_at": "2026-11-27T18:59:23.528287"
+}

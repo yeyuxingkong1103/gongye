@@ -1,0 +1,41 @@
+{
+  "diagnosis_id": "DIA-20261127-0001",
+  "session_id": "sess-demo-err04",
+  "trace_id": "trace-demo-err04",
+  "agent_mode": "single",
+  "fault_classification": {
+    "device_id": "EQ-PORT-CRANE-03",
+    "device_name": "港口门机03号",
+    "site": "East_China",
+    "fault_type": "加速运行过电流",
+    "fault_code": "ERR04",
+    "root_cause": [
+      {"candidate": "IGBT 功率模块或驱动板异常", "status": "待检测确认", "support_evidence": ["案例 21", "案例 24"], "verification": "断电验电后检测 IGBT 模块及驱动板"},
+      {"candidate": "电机绕组或动力电缆对地短路", "status": "待检测确认", "support_evidence": ["案例 21"], "verification": "拆除动力线空载使能并摇测绝缘"},
+      {"candidate": "机械负载卡阻或抱闸未完全打开", "status": "待现场核验", "support_evidence": ["案例 24"], "verification": "断电挂牌后手动盘车检查制动器间隙"}
+    ]
+  },
+  "confidence_score": 0.96,
+  "confidence_basis": {"decision": "AUTO_PASS", "components": {"retrieval_relevance": 0.93, "graph_match": 1.0, "scada_consistency": 0.88, "evidence_completeness": 1.0}},
+  "evidence_sources": [
+    {"evidence_id": "E1-001", "evidence_type": "HISTORICAL_CASE", "source": "50个故障案例库.md", "section": "案例 21", "content": "伺服/驱动使能即报过流，需排查功率器件与电机电缆绝缘", "score": 0.91, "data_status": "HISTORY"},
+    {"evidence_id": "E3-A01", "evidence_type": "SCADA_ALARM", "source": "Scada-LTS", "section": "活跃告警", "content": "ERR04 主起升变频器加速运行过电流（CRITICAL）", "score": 0.95, "data_status": "MOCK"},
+    {"evidence_id": "E3-P02", "evidence_type": "SCADA_POINT", "source": "Scada-LTS", "section": "IGBT 散热温度", "content": "IGBT 散热温度=82.0℃，质量位 GOOD，阈值 75.0", "score": 0.9, "data_status": "MOCK"}
+  ],
+  "repair_steps_with_safety": [
+    {"step_order": 1, "is_safety_warning": true, "action": "按照电气安全红线执行停电、验电、放电、挂接地线、挂牌上锁（LOTO），并断开上一级电源", "safety_note": "由具备电气作业资质的人员执行"},
+    {"step_order": 2, "is_safety_warning": false, "action": "读取变频器故障记录与 SCADA 历史曲线，记录故障码与频次", "safety_note": ""},
+    {"step_order": 3, "is_safety_warning": false, "action": "检测确认「IGBT 功率模块或驱动板异常」：断电验电后拆开变频器检测模块与驱动板", "safety_note": ""},
+    {"step_order": 4, "is_safety_warning": false, "action": "更换经检测确认损坏的部件，备件型号与库存须由 ERP 核验后再领用", "safety_note": ""}
+  ],
+  "required_spares": [
+    {"part_no": "SP-INV-IGBT-03", "name": "IGBT 功率模块组件（教学编码）", "quantity": 1, "stock_status": "PENDING_CHECK"}
+  ],
+  "estimated_hours_and_level": {"estimated_hours": 2.5, "urgency_level": "P1", "assignee_skill_required": "具备低压电气作业资质、熟悉变频器调试的维修人员"},
+  "diagnosis_summary": "港口门机03号报 ERR04（加速运行过电流）。SCADA 显示输出电流 168A、IGBT 温度 82℃，均超过预警值。候选根因按证据支持度排序：IGBT 模块异常、电机或电缆对地短路、机械卡阻。",
+  "confirmed_facts": ["SCADA 显示 ERR04 活跃告警", "IGBT 温度 82℃ 超过预警值 75℃"],
+  "pending_verification": ["断电验电后检测 IGBT 模块及驱动板", "摇测电机与动力电缆绝缘"],
+  "safety_check": {"passed": true, "violations": [], "regenerated": false, "requires_approval": true},
+  "review": {"status": "APPROVED", "decision": "approve", "reviewer": "王主管（演示模拟）", "comment": "高风险电气作业，需主管确认派工", "simulated": true},
+  "data_authenticity": {"scada": "MOCK", "knowledge": "HISTORY", "is_mock": "True"}
+}

@@ -1,0 +1,11 @@
+{
+  "meta": {"note": "教学演示人员数据（MOCK），生产环境由 EAM 人员主数据提供", "data_status": "MOCK"},
+  "technicians": [
+    {"technician_id": "T-1001", "name": "王强", "site": "East_China", "skills": ["变频器", "电气维修", "PLC"], "certifications": ["低压电工作业证", "高处作业证"], "experience_years": 8, "current_load": 1, "max_load": 3, "shift": "白班", "on_duty": true, "phone": "138****1001"},
+    {"technician_id": "T-1002", "name": "李敏", "site": "East_China", "skills": ["电气维修", "电机"], "certifications": ["低压电工作业证"], "experience_years": 5, "current_load": 2, "max_load": 3, "shift": "白班", "on_duty": true, "phone": "138****1002"},
+    {"technician_id": "T-1003", "name": "赵磊", "site": "East_China", "skills": ["变频器", "电气维修"], "certifications": [], "experience_years": 9, "current_load": 0, "max_load": 3, "shift": "白班", "on_duty": true, "phone": "138****1003"},
+    {"technician_id": "T-1004", "name": "陈刚", "site": "South_China", "skills": ["变频器", "高压电气"], "certifications": ["高压电工作业证", "低压电工作业证"], "experience_years": 12, "current_load": 1, "max_load": 3, "shift": "白班", "on_duty": true, "phone": "138****1004"},
+    {"technician_id": "T-1005", "name": "周涛", "site": "East_China", "skills": ["机械维修", "轴承"], "certifications": ["低压电工作业证"], "experience_years": 4, "current_load": 0, "max_load": 3, "shift": "夜班", "on_duty": false, "phone": "138****1005"},
+    {"technician_id": "T-1006", "name": "孙浩", "site": "Southwest", "skills": ["变频器", "电气维修", "仪表"], "certifications": ["低压电工作业证"], "experience_years": 6, "current_load": 2, "max_load": 3, "shift": "白班", "on_duty": true, "phone": "138****1006"}
+  ]
+}

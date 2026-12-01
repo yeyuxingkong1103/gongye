@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>智慧重工 · 智能运维工单平台</title>
+<style>
+  :root{--navy:#0a1a2f;--blue:#1f6feb;--teal:#12a3a3;--green:#16a34a;--amber:#d97706;--red:#dc2626;--ink:#152238;--muted:#6c7c92;--line:#e5eaf2;--bg:#f2f6fb;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-size:13px}
+  header{height:56px;background:linear-gradient(90deg,#071427,#0e2745 70%,#0d3460);color:#eaf3ff;display:flex;align-items:center;padding:0 20px;gap:24px;position:sticky;top:0;z-index:30}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+  .mark{width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,#2f8cff,#12a3a3);display:grid;place-items:center;font-size:12px}
+  nav{display:flex;gap:4px}
+  nav a{color:#b9cbe4;text-decoration:none;padding:8px 13px;border-radius:6px;font-size:13px}
+  nav a.active{background:rgba(59,140,255,.22);color:#fff;box-shadow:inset 0 -2px 0 #3b8cff}
+  .spacer{flex:1}
+  .user{color:#cfdcf0;font-size:12px;display:flex;align-items:center;gap:8px}
+  .avatar{width:26px;height:26px;border-radius:50%;background:#26507f;display:grid;place-items:center;font-size:11px}
+  .layout{display:grid;grid-template-columns:196px 1fr;min-height:calc(100vh - 56px)}
+  aside{background:#0c1d33;color:#b9c9e2;padding:16px 12px}
+  aside .group{font-size:11px;color:#6f84a3;margin:14px 8px 8px;letter-spacing:1px}
+  aside .item{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:7px;font-size:13px;color:#c4d3e8;cursor:pointer}
+  aside .item.active{background:linear-gradient(90deg,rgba(31,111,235,.35),rgba(31,111,235,.06));color:#fff;border-left:3px solid #3b8cff}
+  aside .item:hover{background:rgba(255,255,255,.05)}
+  .dot{width:7px;height:7px;border-radius:50%;background:#3b8cff}
+  main{padding:16px 18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+  .page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+  .page-head h1{font-size:19px;margin:0}
+  .page-head .sub{color:var(--muted);font-size:12px;margin-top:4px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px rgba(16,36,64,.05)}
+  .card-h{padding:11px 15px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+  .card-h h3{margin:0;font-size:14px}
+  .card-h .tag{font-size:11px;color:var(--muted);margin-left:auto}
+  .card-b{padding:13px 15px}
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px 14px;position:relative;overflow:hidden}
+  .stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#3b8cff}
+  .stat.g::before{background:#16a34a}.stat.a::before{background:#d97706}.stat.r::before{background:#dc2626}.stat.t::before{background:#12a3a3}
+  .stat .l{color:var(--muted);font-size:11px}
+  .stat .v{font-size:22px;font-weight:700;margin-top:4px}
+  .stat .s{font-size:10.5px;color:#93a2b8;margin-top:2px}
+  .cols{display:grid;grid-template-columns:310px 1fr;gap:14px;align-items:start}
+  .wlist{max-height:calc(100vh - 250px);overflow:auto}
+  .wo{padding:11px 13px;border-bottom:1px solid #eef2f8;cursor:pointer}
+  .wo:hover{background:#f7faff}
+  .wo.active{background:#eef5ff;border-left:3px solid #1f6feb}
+  .wo .n{font-size:12.5px;font-weight:600}
+  .wo .m{font-size:11px;color:var(--muted);margin-top:4px;display:flex;justify-content:space-between}
+  .badge{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10.5px;background:#eef3fb;color:#3b5b85;white-space:nowrap}
+  .badge.ok{background:#e7f8ee;color:#15803d}.badge.warn{background:#fff4e5;color:#b45309}.badge.bad{background:#fee2e2;color:#b91c1c}.badge.info{background:#dbeafe;color:#1d4ed8}.badge.mock{background:#f1f0ff;color:#5b4bc4}
+  .btn{border:none;border-radius:7px;padding:8px 14px;font-size:12.5px;cursor:pointer;background:#eef3fb;color:#24456f}
+  .btn.primary{background:linear-gradient(135deg,#1f6feb,#3b8cff);color:#fff;box-shadow:0 4px 12px rgba(31,111,235,.25)}
+  .btn.teal{background:linear-gradient(135deg,#0f8f8f,#12a3a3);color:#fff}
+  .btn.ghost{background:#fff;border:1px solid #d7dfec}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .small{font-size:11.5px}.muted{color:var(--muted)}
+  .steps{display:flex;align-items:center;gap:0;margin:4px 0 10px}
+  .stp{flex:1;text-align:center;position:relative;font-size:10.5px;color:#93a2b8}
+  .stp .c{width:22px;height:22px;border-radius:50%;border:1px solid #d7dfec;background:#fff;display:grid;place-items:center;margin:0 auto 5px;font-size:10px;color:#8ba0bb;position:relative;z-index:1}
+  .stp.done .c{background:#e7f8ee;border-color:#86efac;color:#15803d}
+  .stp.cur .c{background:#dbeafe;border-color:#60a5fa;color:#1d4ed8;box-shadow:0 0 0 4px rgba(59,140,255,.12)}
+  .stp:not(:last-child)::after{content:"";position:absolute;top:11px;left:50%;width:100%;height:1px;background:#e2e8f2}
+  .stp.done:not(:last-child)::after{background:#86efac}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .kv{display:flex;justify-content:space-between;gap:10px;padding:5px 0;font-size:12px;border-bottom:1px dashed #f0f3f8}
+  .kv:last-child{border-bottom:none}
+  .kv span{color:var(--muted)}
+  .notice{background:#eff6ff;border:1px solid #d6e6ff;color:#1e4e8c;padding:9px 11px;border-radius:7px;font-size:11.5px;line-height:1.6}
+  .notice.warn{background:#fffbeb;border-color:#fde8c4;color:#92400e}
+  .notice.bad{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+  .notice.ok{background:#f0fdf4;border-color:#bbf7d0;color:#166534}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #eef2f8;font-size:11.5px;vertical-align:top}
+  th{color:var(--muted);font-weight:500;font-size:11px}
+  .tech{border:1px solid #e6edf7;border-radius:8px;padding:10px;margin-bottom:8px;background:#fbfdff}
+  .tech.top{border-color:#93c5fd;background:#f3f8ff}
+  .tech .h{display:flex;justify-content:space-between;align-items:center}
+  .tech .name{font-weight:700;font-size:13px}
+  .tech .score{font-size:18px;font-weight:700;color:#1d4ed8}
+  .tech .why{color:var(--muted);font-size:11px;margin-top:5px;line-height:1.6}
+  .meter{height:4px;background:#e9eef7;border-radius:3px;margin-top:7px;overflow:hidden}
+  .meter i{display:block;height:100%;background:linear-gradient(90deg,#3b8cff,#12a3a3)}
+  .timeline{border-left:2px solid #dbe5f3;margin-left:6px;padding-left:12px}
+  .tl{position:relative;padding:5px 0 9px}
+  .tl::before{content:"";position:absolute;left:-17px;top:10px;width:8px;height:8px;border-radius:50%;background:#9db8dd;border:2px solid #fff}
+  .tl.key::before{background:#1f6feb}
+  .tl .t{font-size:12px}.tl .m{font-size:10.5px;color:var(--muted);margin-top:2px}
+  .modal-mask{position:fixed;inset:0;background:rgba(8,18,33,.55);display:none;place-items:center;z-index:50}
+  .modal-mask.show{display:grid}
+  .modal{width:min(720px,94vw);max-height:88vh;overflow:auto;background:#fff;border-radius:12px;padding:20px}
+  .modal h3{margin:0 0 4px;font-size:16px}
+  .field{margin:10px 0}
+  .field label{display:block;font-size:11.5px;color:var(--muted);margin-bottom:5px}
+  input,select,textarea{width:100%;border:1px solid #d7dfec;border-radius:7px;padding:8px 10px;font-size:12.5px;font-family:inherit;outline:none}
+  textarea{min-height:70px;resize:vertical}
+  input:focus,select:focus,textarea:focus{border-color:#7fb0ff;box-shadow:0 0 0 3px rgba(59,140,255,.12)}
+  .jsonbox{background:#0d1a2b;color:#cfe3ff;border-radius:8px;padding:12px;font-family:Consolas,monospace;font-size:11.5px;line-height:1.6;max-height:380px;overflow:auto;white-space:pre-wrap}
+  .toast{position:fixed;right:22px;bottom:22px;background:#0e2745;color:#fff;padding:10px 16px;border-radius:8px;font-size:12.5px;opacity:0;transform:translateY(8px);transition:.25s;z-index:60}
+  .toast.show{opacity:1;transform:none}
+  .tool{border:1px solid #e6edf7;border-radius:8px;padding:10px;margin-bottom:8px}
+  .tool .n{font-family:Consolas,monospace;font-size:12px;color:#1d4ed8}
+  .tool .d{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.6}
+  @media(max-width:1080px){.layout{grid-template-columns:1fr}aside{display:none}.cols{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">AI</span>智慧重工 · 智能运维工单平台</div>
+  <nav>
+    <a href="#" onclick="toast('诊断能力由 03-3 诊断 Agent 提供');return false;">智能诊断</a>
+    <a class="active" href="#">工单管理</a>
+    <a href="#" onclick="showKnowledge()">知识飞轮</a>
+    <a href="#" onclick="showTools()">工具路由</a>
+    <a href="#" onclick="showSecurity()">安全审计</a>
+  </nav>
+  <div class="spacer"></div>
+  <span class="badge mock">教具数据 MOCK</span>
+  <div class="user"><span class="avatar">王</span>王主管 · 维修主管</div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div class="group">工单中心</div>
+    <div class="item active"><span class="dot"></span>工单列表</div>
+    <div class="item" onclick="filterStatus('待审批')"><span class="dot" style="background:#5b7bb0"></span>待审批</div>
+    <div class="item" onclick="filterStatus('已派工')"><span class="dot" style="background:#5b7bb0"></span>执行中</div>
+    <div class="item" onclick="filterStatus('待审核')"><span class="dot" style="background:#5b7bb0"></span>待审核</div>
+    <div class="group">业务集成</div>
+    <div class="item" onclick="showTools()"><span class="dot" style="background:#5b7bb0"></span>MCP 工具</div>
+    <div class="item" onclick="showERP()"><span class="dot" style="background:#5b7bb0"></span>ERP 库存</div>
+    <div class="item" onclick="showKnowledge()"><span class="dot" style="background:#5b7bb0"></span>知识版本</div>
+    <div class="group">治理</div>
+    <div class="item" onclick="showSecurity()"><span class="dot" style="background:#5b7bb0"></span>越权告警</div>
+    <div class="item" onclick="showEvents()"><span class="dot" style="background:#5b7bb0"></span>事件总线</div>
+  </aside>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <h1>工单中心</h1>
+        <div class="sub">诊断承接 · 备件核对 · 资质派工 · 维修反馈 · 知识沉淀闭环</div>
+      </div>
+      <div class="row">
+        <button class="btn ghost" onclick="showTools()">MCP 动态发现</button>
+        <button class="btn primary" onclick="createSample()">承接 03-3 诊断样例</button>
+      </div>
+    </div>
+
+    <div class="stats" id="stats">
+      <div class="stat"><div class="l">全部工单</div><div class="v" id="sAll">0</div><div class="s">当前数据源 MOCK</div></div>
+      <div class="stat a"><div class="l">待审批</div><div class="v" id="sPending">0</div><div class="s">需主管确认派工</div></div>
+      <div class="stat t"><div class="l">已派工</div><div class="v" id="sDispatched">0</div><div class="s">EAM 工单已创建</div></div>
+      <div class="stat r"><div class="l">待审核</div><div class="v" id="sReview">0</div><div class="s">等待专家审核</div></div>
+      <div class="stat g"><div class="l">已关闭</div><div class="v" id="sClosed">0</div><div class="s">知识已沉淀</div></div>
+    </div>
+
+    <div class="cols">
+      <section class="card">
+        <div class="card-h"><h3>工单列表</h3><span class="tag" id="listTag">0 条</span></div>
+        <div class="wlist" id="wlist"><div class="card-b muted small">加载中…</div></div>
+      </section>
+
+      <section class="card" id="detail">
+        <div class="card-h"><h3>工单详情</h3><span class="tag" id="detailTag">未选择</span></div>
+        <div class="card-b" id="detailBody">
+          <div class="notice">左侧选择工单，或点击右上角“承接 03-3 诊断样例”生成一张新工单。</div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<div class="modal-mask" id="modal"><div class="modal" id="modalBody"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+let META=null, ORDERS=[], CURRENT=null, FILTER=null;
+
+function toast(msg){const e=document.getElementById("toast");e.textContent=msg;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2600);}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function badge(t,c){return `<span class="badge ${c||""}">${esc(t)}</span>`;}
+function statusCls(s){return {"待创建":"warn","待审批":"warn","已派工":"info","维修中":"info","待审核":"warn","已关闭":"ok","已取消":"bad"}[s]||"";}
+function closeModal(){document.getElementById("modal").classList.remove("show");}
+async function api(url,opt){const r=await fetch(url,opt);const j=await r.json();if(!r.ok) throw new Error(typeof j.detail==="string"?j.detail:JSON.stringify(j.detail));return j.data;}
+
+async function loadMeta(){
+  try{ META=await api("/api/v1/meta");
+    document.getElementById("listTag").textContent = META.workorder_count+" 条";
+    await loadList();
+  }catch(e){toast("后端未启动："+e.message);}
+}
+async function loadList(){
+  ORDERS=await api("/api/v1/workorders"+(FILTER?("?status="+encodeURIComponent(FILTER)):""));
+  document.getElementById("sAll").textContent=ORDERS.length;
+  document.getElementById("sPending").textContent=ORDERS.filter(o=>o.status==="待审批").length;
+  document.getElementById("sDispatched").textContent=ORDERS.filter(o=>["已派工","维修中"].includes(o.status)).length;
+  document.getElementById("sReview").textContent=ORDERS.filter(o=>o.status==="待审核").length;
+  document.getElementById("sClosed").textContent=ORDERS.filter(o=>o.status==="已关闭").length;
+  document.getElementById("listTag").textContent=ORDERS.length+" 条"+(FILTER?"（"+FILTER+"）":"");
+  document.getElementById("wlist").innerHTML = ORDERS.length?ORDERS.map(o=>`
+    <div class="wo ${CURRENT&&CURRENT.workorder_id===o.workorder_id?"active":""}" onclick="selectOrder('${o.workorder_id}')">
+      <div class="n">${esc(o.workorder_no||o.workorder_id)}</div>
+      <div class="m"><span>${esc(o.fault_code)} ${esc(o.fault_type)}</span>${badge(o.status,statusCls(o.status))}</div>
+      <div class="m"><span>${esc(o.device_name||o.device_id)}</span><span>${esc((o.created_at||"").slice(5,16).replace("T"," "))}</span></div>
+    </div>`).join(""):'<div class="card-b muted small">暂无工单</div>';
+}
+function filterStatus(s){FILTER=(FILTER===s?null:s);loadList();}
+
+async function createSample(){
+  try{
+    const data=await api("/api/v1/workorders/from-diagnosis",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({use_sample:true})});
+    toast(data.idempotent?"该诊断已建单，直接打开":"工单已生成："+data.workorder_no);
+    await loadList(); await selectOrder(data.workorder_id);
+  }catch(e){toast("建单被拦截："+e.message);}
+}
+
+async function selectOrder(id){
+  try{
+    const data=await api("/api/v1/workorders/"+id);
+    CURRENT=data.order; await loadList();
+    renderDetail(data);
+  }catch(e){toast("读取工单失败："+e.message);}
+}
+
+function renderDetail(data){
+  const o=data.order, t=data.transitions||[], ev=data.events||[];
+  document.getElementById("detailTag").textContent=o.workorder_no+" · "+o.status;
+  const order=["待创建","待审批","已派工","维修中","待审核","已关闭"];
+  const idx=Math.max(0,order.indexOf(o.status));
+  const steps=order.map((s,i)=>`<div class="stp ${i<idx?"done":(i===idx?"cur":"")}"><div class="c">${i<idx?"✓":i+1}</div>${s}</div>`).join("");
+  const spares=(o.spares||[]).map(s=>`<tr><td>${esc(s.part_no)}<div class="small muted">${esc(s.name)}</div></td>
+     <td>${s.local_stock==null?"—":s.local_stock}</td><td>${s.safety_stock==null?"—":s.safety_stock}</td>
+     <td>${esc(s.bin_location||"—")}</td><td>${badge(s.stock_status, s.stock_status==="SUFFICIENT"?"ok":(s.stock_status==="SHORTAGE"?"bad":"warn"))}</td></tr>`).join("");
+  const cross=(o.spares||[]).flatMap(s=>(s.cross_warehouse||[]).map(c=>`<tr><td>${esc(s.part_no)}</td><td>${esc(c.site)}</td><td>${c.stock}</td><td>${c.eta_days} 天</td></tr>`)).join("");
+  const techs=(o.dispatch?.recommended||[]).map((c,i)=>`
+    <div class="tech ${i===0?"top":""}"><div class="h"><div><span class="name">${esc(c.name)}</span> <span class="small muted">${esc(c.technician_id)} · 负荷 ${esc(c.current_load)}</span></div><div class="score">${(c.score*100).toFixed(0)}<span class="small">分</span></div></div>
+    <div class="why">${esc(c.reason)}<br/>证书：${esc((c.certifications||[]).join("、"))}</div><div class="meter"><i style="width:${c.score*100}%"></i></div></div>`).join("");
+  const excluded=(o.dispatch?.excluded||[]).slice(0,4).map(c=>`<div class="small muted">✕ ${esc(c.name)}：${esc(c.reason)}</div>`).join("");
+  const transfer=(o.transfer_drafts||[]).map(t=>`<div class="notice warn">调拨草稿 ${esc(t.transfer_id)}：${esc(t.from_site)} → ${esc(t.to_site)}，${t.quantity} 件，预计 ${t.eta_days} 天；状态 ${esc(t.status)}（需主管审批，未自动提交）</div>`).join("");
+  const timeline=ev.slice(-6).map((e,i)=>`<div class="tl ${i===ev.slice(-6).length-1?"key":""}"><div class="t">${esc(e.type)} ${e.from?`（${esc(e.from)} → ${esc(e.to)}）`:""}</div><div class="m">${esc(e.timestamp||"")} ${esc(e.operator||"")} ${esc(e.reason||"")}</div></div>`).join("")||'<div class="small muted">暂无事件</div>';
+  const canDispatch=o.status==="待审批";
+  const canFeedback=["已派工","维修中"].includes(o.status);
+  const canReview=o.status==="待审核";
+
+  document.getElementById("detailBody").innerHTML=`
+    <div class="steps">${steps}</div>
+    ${o.dispatch?.assignee?`<div class="notice ok" style="margin-bottom:10px">已派工：${esc(o.dispatch.assignee)}（${esc(o.dispatch.assignee_id)}） · 审批人 ${esc(o.dispatch.approved_by||"")} · EAM 工单 ${esc(o.eam_workorder_no||"—")}</div>`:""}
+    <div class="grid2">
+      <div>
+        <div class="fault-box" style="border-left:3px solid #dc2626;background:#fff7f7;border-radius:7px;padding:11px 13px">
+          <div style="font-size:15px;font-weight:700;color:#b91c1c">${esc(o.fault_type)}（${esc(o.fault_code)}）</div>
+          <div class="small muted" style="margin-top:4px">${esc(o.device_name)} · ${esc(o.site_name||o.site)} · 来源诊断 ${esc(o.source_diagnosis_id)}</div>
+          <div class="small" style="margin-top:6px">${esc(o.diagnosis_summary)}</div>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <span class="badge info">置信度 ${(o.confidence*100).toFixed(0)}%</span>
+          <span class="badge ${o.severity==="P1"?"bad":"warn"}">等级 ${esc(o.severity)}</span>
+          <span class="badge">工时 ${o.estimated_hours} h</span>
+          <span class="badge">证据 ${o.evidence_count} 条</span>
+          <span class="badge mock">SCADA MOCK</span>
+        </div>
+        <div class="notice ${o.safety?.passed?"ok":"bad"}" style="margin-top:10px">安全校验：${o.safety?.passed?"通过":"未通过"} · LOTO：${esc((o.safety?.loto_steps||[])[0]||"—")}</div>
+      </div>
+      <div>
+        <div class="small muted" style="margin-bottom:5px">候选根因（来自 03-3，未现场确认）</div>
+        ${(o.root_causes||[]).map((c,i)=>`<div class="kv"><span>${i+1}. ${esc(c.candidate)}</span>${badge(c.status,"warn")}</div>`).join("")}
+        <div class="small muted" style="margin:10px 0 5px">执行动作</div>
+        <div class="row">
+          <button class="btn primary" ${canDispatch?"":"disabled"} onclick="openDispatch()">主管审批派工</button>
+          <button class="btn teal" ${canFeedback?"":"disabled"} onclick="openFeedback()">提交维修反馈</button>
+          <button class="btn" ${canReview?"":"disabled"} onclick="openReview()">专家审核</button>
+          <button class="btn ghost" onclick="showOrderJson()">查看 JSON</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:14px">
+      <div>
+        <div class="small muted" style="margin-bottom:6px">备件与 ERP 核验（接口异常返回 UNKNOWN，不允许假定有货）</div>
+        <table><thead><tr><th>物料</th><th>本地</th><th>安全库存</th><th>库位</th><th>状态</th></tr></thead><tbody>${spares||'<tr><td colspan="5" class="muted">无备件</td></tr>'}</tbody></table>
+        ${cross?`<div class="small muted" style="margin:8px 0 4px">跨仓可用库存</div><table><thead><tr><th>物料</th><th>仓库</th><th>数量</th><th>到货</th></tr></thead><tbody>${cross}</tbody></table>`:""}
+        ${transfer}
+      </div>
+      <div>
+        <div class="small muted" style="margin-bottom:6px">人员匹配（先资质硬过滤，再加权评分）</div>
+        ${techs||'<div class="notice bad">无可派人员（ERP 异常或资质不满足），已阻断自动派工</div>'}
+        ${excluded?`<div style="margin-top:6px">${excluded}</div>`:""}
+        <div class="small muted" style="margin-top:6px">评分：0.35×技能 + 0.25×经验 + 0.20×负荷 + 0.20×基地</div>
+      </div>
+    </div>
+
+    <div style="margin-top:14px">
+      <div class="small muted" style="margin-bottom:6px">工单事件与状态轨迹</div>
+      <div class="timeline">${timeline}</div>
+    </div>
+    ${o.feedback&&o.feedback.actual_fault?`<div class="notice ok" style="margin-top:10px">维修反馈：根因「${esc(o.feedback.actual_fault.confirmed_root_cause)}」，工时 ${esc(o.feedback.repair_record.actual_hours)}h，试运行：${esc(o.feedback.trial_run_result)}</div>`:""}
+    ${o.expert_review&&o.expert_review.status?`<div class="notice ${o.expert_review.status==="APPROVED"?"ok":"warn"}" style="margin-top:8px">专家审核：${esc(o.expert_review.status)} · ${esc(o.expert_review.reviewer||"")} · ${esc(o.expert_review.comment||"")}${o.expert_review.mismatch_with_agent?"（实际根因与 Agent 诊断不一致，已打标）":""}</div>`:""}
+    ${o.knowledge_version?`<div class="notice" style="margin-top:8px">知识版本：${esc(o.knowledge_version)}（审核通过后已进入向量库与图谱）</div>`:""}
+  `;
+}
+
+function openDispatch(){
+  const o=CURRENT; const list=o.dispatch?.recommended||[];
+  document.getElementById("modalBody").innerHTML=`<h3>主管审批派工</h3>
+    <div class="small muted">工单 ${esc(o.workorder_no)} · ${esc(o.fault_type)}。派工前系统已校验资质与备件状态，提交后将创建 EAM 工单。</div>
+    <div class="field"><label>指定维修人员（仅推荐名单可选）</label>
+      <select id="techSel">${list.map((c,i)=>`<option value="${c.technician_id}">${esc(c.name)}（${(c.score*100).toFixed(0)} 分 · 负荷 ${esc(c.current_load)}）</option>`).join("")}</select></div>
+    <div class="field"><label>审批人</label><input id="approver" value="王主管"/></div>
+    ${(o.spares||[]).some(s=>s.stock_status==="SHORTAGE")?'<div class="notice warn">存在缺件：可先派工做检测，但更换作业须等待调拨到货；调拨草稿已生成，未自动提交。</div>':""}
+    <div class="notice warn" style="margin-top:8px">写操作红线：未经主管审批、安全校验未通过或备件状态未知时，系统将拒绝创建 EAM 工单。</div>
+    <div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" onclick="closeModal()">取消</button><button class="btn primary" onclick="doDispatch()">确认派工</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+async function doDispatch(){
+  try{
+    const id=document.getElementById("techSel").value, reviewer=document.getElementById("approver").value;
+    await api("/api/v1/workorders/"+CURRENT.workorder_id+"/dispatch",{method:"POST",headers:{"Content-Type":"application/json","X-Role":"supervisor"},body:JSON.stringify({technician_id:id,reviewer:reviewer,comment:"同意派工"})});
+    closeModal(); toast("派工成功，已创建 EAM 工单"); await selectOrder(CURRENT.workorder_id);
+  }catch(e){toast("派工失败："+e.message);}
+}
+
+function openFeedback(){
+  document.getElementById("modalBody").innerHTML=`<h3>提交维修反馈</h3>
+    <div class="small muted">反馈是知识飞轮的入口，请填写真实现场结论；专家审核通过后才会沉淀知识。</div>
+    <div class="field"><label>实际根因</label><input id="fbCause" value="IGBT 功率模块或驱动板异常"/></div>
+    <div class="field"><label>实际维修步骤（每行一步）</label><textarea id="fbSteps">停电、验电、放电、挂接地线、挂牌上锁
+拆检 IGBT 模块与驱动板
+更换功率模块组件
+恢复送电，空载试运行 30 分钟</textarea></div>
+    <div class="row"><div class="field" style="flex:1"><label>实际工时（h）</label><input id="fbHours" type="number" value="2.5" step="0.5"/></div>
+    <div class="field" style="flex:1"><label>试运行结果</label><input id="fbTrial" value="空载试运行 30 分钟，电流 96A、温度 68℃，正常"/></div></div>
+    <div class="field"><label>现场照片（文件名，逗号分隔）</label><input id="fbPhotos" value="IMG_IGBT_01.jpg, IMG_CABINET_02.jpg"/></div>
+    <div class="field"><label>维修建议</label><input id="fbTip" value="建议每季度清理柜内滤网并复紧动力电缆"/></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">取消</button><button class="btn teal" onclick="doFeedback()">提交反馈</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+async function doFeedback(){
+  try{
+    const body={actual_root_cause:document.getElementById("fbCause").value,
+      actual_steps:document.getElementById("fbSteps").value.split("\n").filter(Boolean),
+      actual_spares:[{part_no:"SP-INV-IGBT-03",qty:1}],
+      actual_hours:parseFloat(document.getElementById("fbHours").value),
+      trial_run_result:document.getElementById("fbTrial").value,
+      photos:document.getElementById("fbPhotos").value.split(",").map(s=>s.trim()).filter(Boolean),
+      technician_feedback:document.getElementById("fbTip").value};
+    await api("/api/v1/workorders/"+CURRENT.workorder_id+"/feedback",{method:"POST",headers:{"Content-Type":"application/json","X-Role":"technician"},body:JSON.stringify(body)});
+    closeModal(); toast("反馈已提交，等待专家审核"); await selectOrder(CURRENT.workorder_id);
+  }catch(e){toast("提交失败："+e.message);}
+}
+
+function openReview(){
+  document.getElementById("modalBody").innerHTML=`<h3>专家审核</h3>
+    <div class="small muted">审核通过后工单关闭，并触发知识发布（去重 → 字段校验 → 快照 → 向量/图谱更新 → 回归测试）。</div>
+    <div class="field"><label>审核结论</label><select id="rvDecision"><option value="approve">通过并归档</option><option value="return">退回重修</option><option value="supplement">要求补充</option><option value="reject">驳回</option></select></div>
+    <div class="field"><label>审核人</label><input id="rvReviewer" value="李专家"/></div>
+    <div class="field"><label>审核意见</label><input id="rvComment" value="根因明确、步骤完整、试运行数据正常，同意归档"/></div>
+    <div class="row" style="justify-content:flex-end"><button class="btn" onclick="closeModal()">取消</button><button class="btn primary" onclick="doReview()">提交审核</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+async function doReview(){
+  try{
+    const body={decision:document.getElementById("rvDecision").value,reviewer:document.getElementById("rvReviewer").value,comment:document.getElementById("rvComment").value};
+    const data=await api("/api/v1/workorders/"+CURRENT.workorder_id+"/review",{method:"POST",headers:{"Content-Type":"application/json","X-Role":"expert"},body:JSON.stringify(body)});
+    closeModal(); toast("审核完成："+(data.knowledge?.status||""));
+    await selectOrder(CURRENT.workorder_id);
+    if(data.knowledge?.status==="PUBLISHED") showKnowledge();
+  }catch(e){toast("审核失败："+e.message);}
+}
+
+function showOrderJson(){
+  const o=CURRENT;
+  document.getElementById("modalBody").innerHTML=`<h3>标准工单 JSON</h3><div class="small muted">六要素：基本信息 / 故障诊断 / 备件 / 派工 / 安全 / 状态工时</div><div class="jsonbox" style="margin-top:10px">${esc(JSON.stringify(o,null,2))}</div><div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+
+async function showTools(){
+  try{
+    const d=await api("/api/v1/tools");
+    document.getElementById("modalBody").innerHTML=`<h3>MCP 工具动态发现</h3>
+      <div class="small muted">${esc(d.server)} · 协议 ${esc(d.protocol)} · 发现 ${d.discovered} 个工具。写操作 requiresApproval=true。</div>
+      <div style="margin-top:10px">${d.tools.map(t=>`<div class="tool"><div class="n">${esc(t.name)} ${t.annotations?.requiresApproval?badge("需审批","bad"):badge("只读","ok")}</div><div class="d">${esc(t.description)}</div><div class="small muted" style="margin-top:4px">参数：${esc(Object.keys(t.inputSchema.properties||{}).join("、"))}</div></div>`).join("")}</div>
+      <div class="field"><label>用自然语言选择工具（MCP 按描述匹配）</label><input id="toolQuery" value="查一下 IGBT 模块在青岛港还有没有库存"/></div>
+      <div class="row"><button class="btn primary" onclick="callTool()">动态选择并调用</button><button class="btn ghost" onclick="showCompare()">与硬编码对比</button></div>
+      <div id="toolResult"></div>`;
+    document.getElementById("modal").classList.add("show");
+  }catch(e){toast(e.message);}
+}
+async function callTool(){
+  try{
+    const q=document.getElementById("toolQuery").value;
+    const d=await api("/api/v1/tools/call",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q})});
+    document.getElementById("toolResult").innerHTML=`<div class="notice ok" style="margin-top:10px">选中工具：${esc(d.selection)}</div><div class="jsonbox" style="margin-top:8px">${esc(JSON.stringify(d.result,null,2))}</div>`;
+  }catch(e){toast(e.message);}
+}
+async function showCompare(){
+  const d=await api("/api/v1/tools/compare");
+  document.getElementById("toolResult").innerHTML=`<div class="notice" style="margin-top:10px">硬编码准确率 ${(d.hardcoded_accuracy*100).toFixed(1)}% · MCP 准确率 ${(d.mcp_accuracy*100).toFixed(1)}%（${d.total} 条用例）<br/>${esc(d.conclusion)}</div>
+    <table style="margin-top:8px"><thead><tr><th>用例</th><th>期望</th><th>硬编码</th><th>MCP</th></tr></thead><tbody>${d.details.map(x=>`<tr><td>${esc(x.query)}</td><td class="small">${esc(x.expected)}</td><td>${x.hardcoded_ok?badge("✓","ok"):badge("✕","bad")}</td><td>${x.mcp_ok?badge("✓","ok"):badge("✕","bad")}</td></tr>`).join("")}</tbody></table>`;
+}
+
+async function showKnowledge(){
+  try{
+    const d=await api("/api/v1/knowledge/versions");
+    document.getElementById("modalBody").innerHTML=`<h3>知识飞轮版本</h3>
+      <div class="small muted">当前版本：${d.current?esc(d.current.version)+" · Commit "+esc(d.current.commit_sha):"暂无"}</div>
+      <table style="margin-top:10px"><thead><tr><th>版本</th><th>Commit SHA</th><th>创建时间</th><th>操作</th></tr></thead><tbody>
+      ${d.versions.map(v=>`<tr><td>${esc(v.version)}</td><td class="small">${esc(v.commit_sha)}</td><td class="small">${esc(v.created_at)}</td><td><button class="btn ghost" onclick="rollback('${v.version}')">回滚</button></td></tr>`).join("")||'<tr><td colspan="4" class="muted">暂无快照，请先完成一条审核通过的工单</td></tr>'}
+      </tbody></table><div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+    document.getElementById("modal").classList.add("show");
+  }catch(e){toast(e.message);}
+}
+async function rollback(v){
+  try{await api("/api/v1/knowledge/rollback/"+v,{method:"POST"});toast("已回滚到 "+v);}
+  catch(e){toast("回滚失败："+e.message);}
+}
+
+async function showERP(){
+  document.getElementById("modalBody").innerHTML=`<h3>ERP 库存查询</h3>
+    <div class="field"><label>物料编码</label><input id="erpPart" value="SP-INV-IGBT-03"/></div>
+    <div class="field"><label>基地</label><select id="erpSite"><option>East_China</option><option>South_China</option><option>Southwest</option></select></div>
+    <div class="row"><button class="btn primary" onclick="doERP()">查询</button></div><div id="erpOut"></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+async function doERP(){
+  try{
+    const d=await api("/api/v1/erp/query",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({part_no:document.getElementById("erpPart").value,site_id:document.getElementById("erpSite").value})});
+    document.getElementById("erpOut").innerHTML=`<div class="jsonbox" style="margin-top:10px">${esc(JSON.stringify(d,null,2))}</div>`;
+  }catch(e){toast(e.message);}
+}
+async function showSecurity(){
+  try{
+    const d=await api("/api/v1/permissions/denied");
+    document.getElementById("modalBody").innerHTML=`<h3>越权与安全审计</h3><div class="small muted">共 ${d.length} 条告警。跨基地访问、越权审批会实时告警。</div>
+      <table style="margin-top:10px"><thead><tr><th>时间</th><th>角色</th><th>动作</th><th>原因</th></tr></thead><tbody>${d.slice(-10).reverse().map(x=>`<tr><td class="small">${esc(x.timestamp)}</td><td>${esc(x.role)}</td><td>${esc(x.action)}</td><td class="small">${esc(x.result)}</td></tr>`).join("")||'<tr><td colspan="4" class="muted">暂无越权记录</td></tr>'}</tbody></table>
+      <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+    document.getElementById("modal").classList.add("show");
+  }catch(e){toast(e.message);}
+}
+async function showEvents(){
+  try{
+    const d=await api("/api/v1/events?limit=30");
+    document.getElementById("modalBody").innerHTML=`<h3>事件总线</h3><div class="small muted">工单事件统一写入 workorder_events.jsonl，供 04 Webhook / 05 Trace 消费。</div>
+      <table style="margin-top:10px"><thead><tr><th>时间</th><th>事件</th><th>工单</th></tr></thead><tbody>${d.map(e=>`<tr><td class="small">${esc(e.timestamp)}</td><td>${esc(e.event_type)}</td><td class="small">${esc(e.workorder_id)}</td></tr>`).join("")||'<tr><td colspan="3" class="muted">暂无事件</td></tr>'}</tbody></table>
+      <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+    document.getElementById("modal").classList.add("show");
+  }catch(e){toast(e.message);}
+}
+
+loadMeta();
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "site": "East_China",
+  "site_name": "山东港口·青岛港",
+  "items": [
+    {"part_no": "SP-INV-IGBT-03", "name": "IGBT 功率模块组件（教学编码）", "unit": "套", "safety_stock": 2,
+     "stocks": {"East_China": {"qty": 0, "bin": null}, "South_China": {"qty": 12, "bin": "A-03-02"}, "Southwest": {"qty": 4, "bin": "B-11-05"}},
+     "eta_days": {"South_China": 1.5, "Southwest": 2.5}, "abc": "A", "data_status": "MOCK"},
+    {"part_no": "SP-FAN-CAB-01", "name": "柜顶轴流风扇 380V Φ120", "unit": "套", "safety_stock": 3,
+     "stocks": {"East_China": {"qty": 6, "bin": "C-02-01"}, "South_China": {"qty": 5, "bin": "A-05-01"}, "Southwest": {"qty": 2, "bin": "B-02-02"}},
+     "eta_days": {"South_China": 1.0, "Southwest": 2.0}, "abc": "C", "data_status": "MOCK"},
+    {"part_no": "SP-FUSE-RT16", "name": "熔断器+熔芯 RT16-32A", "unit": "套", "safety_stock": 4,
+     "stocks": {"East_China": {"qty": 10, "bin": "C-01-04"}, "South_China": {"qty": 8, "bin": "A-01-03"}, "Southwest": {"qty": 6, "bin": "B-01-01"}},
+     "eta_days": {"South_China": 1.0, "Southwest": 2.0}, "abc": "C", "data_status": "MOCK"},
+    {"part_no": "SP-BRK-RES-01", "name": "制动电阻及回路器件（教学编码）", "unit": "套", "safety_stock": 1,
+     "stocks": {"East_China": {"qty": 0, "bin": null}, "South_China": {"qty": 3, "bin": "A-07-01"}, "Southwest": {"qty": 0, "bin": null}},
+     "eta_days": {"South_China": 2.0, "Southwest": 4.0}, "abc": "B", "data_status": "MOCK"},
+    {"part_no": "SP-INV-G120", "name": "变频器 SINAMICS G120 PM240-2 5.5kW", "unit": "台", "safety_stock": 1,
+     "stocks": {"East_China": {"qty": 1, "bin": "D-01-01"}, "South_China": {"qty": 0, "bin": null}, "Southwest": {"qty": 0, "bin": null}},
+     "eta_days": {"South_China": 3.0, "Southwest": 5.0}, "abc": "A", "data_status": "MOCK"},
+    {"part_no": "SP-BEAR-6208", "name": "深沟球轴承 6208-2Z", "unit": "套", "safety_stock": 2,
+     "stocks": {"East_China": {"qty": 4, "bin": "E-03-02"}, "South_China": {"qty": 6, "bin": "A-09-02"}, "Southwest": {"qty": 1, "bin": "B-06-01"}},
+     "eta_days": {"South_China": 1.0, "Southwest": 2.5}, "abc": "B", "data_status": "MOCK"}
+  ]
+}

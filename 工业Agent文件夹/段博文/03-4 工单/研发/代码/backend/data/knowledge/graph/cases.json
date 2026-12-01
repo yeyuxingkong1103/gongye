@@ -1,0 +1,8 @@
+[
+  {
+    "case_id": "CASE-4f78674a",
+    "device_id": "EQ-PORT-CRANE-03",
+    "fault_code": "ERR04",
+    "root_cause": "IGBT 功率模块或驱动板异常"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "meta": {"data_status": "MOCK", "source": "Scada-LTS 离线快照（04 工单复用）"},
+  "devices": {
+    "EQ-PORT-CRANE-03": {
+      "points": [
+        {"xid": "DP_INVERTER_01_CURRENT_A", "name": "主起升变频器输出电流", "value": 168.0, "unit": "A", "quality": "GOOD", "timestamp": "2026-11-27T15:42:05+08:00", "exceeded": true},
+        {"xid": "DP_INVERTER_01_TEMP", "name": "IGBT 散热温度", "value": 82.0, "unit": "℃", "quality": "GOOD", "timestamp": "2026-11-27T15:42:05+08:00", "exceeded": true},
+        {"xid": "DP_BUS_VOLTAGE", "name": "直流母线电压", "value": 702.0, "unit": "V", "quality": "GOOD", "timestamp": "2026-11-27T15:42:05+08:00", "exceeded": false}
+      ],
+      "alarms": [{"code": "ERR04", "message": "主起升变频器加速运行过电流", "level": "CRITICAL", "active": true}]
+    }
+  }
+}

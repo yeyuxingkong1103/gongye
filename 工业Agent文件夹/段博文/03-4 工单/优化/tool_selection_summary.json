@@ -1,0 +1,68 @@
+{
+  "total": 15,
+  "hardcoded_accuracy": 0.9333,
+  "mcp_accuracy": 1.0,
+  "mcp_discovery_trace": [
+    {
+      "step": "discover",
+      "tool_count": 3,
+      "candidates": [
+        {
+          "name": "erp.query_spare_inventory",
+          "score": 3.4
+        },
+        {
+          "name": "scada.query_points",
+          "score": 0.6
+        },
+        {
+          "name": "eam.create_workorder",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "step": "discover",
+      "tool_count": 3,
+      "candidates": [
+        {
+          "name": "erp.query_spare_inventory",
+          "score": 6.8
+        },
+        {
+          "name": "scada.query_points",
+          "score": 1.2
+        },
+        {
+          "name": "eam.create_workorder",
+          "score": 0.6
+        }
+      ]
+    },
+    {
+      "step": "discover",
+      "tool_count": 3,
+      "candidates": [
+        {
+          "name": "erp.query_spare_inventory",
+          "score": 2.4
+        },
+        {
+          "name": "scada.query_points",
+          "score": 0.0
+        },
+        {
+          "name": "eam.create_workorder",
+          "score": 0.0
+        }
+      ]
+    }
+  ],
+  "conclusion": "MCP 通过描述动态发现工具，新增工具无需改路由代码；代价是多一次 tools/list 调用与描述维护成本。",
+  "stdio_protocol_ok": true,
+  "stdio_tools": [
+    "scada.query_points",
+    "erp.query_spare_inventory",
+    "eam.create_workorder"
+  ]
+}

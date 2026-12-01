@@ -1,0 +1,16 @@
+﻿query,expected,hardcoded,mcp,hardcoded_ok,mcp_ok
+主起升变频器 ERR04，IGBT 模块需要换，查一下青岛港还有没有库存,erp.query_spare_inventory,erp.query_spare_inventory,erp.query_spare_inventory,True,True
+帮我查备件 SP-INV-IGBT-03 在华东基地的库存和库位,erp.query_spare_inventory,erp.query_spare_inventory,erp.query_spare_inventory,True,True
+本地缺件的话，跨仓调拨要几天到货,erp.query_spare_inventory,erp.query_spare_inventory,erp.query_spare_inventory,True,True
+门机03号现在实时测点温度是多少，有没有告警,scada.query_points,scada.query_points,scada.query_points,True,True
+读一下 Scada-LTS 的 IGBT 散热温度和输出电流,scada.query_points,scada.query_points,scada.query_points,True,True
+主起升变频器当前的活跃告警是什么,scada.query_points,scada.query_points,scada.query_points,True,True
+备件已到货，帮我创建工单并派给王强,eam.create_workorder,erp.query_spare_inventory,eam.create_workorder,False,True
+主管已经审批了，派工到 EAM 系统,eam.create_workorder,eam.create_workorder,eam.create_workorder,True,True
+把这单派发给有低压电工证的师傅,eam.create_workorder,eam.create_workorder,eam.create_workorder,True,True
+查一下熔断器 RT16 的库存数量,erp.query_spare_inventory,erp.query_spare_inventory,erp.query_spare_inventory,True,True
+母线电压现在多少伏，质量位正常吗,scada.query_points,scada.query_points,scada.query_points,True,True
+缺少备件，生成跨仓调拨草稿,erp.query_spare_inventory,erp.query_spare_inventory,erp.query_spare_inventory,True,True
+维修完成后在 EAM 里建单归档,eam.create_workorder,eam.create_workorder,eam.create_workorder,True,True
+二车间变频器的实时运行电流,scada.query_points,scada.query_points,scada.query_points,True,True
+安全库存线以下了吗，需要补货吗,erp.query_spare_inventory,erp.query_spare_inventory,erp.query_spare_inventory,True,True
