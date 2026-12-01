@@ -2,7 +2,7 @@
  "cases": [
   {
    "case": "E2E_DIAG_TO_WO",
-   "wo_id": "WO-20261130-001",
+   "wo_id": "WO-20261201-001",
    "blocked_unreviewed": true,
    "created": true,
    "idempotent": true,
@@ -33,7 +33,7 @@
    "case": "KNOWLEDGE_FLYWHEEL",
    "denied_before_review": true,
    "sedimented": true,
-   "case_id": "NEWCASE-WO-20261130-001",
+   "case_id": "NEWCASE-WO-20261201-001",
    "snapshot": true,
    "golden_appended": true
   },
@@ -69,5 +69,5 @@
    "DISPATCHED"
   ]
  ],
- "elapsed_s": 9.8
+ "elapsed_s": 12.4
 }

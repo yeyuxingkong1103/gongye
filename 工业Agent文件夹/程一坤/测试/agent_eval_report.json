@@ -3,12 +3,12 @@
  "cases": [
   {
    "case": "ERR04_PORT_CRANE",
-   "session_id": "S-183610-cc16",
+   "session_id": "S-183055-cb8b",
    "schema_ok": true,
    "missing_fields": [],
    "evidence_sources": [
     "Scada-LTS",
-    "工单沉淀/NEWCASE-WO-20261129-004.md",
+    "工单沉淀/NEWCASE-WO-20261130-001.md",
     "故障库/50个故障案例库.md"
    ],
    "loto_first_step_ok": true,
@@ -95,7 +95,7 @@
   },
   {
    "case": "CHECKPOINT_RESUME",
-   "session_id": "S-RESUME-183621",
+   "session_id": "S-RESUME-183108",
    "checkpoint_nodes": 19,
    "resumed_node": "output",
    "output_present": true,
@@ -107,5 +107,5 @@
    "verdict": "PASS"
   }
  ],
- "elapsed_s": 11.2
+ "elapsed_s": 13.1
 }

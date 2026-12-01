@@ -470,3 +470,1118 @@
 {"trace_id": "S-184050-01db", "span_id": "9cf9125d44", "node": "safety", "t_start": 1796035250.7129118, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
 {"trace_id": "S-184050-01db", "span_id": "6443ec4143", "node": "human_review", "t_start": 1796035250.7139118, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
 {"trace_id": "S-184050-01db", "span_id": "8c5764e92c", "node": "output", "t_start": 1796035250.7149117, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182706-272d", "span_id": "cf04f0d728", "node": "input", "t_start": 1796120826.3083487, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182706-272d", "span_id": "ddb5fe1abd", "node": "retrieve", "t_start": 1796120826.3093483, "elapsed_ms": 11409, "status": "ok", "extra": {"n": 3, "ms": 11408}}
+{"trace_id": "S-182706-272d", "span_id": "cc434bdec7", "node": "scada", "t_start": 1796120837.7205632, "elapsed_ms": 10, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182706-272d", "span_id": "bd9c2b494b", "node": "fuse", "t_start": 1796120837.7305846, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182706-272d", "span_id": "0fbfeeec32", "node": "confidence", "t_start": 1796120837.731589, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182706-272d", "span_id": "c403bddf3b", "node": "safety", "t_start": 1796120837.7325883, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182706-272d", "span_id": "5c924c44d3", "node": "human_review", "t_start": 1796120837.7336006, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182706-272d", "span_id": "ac993ddf2c", "node": "output", "t_start": 1796120837.7345889, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182718-ab00", "span_id": "7bf3d02862", "node": "input", "t_start": 1796120838.1314952, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182718-ab00", "span_id": "12a3efb975", "node": "retrieve", "t_start": 1796120838.1324933, "elapsed_ms": 148, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182718-ab00", "span_id": "7b34819233", "node": "scada", "t_start": 1796120838.2823617, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182718-ab00", "span_id": "c9f7d11409", "node": "fuse", "t_start": 1796120838.2878675, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182718-ab00", "span_id": "7d75462d0a", "node": "confidence", "t_start": 1796120838.2888706, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182718-ab00", "span_id": "b255b88f0a", "node": "safety", "t_start": 1796120838.2898707, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182718-ab00", "span_id": "0b1027cf8b", "node": "human_review", "t_start": 1796120838.2898707, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182718-ab00", "span_id": "f0ab7dbd4e", "node": "output", "t_start": 1796120838.2918704, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182718-3fbc", "span_id": "e840ac6fa1", "node": "input", "t_start": 1796120838.35376, "elapsed_ms": 387, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182718-3fbc", "span_id": "d583550a08", "node": "retrieve", "t_start": 1796120838.7414887, "elapsed_ms": 348, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182718-3fbc", "span_id": "37e4659979", "node": "scada", "t_start": 1796120839.0921357, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182718-3fbc", "span_id": "0cab8beb6c", "node": "fuse", "t_start": 1796120839.0966377, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182718-3fbc", "span_id": "0c762ec209", "node": "confidence", "t_start": 1796120839.0976408, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182718-3fbc", "span_id": "87525080da", "node": "safety", "t_start": 1796120839.099143, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182718-3fbc", "span_id": "1d4562d686", "node": "human_review", "t_start": 1796120839.099143, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182718-3fbc", "span_id": "f54a397fa6", "node": "output", "t_start": 1796120839.1001463, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182719-0425", "span_id": "bb4d05684d", "node": "input", "t_start": 1796120839.160198, "elapsed_ms": 208, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182719-0425", "span_id": "1118e4dfa6", "node": "retrieve", "t_start": 1796120839.3694446, "elapsed_ms": 340, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182719-0425", "span_id": "fb42cc6c2d", "node": "scada", "t_start": 1796120839.7116742, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182719-0425", "span_id": "f24be9e086", "node": "fuse", "t_start": 1796120839.7176852, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182719-0425", "span_id": "5cf14dc360", "node": "confidence", "t_start": 1796120839.7186856, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182719-0425", "span_id": "5be29dc7fd", "node": "safety", "t_start": 1796120839.7196882, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182719-0425", "span_id": "b3d29ca301", "node": "human_review", "t_start": 1796120839.7206879, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182719-0425", "span_id": "5d45102f9c", "node": "output", "t_start": 1796120839.7216878, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182719-3408", "span_id": "4fc8f6b933", "node": "input", "t_start": 1796120839.7822812, "elapsed_ms": 247, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182719-3408", "span_id": "28ee1a84f1", "node": "retrieve", "t_start": 1796120840.0309467, "elapsed_ms": 333, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182719-3408", "span_id": "5d7c338f33", "node": "scada", "t_start": 1796120840.3652577, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182719-3408", "span_id": "bbfce5db5d", "node": "fuse", "t_start": 1796120840.369763, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182719-3408", "span_id": "752e0e22dc", "node": "confidence", "t_start": 1796120840.3722675, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182719-3408", "span_id": "74a056343e", "node": "safety", "t_start": 1796120840.3732674, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182719-3408", "span_id": "4ef3f61b61", "node": "human_review", "t_start": 1796120840.3732674, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182719-3408", "span_id": "b12075dda5", "node": "output", "t_start": 1796120840.3742673, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182720-1f63", "span_id": "4c77841dd0", "node": "input", "t_start": 1796120840.433834, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-1f63", "span_id": "a42e6a019e", "node": "retrieve", "t_start": 1796120840.433834, "elapsed_ms": 152, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182720-1f63", "span_id": "7dc57523a5", "node": "scada", "t_start": 1796120840.588703, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182720-1f63", "span_id": "c99f8da9fb", "node": "fuse", "t_start": 1796120840.593701, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182720-1f63", "span_id": "aa6a18b440", "node": "confidence", "t_start": 1796120840.5952034, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-1f63", "span_id": "7a2e80998d", "node": "safety", "t_start": 1796120840.5962055, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-1f63", "span_id": "b410921547", "node": "human_review", "t_start": 1796120840.5972085, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182720-1f63", "span_id": "afb6c7167a", "node": "output", "t_start": 1796120840.5982087, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182720-847c", "span_id": "75367b2535", "node": "input", "t_start": 1796120840.67029, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-d175", "span_id": "2d44facb4b", "node": "input", "t_start": 1796120840.6777961, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-d32a", "span_id": "eee910157d", "node": "input", "t_start": 1796120840.6777961, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-847c", "span_id": "64e07332df", "node": "retrieve", "t_start": 1796120840.6767926, "elapsed_ms": 4, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182720-d32a", "span_id": "d9a0ea0b9f", "node": "retrieve", "t_start": 1796120840.6797988, "elapsed_ms": 2, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182720-d175", "span_id": "8581487c42", "node": "retrieve", "t_start": 1796120840.6787987, "elapsed_ms": 3, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182720-847c", "span_id": "d90e271aa8", "node": "scada", "t_start": 1796120840.6807988, "elapsed_ms": 7, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182720-847c", "span_id": "7967af7b0f", "node": "fuse", "t_start": 1796120840.6893096, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182720-847c", "span_id": "9a0ffa316f", "node": "confidence", "t_start": 1796120840.6903079, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-d32a", "span_id": "f13504c478", "node": "scada", "t_start": 1796120840.6827984, "elapsed_ms": 7, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182720-847c", "span_id": "8fd9291811", "node": "safety", "t_start": 1796120840.6913075, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-d32a", "span_id": "4fc0c09c80", "node": "fuse", "t_start": 1796120840.6923077, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182720-847c", "span_id": "9eb8a880a3", "node": "human_review", "t_start": 1796120840.6943078, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182720-d32a", "span_id": "f2a7c89822", "node": "confidence", "t_start": 1796120840.6943078, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-847c", "span_id": "03409be31e", "node": "output", "t_start": 1796120840.6963077, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182720-d32a", "span_id": "9c1444bb6c", "node": "safety", "t_start": 1796120840.69681, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-d175", "span_id": "8df1d0727e", "node": "scada", "t_start": 1796120840.6847987, "elapsed_ms": 17, "status": "ok", "extra": "8 测点 / ['MOCK'] / 1ms"}
+{"trace_id": "S-182720-d175", "span_id": "1edc2792d3", "node": "fuse", "t_start": 1796120840.7033193, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182720-d175", "span_id": "c7157de482", "node": "confidence", "t_start": 1796120840.7043192, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-d175", "span_id": "932b80768c", "node": "safety", "t_start": 1796120840.7063196, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-d175", "span_id": "c1b17abab4", "node": "human_review", "t_start": 1796120840.7068224, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182720-d175", "span_id": "959cb783d9", "node": "output", "t_start": 1796120840.707826, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182720-61c2", "span_id": "dba8a68d8f", "node": "input", "t_start": 1796120840.7871144, "elapsed_ms": 254, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-61c2", "span_id": "c9ea2a5812", "node": "retrieve", "t_start": 1796120841.0428295, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182720-61c2", "span_id": "84a1cc5016", "node": "scada", "t_start": 1796120841.0446107, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182720-61c2", "span_id": "4cb3896b16", "node": "fuse", "t_start": 1796120841.0494132, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182720-61c2", "span_id": "07c44f815a", "node": "confidence", "t_start": 1796120841.0499427, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-61c2", "span_id": "2e65951e0d", "node": "safety", "t_start": 1796120841.0505285, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-61c2", "span_id": "4c64b58171", "node": "human_review", "t_start": 1796120841.052116, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182720-61c2", "span_id": "f8c4aae37d", "node": "output", "t_start": 1796120841.052688, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182720-931a", "span_id": "73e9efa22c", "node": "input", "t_start": 1796120840.7881145, "elapsed_ms": 484, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-931a", "span_id": "e63c3e8cf2", "node": "retrieve", "t_start": 1796120841.2741184, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182720-931a", "span_id": "e6fcda502c", "node": "scada", "t_start": 1796120841.2752051, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182720-931a", "span_id": "e0ef48f37a", "node": "fuse", "t_start": 1796120841.2814534, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182720-931a", "span_id": "6e1eb6794e", "node": "confidence", "t_start": 1796120841.2820556, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-931a", "span_id": "0b14c7fa20", "node": "safety", "t_start": 1796120841.2836428, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-931a", "span_id": "34f08d3371", "node": "human_review", "t_start": 1796120841.2846816, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182720-931a", "span_id": "c1b059b087", "node": "output", "t_start": 1796120841.2852237, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182720-3376", "span_id": "0142815b78", "node": "input", "t_start": 1796120840.7881145, "elapsed_ms": 716, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182720-3376", "span_id": "72ce4c6c51", "node": "retrieve", "t_start": 1796120841.5062976, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182720-3376", "span_id": "959f58f57c", "node": "scada", "t_start": 1796120841.5074139, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182720-3376", "span_id": "1da590dc1c", "node": "fuse", "t_start": 1796120841.51166, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182720-3376", "span_id": "369634cfae", "node": "confidence", "t_start": 1796120841.51166, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182720-3376", "span_id": "f476c2b5c8", "node": "safety", "t_start": 1796120841.5126793, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182720-3376", "span_id": "71a616ad1d", "node": "human_review", "t_start": 1796120841.5126793, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182720-3376", "span_id": "13112eff48", "node": "output", "t_start": 1796120841.5126793, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182721-9017", "span_id": "e6592c5937", "node": "input", "t_start": 1796120841.1190357, "elapsed_ms": 583, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182721-9017", "span_id": "79f76101e8", "node": "retrieve", "t_start": 1796120841.7026744, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182721-9017", "span_id": "a9ac9c7ff3", "node": "scada", "t_start": 1796120841.7049203, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182721-9017", "span_id": "c1b638190f", "node": "fuse", "t_start": 1796120841.7101264, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182721-9017", "span_id": "59b0553a01", "node": "confidence", "t_start": 1796120841.7106652, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182721-9017", "span_id": "7392b9a085", "node": "safety", "t_start": 1796120841.7119126, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182721-9017", "span_id": "57ef43ff1e", "node": "human_review", "t_start": 1796120841.7125943, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182721-9017", "span_id": "7803fa287f", "node": "output", "t_start": 1796120841.7132711, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182721-a2d2", "span_id": "65134a2147", "node": "input", "t_start": 1796120841.3517816, "elapsed_ms": 558, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182721-a2d2", "span_id": "270d3595ea", "node": "retrieve", "t_start": 1796120841.9112144, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182721-a2d2", "span_id": "79eb85b6e7", "node": "scada", "t_start": 1796120841.9129186, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182721-a2d2", "span_id": "f7c91e4530", "node": "fuse", "t_start": 1796120841.9177985, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182721-a2d2", "span_id": "c50e50ca57", "node": "confidence", "t_start": 1796120841.9189312, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182721-a2d2", "span_id": "6d2cdf1261", "node": "safety", "t_start": 1796120841.9199827, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182721-a2d2", "span_id": "52ca26f401", "node": "human_review", "t_start": 1796120841.9205012, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182721-a2d2", "span_id": "da5e5f49ee", "node": "output", "t_start": 1796120841.9215431, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182721-66ae", "span_id": "bd56ed8124", "node": "input", "t_start": 1796120841.5860672, "elapsed_ms": 526, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182721-66ae", "span_id": "446a3816ea", "node": "retrieve", "t_start": 1796120842.1130307, "elapsed_ms": 2, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182721-66ae", "span_id": "616d1a0f7b", "node": "scada", "t_start": 1796120842.116142, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182721-66ae", "span_id": "3da8043e68", "node": "fuse", "t_start": 1796120842.1205544, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182721-66ae", "span_id": "0dc237dad3", "node": "confidence", "t_start": 1796120842.12212, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182721-66ae", "span_id": "15d792cc3d", "node": "safety", "t_start": 1796120842.1232574, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182721-66ae", "span_id": "ff9543ce26", "node": "human_review", "t_start": 1796120842.1237805, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182721-66ae", "span_id": "57f230f65a", "node": "output", "t_start": 1796120842.1243007, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182721-df9d", "span_id": "74f8eed9d8", "node": "input", "t_start": 1796120841.77232, "elapsed_ms": 588, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182721-df9d", "span_id": "361add76a9", "node": "retrieve", "t_start": 1796120842.361035, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182721-df9d", "span_id": "68fce47dd8", "node": "scada", "t_start": 1796120842.363403, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182721-df9d", "span_id": "ac66731110", "node": "fuse", "t_start": 1796120842.3675106, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182721-df9d", "span_id": "2777523ca9", "node": "confidence", "t_start": 1796120842.369048, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182721-df9d", "span_id": "5b787617bd", "node": "safety", "t_start": 1796120842.369048, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182721-df9d", "span_id": "6a8309845f", "node": "human_review", "t_start": 1796120842.370053, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182721-df9d", "span_id": "b799475e88", "node": "output", "t_start": 1796120842.3705568, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-635b", "span_id": "c9c571ef76", "node": "input", "t_start": 1796120842.4388795, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-635b", "span_id": "738e8149fd", "node": "retrieve", "t_start": 1796120842.4388795, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182722-635b", "span_id": "2be524a459", "node": "scada", "t_start": 1796120842.4408782, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-635b", "span_id": "b3ab589aa5", "node": "fuse", "t_start": 1796120842.4438796, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182722-635b", "span_id": "51d02df079", "node": "confidence", "t_start": 1796120842.4448795, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182722-635b", "span_id": "e90881d917", "node": "safety", "t_start": 1796120842.4448795, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-635b", "span_id": "8c6a313408", "node": "human_review", "t_start": 1796120842.4448795, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-635b", "span_id": "35be9bdaaa", "node": "output", "t_start": 1796120842.446383, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182721-b7d6", "span_id": "76d4f09b8d", "node": "input", "t_start": 1796120841.9895082, "elapsed_ms": 584, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182721-b7d6", "span_id": "f94a8484d5", "node": "retrieve", "t_start": 1796120842.5743546, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182721-b7d6", "span_id": "e25fc763f9", "node": "scada", "t_start": 1796120842.5769565, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182721-b7d6", "span_id": "25aec30c0a", "node": "fuse", "t_start": 1796120842.580825, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182721-b7d6", "span_id": "4fda56805c", "node": "confidence", "t_start": 1796120842.5820599, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182721-b7d6", "span_id": "6fba6a8e14", "node": "safety", "t_start": 1796120842.5826247, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182721-b7d6", "span_id": "02a43d6c85", "node": "human_review", "t_start": 1796120842.5831327, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182721-b7d6", "span_id": "c06459f8f0", "node": "output", "t_start": 1796120842.5837178, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-6224", "span_id": "d8aef43045", "node": "input", "t_start": 1796120842.6545165, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-6224", "span_id": "5c8b730d20", "node": "retrieve", "t_start": 1796120842.656114, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182722-6224", "span_id": "3e5b3ebbc3", "node": "scada", "t_start": 1796120842.6581192, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-6224", "span_id": "a017ec0317", "node": "fuse", "t_start": 1796120842.6618497, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182722-6224", "span_id": "148ea887c6", "node": "confidence", "t_start": 1796120842.6628492, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182722-6224", "span_id": "cafbc9b265", "node": "safety", "t_start": 1796120842.6628492, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-6224", "span_id": "a445b1df7e", "node": "human_review", "t_start": 1796120842.66385, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-6224", "span_id": "59e23aa4dc", "node": "output", "t_start": 1796120842.6648502, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-3d85", "span_id": "5e3061d14b", "node": "input", "t_start": 1796120842.190033, "elapsed_ms": 596, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-3d85", "span_id": "2a8a2c5a0b", "node": "retrieve", "t_start": 1796120842.7874315, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182722-3d85", "span_id": "ba32447b19", "node": "scada", "t_start": 1796120842.7899003, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-3d85", "span_id": "9922c9e301", "node": "fuse", "t_start": 1796120842.7947202, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182722-3d85", "span_id": "9adb3946e6", "node": "confidence", "t_start": 1796120842.7957697, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182722-3d85", "span_id": "3a4eddb334", "node": "safety", "t_start": 1796120842.7968192, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-3d85", "span_id": "e1dde3d0aa", "node": "human_review", "t_start": 1796120842.7978985, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-3d85", "span_id": "886bd4e705", "node": "output", "t_start": 1796120842.7984254, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-3c85", "span_id": "94fc3cd8ec", "node": "input", "t_start": 1796120842.871537, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-3c85", "span_id": "2fd47995b0", "node": "retrieve", "t_start": 1796120842.871537, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182722-3c85", "span_id": "19b2b6f1f4", "node": "scada", "t_start": 1796120842.873537, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-3c85", "span_id": "2f811bb054", "node": "fuse", "t_start": 1796120842.8760393, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182722-3c85", "span_id": "389178afba", "node": "confidence", "t_start": 1796120842.8770416, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182722-3c85", "span_id": "be69ca7440", "node": "safety", "t_start": 1796120842.8780415, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-3c85", "span_id": "e1bf05faff", "node": "human_review", "t_start": 1796120842.8780415, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-3c85", "span_id": "a4bfde48a5", "node": "output", "t_start": 1796120842.879044, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-9675", "span_id": "27402270e9", "node": "input", "t_start": 1796120842.5170593, "elapsed_ms": 1069, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-0c9c", "span_id": "fb49a67cc7", "node": "input", "t_start": 1796120842.7322333, "elapsed_ms": 1354, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-0c8e", "span_id": "73d82b60ef", "node": "input", "t_start": 1796120842.9507139, "elapsed_ms": 1639, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182722-9675", "span_id": "33e13472e1", "node": "retrieve", "t_start": 1796120843.5873647, "elapsed_ms": 1618, "status": "ok", "extra": {"n": 3, "ms": 150}}
+{"trace_id": "S-182722-9675", "span_id": "cb9dcc55dc", "node": "scada", "t_start": 1796120845.207299, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-9675", "span_id": "00092ffdee", "node": "fuse", "t_start": 1796120845.2138083, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182722-9675", "span_id": "a628e6f26c", "node": "confidence", "t_start": 1796120845.2148075, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182722-9675", "span_id": "6adb194173", "node": "safety", "t_start": 1796120845.2163098, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-9675", "span_id": "78d25d20e3", "node": "human_review", "t_start": 1796120845.2163098, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-9675", "span_id": "5900ba7c89", "node": "output", "t_start": 1796120845.2183127, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182725-a05c", "span_id": "9f09fcb963", "node": "input", "t_start": 1796120845.2784853, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182725-a05c", "span_id": "4c3e634cf4", "node": "retrieve", "t_start": 1796120845.279488, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182725-a05c", "span_id": "8fd4bd4f42", "node": "scada", "t_start": 1796120845.2814884, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182725-a05c", "span_id": "0793b8fbd7", "node": "fuse", "t_start": 1796120845.286991, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182725-a05c", "span_id": "3023090e90", "node": "confidence", "t_start": 1796120845.287994, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182725-a05c", "span_id": "03dd08a768", "node": "safety", "t_start": 1796120845.2889965, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182725-a05c", "span_id": "c61ed59680", "node": "human_review", "t_start": 1796120845.2899456, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182725-a05c", "span_id": "8fb81811c3", "node": "output", "t_start": 1796120845.2904513, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-0c9c", "span_id": "5fba6f60cb", "node": "retrieve", "t_start": 1796120844.0870423, "elapsed_ms": 1584, "status": "ok", "extra": {"n": 3, "ms": 139}}
+{"trace_id": "S-182722-0c9c", "span_id": "f252ee544f", "node": "scada", "t_start": 1796120845.673035, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-0c9c", "span_id": "2dfc0ddb80", "node": "fuse", "t_start": 1796120845.678646, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182722-0c9c", "span_id": "7a8d11db2f", "node": "confidence", "t_start": 1796120845.680649, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182722-0c9c", "span_id": "c1919745b9", "node": "safety", "t_start": 1796120845.6816502, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-0c9c", "span_id": "662cc3254c", "node": "human_review", "t_start": 1796120845.6816502, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-0c9c", "span_id": "6bb0a4dfbe", "node": "output", "t_start": 1796120845.6826587, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182725-c0e1", "span_id": "1c32d58ba9", "node": "input", "t_start": 1796120845.7466667, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182725-c0e1", "span_id": "b0e399167b", "node": "retrieve", "t_start": 1796120845.7476711, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182725-c0e1", "span_id": "e088f41908", "node": "scada", "t_start": 1796120845.749678, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182725-c0e1", "span_id": "25a6c25117", "node": "fuse", "t_start": 1796120845.754673, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182725-c0e1", "span_id": "fa1cee9d64", "node": "confidence", "t_start": 1796120845.754673, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182725-c0e1", "span_id": "f8dfaff6a1", "node": "safety", "t_start": 1796120845.7571833, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182725-c0e1", "span_id": "cec95c678a", "node": "human_review", "t_start": 1796120845.758235, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182725-c0e1", "span_id": "bde20e2183", "node": "output", "t_start": 1796120845.7592347, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182722-0c8e", "span_id": "1780f385f1", "node": "retrieve", "t_start": 1796120844.590758, "elapsed_ms": 1552, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182722-0c8e", "span_id": "94634c3790", "node": "scada", "t_start": 1796120846.1462128, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182722-0c8e", "span_id": "e7bf80092a", "node": "fuse", "t_start": 1796120846.1517208, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182722-0c8e", "span_id": "516acf3814", "node": "confidence", "t_start": 1796120846.1527138, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182722-0c8e", "span_id": "dbfcdd5416", "node": "safety", "t_start": 1796120846.1537166, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182722-0c8e", "span_id": "4f26a5daa4", "node": "human_review", "t_start": 1796120846.1547167, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182722-0c8e", "span_id": "72367f048d", "node": "output", "t_start": 1796120846.1577237, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182726-77e5", "span_id": "550ee79fc3", "node": "input", "t_start": 1796120846.226405, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-77e5", "span_id": "a82010d4fe", "node": "retrieve", "t_start": 1796120846.2269068, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182725-4e39", "span_id": "2e2eec928b", "node": "input", "t_start": 1796120845.3551474, "elapsed_ms": 878, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-77e5", "span_id": "336401adaf", "node": "scada", "t_start": 1796120846.2289116, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182726-77e5", "span_id": "37f828ccfa", "node": "fuse", "t_start": 1796120846.2356126, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182726-77e5", "span_id": "40e4c94ebc", "node": "confidence", "t_start": 1796120846.2366776, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182725-4e39", "span_id": "0fd1f2d14b", "node": "retrieve", "t_start": 1796120846.2339842, "elapsed_ms": 3, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182726-77e5", "span_id": "6a185ecbe5", "node": "safety", "t_start": 1796120846.2377887, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182726-77e5", "span_id": "22e64e4d4a", "node": "human_review", "t_start": 1796120846.2399268, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182726-77e5", "span_id": "f3cb61e225", "node": "output", "t_start": 1796120846.2409573, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182725-4e39", "span_id": "8312bc4537", "node": "scada", "t_start": 1796120846.2394087, "elapsed_ms": 6, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182725-4e39", "span_id": "c78b8e40c0", "node": "fuse", "t_start": 1796120846.2471926, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182725-4e39", "span_id": "aea890fffc", "node": "confidence", "t_start": 1796120846.2481925, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182725-4e39", "span_id": "402b87b72d", "node": "safety", "t_start": 1796120846.2486942, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182725-4e39", "span_id": "dd2854bc38", "node": "human_review", "t_start": 1796120846.2496972, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182725-4e39", "span_id": "829598fd40", "node": "output", "t_start": 1796120846.2506971, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182725-cc74", "span_id": "ccb14bc7cb", "node": "input", "t_start": 1796120845.825358, "elapsed_ms": 631, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182725-cc74", "span_id": "9eaf626208", "node": "retrieve", "t_start": 1796120846.4574945, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182725-cc74", "span_id": "a36e0161de", "node": "scada", "t_start": 1796120846.4593465, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182725-cc74", "span_id": "4b35414899", "node": "fuse", "t_start": 1796120846.4625647, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182725-cc74", "span_id": "fe9f1fc42c", "node": "confidence", "t_start": 1796120846.4645672, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182725-cc74", "span_id": "aad0407167", "node": "safety", "t_start": 1796120846.465201, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182725-cc74", "span_id": "6b6f2a4e9a", "node": "human_review", "t_start": 1796120846.4658463, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182725-cc74", "span_id": "2d93975691", "node": "output", "t_start": 1796120846.4663558, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182726-bd7a", "span_id": "60a6022ecd", "node": "input", "t_start": 1796120846.3222685, "elapsed_ms": 328, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-bd7a", "span_id": "a3ca16bba8", "node": "retrieve", "t_start": 1796120846.6519914, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182726-bd7a", "span_id": "6522817d6b", "node": "scada", "t_start": 1796120846.653101, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182726-bd7a", "span_id": "d70542f653", "node": "fuse", "t_start": 1796120846.6567621, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182726-bd7a", "span_id": "01b4b3da5a", "node": "confidence", "t_start": 1796120846.6577663, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182726-bd7a", "span_id": "670d4fe736", "node": "safety", "t_start": 1796120846.6582708, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182726-bd7a", "span_id": "0704c10ae1", "node": "human_review", "t_start": 1796120846.659571, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182726-bd7a", "span_id": "ad8b39fa29", "node": "output", "t_start": 1796120846.659571, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182726-ce0c", "span_id": "23e5bc892f", "node": "input", "t_start": 1796120846.323269, "elapsed_ms": 561, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-ce0c", "span_id": "b067280348", "node": "retrieve", "t_start": 1796120846.8864233, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182726-ce0c", "span_id": "3f4723b126", "node": "scada", "t_start": 1796120846.8874285, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182726-ce0c", "span_id": "4f5eec7968", "node": "fuse", "t_start": 1796120846.891991, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182726-ce0c", "span_id": "f605ab9e86", "node": "confidence", "t_start": 1796120846.8927207, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182726-ce0c", "span_id": "9b98a281f2", "node": "safety", "t_start": 1796120846.893726, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182726-ce0c", "span_id": "63292f31c2", "node": "human_review", "t_start": 1796120846.8942606, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182726-ce0c", "span_id": "6486eaf5cf", "node": "output", "t_start": 1796120846.8952646, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182726-eea5", "span_id": "3ac0f53e05", "node": "input", "t_start": 1796120846.537744, "elapsed_ms": 551, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-eea5", "span_id": "5306a7aadc", "node": "retrieve", "t_start": 1796120847.0901442, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182726-eea5", "span_id": "582fea5645", "node": "scada", "t_start": 1796120847.0918288, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182726-eea5", "span_id": "086c1ad7c5", "node": "fuse", "t_start": 1796120847.0962694, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182726-eea5", "span_id": "4ef966c4ed", "node": "confidence", "t_start": 1796120847.0973108, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182726-eea5", "span_id": "c3a2395862", "node": "safety", "t_start": 1796120847.0995495, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182726-eea5", "span_id": "1f8aece954", "node": "human_review", "t_start": 1796120847.1000695, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182726-eea5", "span_id": "b089b1b807", "node": "output", "t_start": 1796120847.1011045, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182726-bf8a", "span_id": "1dd84bb3d7", "node": "input", "t_start": 1796120846.7208407, "elapsed_ms": 603, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-bf8a", "span_id": "e398216e9c", "node": "retrieve", "t_start": 1796120847.3254623, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182726-bf8a", "span_id": "b8031afe91", "node": "scada", "t_start": 1796120847.3276808, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182726-bf8a", "span_id": "d4f9f59ae8", "node": "fuse", "t_start": 1796120847.330763, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182726-bf8a", "span_id": "4861456c03", "node": "confidence", "t_start": 1796120847.330763, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182726-bf8a", "span_id": "068da6ee46", "node": "safety", "t_start": 1796120847.3322673, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182726-bf8a", "span_id": "b56aa37a0f", "node": "human_review", "t_start": 1796120847.3332717, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182726-bf8a", "span_id": "0c3f0645ac", "node": "output", "t_start": 1796120847.3332717, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182727-3476", "span_id": "b1245438d2", "node": "input", "t_start": 1796120847.403722, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182727-3476", "span_id": "22779d3157", "node": "retrieve", "t_start": 1796120847.4047215, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182727-3476", "span_id": "fa282d96f5", "node": "scada", "t_start": 1796120847.4062235, "elapsed_ms": 25, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182727-3476", "span_id": "20cbda531d", "node": "fuse", "t_start": 1796120847.4319947, "elapsed_ms": 1, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182727-3476", "span_id": "9ab9c4098b", "node": "confidence", "t_start": 1796120847.4329948, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182727-3476", "span_id": "3d8bc05177", "node": "safety", "t_start": 1796120847.4339945, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182727-3476", "span_id": "21f3df8632", "node": "human_review", "t_start": 1796120847.4339945, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182727-3476", "span_id": "7b7b0a206d", "node": "output", "t_start": 1796120847.4354959, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182726-1fb4", "span_id": "ddc72c1400", "node": "input", "t_start": 1796120846.9578135, "elapsed_ms": 559, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182726-1fb4", "span_id": "f0d3854c2a", "node": "retrieve", "t_start": 1796120847.5175457, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182726-1fb4", "span_id": "9272b73d63", "node": "scada", "t_start": 1796120847.5191622, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182726-1fb4", "span_id": "fcbcb4ac6c", "node": "fuse", "t_start": 1796120847.5249672, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182726-1fb4", "span_id": "9abd85433b", "node": "confidence", "t_start": 1796120847.5254958, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182726-1fb4", "span_id": "057ad8eda4", "node": "safety", "t_start": 1796120847.5265286, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182726-1fb4", "span_id": "e300b0e40e", "node": "human_review", "t_start": 1796120847.5272462, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182726-1fb4", "span_id": "07fb29d220", "node": "output", "t_start": 1796120847.5277686, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182727-848a", "span_id": "e823a439a3", "node": "input", "t_start": 1796120847.1705003, "elapsed_ms": 580, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182727-848a", "span_id": "cfde889f26", "node": "retrieve", "t_start": 1796120847.7519386, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182727-848a", "span_id": "7f947024c9", "node": "scada", "t_start": 1796120847.7533302, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182727-848a", "span_id": "86ac9c8169", "node": "fuse", "t_start": 1796120847.757469, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182727-848a", "span_id": "ee36b7768d", "node": "confidence", "t_start": 1796120847.7580965, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182727-848a", "span_id": "c3c595cc54", "node": "safety", "t_start": 1796120847.7593305, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182727-848a", "span_id": "ddc4bcee78", "node": "human_review", "t_start": 1796120847.7599442, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182727-848a", "span_id": "3cd8a9c65a", "node": "output", "t_start": 1796120847.7610612, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182727-68f6", "span_id": "e1f7148624", "node": "input", "t_start": 1796120847.4976022, "elapsed_ms": 1009, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182727-68f6", "span_id": "b75e21aa44", "node": "retrieve", "t_start": 1796120848.5084639, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182727-68f6", "span_id": "359cac4904", "node": "scada", "t_start": 1796120848.5107381, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 1ms"}
+{"trace_id": "S-182727-68f6", "span_id": "5f36f5b2d3", "node": "fuse", "t_start": 1796120848.5151098, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182727-68f6", "span_id": "f5bb95eb19", "node": "confidence", "t_start": 1796120848.5161164, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182727-68f6", "span_id": "ffedb49c0c", "node": "safety", "t_start": 1796120848.5166197, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182727-68f6", "span_id": "1060bf691f", "node": "human_review", "t_start": 1796120848.5166197, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182727-68f6", "span_id": "b7ba9c9e5c", "node": "output", "t_start": 1796120848.5186853, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182727-564f", "span_id": "8371e09ff4", "node": "input", "t_start": 1796120847.5898764, "elapsed_ms": 1150, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182727-564f", "span_id": "5694afa3f9", "node": "retrieve", "t_start": 1796120848.741545, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182727-564f", "span_id": "c007697a35", "node": "scada", "t_start": 1796120848.7439053, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182727-564f", "span_id": "7bc9cfe549", "node": "fuse", "t_start": 1796120848.7480125, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182727-564f", "span_id": "46b964fb31", "node": "confidence", "t_start": 1796120848.7491386, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182727-564f", "span_id": "40250a75cc", "node": "safety", "t_start": 1796120848.7502003, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182727-564f", "span_id": "fc4b2b8987", "node": "human_review", "t_start": 1796120848.7507448, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182727-564f", "span_id": "3d17ad27d5", "node": "output", "t_start": 1796120848.7518728, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-b293", "span_id": "0cf08c2be5", "node": "input", "t_start": 1796120848.8170297, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-ed0c", "span_id": "891c5c1344", "node": "input", "t_start": 1796120848.8170297, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-1280", "span_id": "9180a37e76", "node": "input", "t_start": 1796120848.818026, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-89f4", "span_id": "1c1df7aacc", "node": "input", "t_start": 1796120848.8245828, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-de6f", "span_id": "5954ee057a", "node": "input", "t_start": 1796120848.8245828, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-e88f", "span_id": "4d1708f4d5", "node": "input", "t_start": 1796120848.8260913, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-1280", "span_id": "419e4cac2c", "node": "retrieve", "t_start": 1796120848.8245828, "elapsed_ms": 3, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182728-ed0c", "span_id": "16d35ce68a", "node": "retrieve", "t_start": 1796120848.8235495, "elapsed_ms": 4, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182728-b293", "span_id": "00ae12095c", "node": "retrieve", "t_start": 1796120848.8235495, "elapsed_ms": 5, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182728-89f4", "span_id": "2b495573f1", "node": "retrieve", "t_start": 1796120848.8271098, "elapsed_ms": 3, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182728-de6f", "span_id": "5276b1728f", "node": "retrieve", "t_start": 1796120848.8281083, "elapsed_ms": 3, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182728-e88f", "span_id": "6bc355a893", "node": "retrieve", "t_start": 1796120848.8281083, "elapsed_ms": 5, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182728-ed0c", "span_id": "bce1f405aa", "node": "scada", "t_start": 1796120848.830104, "elapsed_ms": 8, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-ed0c", "span_id": "18219428ef", "node": "fuse", "t_start": 1796120848.8391807, "elapsed_ms": 1, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182728-ed0c", "span_id": "c8a8ae292e", "node": "confidence", "t_start": 1796120848.8401816, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-ed0c", "span_id": "a270c18eb9", "node": "safety", "t_start": 1796120848.8411963, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-ed0c", "span_id": "4b3e0e8399", "node": "human_review", "t_start": 1796120848.8421881, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-ed0c", "span_id": "77cf4ec06b", "node": "output", "t_start": 1796120848.8421881, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-b293", "span_id": "242f021c62", "node": "scada", "t_start": 1796120848.831099, "elapsed_ms": 11, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-b293", "span_id": "2b5903dc5e", "node": "fuse", "t_start": 1796120848.8436964, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182728-1280", "span_id": "ea5db4d284", "node": "scada", "t_start": 1796120848.8291044, "elapsed_ms": 14, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-b293", "span_id": "43ec38232a", "node": "confidence", "t_start": 1796120848.8447146, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-1280", "span_id": "e7ec3f21fe", "node": "fuse", "t_start": 1796120848.8447146, "elapsed_ms": 1, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182728-b293", "span_id": "d326dec336", "node": "safety", "t_start": 1796120848.8472433, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-de6f", "span_id": "9f3e689e8a", "node": "scada", "t_start": 1796120848.8331044, "elapsed_ms": 15, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-1280", "span_id": "3d563cb2da", "node": "confidence", "t_start": 1796120848.8482585, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-89f4", "span_id": "0a63d70957", "node": "scada", "t_start": 1796120848.832097, "elapsed_ms": 17, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-b293", "span_id": "65dc4d6555", "node": "human_review", "t_start": 1796120848.850249, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-e88f", "span_id": "76f39f28c5", "node": "scada", "t_start": 1796120848.8341055, "elapsed_ms": 16, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-de6f", "span_id": "68d4e42e3d", "node": "fuse", "t_start": 1796120848.8512423, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182728-1280", "span_id": "f99162a103", "node": "safety", "t_start": 1796120848.8512423, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-89f4", "span_id": "fde82eeae7", "node": "fuse", "t_start": 1796120848.85325, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182728-b293", "span_id": "66dfb8e132", "node": "output", "t_start": 1796120848.85325, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-e88f", "span_id": "fe701281f6", "node": "fuse", "t_start": 1796120848.8542626, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182728-de6f", "span_id": "5de4b36d5d", "node": "confidence", "t_start": 1796120848.8542626, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-1280", "span_id": "7dd8985069", "node": "human_review", "t_start": 1796120848.8542626, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-de6f", "span_id": "1eb7c129b3", "node": "safety", "t_start": 1796120848.85677, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-1280", "span_id": "c66dc8938a", "node": "output", "t_start": 1796120848.8577754, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-89f4", "span_id": "a999dbbc94", "node": "safety", "t_start": 1796120848.8587728, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-e88f", "span_id": "1080d68062", "node": "safety", "t_start": 1796120848.8592958, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-89f4", "span_id": "61f5819c1d", "node": "human_review", "t_start": 1796120848.8623, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-e88f", "span_id": "16d4ed57c6", "node": "human_review", "t_start": 1796120848.8623, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-de6f", "span_id": "4b1ec90842", "node": "output", "t_start": 1796120848.8623, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-89f4", "span_id": "b6b7768f6f", "node": "output", "t_start": 1796120848.8648274, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-e88f", "span_id": "dffefac0ac", "node": "output", "t_start": 1796120848.8648274, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-d8de", "span_id": "a02543fc5b", "node": "input", "t_start": 1796120848.9025621, "elapsed_ms": 244, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-d8de", "span_id": "c77d7715d2", "node": "retrieve", "t_start": 1796120849.1470287, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182728-d8de", "span_id": "43c72fb949", "node": "scada", "t_start": 1796120849.149556, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-d8de", "span_id": "8ae5328113", "node": "fuse", "t_start": 1796120849.1531875, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182728-d8de", "span_id": "adb08cd7e2", "node": "confidence", "t_start": 1796120849.1549387, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-d8de", "span_id": "efa6443e7d", "node": "safety", "t_start": 1796120849.1554592, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-d8de", "span_id": "e07dd44419", "node": "human_review", "t_start": 1796120849.1562908, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-d8de", "span_id": "9ef04be740", "node": "output", "t_start": 1796120849.1574225, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-2d2a", "span_id": "d6f463c230", "node": "input", "t_start": 1796120848.9463406, "elapsed_ms": 426, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-2d2a", "span_id": "12a116feb1", "node": "retrieve", "t_start": 1796120849.3738294, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182728-2d2a", "span_id": "12abcccc11", "node": "scada", "t_start": 1796120849.374772, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-2d2a", "span_id": "c1cbb8f749", "node": "fuse", "t_start": 1796120849.3789136, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182728-2d2a", "span_id": "4a0cfe9444", "node": "confidence", "t_start": 1796120849.379925, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-2d2a", "span_id": "6f08d2d871", "node": "safety", "t_start": 1796120849.3807104, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-2d2a", "span_id": "4768230e72", "node": "human_review", "t_start": 1796120849.3812137, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-2d2a", "span_id": "69a2b51796", "node": "output", "t_start": 1796120849.3812137, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-930d", "span_id": "a23c7b7722", "node": "input", "t_start": 1796120848.9453402, "elapsed_ms": 649, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-930d", "span_id": "6798d6680d", "node": "retrieve", "t_start": 1796120849.5957706, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182728-930d", "span_id": "16e87312ff", "node": "scada", "t_start": 1796120849.5973775, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-930d", "span_id": "f5a61d3f5b", "node": "fuse", "t_start": 1796120849.601555, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182728-930d", "span_id": "c34ba14615", "node": "confidence", "t_start": 1796120849.6025538, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-930d", "span_id": "ea919c6baa", "node": "safety", "t_start": 1796120849.6035626, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-930d", "span_id": "1bd2134a5c", "node": "human_review", "t_start": 1796120849.6043727, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-930d", "span_id": "bccbdd8b9a", "node": "output", "t_start": 1796120849.6043727, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-119c", "span_id": "e7fe60ca84", "node": "input", "t_start": 1796120848.9480317, "elapsed_ms": 870, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-119c", "span_id": "3dd0deb5c6", "node": "retrieve", "t_start": 1796120849.8193166, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182728-119c", "span_id": "9a711313c3", "node": "scada", "t_start": 1796120849.8208709, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-119c", "span_id": "19f4cefe24", "node": "fuse", "t_start": 1796120849.824963, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182728-119c", "span_id": "3a5b6ddfb1", "node": "confidence", "t_start": 1796120849.824963, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-119c", "span_id": "a7290a34e1", "node": "safety", "t_start": 1796120849.8261054, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-119c", "span_id": "317a5282c7", "node": "human_review", "t_start": 1796120849.8268142, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-119c", "span_id": "cbf3cbc66f", "node": "output", "t_start": 1796120849.8268142, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-5f7c", "span_id": "87df8bf9d2", "node": "input", "t_start": 1796120848.9474947, "elapsed_ms": 1094, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-5f7c", "span_id": "22d67cb57c", "node": "retrieve", "t_start": 1796120850.0437696, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182728-5f7c", "span_id": "b9c83648f9", "node": "scada", "t_start": 1796120850.0449739, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-5f7c", "span_id": "fb9f229a7a", "node": "fuse", "t_start": 1796120850.051569, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182728-5f7c", "span_id": "77529a342b", "node": "confidence", "t_start": 1796120850.051569, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-5f7c", "span_id": "027cce9160", "node": "safety", "t_start": 1796120850.0526068, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-5f7c", "span_id": "410a39c39e", "node": "human_review", "t_start": 1796120850.0537112, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-5f7c", "span_id": "5085c984e2", "node": "output", "t_start": 1796120850.0543346, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182728-62af", "span_id": "b634716e7f", "node": "input", "t_start": 1796120848.9453402, "elapsed_ms": 1320, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182728-62af", "span_id": "9bc9f6f92f", "node": "retrieve", "t_start": 1796120850.267025, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182728-62af", "span_id": "67636e9076", "node": "scada", "t_start": 1796120850.2683733, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182728-62af", "span_id": "6ac28eef4c", "node": "fuse", "t_start": 1796120850.2731643, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182728-62af", "span_id": "b1d00c9d65", "node": "confidence", "t_start": 1796120850.273899, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182728-62af", "span_id": "4a5ed29eac", "node": "safety", "t_start": 1796120850.276088, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182728-62af", "span_id": "c465495e3a", "node": "human_review", "t_start": 1796120850.2768888, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182728-62af", "span_id": "99b4a4afc1", "node": "output", "t_start": 1796120850.2775257, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182729-be22", "span_id": "ad36c68c50", "node": "input", "t_start": 1796120849.2154498, "elapsed_ms": 1241, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182729-be22", "span_id": "a0e2b517ca", "node": "retrieve", "t_start": 1796120850.4572358, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182729-be22", "span_id": "f65fdd1590", "node": "scada", "t_start": 1796120850.4588945, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182729-be22", "span_id": "555f1892f0", "node": "fuse", "t_start": 1796120850.4624555, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182729-be22", "span_id": "db044474bf", "node": "confidence", "t_start": 1796120850.4634838, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182729-be22", "span_id": "cc3d3925a5", "node": "safety", "t_start": 1796120850.464717, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182729-be22", "span_id": "422fb702bc", "node": "human_review", "t_start": 1796120850.465232, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182729-be22", "span_id": "6889c6400e", "node": "output", "t_start": 1796120850.4657907, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182729-fd8d", "span_id": "e6720ac058", "node": "input", "t_start": 1796120849.4490976, "elapsed_ms": 1190, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182729-fd8d", "span_id": "a1cd052e13", "node": "retrieve", "t_start": 1796120850.6398962, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182729-fd8d", "span_id": "7a5fab3344", "node": "scada", "t_start": 1796120850.641552, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182729-fd8d", "span_id": "0b91a0d1f0", "node": "fuse", "t_start": 1796120850.6452515, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182729-fd8d", "span_id": "7c3357eceb", "node": "confidence", "t_start": 1796120850.6452515, "elapsed_ms": 1, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182729-fd8d", "span_id": "882107d0c7", "node": "safety", "t_start": 1796120850.647567, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182729-fd8d", "span_id": "219048ccc2", "node": "human_review", "t_start": 1796120850.647567, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182729-fd8d", "span_id": "9f757c9007", "node": "output", "t_start": 1796120850.6485655, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182729-b15f", "span_id": "7ca64f5a28", "node": "input", "t_start": 1796120849.6647086, "elapsed_ms": 1155, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182729-b15f", "span_id": "afc38243e4", "node": "retrieve", "t_start": 1796120850.8214219, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182729-b15f", "span_id": "e12c118917", "node": "scada", "t_start": 1796120850.8230808, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182729-b15f", "span_id": "6ec89e3b9e", "node": "fuse", "t_start": 1796120850.8261898, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182729-b15f", "span_id": "ec99198670", "node": "confidence", "t_start": 1796120850.8271947, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182729-b15f", "span_id": "ad12ca95fb", "node": "safety", "t_start": 1796120850.8281932, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182729-b15f", "span_id": "1b5ed1a556", "node": "human_review", "t_start": 1796120850.8281932, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182729-b15f", "span_id": "3b3fde4b41", "node": "output", "t_start": 1796120850.8291955, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182729-a1b7", "span_id": "e98b7421b2", "node": "input", "t_start": 1796120849.8976846, "elapsed_ms": 1106, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182729-a1b7", "span_id": "7e30f945c2", "node": "retrieve", "t_start": 1796120851.005211, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182729-a1b7", "span_id": "ccf39bcb61", "node": "scada", "t_start": 1796120851.0072973, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182729-a1b7", "span_id": "43fca19894", "node": "fuse", "t_start": 1796120851.0108929, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182729-a1b7", "span_id": "0b68fef314", "node": "confidence", "t_start": 1796120851.0120206, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182729-a1b7", "span_id": "557bb860be", "node": "safety", "t_start": 1796120851.0120206, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182729-a1b7", "span_id": "69a5bc8833", "node": "human_review", "t_start": 1796120851.0135436, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182729-a1b7", "span_id": "9fb807eb9b", "node": "output", "t_start": 1796120851.014567, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182730-c1cc", "span_id": "b5acbcd34b", "node": "input", "t_start": 1796120850.113874, "elapsed_ms": 1075, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182730-c1cc", "span_id": "3fa550fe35", "node": "retrieve", "t_start": 1796120851.1900961, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182730-c1cc", "span_id": "c4eeb49753", "node": "scada", "t_start": 1796120851.1916611, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182730-c1cc", "span_id": "bbd22e7486", "node": "fuse", "t_start": 1796120851.1951733, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182730-c1cc", "span_id": "295abc2e00", "node": "confidence", "t_start": 1796120851.1961725, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182730-c1cc", "span_id": "9c90902d07", "node": "safety", "t_start": 1796120851.1961725, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182730-c1cc", "span_id": "1dc3245894", "node": "human_review", "t_start": 1796120851.1976497, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182730-c1cc", "span_id": "51fa613935", "node": "output", "t_start": 1796120851.1986496, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182730-6bbf", "span_id": "12240b1c80", "node": "input", "t_start": 1796120850.3461375, "elapsed_ms": 1027, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182730-6bbf", "span_id": "885fc38988", "node": "retrieve", "t_start": 1796120851.3744426, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182730-6bbf", "span_id": "361295b277", "node": "scada", "t_start": 1796120851.3764875, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182730-6bbf", "span_id": "c0939944e5", "node": "fuse", "t_start": 1796120851.3804996, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182730-6bbf", "span_id": "27c1307dd8", "node": "confidence", "t_start": 1796120851.382219, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182730-6bbf", "span_id": "4b168a366b", "node": "safety", "t_start": 1796120851.3832197, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182730-6bbf", "span_id": "b9b43b9bb6", "node": "human_review", "t_start": 1796120851.383928, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182730-6bbf", "span_id": "1b1b32f131", "node": "output", "t_start": 1796120851.3851426, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182730-3527", "span_id": "f3a0cf34c1", "node": "input", "t_start": 1796120850.5309608, "elapsed_ms": 1082, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182730-3527", "span_id": "b8b183d701", "node": "retrieve", "t_start": 1796120851.6144493, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182730-3527", "span_id": "78b5ce6616", "node": "scada", "t_start": 1796120851.616127, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182730-3527", "span_id": "80c43be8db", "node": "fuse", "t_start": 1796120851.6204536, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182730-3527", "span_id": "dbcd3cc421", "node": "confidence", "t_start": 1796120851.6214566, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182730-3527", "span_id": "fdc4af0be2", "node": "safety", "t_start": 1796120851.6214566, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182730-3527", "span_id": "ea45f75b51", "node": "human_review", "t_start": 1796120851.6229596, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182730-3527", "span_id": "b820cc5b07", "node": "output", "t_start": 1796120851.6242115, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-7748", "span_id": "214fe12f16", "node": "input", "t_start": 1796120851.6826901, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-7748", "span_id": "585a74f543", "node": "retrieve", "t_start": 1796120851.6826901, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182731-7748", "span_id": "49c3579ca5", "node": "scada", "t_start": 1796120851.6851952, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-7748", "span_id": "7b25dea87e", "node": "fuse", "t_start": 1796120851.688705, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182731-7748", "span_id": "34c7e9da94", "node": "confidence", "t_start": 1796120851.6897051, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182731-7748", "span_id": "def6283f9a", "node": "safety", "t_start": 1796120851.6907048, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-7748", "span_id": "190920fbbd", "node": "human_review", "t_start": 1796120851.6907048, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-7748", "span_id": "4eb9c54fe5", "node": "output", "t_start": 1796120851.6917038, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182730-7ddc", "span_id": "3ed9ae71c0", "node": "input", "t_start": 1796120850.7173219, "elapsed_ms": 1116, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182730-7ddc", "span_id": "1b03040049", "node": "retrieve", "t_start": 1796120851.8344698, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182730-7ddc", "span_id": "95358fc036", "node": "scada", "t_start": 1796120851.8363364, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182730-7ddc", "span_id": "9bb4b0bb49", "node": "fuse", "t_start": 1796120851.83992, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182730-7ddc", "span_id": "d4944627d2", "node": "confidence", "t_start": 1796120851.8411858, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182730-7ddc", "span_id": "9c28d7d313", "node": "safety", "t_start": 1796120851.8418565, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182730-7ddc", "span_id": "675f6782dd", "node": "human_review", "t_start": 1796120851.8424706, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182730-7ddc", "span_id": "af39e03376", "node": "output", "t_start": 1796120851.8431756, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-0ba4", "span_id": "183d903167", "node": "input", "t_start": 1796120851.9002337, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-0ba4", "span_id": "7b5a7677ac", "node": "retrieve", "t_start": 1796120851.9012337, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182731-0ba4", "span_id": "3a8d2621b2", "node": "scada", "t_start": 1796120851.902234, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-0ba4", "span_id": "d8613fcd84", "node": "fuse", "t_start": 1796120851.9062428, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182731-0ba4", "span_id": "cd54cf852c", "node": "confidence", "t_start": 1796120851.9062428, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182731-0ba4", "span_id": "54b24a2148", "node": "safety", "t_start": 1796120851.907456, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-0ba4", "span_id": "f65c3e6f0a", "node": "human_review", "t_start": 1796120851.907456, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-0ba4", "span_id": "a8ffec72b0", "node": "output", "t_start": 1796120851.9084558, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182730-003e", "span_id": "2b29c6f32e", "node": "input", "t_start": 1796120850.8907738, "elapsed_ms": 1145, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182730-003e", "span_id": "dbe2154ea5", "node": "retrieve", "t_start": 1796120852.0366795, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182730-003e", "span_id": "80bd85812d", "node": "scada", "t_start": 1796120852.0394313, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182730-003e", "span_id": "afb4ae37c9", "node": "fuse", "t_start": 1796120852.0441196, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182730-003e", "span_id": "af88cdd01f", "node": "confidence", "t_start": 1796120852.0447588, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182730-003e", "span_id": "243c523fa3", "node": "safety", "t_start": 1796120852.0456588, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182730-003e", "span_id": "057b2afd5d", "node": "human_review", "t_start": 1796120852.0461688, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182730-003e", "span_id": "c94ae3ab80", "node": "output", "t_start": 1796120852.047293, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-1e32", "span_id": "f71bf03267", "node": "input", "t_start": 1796120852.1177497, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-1e32", "span_id": "20c136aa92", "node": "retrieve", "t_start": 1796120852.1187499, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182732-1e32", "span_id": "1ff9d24232", "node": "scada", "t_start": 1796120852.1202552, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 1ms"}
+{"trace_id": "S-182732-1e32", "span_id": "b41fe143eb", "node": "fuse", "t_start": 1796120852.1242595, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182732-1e32", "span_id": "025b89722a", "node": "confidence", "t_start": 1796120852.1242595, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-1e32", "span_id": "665aaa59b6", "node": "safety", "t_start": 1796120852.1252596, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-1e32", "span_id": "9e534ea558", "node": "human_review", "t_start": 1796120852.1262598, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-1e32", "span_id": "9b1d09e003", "node": "output", "t_start": 1796120852.1262598, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-f7e4", "span_id": "f84d85c354", "node": "input", "t_start": 1796120851.0746725, "elapsed_ms": 1165, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-f7e4", "span_id": "5b6f8fe3a5", "node": "retrieve", "t_start": 1796120852.2404346, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182731-f7e4", "span_id": "d1a0a1f012", "node": "scada", "t_start": 1796120852.2422695, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-f7e4", "span_id": "75f751492e", "node": "fuse", "t_start": 1796120852.2452748, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182731-f7e4", "span_id": "7aaa8d6af9", "node": "confidence", "t_start": 1796120852.246338, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182731-f7e4", "span_id": "95cffc2bde", "node": "safety", "t_start": 1796120852.2473414, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-f7e4", "span_id": "7cb9ee4bbd", "node": "human_review", "t_start": 1796120852.2481208, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-f7e4", "span_id": "403207c045", "node": "output", "t_start": 1796120852.2481208, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-2020", "span_id": "c08a56fd52", "node": "input", "t_start": 1796120852.3183951, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-2020", "span_id": "2ce83469f1", "node": "retrieve", "t_start": 1796120852.3183951, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182732-2020", "span_id": "66e9dd6a99", "node": "scada", "t_start": 1796120852.320394, "elapsed_ms": 28, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182732-2020", "span_id": "10b5da0e28", "node": "fuse", "t_start": 1796120852.3485303, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182732-2020", "span_id": "73d230095f", "node": "confidence", "t_start": 1796120852.3495286, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-2020", "span_id": "cf9fdd39d8", "node": "safety", "t_start": 1796120852.350531, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-2020", "span_id": "dedc1db14d", "node": "human_review", "t_start": 1796120852.350531, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-2020", "span_id": "cbb9dbe841", "node": "output", "t_start": 1796120852.35153, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-ae96", "span_id": "9440b8ab42", "node": "input", "t_start": 1796120851.2636302, "elapsed_ms": 1178, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-ae96", "span_id": "56daab2e58", "node": "retrieve", "t_start": 1796120852.4433398, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182731-ae96", "span_id": "18cd2c62f7", "node": "scada", "t_start": 1796120852.4448977, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-ae96", "span_id": "65e23d23e2", "node": "fuse", "t_start": 1796120852.4485154, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182731-ae96", "span_id": "07645c509d", "node": "confidence", "t_start": 1796120852.450022, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182731-ae96", "span_id": "c408ae3254", "node": "safety", "t_start": 1796120852.4505548, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-ae96", "span_id": "96f3d76179", "node": "human_review", "t_start": 1796120852.4512024, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-ae96", "span_id": "a29c7183aa", "node": "output", "t_start": 1796120852.451748, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-9c2b", "span_id": "65cb1b4a9a", "node": "input", "t_start": 1796120852.520252, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-9c2b", "span_id": "e39aa7bb25", "node": "retrieve", "t_start": 1796120852.5212524, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182732-9c2b", "span_id": "14e2095759", "node": "scada", "t_start": 1796120852.5232518, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182732-9c2b", "span_id": "01fa4297e3", "node": "fuse", "t_start": 1796120852.5263805, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182732-9c2b", "span_id": "bac01d486e", "node": "confidence", "t_start": 1796120852.5273852, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-9c2b", "span_id": "3533c63367", "node": "safety", "t_start": 1796120852.5283847, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-9c2b", "span_id": "0cfdfd7ad5", "node": "human_review", "t_start": 1796120852.5283847, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-9c2b", "span_id": "557cf47cd2", "node": "output", "t_start": 1796120852.5293922, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-6f58", "span_id": "847c0526fd", "node": "input", "t_start": 1796120851.4501991, "elapsed_ms": 1195, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-6f58", "span_id": "40297b6681", "node": "retrieve", "t_start": 1796120852.6467214, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182731-6f58", "span_id": "1e779af55f", "node": "scada", "t_start": 1796120852.6491275, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-6f58", "span_id": "39b4cbf2e9", "node": "fuse", "t_start": 1796120852.65511, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182731-6f58", "span_id": "85de3a1e67", "node": "confidence", "t_start": 1796120852.6570783, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182731-6f58", "span_id": "92503991b4", "node": "safety", "t_start": 1796120852.6586869, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-6f58", "span_id": "4ef427a2f3", "node": "human_review", "t_start": 1796120852.6592193, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-6f58", "span_id": "79b6b2efdc", "node": "output", "t_start": 1796120852.6602235, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-b9cc", "span_id": "2d86c4f2be", "node": "input", "t_start": 1796120852.723191, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-b9cc", "span_id": "b167f4793c", "node": "retrieve", "t_start": 1796120852.7241912, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182732-b9cc", "span_id": "681fc30d8b", "node": "scada", "t_start": 1796120852.7266958, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182732-b9cc", "span_id": "0f4ffe3002", "node": "fuse", "t_start": 1796120852.730701, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182732-b9cc", "span_id": "1c549a5fc3", "node": "confidence", "t_start": 1796120852.7316995, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-b9cc", "span_id": "819a981642", "node": "safety", "t_start": 1796120852.7316995, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-b9cc", "span_id": "f73ecea0c4", "node": "human_review", "t_start": 1796120852.7326999, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-b9cc", "span_id": "7eb0aafdf3", "node": "output", "t_start": 1796120852.7336996, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-3b19", "span_id": "5fefafc70c", "node": "input", "t_start": 1796120851.7595034, "elapsed_ms": 1646, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-3b19", "span_id": "7f7294eced", "node": "retrieve", "t_start": 1796120853.4060938, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182731-3b19", "span_id": "8aa1056e4e", "node": "scada", "t_start": 1796120853.408698, "elapsed_ms": 13, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-3b19", "span_id": "a93e463bb5", "node": "fuse", "t_start": 1796120853.4220262, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182731-3b19", "span_id": "2f9321bdc5", "node": "confidence", "t_start": 1796120853.4230263, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182731-3b19", "span_id": "eee9504b95", "node": "safety", "t_start": 1796120853.4240263, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-3b19", "span_id": "f7660cd3d8", "node": "human_review", "t_start": 1796120853.4240263, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-3b19", "span_id": "898defb218", "node": "output", "t_start": 1796120853.425026, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182733-a098", "span_id": "dbca1d796f", "node": "input", "t_start": 1796120853.4832458, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182733-a098", "span_id": "d93df6de23", "node": "retrieve", "t_start": 1796120853.4832458, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182733-a098", "span_id": "08e20a3dc3", "node": "scada", "t_start": 1796120853.4852443, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182733-a098", "span_id": "56677a458f", "node": "fuse", "t_start": 1796120853.4887547, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182733-a098", "span_id": "5f373f3e98", "node": "confidence", "t_start": 1796120853.4901934, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182733-a098", "span_id": "988f663a1d", "node": "safety", "t_start": 1796120853.4906962, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182733-a098", "span_id": "b49045724c", "node": "human_review", "t_start": 1796120853.4906962, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182733-a098", "span_id": "b796f5ac6c", "node": "output", "t_start": 1796120853.4916995, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182731-4919", "span_id": "ac115b380b", "node": "input", "t_start": 1796120851.9782193, "elapsed_ms": 1894, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182731-4919", "span_id": "1a2a095d91", "node": "retrieve", "t_start": 1796120853.873732, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182731-4919", "span_id": "161d201a07", "node": "scada", "t_start": 1796120853.8754587, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182731-4919", "span_id": "43b555cda6", "node": "fuse", "t_start": 1796120853.8799782, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182731-4919", "span_id": "d7f171ef81", "node": "confidence", "t_start": 1796120853.8811216, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182731-4919", "span_id": "4b58f3fe6e", "node": "safety", "t_start": 1796120853.8817961, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182731-4919", "span_id": "cb2f7fefa0", "node": "human_review", "t_start": 1796120853.882451, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182731-4919", "span_id": "0a96fd7044", "node": "output", "t_start": 1796120853.8830848, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182733-2d23", "span_id": "e418c935b8", "node": "input", "t_start": 1796120853.9487417, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182733-2d23", "span_id": "15d3743a07", "node": "retrieve", "t_start": 1796120853.9497497, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182733-2d23", "span_id": "534b7a6fa9", "node": "scada", "t_start": 1796120853.9507484, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182733-2d23", "span_id": "3f1337b7d5", "node": "fuse", "t_start": 1796120853.954741, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182733-2d23", "span_id": "56a1beb787", "node": "confidence", "t_start": 1796120853.9559596, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182733-2d23", "span_id": "196d57262b", "node": "safety", "t_start": 1796120853.95648, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182733-2d23", "span_id": "206afa1c49", "node": "human_review", "t_start": 1796120853.95648, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182733-2d23", "span_id": "60d3ce77bb", "node": "output", "t_start": 1796120853.957485, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-4241", "span_id": "1ebe5796ce", "node": "input", "t_start": 1796120852.1945262, "elapsed_ms": 2141, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-4241", "span_id": "3b59240b4c", "node": "retrieve", "t_start": 1796120854.3371675, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182732-4241", "span_id": "b73df2144b", "node": "scada", "t_start": 1796120854.3396728, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182732-4241", "span_id": "cc67a72dd7", "node": "fuse", "t_start": 1796120854.3429074, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182732-4241", "span_id": "d04019fb32", "node": "confidence", "t_start": 1796120854.3439126, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-4241", "span_id": "e9e5576fe1", "node": "safety", "t_start": 1796120854.344912, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-4241", "span_id": "8c4789ba12", "node": "human_review", "t_start": 1796120854.344912, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-4241", "span_id": "e0cbdb4c6e", "node": "output", "t_start": 1796120854.3464162, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182734-00f4", "span_id": "7eabcdc226", "node": "input", "t_start": 1796120854.4166734, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182734-00f4", "span_id": "d9e5fdc00c", "node": "retrieve", "t_start": 1796120854.4180157, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182734-00f4", "span_id": "bcd97e0066", "node": "scada", "t_start": 1796120854.4195228, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182734-00f4", "span_id": "2380cd5676", "node": "fuse", "t_start": 1796120854.4235234, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182734-00f4", "span_id": "73e7fb73d5", "node": "confidence", "t_start": 1796120854.4245238, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182734-00f4", "span_id": "50c5746454", "node": "safety", "t_start": 1796120854.4265237, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182734-00f4", "span_id": "ad0678f325", "node": "human_review", "t_start": 1796120854.4270277, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182734-00f4", "span_id": "14dfe7804d", "node": "output", "t_start": 1796120854.4270277, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-ee5d", "span_id": "45368c5c15", "node": "input", "t_start": 1796120852.4110477, "elapsed_ms": 2392, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-ee5d", "span_id": "228a993a78", "node": "retrieve", "t_start": 1796120854.8035207, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182732-ee5d", "span_id": "ba35564169", "node": "scada", "t_start": 1796120854.8064747, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 1ms"}
+{"trace_id": "S-182732-ee5d", "span_id": "2fd40417b2", "node": "fuse", "t_start": 1796120854.8105793, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182732-ee5d", "span_id": "8619157a15", "node": "confidence", "t_start": 1796120854.811154, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-ee5d", "span_id": "b63f9d77e7", "node": "safety", "t_start": 1796120854.812159, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-ee5d", "span_id": "0576eb061c", "node": "human_review", "t_start": 1796120854.812159, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-ee5d", "span_id": "c3f4f8a252", "node": "output", "t_start": 1796120854.8137095, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182734-bcfe", "span_id": "06fc7bc9af", "node": "input", "t_start": 1796120854.8784373, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182734-bcfe", "span_id": "4be0e25ffc", "node": "retrieve", "t_start": 1796120854.8794389, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182734-bcfe", "span_id": "6bf2123263", "node": "scada", "t_start": 1796120854.8814387, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182734-bcfe", "span_id": "af25fc1dbd", "node": "fuse", "t_start": 1796120854.8844385, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182734-bcfe", "span_id": "8ea963b105", "node": "confidence", "t_start": 1796120854.885438, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182734-bcfe", "span_id": "3f1f049840", "node": "safety", "t_start": 1796120854.8864393, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182734-bcfe", "span_id": "8fefa9d162", "node": "human_review", "t_start": 1796120854.886959, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182734-bcfe", "span_id": "71bdd89783", "node": "output", "t_start": 1796120854.888778, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-85dd", "span_id": "1f389ecfc0", "node": "input", "t_start": 1796120852.5972552, "elapsed_ms": 2680, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-85dd", "span_id": "fe6e32df19", "node": "retrieve", "t_start": 1796120855.2777882, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182732-85dd", "span_id": "ffc71bfbfd", "node": "scada", "t_start": 1796120855.2797916, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182732-85dd", "span_id": "a4264bea20", "node": "fuse", "t_start": 1796120855.283859, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182732-85dd", "span_id": "93318a83fe", "node": "confidence", "t_start": 1796120855.2849455, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-85dd", "span_id": "e2c1df2e51", "node": "safety", "t_start": 1796120855.28604, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-85dd", "span_id": "7d77db853e", "node": "human_review", "t_start": 1796120855.2867212, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-85dd", "span_id": "2eef2bfd6b", "node": "output", "t_start": 1796120855.2879052, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182735-702f", "span_id": "96f8cfd97e", "node": "input", "t_start": 1796120855.3471506, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182735-702f", "span_id": "9c96a0aa60", "node": "retrieve", "t_start": 1796120855.3471506, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182735-702f", "span_id": "7f2c59413e", "node": "scada", "t_start": 1796120855.349156, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182735-702f", "span_id": "ac0a8f3722", "node": "fuse", "t_start": 1796120855.3541563, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182735-702f", "span_id": "415cf7ad49", "node": "confidence", "t_start": 1796120855.3541563, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182735-702f", "span_id": "ca7ccb8204", "node": "safety", "t_start": 1796120855.3551562, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182735-702f", "span_id": "bbf19add8a", "node": "human_review", "t_start": 1796120855.3551562, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182735-702f", "span_id": "b5d654abc5", "node": "output", "t_start": 1796120855.356156, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182732-4f34", "span_id": "e53eaca65a", "node": "input", "t_start": 1796120852.7998567, "elapsed_ms": 2941, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182732-4f34", "span_id": "6845efbc6a", "node": "retrieve", "t_start": 1796120855.7419415, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182732-4f34", "span_id": "d4e9190757", "node": "scada", "t_start": 1796120855.7440073, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182732-4f34", "span_id": "05758c2964", "node": "fuse", "t_start": 1796120855.748271, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182732-4f34", "span_id": "4edf1df5fe", "node": "confidence", "t_start": 1796120855.7490258, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182732-4f34", "span_id": "c7edcaf84c", "node": "safety", "t_start": 1796120855.7503018, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182732-4f34", "span_id": "431e72a27a", "node": "human_review", "t_start": 1796120855.7509418, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182732-4f34", "span_id": "3475485faf", "node": "output", "t_start": 1796120855.7521312, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182735-021f", "span_id": "26cc346000", "node": "input", "t_start": 1796120855.8123584, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182735-021f", "span_id": "3c5f71c01d", "node": "retrieve", "t_start": 1796120855.8123584, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182735-021f", "span_id": "fe8cc34a2e", "node": "scada", "t_start": 1796120855.8143694, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182735-021f", "span_id": "c75fa1facb", "node": "fuse", "t_start": 1796120855.8188758, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182735-021f", "span_id": "789e52b146", "node": "confidence", "t_start": 1796120855.8188758, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182735-021f", "span_id": "d478622ea0", "node": "safety", "t_start": 1796120855.819876, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182735-021f", "span_id": "69e4c25963", "node": "human_review", "t_start": 1796120855.819876, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182735-021f", "span_id": "ba2b58d8e8", "node": "output", "t_start": 1796120855.820876, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182733-44fc", "span_id": "0391c16755", "node": "input", "t_start": 1796120853.5615113, "elapsed_ms": 2411, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182733-44fc", "span_id": "2e98ac9175", "node": "retrieve", "t_start": 1796120855.9731314, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182733-44fc", "span_id": "7e68a953fe", "node": "scada", "t_start": 1796120855.974931, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182733-44fc", "span_id": "18ef77c604", "node": "fuse", "t_start": 1796120855.9790728, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182733-44fc", "span_id": "db00116f07", "node": "confidence", "t_start": 1796120855.9801557, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182733-44fc", "span_id": "c4196d392c", "node": "safety", "t_start": 1796120855.980702, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182733-44fc", "span_id": "cc07f18cb2", "node": "human_review", "t_start": 1796120855.9812548, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182733-44fc", "span_id": "784d91804e", "node": "output", "t_start": 1796120855.9818792, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182734-396a", "span_id": "62a5d633b0", "node": "input", "t_start": 1796120854.0262842, "elapsed_ms": 2171, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182734-396a", "span_id": "4d43f0b283", "node": "retrieve", "t_start": 1796120856.1981955, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182734-396a", "span_id": "fc005751b4", "node": "scada", "t_start": 1796120856.19955, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182734-396a", "span_id": "6c377540ee", "node": "fuse", "t_start": 1796120856.2038085, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182734-396a", "span_id": "cf470492c5", "node": "confidence", "t_start": 1796120856.2048125, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182734-396a", "span_id": "df69d39f7c", "node": "safety", "t_start": 1796120856.205829, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182734-396a", "span_id": "e1e8ee15a2", "node": "human_review", "t_start": 1796120856.206339, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182734-396a", "span_id": "cd83b9f3e2", "node": "output", "t_start": 1796120856.206995, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182734-58f8", "span_id": "a79fb6d814", "node": "input", "t_start": 1796120854.4938989, "elapsed_ms": 1926, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182734-58f8", "span_id": "fcd6893b4c", "node": "retrieve", "t_start": 1796120856.4207964, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182734-58f8", "span_id": "a4666e1c72", "node": "scada", "t_start": 1796120856.4229138, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182734-58f8", "span_id": "4e94be54c0", "node": "fuse", "t_start": 1796120856.4273334, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182734-58f8", "span_id": "9ae41b80ed", "node": "confidence", "t_start": 1796120856.4278367, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182734-58f8", "span_id": "80d8fa71c9", "node": "safety", "t_start": 1796120856.4285135, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182734-58f8", "span_id": "d6a2d065be", "node": "human_review", "t_start": 1796120856.4291809, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182734-58f8", "span_id": "78910296fb", "node": "output", "t_start": 1796120856.430277, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182734-eff6", "span_id": "46b08c12ee", "node": "input", "t_start": 1796120854.9550989, "elapsed_ms": 1691, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182734-eff6", "span_id": "adf42d96f1", "node": "retrieve", "t_start": 1796120856.6461394, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182734-eff6", "span_id": "de5c7af5de", "node": "scada", "t_start": 1796120856.6486247, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182734-eff6", "span_id": "57db2c9f15", "node": "fuse", "t_start": 1796120856.6523294, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182734-eff6", "span_id": "1e95d5807e", "node": "confidence", "t_start": 1796120856.653424, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182734-eff6", "span_id": "ae625be8ef", "node": "safety", "t_start": 1796120856.6545339, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182734-eff6", "span_id": "06eee7d9a1", "node": "human_review", "t_start": 1796120856.6550782, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182734-eff6", "span_id": "9836dfde0c", "node": "output", "t_start": 1796120856.6557267, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182735-af6c", "span_id": "e06d9b884d", "node": "input", "t_start": 1796120855.4246874, "elapsed_ms": 1444, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182735-af6c", "span_id": "6e025c4cf9", "node": "retrieve", "t_start": 1796120856.8698888, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182735-af6c", "span_id": "5e167a047e", "node": "scada", "t_start": 1796120856.8719902, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182735-af6c", "span_id": "a6789bacab", "node": "fuse", "t_start": 1796120856.8759878, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182735-af6c", "span_id": "00c92dfdc7", "node": "confidence", "t_start": 1796120856.8770099, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182735-af6c", "span_id": "7e6afede12", "node": "safety", "t_start": 1796120856.8775527, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182735-af6c", "span_id": "9694fef8f5", "node": "human_review", "t_start": 1796120856.8780951, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182735-af6c", "span_id": "49052b493e", "node": "output", "t_start": 1796120856.8786368, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182735-8eca", "span_id": "dc2bb8bd3b", "node": "input", "t_start": 1796120855.8896277, "elapsed_ms": 1204, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182735-8eca", "span_id": "5cb5d9dccc", "node": "retrieve", "t_start": 1796120857.0948575, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182735-8eca", "span_id": "4623efc6de", "node": "scada", "t_start": 1796120857.0966089, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182735-8eca", "span_id": "6fe7eb4bf4", "node": "fuse", "t_start": 1796120857.1005726, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182735-8eca", "span_id": "098ff80f94", "node": "confidence", "t_start": 1796120857.1017385, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182735-8eca", "span_id": "3f575c76d1", "node": "safety", "t_start": 1796120857.102356, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182735-8eca", "span_id": "1e76958717", "node": "human_review", "t_start": 1796120857.102956, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182735-8eca", "span_id": "6261f079b5", "node": "output", "t_start": 1796120857.103513, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182736-9a36", "span_id": "6c688a3a63", "node": "input", "t_start": 1796120856.0446343, "elapsed_ms": 1242, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182736-9a36", "span_id": "0bd1f4c84a", "node": "retrieve", "t_start": 1796120857.2872012, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182736-9a36", "span_id": "efc52a2e04", "node": "scada", "t_start": 1796120857.2897372, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182736-9a36", "span_id": "076611b837", "node": "fuse", "t_start": 1796120857.293087, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182736-9a36", "span_id": "7d5f954ff2", "node": "confidence", "t_start": 1796120857.2945025, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182736-9a36", "span_id": "7ff9c7e59d", "node": "safety", "t_start": 1796120857.2950094, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182736-9a36", "span_id": "2faba90c2f", "node": "human_review", "t_start": 1796120857.2950094, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182736-9a36", "span_id": "eab7eed992", "node": "output", "t_start": 1796120857.2965195, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182736-8044", "span_id": "9725ec8798", "node": "input", "t_start": 1796120856.2754924, "elapsed_ms": 1194, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182736-8044", "span_id": "4697c4e924", "node": "retrieve", "t_start": 1796120857.470557, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182736-8044", "span_id": "6b09b3e00a", "node": "scada", "t_start": 1796120857.4729424, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182736-8044", "span_id": "ffdcca32ba", "node": "fuse", "t_start": 1796120857.474947, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182736-8044", "span_id": "e7b70c542e", "node": "confidence", "t_start": 1796120857.477273, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182736-8044", "span_id": "26b109e824", "node": "safety", "t_start": 1796120857.477273, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182736-8044", "span_id": "29fd0e6499", "node": "human_review", "t_start": 1796120857.478631, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182736-8044", "span_id": "8b7eb1a3c4", "node": "output", "t_start": 1796120857.4791346, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182736-ef6e", "span_id": "c74edfbd25", "node": "input", "t_start": 1796120856.492375, "elapsed_ms": 1160, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182736-ef6e", "span_id": "176b652c35", "node": "retrieve", "t_start": 1796120857.6533227, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182736-ef6e", "span_id": "e584432c49", "node": "scada", "t_start": 1796120857.6549952, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182736-ef6e", "span_id": "65f05dcbdc", "node": "fuse", "t_start": 1796120857.6588614, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182736-ef6e", "span_id": "cffefdc566", "node": "confidence", "t_start": 1796120857.6598656, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182736-ef6e", "span_id": "d78af39397", "node": "safety", "t_start": 1796120857.660866, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182736-ef6e", "span_id": "3018319c90", "node": "human_review", "t_start": 1796120857.660866, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182736-ef6e", "span_id": "eca651c38d", "node": "output", "t_start": 1796120857.6618688, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182736-db7f", "span_id": "c3514edbc4", "node": "input", "t_start": 1796120856.7219245, "elapsed_ms": 1114, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182736-db7f", "span_id": "886eb79af0", "node": "retrieve", "t_start": 1796120857.8373322, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182736-db7f", "span_id": "5142b6a0bd", "node": "scada", "t_start": 1796120857.839583, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182736-db7f", "span_id": "4f542e5b9d", "node": "fuse", "t_start": 1796120857.844015, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182736-db7f", "span_id": "e479404344", "node": "confidence", "t_start": 1796120857.8450646, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182736-db7f", "span_id": "9c299d84c2", "node": "safety", "t_start": 1796120857.8472137, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182736-db7f", "span_id": "ec9f8d6bfd", "node": "human_review", "t_start": 1796120857.8478327, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182736-db7f", "span_id": "01d42b230f", "node": "output", "t_start": 1796120857.849429, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182736-2389", "span_id": "ddfd7f4017", "node": "input", "t_start": 1796120856.939773, "elapsed_ms": 1079, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182736-2389", "span_id": "6934a0d2dd", "node": "retrieve", "t_start": 1796120858.0192826, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182736-2389", "span_id": "8f795add18", "node": "scada", "t_start": 1796120858.0213003, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182736-2389", "span_id": "57cd102dbf", "node": "fuse", "t_start": 1796120858.0252285, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182736-2389", "span_id": "f600c5e953", "node": "confidence", "t_start": 1796120858.0267665, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182736-2389", "span_id": "19bd6ae119", "node": "safety", "t_start": 1796120858.027386, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182736-2389", "span_id": "6f495c4e4a", "node": "human_review", "t_start": 1796120858.0279658, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182736-2389", "span_id": "664e60340f", "node": "output", "t_start": 1796120858.0286558, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182737-92f8", "span_id": "9f12c317dc", "node": "input", "t_start": 1796120857.168092, "elapsed_ms": 1035, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182737-92f8", "span_id": "9cbd9f471d", "node": "retrieve", "t_start": 1796120858.204441, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 108}}
+{"trace_id": "S-182737-92f8", "span_id": "4e6c2c5f6a", "node": "scada", "t_start": 1796120858.2074103, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182737-92f8", "span_id": "283ad407e7", "node": "fuse", "t_start": 1796120858.2122838, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182737-92f8", "span_id": "73e36ce7cd", "node": "confidence", "t_start": 1796120858.2138464, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182737-92f8", "span_id": "0315afed1f", "node": "safety", "t_start": 1796120858.2148805, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182737-92f8", "span_id": "a6ab756d7d", "node": "human_review", "t_start": 1796120858.2153962, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182737-92f8", "span_id": "f889853363", "node": "output", "t_start": 1796120858.2164228, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182737-1d93", "span_id": "f1056025f4", "node": "input", "t_start": 1796120857.3550181, "elapsed_ms": 1089, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182737-1d93", "span_id": "8494fd9f3c", "node": "retrieve", "t_start": 1796120858.4454427, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182737-1d93", "span_id": "19e1ac3a46", "node": "scada", "t_start": 1796120858.447797, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182737-1d93", "span_id": "882a38bee7", "node": "fuse", "t_start": 1796120858.4512017, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182737-1d93", "span_id": "d58c4de5ca", "node": "confidence", "t_start": 1796120858.4522028, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182737-1d93", "span_id": "e4db4f5adf", "node": "safety", "t_start": 1796120858.4532013, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182737-1d93", "span_id": "acb3b32596", "node": "human_review", "t_start": 1796120858.4532013, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182737-1d93", "span_id": "bf7f94d85e", "node": "output", "t_start": 1796120858.4542005, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-1940", "span_id": "91c71bbe8a", "node": "input", "t_start": 1796120858.513173, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-1940", "span_id": "41a61b59af", "node": "retrieve", "t_start": 1796120858.514172, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182738-1940", "span_id": "48a6d1dd3b", "node": "scada", "t_start": 1796120858.5161715, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-1940", "span_id": "369c123f30", "node": "fuse", "t_start": 1796120858.5205536, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182738-1940", "span_id": "be37dd7dda", "node": "confidence", "t_start": 1796120858.5205536, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182738-1940", "span_id": "f97b44e5da", "node": "safety", "t_start": 1796120858.5215528, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-1940", "span_id": "811a3d267f", "node": "human_review", "t_start": 1796120858.522566, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-1940", "span_id": "e7a0a7a5b5", "node": "output", "t_start": 1796120858.52356, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182737-b251", "span_id": "358ce4aed1", "node": "input", "t_start": 1796120857.5434813, "elapsed_ms": 1110, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182737-b251", "span_id": "5682b3a476", "node": "retrieve", "t_start": 1796120858.6548595, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182737-b251", "span_id": "81915042c3", "node": "scada", "t_start": 1796120858.6564937, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182737-b251", "span_id": "6b5f161197", "node": "fuse", "t_start": 1796120858.6604996, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182737-b251", "span_id": "15a383223d", "node": "confidence", "t_start": 1796120858.6604996, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182737-b251", "span_id": "272b9cec50", "node": "safety", "t_start": 1796120858.661498, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182737-b251", "span_id": "83a63b034f", "node": "human_review", "t_start": 1796120858.6624982, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182737-b251", "span_id": "9caa871e9c", "node": "output", "t_start": 1796120858.6624982, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-7ffa", "span_id": "6a3f4117d0", "node": "input", "t_start": 1796120858.7292972, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-7ffa", "span_id": "6ce950800e", "node": "retrieve", "t_start": 1796120858.730297, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182738-7ffa", "span_id": "71f96fc2c8", "node": "scada", "t_start": 1796120858.7312973, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-7ffa", "span_id": "2d2905763c", "node": "fuse", "t_start": 1796120858.7352984, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182738-7ffa", "span_id": "d59df90e83", "node": "confidence", "t_start": 1796120858.7362993, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182738-7ffa", "span_id": "8187a14f6f", "node": "safety", "t_start": 1796120858.7362993, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-7ffa", "span_id": "397ef41143", "node": "human_review", "t_start": 1796120858.737588, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-7ffa", "span_id": "7755e2e90d", "node": "output", "t_start": 1796120858.7385936, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182737-6fed", "span_id": "c4c34ebf17", "node": "input", "t_start": 1796120857.7301865, "elapsed_ms": 1126, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182737-6fed", "span_id": "2e86f00937", "node": "retrieve", "t_start": 1796120858.8569405, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182737-6fed", "span_id": "24876d0e1e", "node": "scada", "t_start": 1796120858.8582823, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182737-6fed", "span_id": "facfab4500", "node": "fuse", "t_start": 1796120858.8621135, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182737-6fed", "span_id": "2b26dafa2e", "node": "confidence", "t_start": 1796120858.8631175, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182737-6fed", "span_id": "dfb1a68354", "node": "safety", "t_start": 1796120858.8639655, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182737-6fed", "span_id": "2026a412fb", "node": "human_review", "t_start": 1796120858.8644812, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182737-6fed", "span_id": "0b3fa1c88a", "node": "output", "t_start": 1796120858.8654902, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-f3f5", "span_id": "27b79bc27a", "node": "input", "t_start": 1796120858.9290748, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-f3f5", "span_id": "1f3ff68061", "node": "retrieve", "t_start": 1796120858.9290748, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182738-f3f5", "span_id": "4f218ed3bc", "node": "scada", "t_start": 1796120858.9310734, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-f3f5", "span_id": "da98515b07", "node": "fuse", "t_start": 1796120858.935075, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182738-f3f5", "span_id": "4d1bab2f06", "node": "confidence", "t_start": 1796120858.9360747, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182738-f3f5", "span_id": "5c3bfebe1e", "node": "safety", "t_start": 1796120858.936577, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-f3f5", "span_id": "856c142267", "node": "human_review", "t_start": 1796120858.936577, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-f3f5", "span_id": "642989c626", "node": "output", "t_start": 1796120858.93792, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182737-cf12", "span_id": "4e88257c52", "node": "input", "t_start": 1796120857.9145114, "elapsed_ms": 1144, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182737-cf12", "span_id": "30972b952a", "node": "retrieve", "t_start": 1796120859.0595236, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182737-cf12", "span_id": "49d0897e10", "node": "scada", "t_start": 1796120859.061816, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182737-cf12", "span_id": "81a29f558f", "node": "fuse", "t_start": 1796120859.066827, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182737-cf12", "span_id": "972bd5ff7f", "node": "confidence", "t_start": 1796120859.0678997, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182737-cf12", "span_id": "b73867faaf", "node": "safety", "t_start": 1796120859.0684292, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182737-cf12", "span_id": "a526baffb1", "node": "human_review", "t_start": 1796120859.06895, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182737-cf12", "span_id": "4e38704123", "node": "output", "t_start": 1796120859.0705383, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-a7cd", "span_id": "26d3ee1af2", "node": "input", "t_start": 1796120859.1302814, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-a7cd", "span_id": "7fbd29dde5", "node": "retrieve", "t_start": 1796120859.1312814, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182739-a7cd", "span_id": "676a999b8d", "node": "scada", "t_start": 1796120859.1332812, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182739-a7cd", "span_id": "6a8f8cf785", "node": "fuse", "t_start": 1796120859.1377854, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182739-a7cd", "span_id": "b257eb3c81", "node": "confidence", "t_start": 1796120859.1377854, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-a7cd", "span_id": "b9a0ae8cd5", "node": "safety", "t_start": 1796120859.1387873, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-a7cd", "span_id": "8b5ff8632a", "node": "human_review", "t_start": 1796120859.1397874, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-a7cd", "span_id": "dd23f41767", "node": "output", "t_start": 1796120859.1407871, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-a2e3", "span_id": "783fe6da68", "node": "input", "t_start": 1796120858.1003895, "elapsed_ms": 1161, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-a2e3", "span_id": "583f9a5812", "node": "retrieve", "t_start": 1796120859.2628593, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182738-a2e3", "span_id": "a3262b8cdd", "node": "scada", "t_start": 1796120859.2651606, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-a2e3", "span_id": "5c2479a288", "node": "fuse", "t_start": 1796120859.2698216, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182738-a2e3", "span_id": "38972ec381", "node": "confidence", "t_start": 1796120859.270337, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182738-a2e3", "span_id": "bbe81005c8", "node": "safety", "t_start": 1796120859.2713954, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-a2e3", "span_id": "f3e424d772", "node": "human_review", "t_start": 1796120859.2719843, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-a2e3", "span_id": "1dd92b09b3", "node": "output", "t_start": 1796120859.2725263, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-9dc4", "span_id": "058e910fb2", "node": "input", "t_start": 1796120859.3339002, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-9dc4", "span_id": "3ca9c6cc78", "node": "retrieve", "t_start": 1796120859.3349016, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182739-9dc4", "span_id": "48e59b51fe", "node": "scada", "t_start": 1796120859.3364036, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 1ms"}
+{"trace_id": "S-182739-9dc4", "span_id": "9201b0d92d", "node": "fuse", "t_start": 1796120859.3394084, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182739-9dc4", "span_id": "dc52129a9b", "node": "confidence", "t_start": 1796120859.3404086, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-9dc4", "span_id": "efb527bd5f", "node": "safety", "t_start": 1796120859.3414083, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-9dc4", "span_id": "1f16cb4526", "node": "human_review", "t_start": 1796120859.3424082, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-9dc4", "span_id": "6f46c4f43a", "node": "output", "t_start": 1796120859.3424082, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-2c2a", "span_id": "e2c2e867e5", "node": "input", "t_start": 1796120858.2823648, "elapsed_ms": 1183, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-2c2a", "span_id": "581dd353c5", "node": "retrieve", "t_start": 1796120859.466203, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 117}}
+{"trace_id": "S-182738-2c2a", "span_id": "c264be215c", "node": "scada", "t_start": 1796120859.4688032, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-2c2a", "span_id": "cd7f1a186e", "node": "fuse", "t_start": 1796120859.4732525, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182738-2c2a", "span_id": "0b52cbea44", "node": "confidence", "t_start": 1796120859.4738111, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-182738-2c2a", "span_id": "b901427f34", "node": "safety", "t_start": 1796120859.4748855, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-2c2a", "span_id": "29c4aa96f3", "node": "human_review", "t_start": 1796120859.4754422, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-2c2a", "span_id": "4fccf50b86", "node": "output", "t_start": 1796120859.4759562, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-938e", "span_id": "495754ab6d", "node": "input", "t_start": 1796120859.5353878, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-938e", "span_id": "5017d2f86a", "node": "retrieve", "t_start": 1796120859.5363886, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-182739-938e", "span_id": "aeb868002b", "node": "scada", "t_start": 1796120859.5384429, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182739-938e", "span_id": "8184b2faa1", "node": "fuse", "t_start": 1796120859.5429513, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182739-938e", "span_id": "d519d4c5c6", "node": "confidence", "t_start": 1796120859.5429513, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-938e", "span_id": "13dc7fd9fe", "node": "safety", "t_start": 1796120859.5439506, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-938e", "span_id": "d23afc582f", "node": "human_review", "t_start": 1796120859.54495, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-938e", "span_id": "09e6ca750a", "node": "output", "t_start": 1796120859.54495, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-9858", "span_id": "ef466ba868", "node": "input", "t_start": 1796120858.5903351, "elapsed_ms": 1628, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-9858", "span_id": "25aa9d037b", "node": "retrieve", "t_start": 1796120860.2191722, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182738-9858", "span_id": "2b1bb0b36f", "node": "scada", "t_start": 1796120860.2208686, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-9858", "span_id": "53548fa417", "node": "fuse", "t_start": 1796120860.2248619, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182738-9858", "span_id": "a1e52a0bc7", "node": "confidence", "t_start": 1796120860.226498, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182738-9858", "span_id": "77c1644d02", "node": "safety", "t_start": 1796120860.2269998, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-9858", "span_id": "2fdd50b08f", "node": "human_review", "t_start": 1796120860.2269998, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-9858", "span_id": "2bb0e7e04b", "node": "output", "t_start": 1796120860.2280023, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182740-19d0", "span_id": "7f5ebddf9f", "node": "input", "t_start": 1796120860.4161267, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182740-19d0", "span_id": "352e56666b", "node": "retrieve", "t_start": 1796120860.4166498, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182740-19d0", "span_id": "7b13f00521", "node": "scada", "t_start": 1796120860.417652, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182740-19d0", "span_id": "40e3abf6e2", "node": "fuse", "t_start": 1796120860.4225326, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182740-19d0", "span_id": "cf4b113f5f", "node": "confidence", "t_start": 1796120860.4235313, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182740-19d0", "span_id": "d31e1f7490", "node": "safety", "t_start": 1796120860.424531, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182740-19d0", "span_id": "84a1bb9b56", "node": "human_review", "t_start": 1796120860.424531, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182740-19d0", "span_id": "278c998dbf", "node": "output", "t_start": 1796120860.4255302, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182738-7c66", "span_id": "5f9fdcd4c5", "node": "input", "t_start": 1796120858.8052578, "elapsed_ms": 1875, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182738-7c66", "span_id": "d2ad8cd235", "node": "retrieve", "t_start": 1796120860.6808078, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182738-7c66", "span_id": "c573a3ffda", "node": "scada", "t_start": 1796120860.682949, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182738-7c66", "span_id": "e3289fedfc", "node": "fuse", "t_start": 1796120860.6870432, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182738-7c66", "span_id": "b440a3010e", "node": "confidence", "t_start": 1796120860.6876097, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182738-7c66", "span_id": "30b1f7e2c9", "node": "safety", "t_start": 1796120860.6886961, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182738-7c66", "span_id": "daf70d91d4", "node": "human_review", "t_start": 1796120860.6892195, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182738-7c66", "span_id": "52160d6080", "node": "output", "t_start": 1796120860.6897907, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182740-ad74", "span_id": "8cafbd0361", "node": "input", "t_start": 1796120860.760308, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182740-ad74", "span_id": "3a07894e1e", "node": "retrieve", "t_start": 1796120860.761309, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182740-ad74", "span_id": "cad8e95e8d", "node": "scada", "t_start": 1796120860.7633085, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182740-ad74", "span_id": "b73cf82746", "node": "fuse", "t_start": 1796120860.766743, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182740-ad74", "span_id": "17314de855", "node": "confidence", "t_start": 1796120860.7677484, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182740-ad74", "span_id": "4c5ace6670", "node": "safety", "t_start": 1796120860.7677484, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182740-ad74", "span_id": "0e09bd23d6", "node": "human_review", "t_start": 1796120860.7692611, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182740-ad74", "span_id": "6c10c6ad83", "node": "output", "t_start": 1796120860.7692611, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-59a6", "span_id": "b7d339429a", "node": "input", "t_start": 1796120859.0060964, "elapsed_ms": 2136, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-59a6", "span_id": "8d2795f1a1", "node": "retrieve", "t_start": 1796120861.1437604, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182739-59a6", "span_id": "239fbcff54", "node": "scada", "t_start": 1796120861.145184, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182739-59a6", "span_id": "fd9e96252e", "node": "fuse", "t_start": 1796120861.1501107, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182739-59a6", "span_id": "b854d89603", "node": "confidence", "t_start": 1796120861.151606, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-59a6", "span_id": "dd2d896014", "node": "safety", "t_start": 1796120861.152654, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-59a6", "span_id": "5198daa568", "node": "human_review", "t_start": 1796120861.1537588, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-59a6", "span_id": "f6b1acc5ee", "node": "output", "t_start": 1796120861.154805, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182741-c7a7", "span_id": "b86bc5b2f7", "node": "input", "t_start": 1796120861.2261167, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182741-c7a7", "span_id": "3c962bdc0d", "node": "retrieve", "t_start": 1796120861.2261167, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182741-c7a7", "span_id": "179043f1f7", "node": "scada", "t_start": 1796120861.228123, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182741-c7a7", "span_id": "f679d387c1", "node": "fuse", "t_start": 1796120861.231637, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182741-c7a7", "span_id": "cf7e9b00d1", "node": "confidence", "t_start": 1796120861.232634, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182741-c7a7", "span_id": "8f0cc6946e", "node": "safety", "t_start": 1796120861.232634, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182741-c7a7", "span_id": "9cc0e7a4a4", "node": "human_review", "t_start": 1796120861.233633, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182741-c7a7", "span_id": "b4db0c4987", "node": "output", "t_start": 1796120861.2346332, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-ac27", "span_id": "0d942936cc", "node": "input", "t_start": 1796120859.2070508, "elapsed_ms": 2400, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-ac27", "span_id": "9436eb4753", "node": "retrieve", "t_start": 1796120861.6076663, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182739-ac27", "span_id": "8b7622a787", "node": "scada", "t_start": 1796120861.6094663, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182739-ac27", "span_id": "b869581651", "node": "fuse", "t_start": 1796120861.613063, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182739-ac27", "span_id": "b62860b160", "node": "confidence", "t_start": 1796120861.6142642, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-ac27", "span_id": "4001e3cd41", "node": "safety", "t_start": 1796120861.6148727, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-ac27", "span_id": "453ccbfbf0", "node": "human_review", "t_start": 1796120861.615504, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-ac27", "span_id": "f27c6a12fb", "node": "output", "t_start": 1796120861.615504, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182741-ffb3", "span_id": "ce0dbf5699", "node": "input", "t_start": 1796120861.6765265, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182741-ffb3", "span_id": "902a646240", "node": "retrieve", "t_start": 1796120861.6775303, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 146}}
+{"trace_id": "S-182741-ffb3", "span_id": "af585df382", "node": "scada", "t_start": 1796120861.6785302, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182741-ffb3", "span_id": "e8e7bbaf06", "node": "fuse", "t_start": 1796120861.6825304, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-182741-ffb3", "span_id": "0a40950617", "node": "confidence", "t_start": 1796120861.6825304, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182741-ffb3", "span_id": "0b1cd4638f", "node": "safety", "t_start": 1796120861.6835303, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182741-ffb3", "span_id": "374259d607", "node": "human_review", "t_start": 1796120861.6835303, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182741-ffb3", "span_id": "33503ef9ff", "node": "output", "t_start": 1796120861.6845307, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-192b", "span_id": "a89b4bda6f", "node": "input", "t_start": 1796120859.4124491, "elapsed_ms": 2657, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-192b", "span_id": "b8f6e5ccd4", "node": "retrieve", "t_start": 1796120862.070656, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182739-192b", "span_id": "8a791f57fb", "node": "scada", "t_start": 1796120862.072891, "elapsed_ms": 2, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182739-192b", "span_id": "15305d8eef", "node": "fuse", "t_start": 1796120862.0755377, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182739-192b", "span_id": "6f1395eabe", "node": "confidence", "t_start": 1796120862.0765495, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-192b", "span_id": "b2b6ba5f76", "node": "safety", "t_start": 1796120862.0775561, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-192b", "span_id": "472654de7d", "node": "human_review", "t_start": 1796120862.0775561, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-192b", "span_id": "b200cc235b", "node": "output", "t_start": 1796120862.0785542, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182739-4d6e", "span_id": "56b2f377c2", "node": "input", "t_start": 1796120859.6143446, "elapsed_ms": 2921, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182739-4d6e", "span_id": "0aab6b2620", "node": "retrieve", "t_start": 1796120862.535513, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 145}}
+{"trace_id": "S-182739-4d6e", "span_id": "022d6d2c81", "node": "scada", "t_start": 1796120862.5377758, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182739-4d6e", "span_id": "426a1abc9b", "node": "fuse", "t_start": 1796120862.541275, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-182739-4d6e", "span_id": "9ce629104e", "node": "confidence", "t_start": 1796120862.5428224, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182739-4d6e", "span_id": "2b49b8c392", "node": "safety", "t_start": 1796120862.543366, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182739-4d6e", "span_id": "bd6b0727ee", "node": "human_review", "t_start": 1796120862.5446558, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182739-4d6e", "span_id": "d904c4242a", "node": "output", "t_start": 1796120862.54559, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182740-cfb9", "span_id": "111ed120de", "node": "input", "t_start": 1796120860.4823737, "elapsed_ms": 2287, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182740-cfb9", "span_id": "927dcc3018", "node": "retrieve", "t_start": 1796120862.7703614, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182740-cfb9", "span_id": "8069b0c74d", "node": "scada", "t_start": 1796120862.7720912, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182740-cfb9", "span_id": "f3e62cc3e3", "node": "fuse", "t_start": 1796120862.7752645, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182740-cfb9", "span_id": "fb6a6a7ead", "node": "confidence", "t_start": 1796120862.7767768, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182740-cfb9", "span_id": "744a0e6e48", "node": "safety", "t_start": 1796120862.7767768, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182740-cfb9", "span_id": "d7f3809222", "node": "human_review", "t_start": 1796120862.7777827, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182740-cfb9", "span_id": "927ceef2c0", "node": "output", "t_start": 1796120862.7783978, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182740-2968", "span_id": "faafddf7cf", "node": "input", "t_start": 1796120860.837089, "elapsed_ms": 2155, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182740-2968", "span_id": "daba38437e", "node": "retrieve", "t_start": 1796120862.9936497, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182740-2968", "span_id": "45d9284177", "node": "scada", "t_start": 1796120862.995208, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182740-2968", "span_id": "7f3195798d", "node": "fuse", "t_start": 1796120862.9997284, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182740-2968", "span_id": "afdb14dd73", "node": "confidence", "t_start": 1796120863.000429, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182740-2968", "span_id": "e55461ffe0", "node": "safety", "t_start": 1796120863.0011637, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182740-2968", "span_id": "655c3fd604", "node": "human_review", "t_start": 1796120863.0016687, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182740-2968", "span_id": "f1f7847a40", "node": "output", "t_start": 1796120863.0026743, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182741-be70", "span_id": "c7efba2f6f", "node": "input", "t_start": 1796120861.3033178, "elapsed_ms": 1915, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182741-be70", "span_id": "531f59c335", "node": "retrieve", "t_start": 1796120863.2197034, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182741-be70", "span_id": "faddb2540d", "node": "scada", "t_start": 1796120863.2217631, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182741-be70", "span_id": "3464f3db4e", "node": "fuse", "t_start": 1796120863.225117, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182741-be70", "span_id": "a8d005d291", "node": "confidence", "t_start": 1796120863.2262304, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182741-be70", "span_id": "d4a2c7b4f9", "node": "safety", "t_start": 1796120863.227482, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182741-be70", "span_id": "186b831c55", "node": "human_review", "t_start": 1796120863.228125, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182741-be70", "span_id": "4cfb05690b", "node": "output", "t_start": 1796120863.2287595, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-182741-a8d8", "span_id": "2a9b30bc64", "node": "input", "t_start": 1796120861.7549496, "elapsed_ms": 1687, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-182741-a8d8", "span_id": "e11f1c2046", "node": "retrieve", "t_start": 1796120863.442295, "elapsed_ms": 1, "status": "ok", "extra": {"n": 3, "ms": 107}}
+{"trace_id": "S-182741-a8d8", "span_id": "230ed06491", "node": "scada", "t_start": 1796120863.4444678, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-182741-a8d8", "span_id": "f9a550c5ab", "node": "fuse", "t_start": 1796120863.4485815, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-182741-a8d8", "span_id": "bee88a7425", "node": "confidence", "t_start": 1796120863.4495947, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-182741-a8d8", "span_id": "616625f7e5", "node": "safety", "t_start": 1796120863.4506962, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-182741-a8d8", "span_id": "8f6f228485", "node": "human_review", "t_start": 1796120863.451256, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-182741-a8d8", "span_id": "703913561c", "node": "output", "t_start": 1796120863.4517937, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183055-cb8b", "span_id": "db65130f90", "node": "input", "t_start": 1796121055.127873, "elapsed_ms": 1, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183055-cb8b", "span_id": "d83abb5346", "node": "retrieve", "t_start": 1796121055.1298738, "elapsed_ms": 11676, "status": "ok", "extra": {"n": 3, "ms": 11674}}
+{"trace_id": "S-183055-cb8b", "span_id": "6e7ade9764", "node": "scada", "t_start": 1796121066.8068433, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183055-cb8b", "span_id": "4f0de2c4f9", "node": "fuse", "t_start": 1796121066.8108404, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183055-cb8b", "span_id": "dabc7efb50", "node": "confidence", "t_start": 1796121066.8123028, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.35}}
+{"trace_id": "S-183055-cb8b", "span_id": "85530d61a5", "node": "safety", "t_start": 1796121066.8133054, "elapsed_ms": 1, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183055-cb8b", "span_id": "90bc76b85e", "node": "human_review", "t_start": 1796121066.8144724, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.35<0.75 或高风险/超步数"}}
+{"trace_id": "S-183055-cb8b", "span_id": "140e032f0c", "node": "output", "t_start": 1796121066.815986, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183106-b132", "span_id": "755f178ef5", "node": "input", "t_start": 1796121066.8295114, "elapsed_ms": 0, "status": "ok", "extra": {"codes": ["ERR04"], "injection": []}}
+{"trace_id": "S-183106-b132", "span_id": "ad34237a48", "node": "retrieve", "t_start": 1796121066.8295114, "elapsed_ms": 120, "status": "ok", "extra": {"n": 3, "ms": 119}}
+{"trace_id": "S-183106-b132", "span_id": "11dfa87361", "node": "scada", "t_start": 1796121066.9511225, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183106-b132", "span_id": "7b0d92d112", "node": "fuse", "t_start": 1796121066.9571497, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183106-b132", "span_id": "f789941bb7", "node": "confidence", "t_start": 1796121066.9581501, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183106-b132", "span_id": "e4a99a983e", "node": "safety", "t_start": 1796121066.959156, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183106-b132", "span_id": "3d7a20357f", "node": "human_review", "t_start": 1796121066.9601548, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183106-b132", "span_id": "7118b1a620", "node": "output", "t_start": 1796121066.9611607, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183106-70b3", "span_id": "a366f486df", "node": "input", "t_start": 1796121066.971663, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183106-70b3", "span_id": "0a160b2d3e", "node": "retrieve", "t_start": 1796121066.9726658, "elapsed_ms": 140, "status": "ok", "extra": {"n": 3, "ms": 139}}
+{"trace_id": "S-183106-70b3", "span_id": "fd14c93039", "node": "scada", "t_start": 1796121067.1149805, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183106-70b3", "span_id": "e8ebcd7f48", "node": "fuse", "t_start": 1796121067.1204891, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183106-70b3", "span_id": "ba22dde903", "node": "confidence", "t_start": 1796121067.122492, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183106-70b3", "span_id": "2689c923f4", "node": "safety", "t_start": 1796121067.1234913, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183106-70b3", "span_id": "0a684ad475", "node": "human_review", "t_start": 1796121067.1244898, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183106-70b3", "span_id": "f6d453985a", "node": "output", "t_start": 1796121067.1244898, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183107-5d93", "span_id": "5234915eb7", "node": "input", "t_start": 1796121067.1324751, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183107-5d93", "span_id": "dbca4a8f80", "node": "retrieve", "t_start": 1796121067.1334825, "elapsed_ms": 152, "status": "ok", "extra": {"n": 3, "ms": 151}}
+{"trace_id": "S-183107-5d93", "span_id": "c85e529fb4", "node": "scada", "t_start": 1796121067.2883255, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183107-5d93", "span_id": "c8c971d572", "node": "fuse", "t_start": 1796121067.2943282, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 1}}
+{"trace_id": "S-183107-5d93", "span_id": "dfff105fe5", "node": "confidence", "t_start": 1796121067.2953286, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183107-5d93", "span_id": "e67de21573", "node": "safety", "t_start": 1796121067.2968304, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183107-5d93", "span_id": "e332f0a1ee", "node": "human_review", "t_start": 1796121067.2978344, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183107-5d93", "span_id": "82f616930d", "node": "output", "t_start": 1796121067.2978344, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183107-0002", "span_id": "90a22db9ef", "node": "input", "t_start": 1796121067.3078506, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183107-0002", "span_id": "e237d17e9c", "node": "retrieve", "t_start": 1796121067.3088493, "elapsed_ms": 157, "status": "ok", "extra": {"n": 3, "ms": 156}}
+{"trace_id": "S-183107-0002", "span_id": "76a8871006", "node": "scada", "t_start": 1796121067.4675064, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183107-0002", "span_id": "ce639bb8d2", "node": "fuse", "t_start": 1796121067.4735096, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183107-0002", "span_id": "0365a0222e", "node": "confidence", "t_start": 1796121067.4745078, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183107-0002", "span_id": "a53dd20eca", "node": "safety", "t_start": 1796121067.4760118, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183107-0002", "span_id": "7bbfd4c044", "node": "human_review", "t_start": 1796121067.478017, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183107-0002", "span_id": "f4a8ac1141", "node": "output", "t_start": 1796121067.4790175, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183107-a128", "span_id": "5532a1eb30", "node": "input", "t_start": 1796121067.4845219, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183107-a128", "span_id": "cbe3b3e60d", "node": "retrieve", "t_start": 1796121067.4860282, "elapsed_ms": 164, "status": "ok", "extra": {"n": 3, "ms": 162}}
+{"trace_id": "S-183107-a128", "span_id": "accb83c770", "node": "scada", "t_start": 1796121067.652409, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183107-a128", "span_id": "97f5aa49b8", "node": "fuse", "t_start": 1796121067.658867, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183107-a128", "span_id": "4b217590aa", "node": "confidence", "t_start": 1796121067.6598666, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.35}}
+{"trace_id": "S-183107-a128", "span_id": "2d427336b0", "node": "safety", "t_start": 1796121067.6608686, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183107-a128", "span_id": "de90ea4550", "node": "human_review", "t_start": 1796121067.6618686, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.35<0.75 或高风险/超步数"}}
+{"trace_id": "S-183107-a128", "span_id": "954d44a1ae", "node": "output", "t_start": 1796121067.6628668, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183107-ff42", "span_id": "8218d22fec", "node": "input", "t_start": 1796121067.672738, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183107-ff42", "span_id": "23d097344b", "node": "retrieve", "t_start": 1796121067.6737373, "elapsed_ms": 146, "status": "ok", "extra": {"n": 3, "ms": 144}}
+{"trace_id": "S-183107-ff42", "span_id": "4c7c1bf0b5", "node": "scada", "t_start": 1796121067.8215377, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183107-ff42", "span_id": "6cab1f3be6", "node": "fuse", "t_start": 1796121067.8260434, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183107-ff42", "span_id": "0a702d5ac6", "node": "confidence", "t_start": 1796121067.8285613, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183107-ff42", "span_id": "10fb8f2f57", "node": "safety", "t_start": 1796121067.829562, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183107-ff42", "span_id": "65ee70714b", "node": "human_review", "t_start": 1796121067.829562, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183107-ff42", "span_id": "edbf99049f", "node": "output", "t_start": 1796121067.8310668, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183107-e2b3", "span_id": "0bd91503a3", "node": "input", "t_start": 1796121067.8405836, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183107-e2b3", "span_id": "40736543c8", "node": "retrieve", "t_start": 1796121067.8415816, "elapsed_ms": 151, "status": "ok", "extra": {"n": 3, "ms": 150}}
+{"trace_id": "S-183107-e2b3", "span_id": "ae2a4fa674", "node": "scada", "t_start": 1796121067.9936182, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183107-e2b3", "span_id": "389d300e20", "node": "fuse", "t_start": 1796121067.9991293, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-183107-e2b3", "span_id": "83c835482f", "node": "confidence", "t_start": 1796121068.0001292, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183107-e2b3", "span_id": "6520d99eca", "node": "safety", "t_start": 1796121068.0021312, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183107-e2b3", "span_id": "6addf08451", "node": "human_review", "t_start": 1796121068.0021312, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183107-e2b3", "span_id": "3728a2a541", "node": "output", "t_start": 1796121068.0041306, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183108-f8ad", "span_id": "98271304e8", "node": "input", "t_start": 1796121068.0111523, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183108-f8ad", "span_id": "459145e475", "node": "retrieve", "t_start": 1796121068.0111523, "elapsed_ms": 144, "status": "ok", "extra": {"n": 3, "ms": 142}}
+{"trace_id": "S-183108-f8ad", "span_id": "8367734296", "node": "scada", "t_start": 1796121068.157469, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183108-f8ad", "span_id": "8bddc2ae22", "node": "fuse", "t_start": 1796121068.1624727, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 1}}
+{"trace_id": "S-183108-f8ad", "span_id": "a3fd87eff9", "node": "confidence", "t_start": 1796121068.164474, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.31}}
+{"trace_id": "S-183108-f8ad", "span_id": "d3450e3120", "node": "safety", "t_start": 1796121068.164474, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183108-f8ad", "span_id": "4584fbfb70", "node": "human_review", "t_start": 1796121068.1659772, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.31<0.75 或高风险/超步数"}}
+{"trace_id": "S-183108-f8ad", "span_id": "ef99207ac9", "node": "output", "t_start": 1796121068.1669815, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-RESUME-183108", "span_id": "451fe91fc5", "node": "input", "t_start": 1796121068.1734946, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-RESUME-183108", "span_id": "6c263118ee", "node": "retrieve", "t_start": 1796121068.1744924, "elapsed_ms": 0, "status": "ok", "extra": {"n": 3, "ms": 11674}}
+{"trace_id": "S-RESUME-183108", "span_id": "cd74bd27f6", "node": "scada", "t_start": 1796121068.1770015, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-RESUME-183108", "span_id": "a137c214d6", "node": "fuse", "t_start": 1796121068.182003, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-RESUME-183108", "span_id": "a592d8a2e8", "node": "confidence", "t_start": 1796121068.1830032, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.35}}
+{"trace_id": "S-RESUME-183108", "span_id": "c9bddc2542", "node": "safety", "t_start": 1796121068.1840029, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-RESUME-183108", "span_id": "4fe3e80b7e", "node": "human_review", "t_start": 1796121068.1850054, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.35<0.75 或高风险/超步数"}}
+{"trace_id": "S-RESUME-183108", "span_id": "0068e2d7fb", "node": "output", "t_start": 1796121068.186018, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183111-2f03", "span_id": "c94b3cbeef", "node": "input", "t_start": 1796121071.2338514, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183111-2f03", "span_id": "b904c75f1e", "node": "retrieve", "t_start": 1796121071.234844, "elapsed_ms": 12227, "status": "ok", "extra": {"n": 3, "ms": 12226}}
+{"trace_id": "S-183111-2f03", "span_id": "3cd5bc6778", "node": "scada", "t_start": 1796121083.4647634, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183111-2f03", "span_id": "a3a4da075b", "node": "fuse", "t_start": 1796121083.4693663, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183111-2f03", "span_id": "7788e21d49", "node": "confidence", "t_start": 1796121083.470366, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.35}}
+{"trace_id": "S-183111-2f03", "span_id": "4dd3078fbe", "node": "safety", "t_start": 1796121083.471366, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183111-2f03", "span_id": "2a0e45dc59", "node": "human_review", "t_start": 1796121083.4723668, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.35<0.75 或高风险/超步数"}}
+{"trace_id": "S-183111-2f03", "span_id": "e22694e331", "node": "output", "t_start": 1796121083.4723668, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183346-21b5", "span_id": "dc084c090c", "node": "input", "t_start": 1796121226.5214057, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183346-21b5", "span_id": "026df29734", "node": "retrieve", "t_start": 1796121226.5214057, "elapsed_ms": 145, "status": "ok", "extra": {"n": 3, "ms": 143}}
+{"trace_id": "S-183346-21b5", "span_id": "86f6ae85e1", "node": "scada", "t_start": 1796121226.667457, "elapsed_ms": 6, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183346-21b5", "span_id": "8138be5968", "node": "fuse", "t_start": 1796121226.6739724, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183346-21b5", "span_id": "269b9ddbd2", "node": "confidence", "t_start": 1796121226.6759715, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183346-21b5", "span_id": "3a46d9d7c0", "node": "safety", "t_start": 1796121226.6764746, "elapsed_ms": 1, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183346-21b5", "span_id": "a0dd5b04de", "node": "human_review", "t_start": 1796121226.6784825, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183346-21b5", "span_id": "20457e090a", "node": "output", "t_start": 1796121226.6794848, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183346-16ad", "span_id": "bdabdc572a", "node": "input", "t_start": 1796121226.6844854, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183346-16ad", "span_id": "bb9f795fe3", "node": "retrieve", "t_start": 1796121226.6859918, "elapsed_ms": 121, "status": "ok", "extra": {"n": 3, "ms": 120}}
+{"trace_id": "S-183346-16ad", "span_id": "a148f64136", "node": "scada", "t_start": 1796121226.8087199, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183346-16ad", "span_id": "8ae916ce5e", "node": "fuse", "t_start": 1796121226.8137317, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 2}}
+{"trace_id": "S-183346-16ad", "span_id": "690655c68f", "node": "confidence", "t_start": 1796121226.815471, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183346-16ad", "span_id": "ea8ba17f70", "node": "safety", "t_start": 1796121226.8169892, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183346-16ad", "span_id": "b6fa53bc56", "node": "human_review", "t_start": 1796121226.8169892, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183346-16ad", "span_id": "44a7ba3f24", "node": "output", "t_start": 1796121226.817989, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183346-4ea8", "span_id": "02be9122bf", "node": "input", "t_start": 1796121226.8249924, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183346-4ea8", "span_id": "fdb86d18d6", "node": "retrieve", "t_start": 1796121226.8259923, "elapsed_ms": 199, "status": "ok", "extra": {"n": 3, "ms": 199}}
+{"trace_id": "S-183346-4ea8", "span_id": "1ab2f30f23", "node": "scada", "t_start": 1796121227.0278559, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183346-4ea8", "span_id": "fac986f207", "node": "fuse", "t_start": 1796121227.0338526, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183346-4ea8", "span_id": "f4077d64b5", "node": "confidence", "t_start": 1796121227.0348523, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183346-4ea8", "span_id": "0eaca5e1f4", "node": "safety", "t_start": 1796121227.0383685, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183346-4ea8", "span_id": "b8f3afecae", "node": "human_review", "t_start": 1796121227.0393715, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183346-4ea8", "span_id": "4286be0adc", "node": "output", "t_start": 1796121227.0403683, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-369e", "span_id": "73324cc274", "node": "input", "t_start": 1796121227.0469048, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-369e", "span_id": "b5e871301a", "node": "retrieve", "t_start": 1796121227.0479126, "elapsed_ms": 131, "status": "ok", "extra": {"n": 3, "ms": 129}}
+{"trace_id": "S-183347-369e", "span_id": "96f5df6005", "node": "scada", "t_start": 1796121227.1814969, "elapsed_ms": 6, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-369e", "span_id": "eb44187948", "node": "fuse", "t_start": 1796121227.1875236, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183347-369e", "span_id": "afecec3594", "node": "confidence", "t_start": 1796121227.1895213, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183347-369e", "span_id": "b56b1db83a", "node": "safety", "t_start": 1796121227.190524, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-369e", "span_id": "336097413a", "node": "human_review", "t_start": 1796121227.1915233, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-369e", "span_id": "abdcf1dea8", "node": "output", "t_start": 1796121227.1925242, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-f146", "span_id": "b3dd68d36d", "node": "input", "t_start": 1796121227.1990368, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-f146", "span_id": "c3fb2b8a7f", "node": "retrieve", "t_start": 1796121227.1990368, "elapsed_ms": 120, "status": "ok", "extra": {"n": 3, "ms": 119}}
+{"trace_id": "S-183347-f146", "span_id": "24e8fec30e", "node": "scada", "t_start": 1796121227.3212667, "elapsed_ms": 3, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-f146", "span_id": "80e9996758", "node": "fuse", "t_start": 1796121227.3262737, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 3}}
+{"trace_id": "S-183347-f146", "span_id": "45dd05717b", "node": "confidence", "t_start": 1796121227.3272796, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183347-f146", "span_id": "9df090d3ad", "node": "safety", "t_start": 1796121227.3292842, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-f146", "span_id": "1133076e0b", "node": "human_review", "t_start": 1796121227.3292842, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-f146", "span_id": "a99e6607cb", "node": "output", "t_start": 1796121227.3302827, "elapsed_ms": 1, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-3250", "span_id": "e0f84fa39d", "node": "input", "t_start": 1796121227.3367882, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-3250", "span_id": "06cb4f0cd7", "node": "retrieve", "t_start": 1796121227.3377934, "elapsed_ms": 141, "status": "ok", "extra": {"n": 3, "ms": 140}}
+{"trace_id": "S-183347-3250", "span_id": "5eb6c0b69f", "node": "scada", "t_start": 1796121227.4811583, "elapsed_ms": 6, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-3250", "span_id": "be43123e5d", "node": "fuse", "t_start": 1796121227.4881947, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183347-3250", "span_id": "b4d4d4dd0c", "node": "confidence", "t_start": 1796121227.4891932, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183347-3250", "span_id": "3039696652", "node": "safety", "t_start": 1796121227.4901938, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-3250", "span_id": "7c7bb34bd1", "node": "human_review", "t_start": 1796121227.4911923, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-3250", "span_id": "2db89b4eba", "node": "output", "t_start": 1796121227.492193, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-0e2a", "span_id": "a1d811072e", "node": "input", "t_start": 1796121227.5037029, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-0e2a", "span_id": "8bd516c81d", "node": "retrieve", "t_start": 1796121227.5047038, "elapsed_ms": 135, "status": "ok", "extra": {"n": 3, "ms": 135}}
+{"trace_id": "S-183347-0e2a", "span_id": "5e88e5c5f6", "node": "scada", "t_start": 1796121227.6423044, "elapsed_ms": 5, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-0e2a", "span_id": "7cf089401b", "node": "fuse", "t_start": 1796121227.648334, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 1}}
+{"trace_id": "S-183347-0e2a", "span_id": "8795d0c8e8", "node": "confidence", "t_start": 1796121227.649333, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.32}}
+{"trace_id": "S-183347-0e2a", "span_id": "ebed7637d5", "node": "safety", "t_start": 1796121227.6503334, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-0e2a", "span_id": "b72585076a", "node": "human_review", "t_start": 1796121227.6513348, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.32<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-0e2a", "span_id": "1a57c61354", "node": "output", "t_start": 1796121227.6523333, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-bd1d", "span_id": "53286eb033", "node": "input", "t_start": 1796121227.6638439, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-bd1d", "span_id": "276a653c3a", "node": "retrieve", "t_start": 1796121227.6638439, "elapsed_ms": 123, "status": "ok", "extra": {"n": 3, "ms": 121}}
+{"trace_id": "S-183347-bd1d", "span_id": "bd6a9111ea", "node": "scada", "t_start": 1796121227.789613, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-bd1d", "span_id": "a2bd0018de", "node": "fuse", "t_start": 1796121227.7946134, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183347-bd1d", "span_id": "0178959b9d", "node": "confidence", "t_start": 1796121227.7961168, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183347-bd1d", "span_id": "7888700f7e", "node": "safety", "t_start": 1796121227.7971241, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-bd1d", "span_id": "221b6b49a6", "node": "human_review", "t_start": 1796121227.7981231, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-bd1d", "span_id": "9ead0f4ccf", "node": "output", "t_start": 1796121227.799126, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-e5cc", "span_id": "ae99c45c5e", "node": "input", "t_start": 1796121227.8081355, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-e5cc", "span_id": "1131c7dbd8", "node": "retrieve", "t_start": 1796121227.8091393, "elapsed_ms": 143, "status": "ok", "extra": {"n": 3, "ms": 141}}
+{"trace_id": "S-183347-e5cc", "span_id": "bbb54a15e4", "node": "scada", "t_start": 1796121227.9541433, "elapsed_ms": 6, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-e5cc", "span_id": "f7ce78402c", "node": "fuse", "t_start": 1796121227.960208, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183347-e5cc", "span_id": "ad4cf0900a", "node": "confidence", "t_start": 1796121227.96221, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.33}}
+{"trace_id": "S-183347-e5cc", "span_id": "e165337226", "node": "safety", "t_start": 1796121227.9632115, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-e5cc", "span_id": "ff25c18d5d", "node": "human_review", "t_start": 1796121227.964214, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.33<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-e5cc", "span_id": "5363a3add5", "node": "output", "t_start": 1796121227.9652114, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183347-655d", "span_id": "e096441a9f", "node": "input", "t_start": 1796121227.9742296, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183347-655d", "span_id": "75158d95d1", "node": "retrieve", "t_start": 1796121227.9752293, "elapsed_ms": 134, "status": "ok", "extra": {"n": 3, "ms": 133}}
+{"trace_id": "S-183347-655d", "span_id": "241a489a2a", "node": "scada", "t_start": 1796121228.1113803, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183347-655d", "span_id": "4c9dee5edf", "node": "fuse", "t_start": 1796121228.1158845, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183347-655d", "span_id": "256b726494", "node": "confidence", "t_start": 1796121228.1178923, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183347-655d", "span_id": "4616d9f000", "node": "safety", "t_start": 1796121228.1188934, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183347-655d", "span_id": "35ff6d6515", "node": "human_review", "t_start": 1796121228.1219032, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183347-655d", "span_id": "4ee44eb17e", "node": "output", "t_start": 1796121228.1229029, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}
+{"trace_id": "S-183348-8e0f", "span_id": "c536a3ec50", "node": "input", "t_start": 1796121228.1289206, "elapsed_ms": 0, "status": "ok", "extra": {"codes": [], "injection": []}}
+{"trace_id": "S-183348-8e0f", "span_id": "129951752f", "node": "retrieve", "t_start": 1796121228.1304383, "elapsed_ms": 133, "status": "ok", "extra": {"n": 3, "ms": 132}}
+{"trace_id": "S-183348-8e0f", "span_id": "2c036b8d34", "node": "scada", "t_start": 1796121228.2662323, "elapsed_ms": 4, "status": "ok", "extra": "8 测点 / ['MOCK'] / 0ms"}
+{"trace_id": "S-183348-8e0f", "span_id": "1048e025ce", "node": "fuse", "t_start": 1796121228.2722466, "elapsed_ms": 0, "status": "ok", "extra": {"confirmed": 2, "candidates": 0}}
+{"trace_id": "S-183348-8e0f", "span_id": "09c9f64aee", "node": "confidence", "t_start": 1796121228.273253, "elapsed_ms": 0, "status": "ok", "extra": {"score": 0.34}}
+{"trace_id": "S-183348-8e0f", "span_id": "ec3d33e873", "node": "safety", "t_start": 1796121228.2742581, "elapsed_ms": 0, "status": "ok", "extra": {"passed": true}}
+{"trace_id": "S-183348-8e0f", "span_id": "1991b0ff4d", "node": "human_review", "t_start": 1796121228.2752554, "elapsed_ms": 0, "status": "ok", "extra": {"reason": "conf=0.34<0.75 或高风险/超步数"}}
+{"trace_id": "S-183348-8e0f", "span_id": "04168669a2", "node": "output", "t_start": 1796121228.2762544, "elapsed_ms": 0, "status": "ok", "extra": {"gated": true}}

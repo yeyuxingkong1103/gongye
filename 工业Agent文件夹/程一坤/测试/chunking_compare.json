@@ -8,7 +8,7 @@
       "hit3_doc_rate": 90.1,
       "hit3_chunk": 79,
       "hit3_chunk_rate": 78.2,
-      "avg_ms": 51.7
+      "avg_ms": 60.2
     },
     {
       "strategy": "anchor",
@@ -18,7 +18,7 @@
       "hit3_doc_rate": 88.1,
       "hit3_chunk": 84,
       "hit3_chunk_rate": 83.2,
-      "avg_ms": 47.4
+      "avg_ms": 58.3
     },
     {
       "strategy": "parent_child",
@@ -28,7 +28,7 @@
       "hit3_doc_rate": 93.1,
       "hit3_chunk": 76,
       "hit3_chunk_rate": 75.2,
-      "avg_ms": 53.2
+      "avg_ms": 58.8
     }
   ],
   "graph_stats": {

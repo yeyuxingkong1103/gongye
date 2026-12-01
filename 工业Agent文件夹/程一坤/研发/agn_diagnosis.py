@@ -31,6 +31,16 @@ CONF_THRESHOLD = 0.75 # 低置信度阈值（工单指定 <0.75 转人工）
 TRACE = [] # 当前请求的 span 收集器（请求结束统一落盘）
 
 
+def _run_async(coro):
+    """线程安全地同步执行协程：FastAPI worker 线程无默认 event loop。
+    独立建 loop 再关闭，主线程脚本评测与 HTTP 网关调用均可用。"""
+    loop = asyncio.new_event_loop()
+    try:
+        return loop.run_until_complete(coro)
+    finally:
+        loop.close()
+
+
 class AgentState(TypedDict):
     """强类型 Agent State（工单指定字段全覆盖）"""
     session_id: str # 会话标识 = thread_id（Checkpoint 恢复键）
@@ -89,8 +99,7 @@ def n_retrieve(state):
         return dict(state, node="retrieve_limit", review_status="PENDING_HUMAN")
     t0 = time.time()
     state = dict(state, steps_used=state["steps_used"] + 1, tools_used=state.get("tools_used", 0) + 1)
-    out = asyncio.get_event_loop().run_until_complete(
-        rgr_hybrid.retrieve(state["query_raw"])) # 复用混合检索（同步包装）
+    out = _run_async(rgr_hybrid.retrieve(state["query_raw"])) # 复用混合检索（同步包装）
     state.update(evidence=out["results"], graph_result=out["graph"] or {}, node="retrieve")
     _span(state, "retrieve", t0, extra={"n": len(out["results"]), "ms": out["meta"]["elapsed_ms"]})
     return state
@@ -102,8 +111,8 @@ def n_scada(state):
         return dict(state, node="scada_limit", review_status="PENDING_HUMAN")
     t0 = time.time()
     state = dict(state, steps_used=state["steps_used"] + 1, tools_used=state.get("tools_used", 0) + 2)
-    scada = asyncio.get_event_loop().run_until_complete(query_points())
-    scada["alarms"] = asyncio.get_event_loop().run_until_complete(query_alarms())["alarms"]
+    scada = _run_async(query_points())
+    scada["alarms"] = _run_async(query_alarms())["alarms"]
     scada["breaches"] = check_thresholds(scada["points"]) # 阈值交叉校验
     state.update(scada=scada, node="scada")
     _span(state, "scada", t0, extra=scada["summary"])

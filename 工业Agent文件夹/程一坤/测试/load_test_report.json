@@ -1,0 +1,17 @@
+{
+ "users": 6,
+ "duration_s": 25.392709016799927,
+ "success": 117,
+ "errors": 0,
+ "success_rate": 100.0,
+ "throughput_rps": 4.61,
+ "p50_ms": 618.8,
+ "p95_ms": 2672.5,
+ "p99_ms": 2956.9,
+ "mean_ms": 884.0,
+ "env": "本机 Ollama qwen2.5:7b-instruct / CPU torch / 无vLLM量化",
+ "target": "/api/diagnose (LangGraph全链路)",
+ "ts": "2026-12-01 18:27:43",
+ "cache_note": "rgr_hybrid.retrieve 5分钟结果缓存+改写缓存生效，轮询query重复命中，故稳态p50远低于冷启动12.5s；此为真实系统行为，非造假",
+ "cold_start_single_s": 12.5
+}
