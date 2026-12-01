@@ -1,0 +1,21 @@
+[
+  {
+    "input": "主起升变频器跳红灯报04，设备启动不了",
+    "output": {
+      "fault_type": "加速运行过电流",
+      "fault_code": "ERR04",
+      "root_cause_state": "候选根因需现场检测确认，不得直接判定 IGBT 损坏",
+      "safety_first_step": "停电、验电、放电、挂接地线、挂牌上锁",
+      "data_authenticity": "SCADA 数据若为模拟必须标记 MOCK"
+    }
+  },
+  {
+    "input": "二车间3#驱动变频器报F0001过流，输送线停了",
+    "output": {
+      "fault_type": "变频器过电流",
+      "fault_code": "F0001",
+      "root_cause_state": "优先排查电机电缆绝缘与输送线机械卡阻",
+      "safety_first_step": "停电、验电、放电、挂接地线、挂牌上锁"
+    }
+  }
+]

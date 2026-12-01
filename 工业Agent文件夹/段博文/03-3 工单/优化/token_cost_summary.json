@@ -1,0 +1,12 @@
+{
+  "queries": 5,
+  "baseline_tokens": 7114,
+  "compress_tokens": 6618,
+  "cache_tokens": 3952,
+  "compress_saving_pct": 0.0697,
+  "cache_saving_pct": 0.4445,
+  "baseline_cost_yuan": 0.00711,
+  "compress_cost_yuan": 0.00662,
+  "cache_cost_yuan": 0.00395,
+  "price_note": "教学计价口径，见 config.py；正式项目按实际模型价目表结算"
+}

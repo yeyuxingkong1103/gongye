@@ -1,0 +1,70 @@
+name: diag-03-3
+
+# 默认启动：docker compose up -d
+# 真实 Scada-LTS（镜像较大，可选）：docker compose --profile scada up -d
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: 部署/Dockerfile
+    container_name: diag033-app
+    ports:
+      - "8023:8023"
+    environment:
+      APP_PORT: "8023"
+      LLM_MODE: offline
+      SCADA_MODE: mock
+      REDIS_URL: redis://redis:6379/0
+      MONGO_URL: mongodb://mongo:27017
+      MAX_STEPS: "20"
+      MAX_TOOL_CALLS: "15"
+      MAX_HANDOFFS: "8"
+      ENTERPRISE_BASE_URL: http://host.docker.internal:8024
+    volumes:
+      - ../研发/代码/backend/data:/code/backend/data
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: diag033-redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6381:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:6.0
+    container_name: diag033-mongo
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  # 可选：真实 Scada-LTS。镜像体积大，默认不启动；启用后把 app 的 SCADA_MODE 改为 live
+  scada:
+    image: scadalts/scadalts:latest
+    container_name: diag033-scada
+    profiles: ["scada"]
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+volumes:
+  redis_data:
+  mongo_data:

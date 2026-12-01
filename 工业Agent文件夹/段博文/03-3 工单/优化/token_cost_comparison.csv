@@ -1,0 +1,6 @@
+﻿query,baseline_input_tokens,compressed_input_tokens,compression_ratio,semantic_cache_hit,cache_input_tokens,output_tokens,baseline_total,compress_total,cache_total
+主起升汇川变频器跳红灯报04，设备启动不了,1006,950,0.0991,False,950,420,1426,1370,1370
+门机03号主升报04，启动跳闸,1014,963,0.089,False,963,420,1434,1383,1383
+二车间3#变频器报F0004过温预警,937,779,0.3185,False,779,420,1357,1199,1199
+主输送线3#电机轴承温度高异音,1106,921,0.2793,True,0,420,1526,1341,0
+门机07号主起升报14模块过热,951,905,0.0902,True,0,420,1371,1325,0

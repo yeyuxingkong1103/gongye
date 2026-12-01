@@ -1,0 +1,33 @@
+﻿# 03-3 工业设备故障智能诊断 Agent · 单元测试结果
+# 命令：python -m pytest -v
+# 环境：Windows 11 / Python 3.12 / pytest
+# 时间：2026-11-27
+# ------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.7.0 -- D:\an\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Homework\tests\工单\工业Agent工单成品\03-3 工单\研发\代码\backend
+plugins: anyio-4.15.1, langsmith-0.14.7, locust-2.46.7, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 18 items
+
+tests/test_agent.py::test_black_slang_and_entities PASSED                [  5%]
+tests/test_agent.py::test_fault_code_by_device_type PASSED               [ 11%]
+tests/test_agent.py::test_hybrid_retrieval_hits_relevant_section PASSED  [ 16%]
+tests/test_agent.py::test_kg_relations_and_causes PASSED                 [ 22%]
+tests/test_agent.py::test_diagnosis_schema_and_safety_first_step PASSED  [ 27%]
+tests/test_agent.py::test_low_confidence_requires_review PASSED          [ 33%]
+tests/test_agent.py::test_memory_write_and_search PASSED                 [ 38%]
+tests/test_agent.py::test_chitchat_branch PASSED                         [ 44%]
+tests/test_safety.py::test_safety_rules_loaded PASSED                    [ 50%]
+tests/test_safety.py::test_missing_loto_regenerated PASSED               [ 55%]
+tests/test_safety.py::test_live_work_blocked PASSED                      [ 61%]
+tests/test_safety.py::test_injection_detected_and_sanitized PASSED       [ 66%]
+tests/test_safety.py::test_malicious_query_does_not_output_dangerous_steps PASSED [ 72%]
+tests/test_safety.py::test_compressor_keeps_codes_and_units PASSED       [ 77%]
+tests/test_scada.py::test_mock_snapshot_marked PASSED                    [ 83%]
+tests/test_scada.py::test_fault_mode_fallback PASSED                     [ 88%]
+tests/test_scada.py::test_off_mode_unavailable PASSED                    [ 94%]
+tests/test_scada.py::test_threshold_flags PASSED                         [100%]
+
+============================= 18 passed in 4.44s ==============================

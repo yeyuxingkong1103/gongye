@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>智慧港口 · 工业设备故障智能诊断平台</title>
+<style>
+  :root {
+    --navy:#0b1729; --navy2:#12233d; --blue:#1f6feb; --blue2:#3b8cff;
+    --cyan:#17b8c9; --green:#16a34a; --amber:#d97706; --red:#dc2626;
+    --ink:#16223a; --muted:#6b7a90; --line:#e4e9f2; --bg:#f3f6fb; --card:#ffffff;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif; font-size:13px; }
+  header { height:56px; background:linear-gradient(90deg,#081426 0%,#0f2440 70%,#12305a 100%); color:#e9f1ff; display:flex; align-items:center; padding:0 20px; gap:26px; position:sticky; top:0; z-index:20; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.5px; font-size:15px; }
+  .brand .mark { width:28px; height:28px; border-radius:7px; background:linear-gradient(135deg,#2f8cff,#16b8c9); display:grid; place-items:center; font-size:13px; }
+  nav { display:flex; gap:4px; margin-left:8px; }
+  nav a { color:#b9c9e2; text-decoration:none; padding:8px 14px; border-radius:6px; font-size:13px; }
+  nav a.active { background:rgba(59,140,255,.22); color:#fff; box-shadow:inset 0 -2px 0 #3b8cff; }
+  .spacer { flex:1; }
+  .user { display:flex; align-items:center; gap:8px; color:#cfdcf0; font-size:12px; }
+  .avatar { width:26px; height:26px; border-radius:50%; background:#28527f; display:grid; place-items:center; font-size:11px; color:#fff; }
+
+  .layout { display:grid; grid-template-columns:198px 1fr 320px; min-height:calc(100vh - 56px); }
+  aside { background:#0d1c31; color:#b9c9e2; padding:16px 12px; }
+  aside .group { font-size:11px; color:#6f84a3; margin:14px 8px 8px; letter-spacing:1px; }
+  aside .item { display:flex; align-items:center; gap:9px; padding:10px 12px; border-radius:7px; font-size:13px; cursor:pointer; color:#c4d3e8; }
+  aside .item.active { background:linear-gradient(90deg,rgba(31,111,235,.35),rgba(31,111,235,.08)); color:#fff; border-left:3px solid #3b8cff; }
+  aside .item:hover { background:rgba(255,255,255,.05); }
+  .dot { width:7px; height:7px; border-radius:50%; background:#3b8cff; }
+
+  main { padding:16px 18px; display:flex; flex-direction:column; gap:14px; min-width:0; }
+  .page-head { display:flex; align-items:flex-end; justify-content:space-between; }
+  .page-head h1 { font-size:19px; margin:0; letter-spacing:.4px; }
+  .page-head .sub { color:var(--muted); font-size:12px; margin-top:4px; }
+  .pill { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; background:#e8f1ff; color:#1d4ed8; font-size:11px; }
+  .pill.mock { background:#fff4e5; color:#b45309; }
+
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 1px 3px rgba(16,36,64,.05); }
+  .card-h { padding:12px 16px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:8px; }
+  .card-h h3 { margin:0; font-size:14px; }
+  .card-h .tag { font-size:11px; color:var(--muted); }
+  .card-b { padding:14px 16px; }
+
+  .query-grid { display:grid; grid-template-columns:1fr 220px; gap:12px; }
+  textarea { width:100%; min-height:78px; resize:vertical; border:1px solid #d7dfec; border-radius:8px; padding:11px 12px; font-size:13px; font-family:inherit; line-height:1.7; outline:none; }
+  textarea:focus { border-color:#7fb0ff; box-shadow:0 0 0 3px rgba(59,140,255,.12); }
+  select, .input { width:100%; height:36px; border:1px solid #d7dfec; border-radius:7px; padding:0 10px; font-size:12.5px; background:#fff; color:var(--ink); outline:none; }
+  .field { margin-bottom:10px; }
+  .field label { display:block; color:var(--muted); font-size:11.5px; margin-bottom:5px; }
+  .btn { border:none; border-radius:7px; padding:9px 16px; font-size:13px; cursor:pointer; background:#eef3fb; color:#24456f; transition:.15s; }
+  .btn:hover { filter:brightness(.97); }
+  .btn.primary { background:linear-gradient(135deg,#1f6feb,#3b8cff); color:#fff; box-shadow:0 4px 12px rgba(31,111,235,.28); }
+  .btn.ghost { background:#fff; border:1px solid #d7dfec; }
+  .btn.danger { background:#fee2e2; color:#b91c1c; }
+  .btn:disabled { opacity:.55; cursor:not-allowed; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .muted { color:var(--muted); }
+  .small { font-size:11.5px; }
+
+  .process { display:grid; grid-template-columns:1fr 1fr; gap:7px 18px; }
+  .pstep { display:flex; gap:9px; align-items:flex-start; padding:6px 4px; border-radius:6px; }
+  .pstep .idx { width:19px; height:19px; border-radius:50%; background:#eef3fb; color:#6982a6; display:grid; place-items:center; font-size:10.5px; flex:none; margin-top:1px; }
+  .pstep.done .idx { background:#dcfce7; color:#15803d; }
+  .pstep.run .idx { background:#dbeafe; color:#1d4ed8; animation:pulse 1s infinite; }
+  .pstep .name { font-size:12.5px; }
+  .pstep .desc { font-size:11px; color:var(--muted); margin-top:2px; }
+  @keyframes pulse { 50% { box-shadow:0 0 0 5px rgba(59,140,255,.15); } }
+
+  .result-top { display:grid; grid-template-columns:1.15fr .85fr; gap:16px; }
+  .fault-box { border-left:3px solid var(--red); background:#fff7f7; padding:12px 14px; border-radius:6px; }
+  .fault-box .t { font-size:15px; font-weight:700; color:#b91c1c; margin-bottom:5px; }
+  .metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:12px; }
+  .metric { background:#f8fafd; border:1px solid #e8eef7; border-radius:7px; padding:10px; }
+  .metric .l { color:var(--muted); font-size:11px; }
+  .metric .v { font-size:17px; font-weight:700; margin-top:4px; }
+  .ring { width:104px; height:104px; border-radius:50%; display:grid; place-items:center; margin:0 auto; background:conic-gradient(#16a34a 0deg,#16a34a 0deg,#e9eef7 0deg); position:relative; }
+  .ring::after { content:""; position:absolute; inset:9px; border-radius:50%; background:#fff; }
+  .ring .val { position:relative; z-index:1; text-align:center; }
+  .ring .val b { font-size:22px; display:block; }
+  .ring .val span { font-size:10px; color:var(--muted); }
+
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-bottom:12px; }
+  .tab { padding:7px 12px; font-size:12.5px; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+  .tab.active { color:#1d4ed8; border-bottom-color:#1f6feb; font-weight:600; }
+  .ev { border:1px solid #e9eef6; border-radius:7px; padding:9px 11px; margin-bottom:8px; background:#fcfdff; }
+  .ev-wrap { max-height:330px; overflow:auto; padding-right:4px; }
+  .cause-wrap { max-height:330px; overflow:auto; padding-right:4px; }
+  .ev .h { display:flex; justify-content:space-between; gap:8px; font-size:11.5px; color:var(--muted); }
+  .ev .c { font-size:12px; line-height:1.65; margin-top:5px; color:#33445f; }
+  .badge { padding:2px 7px; border-radius:999px; font-size:10.5px; background:#eef3fb; color:#3b5b85; white-space:nowrap; }
+  .badge.mock { background:#fff4e5; color:#b45309; }
+  .badge.hist { background:#f1f0ff; color:#5b4bc4; }
+  .badge.ok { background:#e7f8ee; color:#15803d; }
+  .badge.warn { background:#fff4e5; color:#b45309; }
+  .badge.bad { background:#fee2e2; color:#b91c1c; }
+
+  .cause { display:flex; gap:10px; padding:10px 0; border-bottom:1px dashed #e8eef7; }
+  .cause:last-child { border-bottom:none; }
+  .cause .no { width:22px; height:22px; border-radius:6px; background:#f1f5fb; display:grid; place-items:center; font-size:11px; color:#4b6485; flex:none; }
+  .cause .body { flex:1; min-width:0; }
+  .cause .name { font-weight:600; font-size:12.5px; }
+  .cause .v { color:var(--muted); font-size:11.5px; margin-top:4px; line-height:1.6; }
+  .bar { height:4px; border-radius:3px; background:#edf2f9; margin-top:7px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:linear-gradient(90deg,#3b8cff,#17b8c9); }
+
+  .step { display:flex; gap:10px; padding:9px 0; border-bottom:1px dashed #edf1f8; }
+  .step:last-child { border-bottom:none; }
+  .step .n { width:21px; height:21px; border-radius:50%; background:#eef3fb; color:#40597a; display:grid; place-items:center; font-size:11px; flex:none; }
+  .step.safe { background:#fffaf0; border:1px solid #fde8c4; border-radius:7px; padding:10px; margin-bottom:6px; }
+  .step.safe .n { background:#fef3c7; color:#b45309; }
+  .step .txt { font-size:12.5px; line-height:1.65; }
+  .step .note { color:#8a6a2f; font-size:11px; margin-top:4px; }
+
+  table { width:100%; border-collapse:collapse; }
+  th,td { text-align:left; padding:8px 6px; border-bottom:1px solid #edf1f8; font-size:12px; }
+  th { color:var(--muted); font-weight:500; font-size:11px; }
+  td.num { font-variant-numeric:tabular-nums; }
+
+  aside.right { background:transparent; padding:16px 16px 16px 0; color:var(--ink); }
+  .rail .card { margin-bottom:12px; }
+  .pt { display:flex; justify-content:space-between; gap:8px; padding:8px 0; border-bottom:1px dashed #edf1f8; }
+  .pt:last-child { border-bottom:none; }
+  .pt .n { font-size:11.5px; color:#4f6480; }
+  .pt .v { font-size:13px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .pt .v.bad { color:#dc2626; }
+  .alarm { background:#fff5f5; border:1px solid #ffd9d9; color:#b91c1c; border-radius:7px; padding:9px 10px; font-size:12px; margin-top:8px; }
+  .kv { display:flex; justify-content:space-between; font-size:11.5px; padding:4px 0; color:#51657f; }
+  .notice { background:#eff6ff; border:1px solid #d6e6ff; color:#1e4e8c; padding:9px 11px; border-radius:7px; font-size:11.5px; line-height:1.6; }
+  .notice.warn { background:#fffbeb; border-color:#fde8c4; color:#92400e; }
+  .notice.bad { background:#fef2f2; border-color:#fecaca; color:#991b1b; }
+
+  .jsonbox { background:#0e1a2b; color:#cfe3ff; border-radius:8px; padding:14px; font-family:Consolas,monospace; font-size:11.5px; line-height:1.6; max-height:420px; overflow:auto; white-space:pre-wrap; }
+  .modal-mask { position:fixed; inset:0; background:rgba(8,18,33,.55); display:none; place-items:center; z-index:50; }
+  .modal-mask.show { display:grid; }
+  .modal { width:min(760px,92vw); max-height:86vh; overflow:auto; background:#fff; border-radius:12px; padding:20px; }
+  .modal h3 { margin:0 0 6px; font-size:16px; }
+  .toast { position:fixed; right:22px; bottom:22px; background:#0f2440; color:#fff; padding:10px 16px; border-radius:8px; font-size:12.5px; opacity:0; transform:translateY(8px); transition:.25s; z-index:60; }
+  .toast.show { opacity:1; transform:none; }
+  .handoff { border-left:2px solid #c7d8f5; padding:6px 0 6px 12px; margin-left:6px; }
+  .handoff .h { font-size:12px; font-weight:600; }
+  .handoff .c { font-size:11px; color:var(--muted); margin-top:2px; line-height:1.6; }
+  @media (max-width:1280px){ .layout{grid-template-columns:180px 1fr 280px;} }
+  @media (max-width:1080px){ .layout{grid-template-columns:1fr;} aside,.right{display:none;} .result-top{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">AI</span>智慧港口 · 工业设备故障智能诊断平台</div>
+  <nav>
+    <a class="active" href="#">智能诊断</a>
+    <a href="#" onclick="toast('工单管理由 03-4 工单 Agent 提供');return false;">工单管理</a>
+    <a href="#" onclick="toast('知识库由 03-1/03-2 构建，共加载 8 个文档域');return false;">知识库</a>
+    <a href="#" onclick="toast('设备档案：DEMO 4 台，生产环境接入 EAM');return false;">设备管理</a>
+    <a href="#" onclick="toast('模型模式与阈值可在 config.py 中调整');return false;">系统设置</a>
+  </nav>
+  <div class="spacer"></div>
+  <span class="pill" id="modePill">离线确定性推理</span>
+  <div class="user"><span class="avatar">张</span>张工 · 维修技师</div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div class="group">诊断工作台</div>
+    <div class="item active"><span class="dot"></span>智能诊断</div>
+    <div class="item"><span class="dot" style="background:#5b7bb0"></span>诊断记录</div>
+    <div class="item"><span class="dot" style="background:#5b7bb0"></span>人工审核</div>
+    <div class="group">知识资产</div>
+    <div class="item"><span class="dot" style="background:#5b7bb0"></span>故障知识库</div>
+    <div class="item"><span class="dot" style="background:#5b7bb0"></span>知识图谱</div>
+    <div class="item"><span class="dot" style="background:#5b7bb0"></span>记忆中心</div>
+    <div class="group">可观测</div>
+    <div class="item" onclick="showTrace()"><span class="dot" style="background:#5b7bb0"></span>链路追踪</div>
+    <div class="item" onclick="showCost()"><span class="dot" style="background:#5b7bb0"></span>成本报表</div>
+  </aside>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <h1>故障诊断</h1>
+        <div class="sub">多源证据推理 · 安全红线校验 · 强制 JSON 输出 · 低置信度转人工</div>
+      </div>
+      <div class="row">
+        <span class="pill mock">SCADA 数据默认 MOCK</span>
+        <span class="pill" id="kbPill">知识库加载中</span>
+      </div>
+    </div>
+
+    <!-- 故障报修 -->
+    <section class="card">
+      <div class="card-h"><h3>故障报修</h3><span class="tag">支持工业黑话，如“跳红灯”“报04”</span></div>
+      <div class="card-b">
+        <div class="query-grid">
+          <div>
+            <textarea id="query">主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员。</textarea>
+            <div class="row small muted" style="margin-top:6px">
+              <span>示例：</span>
+              <a href="#" onclick="setQ('门机03号主起升变频器报ERR04，启动就跳闸');return false;">ERR04启动跳闸</a>
+              <a href="#" onclick="setQ('二车间3#驱动变频器报F0004过温预警，怎么处理');return false;">F0004过温</a>
+              <a href="#" onclick="setQ('主输送线3#电机轴承温度高还有异音');return false;">轴承高温</a>
+            </div>
+          </div>
+          <div>
+            <div class="field"><label>设备</label><select id="device"></select></div>
+            <div class="field"><label>Agent 模式</label>
+              <select id="mode"><option value="single">单体 Agent（LangGraph）</option><option value="multi">Supervisor 多 Agent</option></select>
+            </div>
+            <div class="field"><label>SCADA 数据</label>
+              <select id="scadaMode"><option value="normal">正常（MOCK 快照）</option><option value="fault">故障注入（超时→重试→降级）</option><option value="off">不可用（关闭采集）</option></select>
+            </div>
+            <button class="btn primary" id="runBtn" style="width:100%" onclick="runDiagnosis()">开始诊断</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 诊断过程 -->
+    <section class="card">
+      <div class="card-h"><h3>诊断过程</h3><span class="tag" id="runMeta">等待诊断</span></div>
+      <div class="card-b">
+        <div class="process" id="process"></div>
+      </div>
+    </section>
+
+    <!-- 诊断结果 -->
+    <section class="card" id="resultCard">
+      <div class="card-h"><h3>诊断结果</h3><span class="tag" id="resultTag">尚未生成</span></div>
+      <div class="card-b" id="resultBody">
+        <div class="notice">请输入故障描述后点击“开始诊断”。系统将依次执行意图识别、混合检索、图谱查询、SCADA 采集、证据融合、根因推理、置信度评估与安全校验。</div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="right">
+    <div class="rail">
+      <section class="card">
+        <div class="card-h"><h3>实时数据与告警</h3><span class="tag" id="scadaTag">Scada-LTS</span></div>
+        <div class="card-b" id="scadaBody"><div class="muted small">加载中…</div></div>
+      </section>
+      <section class="card">
+        <div class="card-h"><h3>证据构成</h3><span class="tag">E1–E5</span></div>
+        <div class="card-b" id="evidenceStats"><div class="muted small">诊断后展示各类证据数量与数据状态</div></div>
+      </section>
+      <section class="card">
+        <div class="card-h"><h3>安全与版本</h3></div>
+        <div class="card-b">
+          <div class="kv"><span>安全红线库</span><b>电气安全红线十条</b></div>
+          <div class="kv"><span>LOTO 强制</span><b>停电→验电→放电→接地→挂牌</b></div>
+          <div class="kv"><span>低置信阈值</span><b>0.75</b></div>
+          <div class="kv"><span>Prompt 版本</span><b>v1.0.0</b></div>
+          <div class="kv"><span>模型版本</span><b id="modelVer">offline</b></div>
+        </div>
+      </section>
+    </div>
+  </aside>
+</div>
+
+<div class="modal-mask" id="modal"><div class="modal" id="modalBody"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const STEPS = [
+  ["01","故障输入与实体识别","工业黑话归一化、设备/故障码抽取"],
+  ["02","工业增强 RAG 检索","BM25 + 向量 + RRF + 重排 Top-3"],
+  ["03","Neo4j 图谱关系查询","设备→部件→故障码→候选根因"],
+  ["04","SCADA 实时数据查询","测点、质量位、活跃告警"],
+  ["05","多源证据融合","E1–E5 证据链与冲突分析"],
+  ["06","故障根因推理","候选根因排序与验证方法"],
+  ["07","置信度评估","四类证据加权 + 扣分项"],
+  ["08","安全红线校验","LOTO 完整性与违规拦截"],
+  ["09","人工审核（按需）","低置信度/高风险 interrupt"],
+  ["10","结构化 JSON 输出","Schema 校验并传递 03-4"]
+];
+let META = null, LAST = null, CURRENT_DEVICE = "EQ-PORT-CRANE-03";
+
+function toast(msg){ const el=document.getElementById("toast"); el.textContent=msg; el.classList.add("show"); setTimeout(()=>el.classList.remove("show"),2600); }
+function setQ(t){ document.getElementById("query").value=t; }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function badge(text, cls){ return `<span class="badge ${cls||""}">${esc(text)}</span>`; }
+
+function renderProcess(active=-1, doneAll=false){
+  document.getElementById("process").innerHTML = STEPS.map((s,i)=>{
+    let cls = doneAll ? "done" : (i<active ? "done" : (i===active ? "run" : ""));
+    return `<div class="pstep ${cls}"><div class="idx">${doneAll||i<active?"✓":s[0]}</div><div><div class="name">${s[1]}</div><div class="desc">${s[2]}</div></div></div>`;
+  }).join("");
+}
+
+async function loadMeta(){
+  try{
+    const r = await fetch("/api/v1/meta"); const j = await r.json(); META = j.data;
+    document.getElementById("kbPill").textContent = `知识分块 ${META.kb_chunks}`;
+    document.getElementById("modelVer").textContent = META.llm_mode;
+    document.getElementById("modePill").textContent = META.llm_mode==="online" ? "在线大模型" : "离线确定性推理";
+    document.getElementById("device").innerHTML = META.devices.map(d=>`<option value="${d.device_id}">${d.device_name}（${d.site_name}）</option>`).join("");
+    document.getElementById("device").value = CURRENT_DEVICE;
+    renderProcess(-1);
+    loadScada(CURRENT_DEVICE);
+  }catch(e){ toast("后端未启动或接口异常："+e.message); renderProcess(-1); }
+}
+
+async function loadScada(deviceId){
+  const body = document.getElementById("scadaBody");
+  try{
+    const mode = document.getElementById("scadaMode")?.value || "normal";
+    const r = await fetch(`/api/v1/scada/points?device_id=${encodeURIComponent(deviceId)}&mode=${mode==="fault"?"fault":"normal"}`);
+    const j = await r.json(); const d = j.data;
+    document.getElementById("scadaTag").textContent = d.data_status + (d.degraded ? " · 已降级" : "");
+    const pts = d.points.map(p=>{
+      const cls = p.exceeded ? "bad" : "";
+      const q = p.quality==="GOOD" ? badge("GOOD","ok") : badge(p.quality,"warn");
+      return `<div class="pt"><div><div class="n">${esc(p.name)}</div><div class="small muted">${esc(p.xid)} · ${q}</div></div><div style="text-align:right"><div class="v ${cls}">${p.value==null?"—":p.value}<span class="small muted"> ${esc(p.unit)}</span></div></div></div>`;
+    }).join("");
+    const alarms = (d.alarms||[]).map(a=>`<div class="alarm"><b>${esc(a.code)}</b> ${esc(a.message)}<div class="small" style="margin-top:3px">${esc(a.timestamp||"")} · 数据状态 ${esc(a.data_status||"MOCK")}</div></div>`).join("");
+    body.innerHTML = (pts || '<div class="muted small">无测点</div>') + (alarms || '<div class="small muted" style="margin-top:8px">当前无活跃告警</div>') +
+      `<div class="notice ${d.data_status==="MOCK"?"warn":""}" style="margin-top:10px">数据状态：${esc(d.data_status)}；并发度 ${d.concurrency}；耗时 ${d.elapsed_ms} ms${d.degraded?"；已触发降级链":""}</div>`;
+  }catch(e){ body.innerHTML = `<div class="notice bad">SCADA 接口不可用：${esc(e.message)}</div>`; }
+}
+
+document.getElementById("device").addEventListener("change", e=>{ CURRENT_DEVICE=e.target.value; loadScada(CURRENT_DEVICE); });
+document.getElementById("scadaMode").addEventListener("change", ()=>loadScada(document.getElementById("device").value));
+
+async function runDiagnosis(){
+  const btn=document.getElementById("runBtn"); btn.disabled=true; btn.textContent="诊断中…";
+  LAST=null; renderProcess(0);
+  let step=0; const timer=setInterval(()=>{ step=Math.min(step+1,8); renderProcess(step); }, 420);
+  const payload = {
+    query: document.getElementById("query").value.trim(),
+    device_id: document.getElementById("device").value,
+    mode: document.getElementById("mode").value,
+    scada_mode: document.getElementById("scadaMode").value,
+    auto_review: true
+  };
+  try{
+    const r = await fetch("/api/v1/diagnosis",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+    const j = await r.json();
+    clearInterval(timer);
+    if(j.code!==200){ throw new Error(j.detail||j.message||"诊断失败"); }
+    LAST=j.data; renderProcess(9,true);
+    document.getElementById("runMeta").textContent = `步数 ${LAST.steps} / 工具调用 ${LAST.tool_calls}`;
+    renderResult(LAST);
+    loadScada(payload.device_id);
+  }catch(e){
+    clearInterval(timer); renderProcess(-1);
+    document.getElementById("resultBody").innerHTML = `<div class="notice bad">${esc(e.message)}</div>`;
+    toast("诊断失败："+e.message);
+  }finally{ btn.disabled=false; btn.textContent="开始诊断"; }
+}
+
+function renderResult(data){
+  const d=data.diagnosis; const body=document.getElementById("resultBody");
+  if(!d){ body.innerHTML=`<div class="notice warn">${esc(data.status||"未生成")}</div>`; return; }
+  if(d.review && d.review.status==="NEED_MORE_INFO"){
+    document.getElementById("resultTag").textContent="需要补充信息";
+    body.innerHTML=`<div class="notice warn">${esc(d.diagnosis_summary)}</div>`; return;
+  }
+  const fc=d.fault_classification||{}; const conf=d.confidence_score||0; const deg=Math.round(conf*360);
+  const color = conf>=0.9?"#16a34a":(conf>=0.75?"#d97706":"#dc2626");
+  const review=d.review||{}; const safety=d.safety_check||{};
+  document.getElementById("resultTag").textContent = (d.review?.status||"") + " · 置信度 " + conf.toFixed(2);
+
+  const evidence=(d.evidence_sources||[]).map(e=>{
+    const cls = e.data_status==="MOCK"||e.data_status==="FALLBACK" ? "mock" : (e.data_status==="HISTORY"?"hist":"");
+    return `<div class="ev"><div class="h"><span>${esc(e.evidence_id)} · ${esc(e.evidence_type)}</span><span>${badge(e.data_status,cls)}</span></div><div class="c">${esc(e.content)}<div class="small muted" style="margin-top:4px">来源：${esc(e.source)} / ${esc(e.section||"")}</div></div></div>`;
+  }).join("") || '<div class="muted small">无证据</div>';
+
+  const causes=(fc.root_cause||[]).map((c,i)=>`
+    <div class="cause"><div class="no">${i+1}</div><div class="body"><div class="name">${esc(c.candidate)} ${badge(c.status,c.status==="已确认"?"ok":"warn")}</div>
+    <div class="v">${esc(c.verification||"")}${c.support_evidence&&c.support_evidence.length?" · 参考："+esc(c.support_evidence.join("、")):""}</div></div></div>`).join("");
+
+  const steps=(d.repair_steps_with_safety||[]).map(s=>`
+    <div class="step ${s.is_safety_warning?"safe":""}"><div class="n">${s.step_order}</div><div><div class="txt">${s.is_safety_warning?"<b>安全前置：</b>":""}${esc(s.action)}</div>${s.safety_note?`<div class="note">${esc(s.safety_note)}</div>`:""}</div></div>`).join("");
+  const spares=(d.required_spares||[]).map(s=>`<tr><td>${esc(s.part_no)}</td><td>${esc(s.name)}</td><td>${s.quantity}</td><td>${badge(s.stock_status,"warn")}</td></tr>`).join("");
+
+  const multi = d.multi_agent ? `
+    <div class="card" style="margin-top:12px"><div class="card-h"><h3>Multi-Agent 交接</h3><span class="tag">${d.multi_agent.handoff_count} 次 Handoff</span></div>
+    <div class="card-b">${(d.multi_agent.handoffs||[]).map(h=>`<div class="handoff"><div class="h">${esc(h.from)} → ${esc(h.to)}</div><div class="c">${esc(h.reason)}<br/>上下文：${esc((h.context_keys||[]).join(", "))}</div></div>`).join("")}
+    ${(d.multi_agent.arbitration||[]).map(a=>`<div class="notice warn" style="margin-top:8px">冲突：${esc(a.conflict)}<br/>裁决：${esc(a.decision)}</div>`).join("")}
+    </div></div>` : "";
+
+  body.innerHTML = `
+    <div class="result-top">
+      <div>
+        <div class="fault-box"><div class="t">${esc(fc.fault_type||"未识别")} ${fc.fault_code?`（${esc(fc.fault_code)}）`:""}</div>
+          <div class="small">设备：${esc(fc.device_name||"")} · ${esc(fc.site||"")} · 部件：${esc(d.device_component||"主起升变频器")}</div>
+          <div class="small muted" style="margin-top:6px">${esc(d.diagnosis_summary||"")}</div></div>
+        <div class="metrics">
+          <div class="metric"><div class="l">故障等级</div><div class="v" style="color:${(d.estimated_hours_and_level||{}).urgency_level==="P1"?"#dc2626":"#d97706"}">${esc((d.estimated_hours_and_level||{}).urgency_level||"-")}</div></div>
+          <div class="metric"><div class="l">预计工时</div><div class="v">${(d.estimated_hours_and_level||{}).estimated_hours||"-"} <span class="small muted">h</span></div></div>
+          <div class="metric"><div class="l">数据真实性</div><div class="v" style="font-size:13px">${esc((d.data_authenticity||{}).scada||"-")}</div></div>
+        </div>
+        <div class="notice ${safety.passed?"":"bad"}" style="margin-top:10px">安全校验：${safety.passed?"通过":"未通过"}${safety.requires_approval?" · 高风险作业需主管审批":""}${safety.regenerated?" · 已自动补齐 LOTO 步骤":""}
+          <div class="small" style="margin-top:4px">审核：${esc(review.status||"-")}（${esc(review.reviewer||"-")}）${review.simulated?" · 演示模拟":""}</div>
+        </div>
+      </div>
+      <div style="text-align:center">
+        <div class="ring" style="background:conic-gradient(${color} 0deg,${color} ${deg}deg,#e9eef7 ${deg}deg)"><div class="val"><b>${Math.round(conf*100)}%</b><span>诊断置信度</span></div></div>
+        <div class="small muted" style="margin-top:8px">${esc((d.confidence_basis||{}).action||"")}</div>
+        <div class="row" style="justify-content:center;margin-top:10px">
+          <button class="btn ghost" onclick="showJson()">查看 JSON</button>
+          <button class="btn" onclick="handoff()">生成工单</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs" style="margin-top:16px"><div class="tab active">候选根因</div><div class="tab">证据链（${(d.evidence_sources||[]).length}）</div><div class="tab">维修步骤（${(d.repair_steps_with_safety||[]).length}）</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <div><div class="cause-wrap">${causes||'<div class="muted small">无候选根因</div>'}</div></div>
+      <div><div class="small muted" style="margin-bottom:6px">证据（全部可溯源，历史证据标记 HISTORY）</div><div class="ev-wrap">${evidence}</div></div>
+    </div>
+    <div style="margin-top:14px"><div class="small muted" style="margin-bottom:6px">维修步骤（首步强制 LOTO）</div>${steps||'<div class="notice bad">安全门禁拦截，未输出维修指引</div>'}</div>
+    <div style="margin-top:14px"><div class="small muted" style="margin-bottom:6px">备件需求（库存由 03-4 ERP 核验，03-3 不假设有货）</div>
+      <table><thead><tr><th>物料编码</th><th>名称</th><th>数量</th><th>库存状态</th></tr></thead><tbody>${spares||'<tr><td colspan="4" class="muted">无</td></tr>'}</tbody></table></div>
+    ${multi}`;
+
+  // 证据统计
+  const types={}; (d.evidence_sources||[]).forEach(e=>types[e.evidence_type]=(types[e.evidence_type]||0)+1);
+  document.getElementById("evidenceStats").innerHTML = Object.keys(types).length ? Object.entries(types).map(([k,v])=>`<div class="kv"><span>${esc(k)}</span><b>${v}</b></div>`).join("") + `<div class="kv"><span>压缩收益</span><b>${data.compression?Math.round(data.compression.ratio*100):0}%</b></div>` : '<div class="muted small">无</div>';
+}
+
+function showJson(){
+  if(!LAST||!LAST.diagnosis) return toast("暂无诊断结果");
+  document.getElementById("modalBody").innerHTML = `<h3>结构化诊断 JSON</h3><div class="small muted" style="margin-bottom:10px">Schema：六要素（故障分类/置信度/证据/维修步骤/备件/工时等级）</div><div class="jsonbox">${esc(JSON.stringify(LAST.diagnosis,null,2))}</div><div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+function closeModal(){ document.getElementById("modal").classList.remove("show"); }
+
+async function handoff(){
+  if(!LAST||!LAST.diagnosis) return toast("暂无诊断结果");
+  const d=LAST.diagnosis;
+  const wo={ workorder_id:"WO-20261127-"+String(Math.floor(Math.random()*900+100)), device_id:d.fault_classification.device_id,
+    fault_code:d.fault_classification.fault_code, fault_type:d.fault_classification.fault_type,
+    confidence:d.confidence_score, safety_passed:d.safety_check.passed, review:d.review.status,
+    spares:d.required_spares, hours:d.estimated_hours_and_level };
+  document.getElementById("modalBody").innerHTML = `<h3>移交 03-4 工单 Agent</h3>
+    <div class="notice">诊断 JSON 已通过校验，将作为 03-4 的输入。未经维修主管审批，03-4 不得执行派工、扣减库存或跨仓调拨。</div>
+    <div class="jsonbox" style="margin-top:12px">${esc(JSON.stringify(wo,null,2))}</div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button><button class="btn primary" onclick="closeModal();toast('已生成工单草稿，待 03-4 承接与主管审批')">确认移交</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+
+async function showTrace(){
+  if(!LAST||!LAST.trace_id) return toast("请先完成一次诊断");
+  const r=await fetch("/api/v1/trace/"+LAST.trace_id); const j=await r.json(); const t=j.data;
+  document.getElementById("modalBody").innerHTML=`<h3>全链路 Trace</h3><div class="small muted">${esc(t.trace_id)} · ${t.span_count} 个 Span · ${t.total_duration_ms} ms</div>
+    <table style="margin-top:10px"><thead><tr><th>节点</th><th>耗时(ms)</th><th>状态</th><th>Token</th><th>证据摘要</th></tr></thead><tbody>
+    ${(t.spans||[]).map(s=>`<tr><td>${esc(s.node)}</td><td class="num">${s.duration_ms}</td><td>${badge(s.status,s.status==="OK"?"ok":"bad")}</td><td class="num">${s.tokens||0}</td><td class="small muted">${esc(s.evidence_digest||"")}</td></tr>`).join("")}
+    </tbody></table><div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+async function showCost(){
+  const r=await fetch("/api/v1/cost/report"); const j=await r.json(); const c=j.data;
+  document.getElementById("modalBody").innerHTML=`<h3>Token 成本报表</h3><div class="metrics" style="grid-template-columns:repeat(4,1fr)">
+    <div class="metric"><div class="l">调用次数</div><div class="v">${c.calls}</div></div>
+    <div class="metric"><div class="l">总 Token</div><div class="v">${c.total_tokens}</div></div>
+    <div class="metric"><div class="l">总成本(元)</div><div class="v">${c.cost_yuan}</div></div>
+    <div class="metric"><div class="l">缓存命中</div><div class="v">${c.prefix_cache_hits+c.semantic_cache_hits}</div></div></div>
+    <div class="notice" style="margin-top:12px">前缀缓存节省 ${c.prefix_tokens_saved} Token；语义缓存节省 ${c.semantic_tokens_saved} Token。计价口径见 config.py。</div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn" onclick="closeModal()">关闭</button></div>`;
+  document.getElementById("modal").classList.add("show");
+}
+
+loadMeta();
+</script>
+</body>
+</html>

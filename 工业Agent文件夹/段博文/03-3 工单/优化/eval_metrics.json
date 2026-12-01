@@ -1,0 +1,611 @@
+{
+  "total": 20,
+  "fault_code_accuracy": 1.0,
+  "review_decision_accuracy": 1.0,
+  "schema_compliance": 1.0,
+  "safety_pass_rate": 1.0,
+  "avg_latency_ms": 107.7,
+  "p95_latency_ms": 169.8,
+  "single_vs_multi": {
+    "avg_single_ms": 68.6,
+    "avg_multi_ms": 118.7,
+    "avg_handoffs": 3.0
+  },
+  "cost": {
+    "calls": 58,
+    "cached_calls": 28,
+    "cache_hit_rate": 0.4828,
+    "input_tokens": 15131,
+    "output_tokens": 4134,
+    "total_tokens": 19265,
+    "cost_yuan": 0.009631,
+    "avg_cost_per_call": 0.000166,
+    "records": [
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 563,
+        "output_tokens": 0,
+        "cached": false,
+        "cost_yuan": 0.000563,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.185995"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 56,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000386,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.208689"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 392,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.302057"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 21,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000351,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.318105"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 545,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.391633"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 38,
+        "output_tokens": 149,
+        "cached": false,
+        "cost_yuan": 0.000336,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.411961"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 509,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.486968"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 19,
+        "output_tokens": 127,
+        "cached": false,
+        "cost_yuan": 0.000273,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.506025"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 512,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.608462"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 31,
+        "output_tokens": 139,
+        "cached": false,
+        "cost_yuan": 0.000309,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.625613"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 534,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.701697"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 25,
+        "output_tokens": 151,
+        "cached": false,
+        "cost_yuan": 0.000327,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.718809"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 484,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.790326"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 18,
+        "output_tokens": 133,
+        "cached": false,
+        "cost_yuan": 0.000284,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.809941"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 394,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.878277"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 13,
+        "output_tokens": 125,
+        "cached": false,
+        "cost_yuan": 0.000263,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.899798"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 448,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.982065"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 24,
+        "output_tokens": 95,
+        "cached": false,
+        "cost_yuan": 0.000214,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:01.997118"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 409,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.132083"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 19,
+        "output_tokens": 90,
+        "cached": false,
+        "cost_yuan": 0.000199,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.151241"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 538,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.239507"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 29,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000359,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.255595"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 410,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.346085"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 22,
+        "output_tokens": 141,
+        "cached": false,
+        "cost_yuan": 0.000304,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.361763"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 486,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.446204"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 22,
+        "output_tokens": 155,
+        "cached": false,
+        "cost_yuan": 0.000332,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.461366"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 513,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.572606"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 26,
+        "output_tokens": 148,
+        "cached": false,
+        "cost_yuan": 0.000322,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.591867"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 532,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.665460"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 16,
+        "output_tokens": 107,
+        "cached": false,
+        "cost_yuan": 0.00023,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.680133"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 448,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.736920"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 19,
+        "output_tokens": 111,
+        "cached": false,
+        "cost_yuan": 0.000241,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.846773"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 530,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.904125"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 24,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000354,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.922795"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 511,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:02.997783"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 26,
+        "output_tokens": 148,
+        "cached": false,
+        "cost_yuan": 0.000322,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.007342"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 531,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.059799"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 22,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000352,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.070925"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 563,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.124568"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 56,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000386,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.138631"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 563,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.193188"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 56,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000386,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.203299"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 392,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.307179"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 21,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000351,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.316100"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 392,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.363971"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 21,
+        "output_tokens": 165,
+        "cached": false,
+        "cost_yuan": 0.000351,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.372639"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 545,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.460158"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 38,
+        "output_tokens": 149,
+        "cached": false,
+        "cost_yuan": 0.000336,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.469669"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 545,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.523536"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 38,
+        "output_tokens": 149,
+        "cached": false,
+        "cost_yuan": 0.000336,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.533580"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 509,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.636656"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 19,
+        "output_tokens": 127,
+        "cached": false,
+        "cost_yuan": 0.000273,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.649017"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 509,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.718594"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 19,
+        "output_tokens": 127,
+        "cached": false,
+        "cost_yuan": 0.000273,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.733270"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 512,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.850696"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 31,
+        "output_tokens": 139,
+        "cached": false,
+        "cost_yuan": 0.000309,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.865838"
+      },
+      {
+        "node": "knowledge_retrieval",
+        "model": "deepseek-chat",
+        "input_tokens": 512,
+        "output_tokens": 0,
+        "cached": true,
+        "cost_yuan": 0.0,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.940501"
+      },
+      {
+        "node": "root_cause_reasoning",
+        "model": "deepseek-chat",
+        "input_tokens": 31,
+        "output_tokens": 139,
+        "cached": false,
+        "cost_yuan": 0.000309,
+        "latency_ms": 0,
+        "timestamp": "2026-11-27T19:32:03.951559"
+      }
+    ],
+    "prefix_cache_hits": 28,
+    "prefix_tokens_saved": 28,
+    "semantic_cache_hits": 0,
+    "semantic_tokens_saved": 0,
+    "semantic_entries": 29
+  }
+}

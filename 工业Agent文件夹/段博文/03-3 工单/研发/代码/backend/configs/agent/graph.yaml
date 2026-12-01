@@ -1,0 +1,44 @@
+# 单体诊断 Agent 图定义（与代码同版本管理，Prompt / 图结构禁止只存数据库）
+version: "1.0.0"
+entry: input
+nodes:
+  - name: input
+    desc: 故障输入与实体识别
+    tool: null
+  - name: retrieve
+    desc: 工业混合检索（BM25 + 向量 + RRF + Rerank）
+    tool: knowledge_search
+  - name: graph_query
+    desc: Neo4j 图谱关系查询
+    tool: kg_query
+  - name: scada_query
+    desc: Scada-LTS 测点与告警查询
+    tool: scada_snapshot
+  - name: fuse
+    desc: 多源证据融合
+  - name: reason
+    desc: 根因推理与维修方案草稿
+  - name: confidence
+    desc: 置信度评估
+  - name: safety
+    desc: 安全红线校验
+  - name: review
+    desc: 人工审核（LangGraph interrupt）
+  - name: output
+    desc: 强制 JSON 结构化输出
+edges:
+  - [input, retrieve, "intent != chat"]
+  - [input, chitchat, "intent == chat 或缺少设备"]
+  - [retrieve, graph_query]
+  - [graph_query, scada_query]
+  - [scada_query, fuse]
+  - [fuse, reason]
+  - [reason, confidence]
+  - [confidence, safety]
+  - [safety, review, "置信度<0.75 或 安全拦截 或 高风险未授权"]
+  - [safety, output, "其他"]
+  - [review, output]
+limits:
+  max_steps: 20
+  max_tool_calls: 15
+  max_handoffs: 8

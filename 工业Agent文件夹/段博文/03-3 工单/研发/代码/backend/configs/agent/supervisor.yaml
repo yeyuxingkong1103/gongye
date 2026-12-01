@@ -1,0 +1,21 @@
+# Supervisor 多 Agent 委派配置（与评测结果同 Commit 归档）
+version: "1.0.0"
+supervisor:
+  max_handoffs: 8
+  conflict_policy: "备件缺件未解决时，派工建议仅作参考，不得直接生成正式工单"
+agents:
+  - name: 诊断Agent
+    entry: run_diagnosis
+    tools: [knowledge_search, kg_query, scada_snapshot]
+    outputs: [diagnosis_json, evidence_chain]
+  - name: 备件Agent
+    entry: query_spare_inventory
+    tools: [erp_query_spare]
+    depends_on: [诊断Agent]
+  - name: 派工Agent
+    entry: match_technicians
+    tools: [eam_match_technicians]
+    depends_on: [备件Agent]
+handoff:
+  require_context: [device_id, fault_code, confidence_score, evidence_sources, candidate_causes]
+  forbid_bare_transfer: true

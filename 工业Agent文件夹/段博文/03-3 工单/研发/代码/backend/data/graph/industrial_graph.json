@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "name": "工业设备故障知识图谱（Neo4j 离线镜像）",
+    "version": "v1.0.0",
+    "note": "本文件是 03-2 图谱成果在 03-3 中的离线镜像，生产环境由 Neo4j 提供同结构查询。"
+  },
+  "devices": [
+    {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口门机03号",
+      "site": "East_China",
+      "site_name": "山东港口·青岛港",
+      "equipment_type": "门式起重机",
+      "component_id": "C-INV-01",
+      "component": "主起升变频器",
+      "model": "汇川 MD500 系列",
+      "points": ["DP_INVERTER_01_CURRENT_A", "DP_INVERTER_01_TEMP", "DP_BUS_VOLTAGE", "DP_OUTPUT_FREQ", "DP_MOTOR_TEMP", "DP_BRAKE_STATUS"],
+      "fault_codes": ["ERR04", "ERR07", "ERR09", "ERR14"]
+    },
+    {
+      "device_id": "EQ-PORT-CRANE-07",
+      "device_name": "港口门机07号",
+      "site": "South_China",
+      "site_name": "广东港口·深圳港",
+      "equipment_type": "门式起重机",
+      "component_id": "C-INV-07",
+      "component": "主起升变频器",
+      "model": "汇川 MD500 系列",
+      "points": ["DP_INVERTER_07_CURRENT_A", "DP_INVERTER_07_TEMP", "DP_BUS_VOLTAGE_07", "DP_OUTPUT_FREQ_07"],
+      "fault_codes": ["ERR04", "ERR14"]
+    },
+    {
+      "device_id": "EJ2-A01-F-003",
+      "device_name": "二车间3#驱动变频器",
+      "site": "East_China",
+      "site_name": "华东基地·二车间",
+      "equipment_type": "低压变频器",
+      "component_id": "C-INV-EJ2",
+      "component": "主输送线变频器",
+      "model": "西门子 SINAMICS G120 PM240-2 5.5kW",
+      "points": ["EJ2_INV_CURRENT", "EJ2_INV_TEMP", "EJ2_BUS_VOLTAGE"],
+      "fault_codes": ["F0001", "F0003", "F0004"]
+    },
+    {
+      "device_id": "EJ2-A01-M-003",
+      "device_name": "主输送线3#电机",
+      "site": "East_China",
+      "site_name": "华东基地·二车间",
+      "equipment_type": "三相异步电机",
+      "component_id": "C-MOT-EJ2",
+      "component": "主输送线驱动电机",
+      "model": "YE3-132M-4 7.5kW B35",
+      "points": ["EJ2_MOTOR_TEMP", "EJ2_MOTOR_CURRENT"],
+      "fault_codes": ["E-OL", "E-BRG"]
+    }
+  ],
+  "fault_codes": {
+    "ERR04": {
+      "name": "加速运行过电流",
+      "aliases": ["04", "报04", "跳红灯04", "红灯04", "err04", "过流", "过电流"],
+      "component": "主起升变频器",
+      "severity": "P1",
+      "causes": [
+        {
+          "candidate": "IGBT 功率模块或驱动板异常",
+          "status": "待检测确认",
+          "verification": "断电验电后拆开变频器，用万用表/绝缘表检测 IGBT 模块及驱动板，必要时做模块替换法验证",
+          "keywords": ["igbt", "模块", "驱动板", "功率单元"],
+          "case_refs": ["案例 21", "案例 24"],
+          "evidence": ["变频器报过流时需先确认功率器件是否击穿", "模块温度异常会触发过流保护"]
+        },
+        {
+          "candidate": "电机绕组或动力电缆对地短路",
+          "status": "待检测确认",
+          "verification": "拆除电机动力线后空载使能，若仍报警则故障在变频器侧；否则摇测电机绝缘与相间电阻",
+          "keywords": ["电机", "电缆", "绝缘", "短路", "对地"],
+          "case_refs": ["案例 21"],
+          "evidence": ["动力电缆被铁皮割破导致对地短路是过流常见根因"]
+        },
+        {
+          "candidate": "机械负载卡阻或抱闸未完全打开",
+          "status": "待现场核验",
+          "verification": "断电挂牌后手动盘车，检查起升机构制动器间隙与开闸反馈",
+          "keywords": ["卡阻", "抱闸", "制动器", "盘车", "机械"],
+          "case_refs": ["案例 24"],
+          "evidence": ["抱闸未完全打开会造成电流异常偏大并在低速时更明显"]
+        },
+        {
+          "candidate": "加速时间过短或负载突变",
+          "status": "待现场核验",
+          "verification": "核对变频器加速时间参数与工艺负载记录，必要时延长加速时间后试运行",
+          "keywords": ["加速时间", "参数", "负载突变"],
+          "case_refs": ["案例 22"],
+          "evidence": ["大惯量负载加速过快导致瞬时电流超过保护阈值"]
+        }
+      ]
+    },
+    "ERR07": {
+      "name": "减速运行过电流",
+      "aliases": ["07", "报07", "减速过流"],
+      "component": "主起升变频器",
+      "severity": "P1",
+      "causes": [
+        {
+          "candidate": "减速时间设置过短或制动单元异常",
+          "status": "待现场核验",
+          "verification": "检查减速时间参数、制动电阻回路与接触器触点",
+          "keywords": ["减速", "制动电阻", "制动单元"],
+          "case_refs": ["案例 22"],
+          "evidence": ["减速段再生能量过大引起过流/过压保护"]
+        },
+        {
+          "candidate": "机械抱闸动作时序与变频器不匹配",
+          "status": "待现场核验",
+          "verification": "核对抱闸开合时序与变频器输出频率曲线",
+          "keywords": ["抱闸", "时序"],
+          "case_refs": ["案例 24"],
+          "evidence": ["抱闸提前闭合会造成减速段堵转过流"]
+        }
+      ]
+    },
+    "ERR09": {
+      "name": "母线欠压",
+      "aliases": ["09", "报09", "欠压"],
+      "component": "主起升变频器",
+      "severity": "P1",
+      "causes": [
+        {
+          "candidate": "主回路熔芯半熔或接触器触点氧化",
+          "status": "待检测确认",
+          "verification": "测量三相进线电压与熔断器阻值，检查主接触器触点",
+          "keywords": ["欠压", "熔芯", "接触器", "进线"],
+          "case_refs": ["案例 23"],
+          "evidence": ["熔芯氧化半熔造成接触电阻大、压降大"]
+        },
+        {
+          "candidate": "母线电解电容老化",
+          "status": "待检测确认",
+          "verification": "目视电容有无鼓包漏液，测量母线纹波",
+          "keywords": ["电容", "母线", "老化"],
+          "case_refs": ["案例 23"],
+          "evidence": ["电容老化导致母线电压跌落"]
+        }
+      ]
+    },
+    "ERR14": {
+      "name": "IGBT 模块过热",
+      "aliases": ["14", "报14", "模块过热", "过热"],
+      "component": "主起升变频器",
+      "severity": "P1",
+      "causes": [
+        {
+          "candidate": "变频器柜散热风扇或滤网堵塞",
+          "status": "待现场核验",
+          "verification": "断电后检查柜顶风扇运转与滤网积尘，测量柜内温度",
+          "keywords": ["散热", "风扇", "滤网", "积尘", "温度"],
+          "case_refs": ["案例 24"],
+          "evidence": ["散热不良导致模块温度持续升高触发保护"]
+        },
+        {
+          "candidate": "负载长期过载",
+          "status": "待检测确认",
+          "verification": "查看运行电流与负载率趋势，核对电机容量匹配",
+          "keywords": ["过载", "负载率", "电流"],
+          "case_refs": ["案例 24"],
+          "evidence": ["长期过载使模块发热超过允许值"]
+        }
+      ]
+    },
+    "F0001": {
+      "name": "变频器过电流",
+      "aliases": ["f0001", "过流", "oc"],
+      "component": "主输送线变频器",
+      "severity": "P1",
+      "causes": [
+        {
+          "candidate": "电机电缆绝缘破损或电机绕组短路",
+          "status": "待检测确认",
+          "verification": "停电验电后摇测电机与电缆绝缘",
+          "keywords": ["电缆", "绝缘", "电机"],
+          "case_refs": ["案例 21"],
+          "evidence": ["动力回路对地短路导致过流"]
+        },
+        {
+          "candidate": "输送线机械卡阻",
+          "status": "待现场核验",
+          "verification": "盘车检查输送线滚筒与链条",
+          "keywords": ["卡阻", "输送线", "机械"],
+          "case_refs": ["案例 24"],
+          "evidence": ["机械阻力增大导致电流上升"]
+        }
+      ]
+    },
+    "F0003": {
+      "name": "变频器欠压",
+      "aliases": ["f0003", "欠压"],
+      "component": "主输送线变频器",
+      "severity": "P2",
+      "causes": [
+        {
+          "candidate": "进线电源缺相或电压跌落",
+          "status": "待检测确认",
+          "verification": "测量三相进线电压与熔断器",
+          "keywords": ["缺相", "进线", "电压"],
+          "case_refs": ["案例 23"],
+          "evidence": ["进线电压跌落触发欠压保护"]
+        }
+      ]
+    },
+    "F0004": {
+      "name": "变频器过温",
+      "aliases": ["f0004", "过温", "高温"],
+      "component": "主输送线变频器",
+      "severity": "P2",
+      "causes": [
+        {
+          "candidate": "变频器散热风扇失效或环境温度过高",
+          "status": "待现场核验",
+          "verification": "检查风扇运转、滤网与柜内通风",
+          "keywords": ["风扇", "散热", "温度"],
+          "case_refs": ["案例 19", "案例 24"],
+          "evidence": ["散热能力下降导致模块温度超限"]
+        }
+      ]
+    },
+    "E-OL": {
+      "name": "电机过载",
+      "aliases": ["过载", "ol", "电机过热"],
+      "component": "主输送线驱动电机",
+      "severity": "P2",
+      "causes": [
+        {
+          "candidate": "机械负载增大或轴承损坏",
+          "status": "待现场核验",
+          "verification": "测运行电流、盘车听音、检查轴承温度",
+          "keywords": ["轴承", "负载", "电流"],
+          "case_refs": ["案例 04", "案例 24"],
+          "evidence": ["轴承损坏或负载增大导致电机过载发热"]
+        }
+      ]
+    },
+    "E-BRG": {
+      "name": "电机轴承高温",
+      "aliases": ["轴承高温", "轴承发热", "异音"],
+      "component": "主输送线驱动电机",
+      "severity": "P3",
+      "causes": [
+        {
+          "candidate": "润滑脂过量或对中不良",
+          "status": "待现场核验",
+          "verification": "按案例 04 检查补脂量与对中偏差",
+          "keywords": ["润滑", "对中", "轴承"],
+          "case_refs": ["案例 04"],
+          "evidence": ["补脂过量与对中超差是轴承高温常见原因"]
+        }
+      ]
+    }
+  },
+  "spare_catalog": {
+    "ERR04": [{"part_no": "SP-INV-IGBT-03", "name": "IGBT 功率模块组件（教学编码）", "quantity": 1}],
+    "ERR07": [{"part_no": "SP-BRK-RES-01", "name": "制动电阻及回路器件（教学编码）", "quantity": 1}],
+    "ERR09": [{"part_no": "SP-FUSE-RT16", "name": "熔断器+熔芯 RT16-32A", "quantity": 1}],
+    "ERR14": [{"part_no": "SP-FAN-CAB-01", "name": "柜顶轴流风扇 380V Φ120", "quantity": 1}],
+    "F0001": [{"part_no": "SP-INV-G120", "name": "变频器 SINAMICS G120 PM240-2 5.5kW", "quantity": 1}],
+    "F0003": [{"part_no": "SP-FUSE-RT16", "name": "熔断器+熔芯 RT16-32A", "quantity": 1}],
+    "F0004": [{"part_no": "SP-FAN-CAB-01", "name": "柜顶轴流风扇 380V Φ120", "quantity": 1}],
+    "E-OL": [{"part_no": "SP-BEAR-6208", "name": "深沟球轴承 6208-2Z", "quantity": 2}],
+    "E-BRG": [{"part_no": "SP-BEAR-6208", "name": "深沟球轴承 6208-2Z", "quantity": 2}]
+  }
+}
