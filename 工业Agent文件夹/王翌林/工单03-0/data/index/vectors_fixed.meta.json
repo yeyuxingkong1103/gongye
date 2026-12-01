@@ -1,9 +1,0 @@
-{
-  "collection": "indus_fixed",
-  "dim": 1024,
-  "count": 159,
-  "model": "base",
-  "config_version": "ret-v1.0-v1.0-k60-b3.0",
-  "commit_sha": "WORKTREE",
-  "memory_type": "long_term"
-}
