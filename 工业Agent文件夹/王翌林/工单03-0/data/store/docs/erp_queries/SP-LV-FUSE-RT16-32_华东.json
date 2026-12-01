@@ -1,0 +1,28 @@
+{
+  "part_no": "SP-LV-FUSE-RT16-32",
+  "name": "熔断器+熔芯",
+  "model": "RT16-32A 底座 + 32A 熔芯",
+  "local_stock": 0,
+  "safety_stock": 4,
+  "is_shortage": true,
+  "bin_location": null,
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "stock": 12,
+      "eta_days": 1.5
+    },
+    {
+      "site": "Southwest_China",
+      "stock": 6,
+      "eta_days": 2.0
+    }
+  ],
+  "stock_status": "OUT",
+  "stock_data_status": "MOCK",
+  "site": "华东",
+  "source": "ERP(mock)",
+  "timestamp": "2026-11-27T19:56:36",
+  "cache_hit": false,
+  "_id": "SP-LV-FUSE-RT16-32_华东"
+}

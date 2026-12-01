@@ -1,0 +1,3247 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "Spare",
+      "name": "塑壳断路器",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-LV-MCCB-NSX100F"
+    },
+    {
+      "label": "Spare",
+      "name": "小型断路器",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-LV-MCB-IC65N-C16"
+    },
+    {
+      "label": "Spare",
+      "name": "交流接触器",
+      "local_stock": 8,
+      "safety_stock": 3,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-LV-CONT-LC1D18M7"
+    },
+    {
+      "label": "Spare",
+      "name": "热继电器",
+      "local_stock": 6,
+      "safety_stock": 2,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-LV-THERM-LRD16"
+    },
+    {
+      "label": "Spare",
+      "name": "变频器",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-DRV-VFD-G120-5K5"
+    },
+    {
+      "label": "Spare",
+      "name": "伺服驱动器",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-DRV-SERVO-MRJE40A"
+    },
+    {
+      "label": "Spare",
+      "name": "伺服电机",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-MOT-SERVO-HGKN43J"
+    },
+    {
+      "label": "Spare",
+      "name": "PLC CPU",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-PLC-CPU-S71200-1214C"
+    },
+    {
+      "label": "Spare",
+      "name": "PLC 扩展模块",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-PLC-AI-SM1231"
+    },
+    {
+      "label": "Spare",
+      "name": "开关电源",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-PWR-DR120-24"
+    },
+    {
+      "label": "Spare",
+      "name": "中间继电器",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-LV-RELAY-MY2NJ"
+    },
+    {
+      "label": "Spare",
+      "name": "接近开关",
+      "local_stock": 8,
+      "safety_stock": 3,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SEN-PROX-E2E-X5ME1"
+    },
+    {
+      "label": "Spare",
+      "name": "光电开关",
+      "local_stock": 6,
+      "safety_stock": 3,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SEN-PHOTO-E3Z-D62"
+    },
+    {
+      "label": "Spare",
+      "name": "增量编码器",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SEN-ENC-E6B2-CWZ6C"
+    },
+    {
+      "label": "Spare",
+      "name": "多圈绝对值编码器",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SEN-ENC-AVM58N"
+    },
+    {
+      "label": "Spare",
+      "name": "压力变送器",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SEN-PT-MPM480"
+    },
+    {
+      "label": "Spare",
+      "name": "PT100 温度传感器",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SEN-TEMP-PT100-WZP230"
+    },
+    {
+      "label": "Spare",
+      "name": "安全光幕",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-SAF-LIGHT-GL06"
+    },
+    {
+      "label": "Spare",
+      "name": "深沟球轴承",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-MECH-BEARING-6208"
+    },
+    {
+      "label": "Spare",
+      "name": "三相异步电机",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-MOT-YE3-132M4"
+    },
+    {
+      "label": "Spare",
+      "name": "柜顶轴流风扇",
+      "local_stock": 6,
+      "safety_stock": 3,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-CAB-FAN-120"
+    },
+    {
+      "label": "Spare",
+      "name": "熔断器+熔芯",
+      "local_stock": 0,
+      "safety_stock": 4,
+      "site": "华东",
+      "stock_status": "OUT",
+      "id": "SPARE:SP-LV-FUSE-RT16-32"
+    },
+    {
+      "label": "Spare",
+      "name": "PROFIBUS 总线接头",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-NET-DP-6ES7972"
+    },
+    {
+      "label": "Spare",
+      "name": "工业交换机",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-NET-SW-XB008"
+    },
+    {
+      "label": "Spare",
+      "name": "拖链动力电缆",
+      "local_stock": 100,
+      "safety_stock": 50,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-CAB-DRAG-4G25"
+    },
+    {
+      "label": "Spare",
+      "name": "屏蔽控制电缆",
+      "local_stock": 200,
+      "safety_stock": 100,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-CAB-SHLD-RVVP2X075"
+    },
+    {
+      "label": "Spare",
+      "name": "CPU 锂电池（S7-300 用）",
+      "local_stock": 3,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-PLC-BATT-6ES7971"
+    },
+    {
+      "label": "Spare",
+      "name": "IGBT模块",
+      "local_stock": 0,
+      "safety_stock": 2,
+      "site": "华东",
+      "stock_status": "OUT",
+      "id": "SPARE:SP-INV-IGBT-03"
+    },
+    {
+      "label": "Spare",
+      "name": "变频器散热风扇",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "INSTOCK",
+      "id": "SPARE:SP-INV-FAN-01"
+    },
+    {
+      "label": "Spare",
+      "name": "变频器驱动板",
+      "local_stock": 0,
+      "safety_stock": 1,
+      "site": "华东",
+      "stock_status": "OUT",
+      "id": "SPARE:SP-INV-DRV-BOARD-01"
+    },
+    {
+      "label": "Device",
+      "name": "港口3#门式起重机主起升机构",
+      "site": "华东基地",
+      "id": "DEV:EQ-PORT-CRANE-03"
+    },
+    {
+      "label": "SafetyRule",
+      "name": "LOTO 停送电与防坠落安全红线",
+      "source": "制度文件/电气安全红线十条.md",
+      "id": "SAFETY:LOTO"
+    },
+    {
+      "label": "FaultCode",
+      "code": "SF",
+      "title": "验收沉淀故障1795780591-17",
+      "system": "PLC 故障",
+      "source": "维修工单 WO-20261127-086（专家审核通过）",
+      "id": "FAULT:SF"
+    },
+    {
+      "label": "Cause",
+      "name": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+      "status": "待检测确认",
+      "id": "CAUSE:70a94725"
+    },
+    {
+      "label": "Measure",
+      "name": "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:86d3ae08"
+    },
+    {
+      "name": "PLC",
+      "label": "Component",
+      "id": "CMP:PLC"
+    },
+    {
+      "name": "开关电源",
+      "label": "Component",
+      "id": "CMP:开关电源"
+    },
+    {
+      "label": "FaultCode",
+      "code": "OC",
+      "title": "验收沉淀故障1795780591-16",
+      "system": "变频/驱动",
+      "source": "维修工单 WO-20261127-085（专家审核通过）",
+      "id": "FAULT:OC"
+    },
+    {
+      "label": "Cause",
+      "name": "电机动力电缆被防护罩铁皮割破，对地短路。",
+      "status": "待检测确认",
+      "id": "CAUSE:a1eba340"
+    },
+    {
+      "label": "Measure",
+      "name": "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:65a33157"
+    },
+    {
+      "name": "伺服驱动器",
+      "label": "Component",
+      "id": "CMP:伺服驱动器"
+    },
+    {
+      "name": "伺服",
+      "label": "Component",
+      "id": "CMP:伺服"
+    },
+    {
+      "name": "电机",
+      "label": "Component",
+      "id": "CMP:电机"
+    },
+    {
+      "name": "电缆",
+      "label": "Component",
+      "id": "CMP:电缆"
+    },
+    {
+      "label": "FaultCode",
+      "code": "F30001",
+      "title": "伺服使能即报过流",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:F30001"
+    },
+    {
+      "label": "FaultCode",
+      "code": "A.400",
+      "title": "伺服使能即报过流",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:A.400"
+    },
+    {
+      "label": "FaultCode",
+      "code": "OV",
+      "title": "减速时直流母线过压",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:OV"
+    },
+    {
+      "label": "Cause",
+      "name": "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。",
+      "status": "待检测确认",
+      "id": "CAUSE:1350fb7c"
+    },
+    {
+      "label": "Measure",
+      "name": "更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必要时更换更大功率制动电阻。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:67039147"
+    },
+    {
+      "name": "接触器",
+      "label": "Component",
+      "id": "CMP:接触器"
+    },
+    {
+      "name": "熔丝",
+      "label": "Component",
+      "id": "CMP:熔丝"
+    },
+    {
+      "label": "FaultCode",
+      "code": "A.320",
+      "title": "减速时直流母线过压",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:A.320"
+    },
+    {
+      "label": "FaultCode",
+      "code": "A.410",
+      "title": "伺服报欠压",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:A.410"
+    },
+    {
+      "label": "Cause",
+      "name": "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。",
+      "status": "待检测确认",
+      "id": "CAUSE:36c6d431"
+    },
+    {
+      "label": "Measure",
+      "name": "三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:9eb0ea90"
+    },
+    {
+      "name": "熔断器",
+      "label": "Component",
+      "id": "CMP:熔断器"
+    },
+    {
+      "label": "FaultCode",
+      "code": "A.910",
+      "title": "伺服过载/过热",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:A.910"
+    },
+    {
+      "label": "Cause",
+      "name": "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。",
+      "status": "待检测确认",
+      "id": "CAUSE:0d091f14"
+    },
+    {
+      "label": "Measure",
+      "name": "清洗丝杠导轨重新按油脂表润滑；抱闸间隙调整至 0.1～0.3mm 并验证开启电流。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:5ebc12c7"
+    },
+    {
+      "label": "FaultCode",
+      "code": "A.810",
+      "title": "编码器报警",
+      "system": "伺服系统故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:A.810"
+    },
+    {
+      "label": "Cause",
+      "name": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "status": "待检测确认",
+      "id": "CAUSE:9605ac94"
+    },
+    {
+      "label": "Measure",
+      "name": "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:582a694f"
+    },
+    {
+      "name": "编码器",
+      "label": "Component",
+      "id": "CMP:编码器"
+    },
+    {
+      "label": "FaultCode",
+      "code": "OB86",
+      "title": "PROFIBUS 从站周期性掉站",
+      "system": "工业通讯故障",
+      "source": "故障库/50个故障案例库.md",
+      "id": "FAULT:OB86"
+    },
+    {
+      "label": "Cause",
+      "name": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+      "status": "待检测确认",
+      "id": "CAUSE:3dc05067"
+    },
+    {
+      "label": "Measure",
+      "name": "重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。",
+      "source": "故障库/50个故障案例库.md",
+      "id": "MEAS:a0bdc8ed"
+    },
+    {
+      "name": "变频器",
+      "label": "Component",
+      "id": "CMP:变频器"
+    },
+    {
+      "label": "FaultCode",
+      "code": "ERR04",
+      "title": "验收沉淀故障1795780591-15",
+      "system": "变频/驱动",
+      "source": "维修工单 WO-20261127-084（专家审核通过）",
+      "id": "FAULT:ERR04"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT 模块异常或驱动电路失效",
+      "status": "已确认",
+      "id": "CAUSE:c1902210"
+    },
+    {
+      "label": "Measure",
+      "name": "- 确认 IGBT 模块损坏时，更换同型号 IGBT 模块，并同步检查驱动板与散热硅脂、散热风扇。\n- 输出电缆绝缘不合格时，更换电缆并重做端子与屏蔽接地。\n- 参数不匹配时，按负载惯量适当延长加速时间、调整转矩提升曲线，并做带载验证。\n- 更换功率器件后必须进行空载与带载试运行，确认三相电流平衡、温升正常。",
+      "source": "故障库/变频器ERR04故障专题.md",
+      "id": "MEAS:66c18a3b"
+    },
+    {
+      "label": "Cause",
+      "name": "变频器输出电缆相间短路或对地绝缘偏低",
+      "status": "待检测确认",
+      "id": "CAUSE:544f634b"
+    },
+    {
+      "label": "Cause",
+      "name": "加速时间设置过短或负载突变",
+      "status": "待检测确认",
+      "id": "CAUSE:9b7d8bef"
+    },
+    {
+      "label": "Cause",
+      "name": "电机绕组匝间短路或对地绝缘下降",
+      "status": "待检测确认",
+      "id": "CAUSE:cf0daa2e"
+    },
+    {
+      "label": "Cause",
+      "name": "制动单元/制动电阻异常",
+      "status": "待检测确认",
+      "id": "CAUSE:23e8953b"
+    },
+    {
+      "name": "IGBT",
+      "label": "Component",
+      "id": "CMP:IGBT"
+    },
+    {
+      "name": "端子",
+      "label": "Component",
+      "id": "CMP:端子"
+    },
+    {
+      "name": "绕组",
+      "label": "Component",
+      "id": "CMP:绕组"
+    },
+    {
+      "name": "驱动板",
+      "label": "Component",
+      "id": "CMP:驱动板"
+    },
+    {
+      "name": "散热风扇",
+      "label": "Component",
+      "id": "CMP:散热风扇"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支0（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-001"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-002（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-001"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支1（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-002"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-003（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-002"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支2（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-003"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-004（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-003"
+    },
+    {
+      "label": "FaultCode",
+      "code": "BF",
+      "title": "验收沉淀故障1795780591-13",
+      "source": "维修工单 WO-20261127-082（专家审核通过）",
+      "id": "FAULT:BF"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支3（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-004"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-005（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-004"
+    },
+    {
+      "label": "FaultCode",
+      "code": "ERR02",
+      "title": "验收沉淀故障1795780591-14",
+      "source": "维修工单 WO-20261127-083（专家审核通过）",
+      "id": "FAULT:ERR02"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支4（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-005"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-006（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-005"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支5（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-006"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-007（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-006"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支6（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-007"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-008（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-007"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支7（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-008"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-009（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-008"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支8（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-009"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-010（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-009"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支9（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-010"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-011（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-010"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支10（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-011"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-012（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-011"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支11（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-012"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-013（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-012"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支12（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-013"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-014（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-013"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支13（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-014"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-015（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-014"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支14（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-015"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-016（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-015"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支15（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-016"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-017（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-016"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支16（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-017"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-018（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-017"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支17（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-018"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-019（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-018"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支18（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-019"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-020（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-019"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支19（专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-020"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-021（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-020"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT 模块击穿（A 相上桥臂），驱动板光耦老化",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-021"
+    },
+    {
+      "label": "Measure",
+      "name": "执行 LOTO 停电验电放电挂牌上锁；摇测输出电缆绝缘合格；拆检 IGBT 模块，确认 A 相上桥臂击穿；更换 IGBT 模块与驱动板，涂覆导热硅脂；复装后空载与带载试运行，三相电流平衡",
+      "source": "维修工单 WO-20261127-023（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-021"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支0（1795780294-00专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-022"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-047（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-022"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支1（1795780294-01专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-023"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-048（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-023"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支2（1795780294-02专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-024"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-049（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-024"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支3（1795780294-03专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-025"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-050（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-025"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支4（1795780294-04专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-026"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-051（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-026"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支5（1795780294-05专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-027"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-052（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-027"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支6（1795780294-06专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-028"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-053（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-028"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支7（1795780294-07专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-029"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-054（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-029"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支8（1795780294-08专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-030"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-055（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-030"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支9（1795780294-09专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-031"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-056（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-031"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支10（1795780294-10专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-032"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-057（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-032"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支11（1795780294-11专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-033"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-058（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-033"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支12（1795780294-12专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-034"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-059（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-034"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支13（1795780294-13专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-035"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-060（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-035"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支14（1795780294-14专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-036"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-061（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-036"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支15（1795780294-15专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-037"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-062（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-037"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支16（1795780294-16专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-038"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-063（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-038"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支17（1795780294-17专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-039"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-064（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-039"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支18（1795780294-18专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-040"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-065（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-040"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支19（1795780294-19专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-041"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-066（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-041"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支0（1795780591-00专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-042"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-069（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-042"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支1（1795780591-01专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-043"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-070（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-043"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支2（1795780591-02专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-044"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-071（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-044"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支3（1795780591-03专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-045"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-072（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-045"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支4（1795780591-04专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-046"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-073（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-046"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支5（1795780591-05专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-047"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-074（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-047"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支6（1795780591-06专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-048"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-075（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-048"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支7（1795780591-07专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-049"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-076（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-049"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支8（1795780591-08专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-050"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-077（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-050"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支9（1795780591-09专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-051"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-078（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-051"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支10（1795780591-10专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-052"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-079（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-052"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支11（1795780591-11专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-053"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-080（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-053"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支12（1795780591-12专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-054"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-081（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-054"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支13（1795780591-13专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-055"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-082（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-055"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支14（1795780591-14专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-056"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-083（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-056"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支15（1795780591-15专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-057"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-084（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-057"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支16（1795780591-16专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-058"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-085（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-058"
+    },
+    {
+      "label": "Cause",
+      "name": "IGBT模块击穿分支17（1795780591-17专家确认）",
+      "status": "已确认",
+      "id": "CAUSE:auto-CASE-AUTO-059"
+    },
+    {
+      "label": "Measure",
+      "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+      "source": "维修工单 WO-20261127-086（专家审核通过）",
+      "id": "MEAS:auto-CASE-AUTO-059"
+    }
+  ],
+  "links": [
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "电气安全红线十条.md 第3条",
+      "source": "DEV:EQ-PORT-CRANE-03",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "HAS_FAULT",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "DEV:EQ-PORT-CRANE-03",
+      "target": "FAULT:ERR04",
+      "key": "HAS_FAULT"
+    },
+    {
+      "rel": "HAS_FAULT",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "DEV:EQ-PORT-CRANE-03",
+      "target": "FAULT:OC",
+      "key": "HAS_FAULT"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 11：CPU 报 SF/ERR 红灯停机",
+      "source": "FAULT:SF",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 11：CPU 报 SF/ERR 红灯停机",
+      "source": "FAULT:SF",
+      "target": "CAUSE:70a94725",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 11：CPU 报 SF/ERR 红灯停机",
+      "source": "FAULT:SF",
+      "target": "CMP:PLC",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 11：CPU 报 SF/ERR 红灯停机",
+      "source": "FAULT:SF",
+      "target": "CMP:开关电源",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-004（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-003",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-009（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-008",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-014（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-013",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-019（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-018",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-049（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-024",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-054（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-029",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-059（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-034",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-064（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-039",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-071（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-044",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-076（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-049",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-081（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-054",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-086（专家审核通过）",
+      "source": "FAULT:SF",
+      "target": "CAUSE:auto-CASE-AUTO-059",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 11：CPU 报 SF/ERR 红灯停机",
+      "source": "CAUSE:70a94725",
+      "target": "MEAS:86d3ae08",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 11：CPU 报 SF/ERR 红灯停机",
+      "source": "MEAS:86d3ae08",
+      "target": "SPARE:SP-PLC-CPU-S71200-1214C",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:OC",
+      "target": "CAUSE:a1eba340",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:OC",
+      "target": "CMP:伺服驱动器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:伺服",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:电机",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:电缆",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CAUSE:c1902210",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CAUSE:544f634b",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CAUSE:9b7d8bef",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CAUSE:cf0daa2e",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CAUSE:23e8953b",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:IGBT",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:变频器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:端子",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:绕组",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:驱动板",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:OC",
+      "target": "CMP:散热风扇",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-003（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-002",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-008（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-007",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-013（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-012",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-018（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-017",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-048（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-023",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-053（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-028",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-058（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-033",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-063（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-038",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-070（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-043",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-075（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-048",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-080（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-053",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-085（专家审核通过）",
+      "source": "FAULT:OC",
+      "target": "CAUSE:auto-CASE-AUTO-058",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 21：伺服使能即报过流",
+      "source": "CAUSE:a1eba340",
+      "target": "MEAS:65a33157",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 21：伺服使能即报过流",
+      "source": "MEAS:65a33157",
+      "target": "SPARE:SP-DRV-SERVO-MRJE40A",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:F30001",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:F30001",
+      "target": "CAUSE:a1eba340",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:F30001",
+      "target": "CMP:伺服驱动器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:F30001",
+      "target": "CMP:伺服",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:F30001",
+      "target": "CMP:电机",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:F30001",
+      "target": "CMP:电缆",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:A.400",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:A.400",
+      "target": "CAUSE:a1eba340",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:A.400",
+      "target": "CMP:伺服驱动器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:A.400",
+      "target": "CMP:伺服",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:A.400",
+      "target": "CMP:电机",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 21：伺服使能即报过流",
+      "source": "FAULT:A.400",
+      "target": "CMP:电缆",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:OV",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:OV",
+      "target": "CAUSE:1350fb7c",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:OV",
+      "target": "CMP:接触器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:OV",
+      "target": "CMP:熔丝",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 22：减速时直流母线过压",
+      "source": "CAUSE:1350fb7c",
+      "target": "MEAS:67039147",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 22：减速时直流母线过压",
+      "source": "MEAS:67039147",
+      "target": "SPARE:SP-LV-CONT-LC1D18M7",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:A.320",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:A.320",
+      "target": "CAUSE:1350fb7c",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:A.320",
+      "target": "CMP:接触器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 22：减速时直流母线过压",
+      "source": "FAULT:A.320",
+      "target": "CMP:熔丝",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 23：伺服报欠压",
+      "source": "FAULT:A.410",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 23：伺服报欠压",
+      "source": "FAULT:A.410",
+      "target": "CAUSE:36c6d431",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 23：伺服报欠压",
+      "source": "FAULT:A.410",
+      "target": "CMP:接触器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 23：伺服报欠压",
+      "source": "FAULT:A.410",
+      "target": "CMP:熔断器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 23：伺服报欠压",
+      "source": "FAULT:A.410",
+      "target": "CMP:伺服",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 23：伺服报欠压",
+      "source": "CAUSE:36c6d431",
+      "target": "MEAS:9eb0ea90",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 23：伺服报欠压",
+      "source": "MEAS:9eb0ea90",
+      "target": "SPARE:SP-LV-CONT-LC1D18M7",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 23：伺服报欠压",
+      "source": "MEAS:9eb0ea90",
+      "target": "SPARE:SP-LV-FUSE-RT16-32",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 24：伺服过载/过热",
+      "source": "FAULT:A.910",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 24：伺服过载/过热",
+      "source": "FAULT:A.910",
+      "target": "CAUSE:0d091f14",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 24：伺服过载/过热",
+      "source": "FAULT:A.910",
+      "target": "CMP:电机",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 24：伺服过载/过热",
+      "source": "FAULT:A.910",
+      "target": "CMP:PLC",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 24：伺服过载/过热",
+      "source": "CAUSE:0d091f14",
+      "target": "MEAS:5ebc12c7",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 24：伺服过载/过热",
+      "source": "MEAS:5ebc12c7",
+      "target": "SPARE:SP-PLC-CPU-S71200-1214C",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警",
+      "source": "FAULT:A.810",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警",
+      "source": "FAULT:A.810",
+      "target": "CAUSE:9605ac94",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警",
+      "source": "FAULT:A.810",
+      "target": "CMP:伺服",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警",
+      "source": "FAULT:A.810",
+      "target": "CMP:电机",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警",
+      "source": "FAULT:A.810",
+      "target": "CMP:编码器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警",
+      "source": "FAULT:A.810",
+      "target": "CMP:电缆",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 25：编码器报警",
+      "source": "CAUSE:9605ac94",
+      "target": "MEAS:582a694f",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 25：编码器报警",
+      "source": "MEAS:582a694f",
+      "target": "SPARE:SP-SEN-ENC-E6B2-CWZ6C",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 31：PROFIBUS 从站周期性掉站",
+      "source": "FAULT:OB86",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/50个故障案例库.md 案例 31：PROFIBUS 从站周期性掉站",
+      "source": "FAULT:OB86",
+      "target": "CAUSE:3dc05067",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 31：PROFIBUS 从站周期性掉站",
+      "source": "FAULT:OB86",
+      "target": "CMP:变频器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/50个故障案例库.md 案例 31：PROFIBUS 从站周期性掉站",
+      "source": "FAULT:OB86",
+      "target": "CMP:电缆",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "案例 31：PROFIBUS 从站周期性掉站",
+      "source": "CAUSE:3dc05067",
+      "target": "MEAS:a0bdc8ed",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "案例 31：PROFIBUS 从站周期性掉站",
+      "source": "MEAS:a0bdc8ed",
+      "target": "SPARE:SP-DRV-VFD-G120-5K5",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "GOVERNED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "SAFETY:LOTO",
+      "key": "GOVERNED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:c1902210",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:544f634b",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:9b7d8bef",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:cf0daa2e",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:23e8953b",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:IGBT",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:变频器",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:伺服",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:电机",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:端子",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:电缆",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:绕组",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:驱动板",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "OCCURS_ON",
+      "evidence": "故障库/变频器ERR04故障专题.md 变频器ERR04故障专题",
+      "source": "FAULT:ERR04",
+      "target": "CMP:散热风扇",
+      "key": "OCCURS_ON"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-002（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-001",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-007（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-006",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-012（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-011",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-017（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-016",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-023（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-021",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-047（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-022",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-052（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-027",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-057（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-032",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-062（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-037",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-069（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-042",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-074（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-047",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-079（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-052",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-084（专家审核通过）",
+      "source": "FAULT:ERR04",
+      "target": "CAUSE:auto-CASE-AUTO-057",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "变频器ERR04故障专题",
+      "source": "CAUSE:c1902210",
+      "target": "MEAS:66c18a3b",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "变频器ERR04故障专题",
+      "source": "MEAS:66c18a3b",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "变频器ERR04故障专题",
+      "source": "MEAS:66c18a3b",
+      "target": "SPARE:SP-INV-FAN-01",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "变频器ERR04故障专题",
+      "source": "MEAS:66c18a3b",
+      "target": "SPARE:SP-INV-DRV-BOARD-01",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "变频器ERR04故障专题",
+      "source": "CAUSE:544f634b",
+      "target": "MEAS:66c18a3b",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "变频器ERR04故障专题",
+      "source": "CAUSE:9b7d8bef",
+      "target": "MEAS:66c18a3b",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "变频器ERR04故障专题",
+      "source": "CAUSE:cf0daa2e",
+      "target": "MEAS:66c18a3b",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "变频器ERR04故障专题",
+      "source": "CAUSE:23e8953b",
+      "target": "MEAS:66c18a3b",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-002（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-001",
+      "target": "MEAS:auto-CASE-AUTO-001",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-002（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-001",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-003（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-002",
+      "target": "MEAS:auto-CASE-AUTO-002",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-003（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-002",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-004（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-003",
+      "target": "MEAS:auto-CASE-AUTO-003",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-004（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-003",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-005（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-004",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-010（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-009",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-015（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-014",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-020（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-019",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-050（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-025",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-055（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-030",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-060（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-035",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-065（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-040",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-072（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-045",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-077（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-050",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-082（专家审核通过）",
+      "source": "FAULT:BF",
+      "target": "CAUSE:auto-CASE-AUTO-055",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-005（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-004",
+      "target": "MEAS:auto-CASE-AUTO-004",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-005（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-004",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-006（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-005",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-011（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-010",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-016（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-015",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-021（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-020",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-051（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-026",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-056（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-031",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-061（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-036",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-066（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-041",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-073（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-046",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-078（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-051",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "CAUSED_BY",
+      "evidence": "维修工单 WO-20261127-083（专家审核通过）",
+      "source": "FAULT:ERR02",
+      "target": "CAUSE:auto-CASE-AUTO-056",
+      "key": "CAUSED_BY"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-006（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-005",
+      "target": "MEAS:auto-CASE-AUTO-005",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-006（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-005",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-007（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-006",
+      "target": "MEAS:auto-CASE-AUTO-006",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-007（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-006",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-008（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-007",
+      "target": "MEAS:auto-CASE-AUTO-007",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-008（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-007",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-009（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-008",
+      "target": "MEAS:auto-CASE-AUTO-008",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-009（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-008",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-010（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-009",
+      "target": "MEAS:auto-CASE-AUTO-009",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-010（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-009",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-011（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-010",
+      "target": "MEAS:auto-CASE-AUTO-010",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-011（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-010",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-012（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-011",
+      "target": "MEAS:auto-CASE-AUTO-011",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-012（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-011",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-013（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-012",
+      "target": "MEAS:auto-CASE-AUTO-012",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-013（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-012",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-014（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-013",
+      "target": "MEAS:auto-CASE-AUTO-013",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-014（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-013",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-015（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-014",
+      "target": "MEAS:auto-CASE-AUTO-014",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-015（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-014",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-016（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-015",
+      "target": "MEAS:auto-CASE-AUTO-015",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-016（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-015",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-017（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-016",
+      "target": "MEAS:auto-CASE-AUTO-016",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-017（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-016",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-018（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-017",
+      "target": "MEAS:auto-CASE-AUTO-017",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-018（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-017",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-019（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-018",
+      "target": "MEAS:auto-CASE-AUTO-018",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-019（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-018",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-020（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-019",
+      "target": "MEAS:auto-CASE-AUTO-019",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-020（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-019",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-021（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-020",
+      "target": "MEAS:auto-CASE-AUTO-020",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-021（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-020",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-023（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-021",
+      "target": "MEAS:auto-CASE-AUTO-021",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-023（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-021",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-047（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-022",
+      "target": "MEAS:auto-CASE-AUTO-022",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-047（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-022",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-048（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-023",
+      "target": "MEAS:auto-CASE-AUTO-023",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-048（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-023",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-049（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-024",
+      "target": "MEAS:auto-CASE-AUTO-024",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-049（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-024",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-050（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-025",
+      "target": "MEAS:auto-CASE-AUTO-025",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-050（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-025",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-051（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-026",
+      "target": "MEAS:auto-CASE-AUTO-026",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-051（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-026",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-052（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-027",
+      "target": "MEAS:auto-CASE-AUTO-027",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-052（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-027",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-053（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-028",
+      "target": "MEAS:auto-CASE-AUTO-028",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-053（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-028",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-054（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-029",
+      "target": "MEAS:auto-CASE-AUTO-029",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-054（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-029",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-055（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-030",
+      "target": "MEAS:auto-CASE-AUTO-030",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-055（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-030",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-056（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-031",
+      "target": "MEAS:auto-CASE-AUTO-031",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-056（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-031",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-057（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-032",
+      "target": "MEAS:auto-CASE-AUTO-032",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-057（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-032",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-058（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-033",
+      "target": "MEAS:auto-CASE-AUTO-033",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-058（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-033",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-059（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-034",
+      "target": "MEAS:auto-CASE-AUTO-034",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-059（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-034",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-060（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-035",
+      "target": "MEAS:auto-CASE-AUTO-035",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-060（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-035",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-061（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-036",
+      "target": "MEAS:auto-CASE-AUTO-036",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-061（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-036",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-062（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-037",
+      "target": "MEAS:auto-CASE-AUTO-037",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-062（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-037",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-063（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-038",
+      "target": "MEAS:auto-CASE-AUTO-038",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-063（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-038",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-064（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-039",
+      "target": "MEAS:auto-CASE-AUTO-039",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-064（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-039",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-065（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-040",
+      "target": "MEAS:auto-CASE-AUTO-040",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-065（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-040",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-066（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-041",
+      "target": "MEAS:auto-CASE-AUTO-041",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-066（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-041",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-069（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-042",
+      "target": "MEAS:auto-CASE-AUTO-042",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-069（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-042",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-070（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-043",
+      "target": "MEAS:auto-CASE-AUTO-043",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-070（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-043",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-071（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-044",
+      "target": "MEAS:auto-CASE-AUTO-044",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-071（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-044",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-072（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-045",
+      "target": "MEAS:auto-CASE-AUTO-045",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-072（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-045",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-073（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-046",
+      "target": "MEAS:auto-CASE-AUTO-046",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-073（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-046",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-074（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-047",
+      "target": "MEAS:auto-CASE-AUTO-047",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-074（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-047",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-075（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-048",
+      "target": "MEAS:auto-CASE-AUTO-048",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-075（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-048",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-076（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-049",
+      "target": "MEAS:auto-CASE-AUTO-049",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-076（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-049",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-077（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-050",
+      "target": "MEAS:auto-CASE-AUTO-050",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-077（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-050",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-078（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-051",
+      "target": "MEAS:auto-CASE-AUTO-051",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-078（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-051",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-079（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-052",
+      "target": "MEAS:auto-CASE-AUTO-052",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-079（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-052",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-080（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-053",
+      "target": "MEAS:auto-CASE-AUTO-053",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-080（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-053",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-081（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-054",
+      "target": "MEAS:auto-CASE-AUTO-054",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-081（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-054",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-082（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-055",
+      "target": "MEAS:auto-CASE-AUTO-055",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-082（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-055",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-083（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-056",
+      "target": "MEAS:auto-CASE-AUTO-056",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-083（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-056",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-084（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-057",
+      "target": "MEAS:auto-CASE-AUTO-057",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-084（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-057",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-085（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-058",
+      "target": "MEAS:auto-CASE-AUTO-058",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-085（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-058",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    },
+    {
+      "rel": "FIXED_BY",
+      "evidence": "维修工单 WO-20261127-086（专家审核通过）",
+      "source": "CAUSE:auto-CASE-AUTO-059",
+      "target": "MEAS:auto-CASE-AUTO-059",
+      "key": "FIXED_BY"
+    },
+    {
+      "rel": "REQUIRES_PART",
+      "evidence": "维修工单 WO-20261127-086（专家审核通过）",
+      "source": "MEAS:auto-CASE-AUTO-059",
+      "target": "SPARE:SP-INV-IGBT-03",
+      "key": "REQUIRES_PART"
+    }
+  ]
+}

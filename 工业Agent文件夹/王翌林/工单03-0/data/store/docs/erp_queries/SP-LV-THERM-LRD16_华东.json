@@ -1,0 +1,28 @@
+{
+  "part_no": "SP-LV-THERM-LRD16",
+  "name": "热继电器",
+  "model": "LRD16（10~13A）",
+  "local_stock": 6,
+  "safety_stock": 2,
+  "is_shortage": false,
+  "bin_location": "A-01-04",
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "stock": 4,
+      "eta_days": 1.5
+    },
+    {
+      "site": "Southwest_China",
+      "stock": 2,
+      "eta_days": 2.0
+    }
+  ],
+  "stock_status": "INSTOCK",
+  "stock_data_status": "MOCK",
+  "site": "华东",
+  "source": "ERP(mock)",
+  "timestamp": "2026-11-27T19:56:36",
+  "cache_hit": false,
+  "_id": "SP-LV-THERM-LRD16_华东"
+}

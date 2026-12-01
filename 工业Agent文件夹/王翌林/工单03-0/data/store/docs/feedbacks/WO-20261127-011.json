@@ -1,0 +1,33 @@
+{
+  "workorder_id": "WO-20261127-011",
+  "actual_fault": {
+    "fault_type": "验收沉淀故障09",
+    "confirmed_root_cause": "IGBT模块击穿分支9（专家确认）"
+  },
+  "repair_record": {
+    "actual_steps": [
+      "LOTO 隔离",
+      "更换IGBT模块",
+      "带载试运行"
+    ],
+    "actual_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "quantity": 1
+      }
+    ],
+    "actual_hours": 2.0,
+    "test_run_result": "试运行正常"
+  },
+  "technician_feedback": "完成",
+  "expert_review": {
+    "status": "APPROVED",
+    "reviewer": "李专家",
+    "comment": "审核通过",
+    "reviewed_at": "2026-11-27T19:44:28",
+    "mismatch_with_agent": true
+  },
+  "submitted_by": "T-1004",
+  "submitted_at": "2026-11-27T19:44:28",
+  "_id": "WO-20261127-011"
+}

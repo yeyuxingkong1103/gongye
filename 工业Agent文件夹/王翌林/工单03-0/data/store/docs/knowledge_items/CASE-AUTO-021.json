@@ -1,0 +1,43 @@
+{
+  "item_id": "CASE-AUTO-021",
+  "doc_id": "DOC-AUTO-CASE",
+  "source": "维修工单 WO-20261127-023（专家审核通过）",
+  "section": "自动沉淀案例 CASE-AUTO-021：变频器加速运行过电流故障",
+  "doc_type": "fault_case",
+  "category": "故障库",
+  "system": "变频/驱动",
+  "title": "变频器加速运行过电流故障",
+  "content": "执行 LOTO 停电验电放电挂牌上锁\n摇测输出电缆绝缘合格\n拆检 IGBT 模块，确认 A 相上桥臂击穿\n更换 IGBT 模块与驱动板，涂覆导热硅脂\n复装后空载与带载试运行，三相电流平衡",
+  "phenomenon": "空载/带载试运行正常，三相电流不平衡度 <3%",
+  "inspection_steps": [
+    "执行 LOTO 停电验电放电挂牌上锁",
+    "摇测输出电缆绝缘合格",
+    "拆检 IGBT 模块，确认 A 相上桥臂击穿",
+    "更换 IGBT 模块与驱动板，涂覆导热硅脂",
+    "复装后空载与带载试运行，三相电流平衡"
+  ],
+  "root_cause": "IGBT 模块击穿（A 相上桥臂），驱动板光耦老化",
+  "root_cause_candidates": [
+    "IGBT 模块击穿（A 相上桥臂），驱动板光耦老化"
+  ],
+  "solution": "执行 LOTO 停电验电放电挂牌上锁；摇测输出电缆绝缘合格；拆检 IGBT 模块，确认 A 相上桥臂击穿；更换 IGBT 模块与驱动板，涂覆导热硅脂；复装后空载与带载试运行，三相电流平衡",
+  "prevention": "按专家审核意见纳入点检标准",
+  "fault_codes": [
+    "ERR04"
+  ],
+  "components": [
+    "变频器",
+    "IGBT"
+  ],
+  "spares": [
+    "SP-INV-IGBT-03"
+  ],
+  "safety": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
+  "confidence": 0.99,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:47:32",
+  "knowledge_version": "KV-20261127-194732",
+  "source_type": "MEMORY",
+  "_id": "CASE-AUTO-021"
+}

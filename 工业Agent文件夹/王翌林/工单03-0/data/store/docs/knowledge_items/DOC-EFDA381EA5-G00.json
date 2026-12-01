@@ -1,0 +1,31 @@
+{
+  "item_id": "DOC-EFDA381EA5-G00",
+  "doc_id": "DOC-EFDA381EA5",
+  "source": "备件管理/备件安全库存表.md",
+  "section": "文档概述",
+  "doc_type": "reference",
+  "category": "备件管理",
+  "system": "通用",
+  "title": "文档概述",
+  "content": "# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货**\"规则，补货量 = 安全库存线 × 2 − 当前库存（可按消耗调整）。\n> **ABC 分类**：A 类（高价关键件，如伺服/变频器）严控存量按 1+1 备；B 类（常用低压电器）按安全线滚动补货；C 类（耗材类）按季度批量采购。\n> **盘点要求**：月度自盘、年度大盘；账、卡、物一致率 100%。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "变频器",
+    "伺服"
+  ],
+  "spares": [
+    "SP-DRV-VFD-G120-5K5"
+  ],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-EFDA381EA5-G00"
+}

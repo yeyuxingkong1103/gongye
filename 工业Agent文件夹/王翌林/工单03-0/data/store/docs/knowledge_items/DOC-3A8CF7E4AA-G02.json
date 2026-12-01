@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-3A8CF7E4AA-G02",
+  "doc_id": "DOC-3A8CF7E4AA",
+  "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+  "section": "二、时间线记录与 MTTR 构成复算",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "二、时间线记录与 MTTR 构成复算",
+  "content": "## 二、时间线记录与 MTTR 构成复算\n\n**时间线**：发现 09:00 → 上报 09:02 → 判故 09:14 → 备件到场 09:32 → 更换完成 09:52 → 试车开始 09:52 → 验收 10:23\n\n**MTTR 构成复算（可加法验证）**：\n\n| 阶段 | 区间 | 历时 |\n|---|---|---|\n| 发现与上报 | 09:00—09:02 | 2 min |\n| 判故定位（读诊断缓冲区定位从站、测电源输出 0V） | 09:02—09:14 | 12 min |\n| 备件到场（开关电源 DR-120-24 出库送达） | 09:14—09:32 | 18 min（标准 ≤10 min，超 8 min） |\n| 更换作业（断电挂牌、换电源、接线） | 09:32—09:52 | 20 min |\n| 送电清障复位 | 09:52—10:03 | 11 min |\n| 试车与验收 | 10:03—10:23 | 20 min |\n| **合计 MTTR** | 09:00—10:23 | **83 min**（2+12+18+20+11+20） |",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "开关电源"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-3A8CF7E4AA-G02"
+}

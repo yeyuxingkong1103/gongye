@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-A7CFEC2EEE-G25",
+  "doc_id": "DOC-A7CFEC2EEE",
+  "source": "制度文件/电气设备管理制度汇编.md",
+  "section": "第五条 监督与考核",
+  "doc_type": "reference",
+  "category": "制度文件",
+  "system": "通用",
+  "title": "第五条 监督与考核",
+  "content": "## 第五条 监督与考核\n1. 安全部每日巡查施工区域，发现违章当场制止；第一次警告教育，第二次停工整改并按协议扣款，情节严重的清退出场；\n2. 施工损坏公司设备/电缆的照价赔偿并承担后果责任；\n3. 施工用电、动火等费用按协议结算，安全押金在验收合格无违章后退还。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电缆"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-A7CFEC2EEE-G25"
+}

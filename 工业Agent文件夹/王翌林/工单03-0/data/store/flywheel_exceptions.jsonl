@@ -1,0 +1,26 @@
+{"workorder_id": "WO-20261127-024", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-021 重复", "ts": "2026-11-27T19:47:44"}
+{"workorder_id": "WO-20261127-025", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-001 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-026", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-002 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-027", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-003 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-028", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-004 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-029", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-005 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-030", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-006 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-031", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-007 重复", "ts": "2026-11-27T19:47:48"}
+{"workorder_id": "WO-20261127-032", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-008 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-033", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-009 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-034", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-010 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-035", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-011 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-036", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-012 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-037", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-013 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-038", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-014 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-039", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-015 重复", "ts": "2026-11-27T19:47:49"}
+{"workorder_id": "WO-20261127-040", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-016 重复", "ts": "2026-11-27T19:47:50"}
+{"workorder_id": "WO-20261127-041", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-017 重复", "ts": "2026-11-27T19:47:50"}
+{"workorder_id": "WO-20261127-042", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-018 重复", "ts": "2026-11-27T19:47:50"}
+{"workorder_id": "WO-20261127-043", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-019 重复", "ts": "2026-11-27T19:47:50"}
+{"workorder_id": "WO-20261127-044", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-020 重复", "ts": "2026-11-27T19:47:50"}
+{"workorder_id": "WO-20261127-045", "error_type": "NOT_APPROVED_OR_NOT_CLOSED", "reason": "工单未关闭或专家未审核通过，禁止入库", "ts": "2026-11-27T19:47:50"}
+{"workorder_id": "WO-20261127-046", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-021 重复", "ts": "2026-11-27T19:51:35"}
+{"workorder_id": "WO-20261127-067", "error_type": "NOT_APPROVED_OR_NOT_CLOSED", "reason": "工单未关闭或专家未审核通过，禁止入库", "ts": "2026-11-27T19:51:44"}
+{"workorder_id": "WO-20261127-068", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-021 重复", "ts": "2026-11-27T19:56:32"}
+{"workorder_id": "WO-20261127-089", "error_type": "NOT_APPROVED_OR_NOT_CLOSED", "reason": "工单未关闭或专家未审核通过，禁止入库", "ts": "2026-11-27T19:56:41"}

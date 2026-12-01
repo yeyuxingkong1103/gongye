@@ -1,0 +1,1373 @@
+{
+  "session_id": "ACC-DIAG-02-1795779861",
+  "raw_query": "电机启动就跳闸",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "电机启动就跳闸 电机启动即跳闸（绕组相间短路/回路短路） 星三角启动切换瞬间跳闸 热继电器整定值偏小或电机过载 —",
+  "evidence": [
+    {
+      "chunk_id": "DOC-9FCF1862D9-C01-A00",
+      "doc_id": "DOC-9FCF1862D9",
+      "doc_path": "故障库/50个故障案例库.md",
+      "section": "案例 1：电机启动即跳闸",
+      "text": "【案例 1：电机启动即跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n根本原因：接线盒密封失效进水受潮，绕组相间短路。\n处理方案：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n预防措施：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。\n排查步骤：测回路三相电压是否缺相、偏低；停电测电机绕组直流电阻，三相不平衡应 <5%；打开接线盒检查有无烧焦、进水痕迹；500V 兆欧表测绕组对地绝缘；核对断路器整定值与电机额定电流是否匹配。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n- **排查步骤**：①测回路三相电压是否缺相、偏低；②停电测电机绕组直流电阻，三相不平衡应 <5%；③打开接线盒检查有无烧焦、进水痕迹；④500V 兆欧表测绕组对地绝缘；⑤核对断路器整定值与电机额定电流是否匹配。\n- **根本原因**：接线盒密封失效进水受潮，绕组相间短路。\n- **处理方案**：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n- **预防措施**：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。",
+      "fault_codes": [],
+      "components": [
+        "断路器",
+        "电机",
+        "电缆",
+        "绕组"
+      ],
+      "spares": [
+        "SP-LV-MCCB-NSX100F"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "断路器",
+      "level": "chunk",
+      "score": 2.0976,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-84412F0952-G03-A00",
+      "doc_id": "DOC-84412F0952",
+      "doc_path": "应急演练/电机烧毁应急演练方案.md",
+      "section": "三、报警流程（发现→确认→上报→启动）",
+      "text": "【三、报警流程（发现→确认→上报→启动）】\n来源：应急演练/电机烧毁应急演练方案.md\n## 三、报警流程（发现→确认→上报→启动）\n\n```mermaid\nflowchart TD\n    A[操作工发现电机冒烟/焦味] --> B[立即按现场急停 并呼喊示警]\n    B --> C[班长 1 分钟内到场确认 断开主回路电源]\n    C --> D[报告车间主任与设备部值班电话 内线XXX]\n    D --> E{设备工程师确认故障等级}\n    E -- 一般故障 --> F[常规维修工单]\n    E -- 紧急(冒烟/烧毁/跳闸) --> G[启动应急预案 成立现场抢修组]\n    G --> H[安全员设置警戒区 挂禁止合闸警示牌]\n    H --> I[抢修组办理停送电操作票+检修作业票]\n    I --> J[抢修作业]\n    J --> K[试车验收 汇报复产]\n    K --> L[24小时内提交复盘报告]\n```\n\n**报警要求**：口头报警必须包含\"四要素\"——**时间、地点（设备编号）、现象（冒烟/跳闸）、是否伤人**；紧急情况下先处置后补单，但必须在处置完成后 30 分钟内在 MES 补录工单。",
+      "fault_codes": [],
+      "components": [
+        "电机"
+      ],
+      "spares": [],
+      "memory_type": "long_term",
+      "entity_id": "电机",
+      "level": "chunk",
+      "score": 1.7443,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-C164DA31E3-G03-A00",
+      "doc_id": "DOC-C164DA31E3",
+      "doc_path": "应急演练/电气设备应急预案.md",
+      "section": "三、报警与启动程序",
+      "text": "【三、报警与启动程序】\n来源：应急演练/电气设备应急预案.md\n## 三、报警与启动程序\n\n1. **发现**：任何人发现冒烟、焦味、异响、跳闸、人员触电等异常，立即按下急停或断开就近电源，并呼喊示警；\n2. **上报**：口头报警必须包含**四要素**——时间、地点（设备编号）、现象、是否伤人；报设备部值班电话（内线 XXX）；\n3. **判级启动**：现场指挥到场判级；II 级及以上宣布启动本预案，各组按第一章职责 10 分钟内到场集结；\n4. **办票**：抢修作业执行\"两票\"制度——停电倒闸办《停送电操作票》，检修作业办《检修作业票》；事故紧急抢修可先处置后补票，2 小时内补办手续（制度汇编第二章第二条）；\n5. **补录**：紧急情况先处置后补单，处置完成后 30 分钟内在 MES 补录工单。",
+      "fault_codes": [],
+      "components": [],
+      "spares": [],
+      "memory_type": "long_term",
+      "entity_id": "DOC-C164DA31E3",
+      "level": "chunk",
+      "score": 1.4672,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": false,
+    "causes": [],
+    "measures": [],
+    "spares": [],
+    "safety": [],
+    "paths": []
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.21,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:44:22",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "接线盒密封失效进水受潮，绕组相间短路。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "confidence": 0.274,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:44:22",
+  "rewrite": {
+    "original": "电机启动就跳闸",
+    "normalized": "电机启动就跳闸 电机启动即跳闸（绕组相间短路/回路短路） 星三角启动切换瞬间跳闸 热继电器整定值偏小或电机过载 —",
+    "matched_entries": [
+      {
+        "id": "JY-005",
+        "colloquial": "电机一启动就跳闸",
+        "standard_term": "电机启动即跳闸（绕组相间短路/回路短路）",
+        "fault_code": "—",
+        "component": "断路器、绕组、接线盒",
+        "case_reference": "案例01",
+        "confidence": 0.93,
+        "matched_phrases": [
+          "启动",
+          "跳闸"
+        ],
+        "score": 2.0
+      },
+      {
+        "id": "JY-011",
+        "colloquial": "星三角切换瞬间炸",
+        "standard_term": "星三角启动切换瞬间跳闸",
+        "fault_code": "—",
+        "component": "时间继电器、星点接触器、互锁触点",
+        "case_reference": "案例07",
+        "confidence": 0.92,
+        "matched_phrases": [
+          "跳闸"
+        ],
+        "score": 1.0
+      },
+      {
+        "id": "JY-056",
+        "colloquial": "热继电器老跳",
+        "standard_term": "热继电器整定值偏小或电机过载",
+        "fault_code": "—",
+        "component": "热继电器、电机负载",
+        "case_reference": "案例24",
+        "confidence": 0.9,
+        "matched_phrases": [
+          "跳闸"
+        ],
+        "score": 1.0
+      }
+    ],
+    "codes": [],
+    "candidates": [
+      "—"
+    ],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "电机启动就跳闸",
+    "rewrite": {
+      "original": "电机启动就跳闸",
+      "normalized": "电机启动就跳闸 电机启动即跳闸（绕组相间短路/回路短路） 星三角启动切换瞬间跳闸 热继电器整定值偏小或电机过载 —",
+      "matched_entries": [
+        {
+          "id": "JY-005",
+          "colloquial": "电机一启动就跳闸",
+          "standard_term": "电机启动即跳闸（绕组相间短路/回路短路）",
+          "fault_code": "—",
+          "component": "断路器、绕组、接线盒",
+          "case_reference": "案例01",
+          "confidence": 0.93,
+          "matched_phrases": [
+            "启动",
+            "跳闸"
+          ],
+          "score": 2.0
+        },
+        {
+          "id": "JY-011",
+          "colloquial": "星三角切换瞬间炸",
+          "standard_term": "星三角启动切换瞬间跳闸",
+          "fault_code": "—",
+          "component": "时间继电器、星点接触器、互锁触点",
+          "case_reference": "案例07",
+          "confidence": 0.92,
+          "matched_phrases": [
+            "跳闸"
+          ],
+          "score": 1.0
+        },
+        {
+          "id": "JY-056",
+          "colloquial": "热继电器老跳",
+          "standard_term": "热继电器整定值偏小或电机过载",
+          "fault_code": "—",
+          "component": "热继电器、电机负载",
+          "case_reference": "案例24",
+          "confidence": 0.9,
+          "matched_phrases": [
+            "跳闸"
+          ],
+          "score": 1.0
+        }
+      ],
+      "codes": [],
+      "candidates": [
+        "—"
+      ],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-9FCF1862D9-C01-A00",
+        "doc_id": "DOC-9FCF1862D9",
+        "doc_path": "故障库/50个故障案例库.md",
+        "section": "案例 1：电机启动即跳闸",
+        "text": "【案例 1：电机启动即跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n根本原因：接线盒密封失效进水受潮，绕组相间短路。\n处理方案：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n预防措施：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。\n排查步骤：测回路三相电压是否缺相、偏低；停电测电机绕组直流电阻，三相不平衡应 <5%；打开接线盒检查有无烧焦、进水痕迹；500V 兆欧表测绕组对地绝缘；核对断路器整定值与电机额定电流是否匹配。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n- **排查步骤**：①测回路三相电压是否缺相、偏低；②停电测电机绕组直流电阻，三相不平衡应 <5%；③打开接线盒检查有无烧焦、进水痕迹；④500V 兆欧表测绕组对地绝缘；⑤核对断路器整定值与电机额定电流是否匹配。\n- **根本原因**：接线盒密封失效进水受潮，绕组相间短路。\n- **处理方案**：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n- **预防措施**：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。",
+        "fault_codes": [],
+        "components": [
+          "断路器",
+          "电机",
+          "电缆",
+          "绕组"
+        ],
+        "spares": [
+          "SP-LV-MCCB-NSX100F"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "断路器",
+        "level": "chunk",
+        "score": 2.0976,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-84412F0952-G03-A00",
+        "doc_id": "DOC-84412F0952",
+        "doc_path": "应急演练/电机烧毁应急演练方案.md",
+        "section": "三、报警流程（发现→确认→上报→启动）",
+        "text": "【三、报警流程（发现→确认→上报→启动）】\n来源：应急演练/电机烧毁应急演练方案.md\n## 三、报警流程（发现→确认→上报→启动）\n\n```mermaid\nflowchart TD\n    A[操作工发现电机冒烟/焦味] --> B[立即按现场急停 并呼喊示警]\n    B --> C[班长 1 分钟内到场确认 断开主回路电源]\n    C --> D[报告车间主任与设备部值班电话 内线XXX]\n    D --> E{设备工程师确认故障等级}\n    E -- 一般故障 --> F[常规维修工单]\n    E -- 紧急(冒烟/烧毁/跳闸) --> G[启动应急预案 成立现场抢修组]\n    G --> H[安全员设置警戒区 挂禁止合闸警示牌]\n    H --> I[抢修组办理停送电操作票+检修作业票]\n    I --> J[抢修作业]\n    J --> K[试车验收 汇报复产]\n    K --> L[24小时内提交复盘报告]\n```\n\n**报警要求**：口头报警必须包含\"四要素\"——**时间、地点（设备编号）、现象（冒烟/跳闸）、是否伤人**；紧急情况下先处置后补单，但必须在处置完成后 30 分钟内在 MES 补录工单。",
+        "fault_codes": [],
+        "components": [
+          "电机"
+        ],
+        "spares": [],
+        "memory_type": "long_term",
+        "entity_id": "电机",
+        "level": "chunk",
+        "score": 1.7443,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-C164DA31E3-G03-A00",
+        "doc_id": "DOC-C164DA31E3",
+        "doc_path": "应急演练/电气设备应急预案.md",
+        "section": "三、报警与启动程序",
+        "text": "【三、报警与启动程序】\n来源：应急演练/电气设备应急预案.md\n## 三、报警与启动程序\n\n1. **发现**：任何人发现冒烟、焦味、异响、跳闸、人员触电等异常，立即按下急停或断开就近电源，并呼喊示警；\n2. **上报**：口头报警必须包含**四要素**——时间、地点（设备编号）、现象、是否伤人；报设备部值班电话（内线 XXX）；\n3. **判级启动**：现场指挥到场判级；II 级及以上宣布启动本预案，各组按第一章职责 10 分钟内到场集结；\n4. **办票**：抢修作业执行\"两票\"制度——停电倒闸办《停送电操作票》，检修作业办《检修作业票》；事故紧急抢修可先处置后补票，2 小时内补办手续（制度汇编第二章第二条）；\n5. **补录**：紧急情况先处置后补单，处置完成后 30 分钟内在 MES 补录工单。",
+        "fault_codes": [],
+        "components": [],
+        "spares": [],
+        "memory_type": "long_term",
+        "entity_id": "DOC-C164DA31E3",
+        "level": "chunk",
+        "score": 1.4672,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 60,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C07-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 7：星三角启动切换瞬间跳闸",
+          "text": "【案例 7：星三角启动切换瞬间跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n根本原因：切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。\n处理方案：重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。\n预防措施：时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。\n排查步骤：检查星三角切换时间继电器整定（一般 8～10s）；检查星点接触器与主接触器的电气/机械互锁；录波或钳形表观察切换瞬间电流冲击；核对绕组六个端子 U1U2/V1V2/W1W2 接线。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **排查步骤**：①检查星三角切换时间继电器整定（一般 8～10s）；②检查星点接触器与主接触器的电气/机械互锁；③录波或钳形表观察切换瞬间电流冲击；④核对绕组六个端子 U1U2/V1V2/W1W2 接线。\n- **根本原因**：切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。\n- **处理方案**：重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。\n- **预防措施**：时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C07",
+          "category": "电机故障",
+          "fault_codes": [],
+          "components": [
+            "接触器",
+            "断路器",
+            "电机",
+            "端子",
+            "绕组"
+          ],
+          "spares": [
+            "SP-LV-CONT-LC1D18M7",
+            "SP-LV-MCCB-NSX100F"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "接触器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.76752
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C01-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 1：电机启动即跳闸",
+          "text": "【案例 1：电机启动即跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n根本原因：接线盒密封失效进水受潮，绕组相间短路。\n处理方案：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n预防措施：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。\n排查步骤：测回路三相电压是否缺相、偏低；停电测电机绕组直流电阻，三相不平衡应 <5%；打开接线盒检查有无烧焦、进水痕迹；500V 兆欧表测绕组对地绝缘；核对断路器整定值与电机额定电流是否匹配。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n- **排查步骤**：①测回路三相电压是否缺相、偏低；②停电测电机绕组直流电阻，三相不平衡应 <5%；③打开接线盒检查有无烧焦、进水痕迹；④500V 兆欧表测绕组对地绝缘；⑤核对断路器整定值与电机额定电流是否匹配。\n- **根本原因**：接线盒密封失效进水受潮，绕组相间短路。\n- **处理方案**：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n- **预防措施**：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C01",
+          "category": "电机故障",
+          "fault_codes": [],
+          "components": [
+            "断路器",
+            "电机",
+            "电缆",
+            "绕组"
+          ],
+          "spares": [
+            "SP-LV-MCCB-NSX100F"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "断路器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.693708
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C02-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 2：电机缺相运行",
+          "text": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。\n排查步骤：测三相电流确认缺相相别；检查熔断器、断路器该相；停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；测电机接线盒端子三相电压；检查电缆中间接头。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n- **排查步骤**：①测三相电流确认缺相相别；②检查熔断器、断路器该相；③停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；④测电机接线盒端子三相电压；⑤检查电缆中间接头。\n- **根本原因**：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n- **处理方案**：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n- **预防措施**：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C02",
+          "category": "电机故障",
+          "fault_codes": [],
+          "components": [
+            "接触器",
+            "断路器",
+            "熔断器",
+            "电机",
+            "端子",
+            "电缆"
+          ],
+          "spares": [
+            "SP-LV-CONT-LC1D18M7",
+            "SP-LV-MCCB-NSX100F",
+            "SP-LV-FUSE-RT16-32"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "接触器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.624504
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C07-A00",
+          "score": 94.709743,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 7：星三角启动切换瞬间跳闸",
+          "text": "【案例 7：星三角启动切换瞬间跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n根本原因：切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。\n处理方案：重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。\n预防措施：时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。\n排查步骤：检查星三角切换时",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C07-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 7：星三角启动切换瞬间跳闸",
+            "text": "【案例 7：星三角启动切换瞬间跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n根本原因：切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。\n处理方案：重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。\n预防措施：时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。\n排查步骤：检查星三角切换时间继电器整定（一般 8～10s）；检查星点接触器与主接触器的电气/机械互锁；录波或钳形表观察切换瞬间电流冲击；核对绕组六个端子 U1U2/V1V2/W1W2 接线。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **排查步骤**：①检查星三角切换时间继电器整定（一般 8～10s）；②检查星点接触器与主接触器的电气/机械互锁；③录波或钳形表观察切换瞬间电流冲击；④核对绕组六个端子 U1U2/V1V2/W1W2 接线。\n- **根本原因**：切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。\n- **处理方案**：重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。\n- **预防措施**：时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C07",
+            "category": "电机故障",
+            "fault_codes": [],
+            "components": [
+              "接触器",
+              "断路器",
+              "电机",
+              "端子",
+              "绕组"
+            ],
+            "spares": [
+              "SP-LV-CONT-LC1D18M7",
+              "SP-LV-MCCB-NSX100F"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "接触器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C01-A00",
+          "score": 60.303447,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 1：电机启动即跳闸",
+          "text": "【案例 1：电机启动即跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n根本原因：接线盒密封失效进水受潮，绕组相间短路。\n处理方案：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n预防措施：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。\n排查步骤：测回路三相电压是否缺相、偏低；停",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C01-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 1：电机启动即跳闸",
+            "text": "【案例 1：电机启动即跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n根本原因：接线盒密封失效进水受潮，绕组相间短路。\n处理方案：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n预防措施：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。\n排查步骤：测回路三相电压是否缺相、偏低；停电测电机绕组直流电阻，三相不平衡应 <5%；打开接线盒检查有无烧焦、进水痕迹；500V 兆欧表测绕组对地绝缘；核对断路器整定值与电机额定电流是否匹配。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n- **排查步骤**：①测回路三相电压是否缺相、偏低；②停电测电机绕组直流电阻，三相不平衡应 <5%；③打开接线盒检查有无烧焦、进水痕迹；④500V 兆欧表测绕组对地绝缘；⑤核对断路器整定值与电机额定电流是否匹配。\n- **根本原因**：接线盒密封失效进水受潮，绕组相间短路。\n- **处理方案**：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n- **预防措施**：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C01",
+            "category": "电机故障",
+            "fault_codes": [],
+            "components": [
+              "断路器",
+              "电机",
+              "电缆",
+              "绕组"
+            ],
+            "spares": [
+              "SP-LV-MCCB-NSX100F"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "断路器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-A0B0A53422-T01-A01",
+          "score": 33.711019,
+          "doc_id": "DOC-A0B0A53422",
+          "section": "变频器ERR04故障专题",
+          "text": "工作票与操作票制度，禁止约时停送电。\n- 更换功率器件时佩戴防静电手环，禁止带电插拔驱动排线。\n- 试运行前必须恢复所有接地与防护罩，确认无人员进入危险区域。\n# 变频器 ERR04（加速运行过电流）故障专题\n\n> **文档性质**：专家校订教学知识（基于汇川 MD500 系列变频器公开手册口径与厂内案例 21/22 归纳），用于 Agent 诊断时的知识依据。\n> **适用设备**：港口门式起重",
+          "payload": {
+            "chunk_id": "DOC-A0B0A53422-T01-A01",
+            "doc_id": "DOC-A0B0A53422",
+            "section": "变频器ERR04故障专题",
+            "text": "工作票与操作票制度，禁止约时停送电。\n- 更换功率器件时佩戴防静电手环，禁止带电插拔驱动排线。\n- 试运行前必须恢复所有接地与防护罩，确认无人员进入危险区域。\n# 变频器 ERR04（加速运行过电流）故障专题\n\n> **文档性质**：专家校订教学知识（基于汇川 MD500 系列变频器公开手册口径与厂内案例 21/22 归纳），用于 Agent 诊断时的知识依据。\n> **适用设备**：港口门式起重机主起升机构（设备编号 EQ-PORT-CRANE-03），主起升变频器。\n> **边界声明**：本文描述的是\"可能性与排查方法\"，不构成对当前设备故障的确认结论；当前故障必须以现场检测与 SCADA 数据为准。\n\n## 一、故障现象\n\n- 变频器面板红灯闪烁，显示 `ERR04`（部分机型显示 `OC` 或 `E.OC.A`），设备启动瞬间跳停。\n- 复位后再次启动仍复现，负载越大越容易触发；空载有时可运行。\n- 可能伴随直流母线电压跌落、输出电流瞬时冲高、IGBT 散热温度上升。\n\n## 二、可能根因（按排查优先级）\n\n1. **IGBT 模块异常或驱动电路失效**：模块击穿、驱动光耦损坏，导致输出短路或桥臂直通。需停电后用万用表/专用测试仪检测，属于待检测确认项。\n2. **变频器输出电缆相间短路或对地绝缘偏低**：电缆破损、拖链弯折疲劳、接线端子受潮。需摇测绝缘确认。\n3. **加速时间设置过短或负载突变**：加速斜率小于现场惯量需求，启动电流超过限值。需核对参数组与工艺负载。\n4. **电机绕组匝间短路或对地绝缘下降**：需测绕组直流电阻与绝缘电阻。\n5. **制动单元/制动电阻异常**：制动回路短路亦可能触发过流保护。\n\n> 注意：以上为候选根因集合，禁止仅凭\"历史案例相似\"直接认定为当前故障。\n\n## 三、排查步骤\n\n1. **执行 LOTO 安全隔离**：停电→验电→等待母线电容放电 15 分钟→实测残压 <36V→挂接地线→挂牌上锁。作业须由持高压电工证人员执行，并办理作业票。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-A0B0A53422-T01",
+            "category": "故障库",
+            "fault_codes": [
+              "ERR04",
+              "OC"
+            ],
+            "components": [
+              "IGBT",
+              "变频器",
+              "伺服",
+              "电机",
+              "端子",
+              "电缆",
+              "绕组",
+              "驱动板",
+              "散热风扇"
+            ],
+            "spares": [
+              "SP-INV-IGBT-03",
+              "SP-INV-FAN-01",
+              "SP-INV-DRV-BOARD-01"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "ERR04",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/变频器ERR04故障专题.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C01-A00",
+          "rrf_score": 0.03225806451612903,
+          "dense_rank": 2,
+          "dense_score": 0.693708,
+          "bm25_rank": 2,
+          "bm25_score": 60.303447,
+          "rerank_score": 2.0976045870967743,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 1：电机启动即跳闸",
+          "score": 2.0976
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C07-A00",
+          "rrf_score": 0.03278688524590164,
+          "dense_rank": 1,
+          "dense_score": 0.76752,
+          "bm25_rank": 1,
+          "bm25_score": 94.709743,
+          "rerank_score": 1.9151279999999997,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 7：星三角启动切换瞬间跳闸",
+          "score": 1.9151
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G03-A00",
+          "rrf_score": 0.03055037313432836,
+          "dense_rank": 7,
+          "dense_score": 0.588026,
+          "bm25_rank": 4,
+          "bm25_score": 31.768028,
+          "rerank_score": 1.7442517855721393,
+          "doc_id": "DOC-84412F0952",
+          "section": "三、报警流程（发现→确认→上报→启动）",
+          "score": 1.7443
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G03-A00",
+          "rrf_score": 0.02580128205128205,
+          "dense_rank": 36,
+          "dense_score": 0.537097,
+          "bm25_rank": 5,
+          "bm25_score": 26.702688,
+          "rerank_score": 1.4671842985419017,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "三、报警与启动程序",
+          "score": 1.4672
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G05-A00",
+          "rrf_score": 0.029857397504456328,
+          "dense_rank": 6,
+          "dense_score": 0.591827,
+          "bm25_rank": 8,
+          "bm25_score": 22.263253,
+          "rerank_score": 1.4229678342448697,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《电机烧毁应急演练方案》）",
+          "score": 1.423
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G02-A00",
+          "rrf_score": 0.014285714285714285,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 10,
+          "bm25_score": 21.397523,
+          "rerank_score": 1.1742857142857144,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "二、响应分级",
+          "score": 1.1743
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G04-A01",
+          "rrf_score": 0.026547116736990152,
+          "dense_rank": 12,
+          "dense_score": 0.567233,
+          "bm25_rank": 19,
+          "bm25_score": 17.385428,
+          "rerank_score": 1.0505154653178501,
+          "doc_id": "DOC-84412F0952",
+          "section": "四、演练脚本（时间轴）",
+          "score": 1.0505
+        },
+        {
+          "chunk_id": "DOC-A0B0A53422-T01-A01",
+          "rrf_score": 0.03149801587301587,
+          "dense_rank": 4,
+          "dense_score": 0.601287,
+          "bm25_rank": 3,
+          "bm25_score": 33.711019,
+          "rerank_score": 1.0326912014440306,
+          "doc_id": "DOC-A0B0A53422",
+          "section": "变频器ERR04故障专题",
+          "score": 1.0327
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A02",
+          "rrf_score": 0.0251414204902577,
+          "dense_rank": 26,
+          "dense_score": 0.549205,
+          "bm25_rank": 14,
+          "bm25_score": 20.071937,
+          "rerank_score": 0.9590396146716464,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 0.959
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G01-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 15,
+          "bm25_score": 18.601609,
+          "rerank_score": 0.8159335346905024,
+          "doc_id": "DOC-981331FE1C",
+          "section": "一、演练概况",
+          "score": 0.8159
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G01-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 16,
+          "bm25_score": 18.530658,
+          "rerank_score": 0.8137931838133096,
+          "doc_id": "DOC-84412F0952",
+          "section": "一、演练基本信息",
+          "score": 0.8138
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G06-A00",
+          "rrf_score": 0.011111111111111112,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 30,
+          "bm25_score": 13.090543,
+          "rerank_score": 0.777111246682126,
+          "doc_id": "DOC-84412F0952",
+          "section": "六、备件调用流程",
+          "score": 0.7771
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C20-A00",
+          "rrf_score": 0.021315192743764172,
+          "dense_rank": 30,
+          "dense_score": 0.545643,
+          "bm25_rank": 38,
+          "bm25_score": 11.243727,
+          "rerank_score": 0.7719582667834205,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 20：变频器运行时 PLC 输入误动作",
+          "score": 0.772
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C02-A00",
+          "rrf_score": 0.028373015873015873,
+          "dense_rank": 3,
+          "dense_score": 0.624504,
+          "bm25_rank": 20,
+          "bm25_score": 17.094487,
+          "rerank_score": 0.767982286134533,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 2：电机缺相运行",
+          "score": 0.768
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C30-A00",
+          "rrf_score": 0.02701252236135957,
+          "dense_rank": 5,
+          "dense_score": 0.594716,
+          "bm25_rank": 26,
+          "bm25_score": 15.831131,
+          "rerank_score": 0.7469160652923262,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 30：使能即报过载且电机不转",
+          "score": 0.7469
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G04-A00",
+          "rrf_score": 0.0136986301369863,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 13,
+          "bm25_score": 20.150585,
+          "rerank_score": 0.7253456454644699,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "四、预防性更换周期表",
+          "score": 0.7253
+        },
+        {
+          "chunk_id": "DOC-46262756BA-G00-A02",
+          "rrf_score": 0.01098901098901099,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 31,
+          "bm25_score": 12.379934,
+          "rerank_score": 0.7039994687564366,
+          "doc_id": "DOC-46262756BA",
+          "section": "文档概述",
+          "score": 0.704
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C41-A00",
+          "rrf_score": 0.0136986301369863,
+          "dense_rank": 13,
+          "dense_score": 0.566447,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.6821568029807304,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 41：接近开关误动作",
+          "score": 0.6822
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G05-A00",
+          "rrf_score": 0.027425373134328357,
+          "dense_rank": 20,
+          "dense_score": 0.559396,
+          "bm25_rank": 7,
+          "bm25_score": 22.59026,
+          "rerank_score": 0.6299881780558788,
+          "doc_id": "DOC-84412F0952",
+          "section": "五、抢修步骤标准（作业要点）",
+          "score": 0.63
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G08-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": 15,
+          "dense_score": 0.565668,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.575672759150406,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+          "score": 0.5757
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C04-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": 16,
+          "dense_score": 0.56561,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.5735237082732131,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 4：电机轴承温度过高",
+          "score": 0.5735
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G03-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": 21,
+          "dense_score": 0.557677,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.5624247264343567,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "二、电机（三相异步电机 / 变频电机）",
+          "score": 0.5624
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G06-A00",
+          "rrf_score": 0.022073984232868403,
+          "dense_rank": 37,
+          "dense_score": 0.536987,
+          "bm25_rank": 25,
+          "bm25_score": 15.998945,
+          "rerank_score": 0.5613398834580673,
+          "doc_id": "DOC-981331FE1C",
+          "section": "六、经验反馈",
+          "score": 0.5613
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C05-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": 24,
+          "dense_score": 0.556685,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.5568967377218347,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 5：电机振动超标",
+          "score": 0.5569
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C08-A00",
+          "rrf_score": 0.011235955056179775,
+          "dense_rank": 29,
+          "dense_score": 0.545969,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.5471298941691327,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+          "score": 0.5471
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G08-A00",
+          "rrf_score": 0.010869565217391304,
+          "dense_rank": 32,
+          "dense_score": 0.542288,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.5421077881359133,
+          "doc_id": "DOC-10AB259B04",
+          "section": "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）",
+          "score": 0.5421
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C21-A00",
+          "rrf_score": 0.026709401709401708,
+          "dense_rank": 18,
+          "dense_score": 0.56308,
+          "bm25_rank": 12,
+          "bm25_score": 20.927422,
+          "rerank_score": 0.5384725933384403,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 21：伺服使能即报过流",
+          "score": 0.5385
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C24-A00",
+          "rrf_score": 0.02393018018018018,
+          "dense_rank": 14,
+          "dense_score": 0.565755,
+          "bm25_rank": 36,
+          "bm25_score": 11.544322,
+          "rerank_score": 0.5049673406819377,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 24：伺服过载/过热",
+          "score": 0.505
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A01",
+          "rrf_score": 0.023431077007399288,
+          "dense_rank": 22,
+          "dense_score": 0.557602,
+          "bm25_rank": 29,
+          "bm25_score": 13.858421,
+          "rerank_score": 0.4976553319740108,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.4977
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C06-A00",
+          "rrf_score": 0.02296750619861673,
+          "dense_rank": 19,
+          "dense_score": 0.560969,
+          "bm25_rank": 37,
+          "bm25_score": 11.512641,
+          "rerank_score": 0.4925048181068636,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 6：绕组绝缘电阻偏低",
+          "score": 0.4925
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C18-A00",
+          "rrf_score": 0.022988505747126436,
+          "dense_rank": 27,
+          "dense_score": 0.548335,
+          "bm25_rank": 27,
+          "bm25_score": 14.851015,
+          "rerank_score": 0.36271002011494247,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 18：输出公共端熔丝熔断整排失效",
+          "score": 0.3627
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C03-A00",
+          "rrf_score": 0.011764705882352941,
+          "dense_rank": 25,
+          "dense_score": 0.556494,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3551594042484454,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 3：三相电流不平衡",
+          "score": 0.3552
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "rrf_score": 0.011363636363636364,
+          "dense_rank": 28,
+          "dense_score": 0.547045,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.34884900612010317,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "score": 0.3488
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "rrf_score": 0.01098901098901099,
+          "dense_rank": 31,
+          "dense_score": 0.544867,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3439518765496736,
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "score": 0.344
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G02-A00",
+          "rrf_score": 0.015151515151515152,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 6,
+          "bm25_score": 24.562896,
+          "rerank_score": 0.3130043773322243,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "二、春检内容（4 月，雨汛前）",
+          "score": 0.313
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G01-A01",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 22,
+          "bm25_score": 16.541385,
+          "rerank_score": 0.27693638028861756,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.2769
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C35-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": 23,
+          "dense_score": 0.557573,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23062390180722891,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 35：总线传输模拟量偶发跳满量程",
+          "score": 0.2306
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C12-A00",
+          "rrf_score": 0.014084507042253521,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 11,
+          "bm25_score": 21.094726,
+          "rerank_score": 0.17183098591549295,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 12：PLC 数字量输出点不动作",
+          "score": 0.1718
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C45-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 17,
+          "bm25_score": 17.89754,
+          "rerank_score": 0.15844155844155847,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 45：温度显示异常",
+          "score": 0.1584
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G01-A01",
+          "rrf_score": 0.010869565217391304,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 32,
+          "bm25_score": 12.368408,
+          "rerank_score": 0.1326086956521739,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "一、全年任务总览表",
+          "score": 0.1326
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 45.9,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 130.14,
+      "rerank": 46.27,
+      "total": 176.42
+    },
+    "embed_tokens": 28,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "",
+  "causes": [
+    {
+      "candidate": "接线盒密封失效进水受潮，绕组相间短路。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-LV-MCCB-NSX100F",
+      "name": "待ERP校验"
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "测回路三相电压是否缺相、偏低",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "停电测电机绕组直流电阻，三相不平衡应 <5%",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "打开接线盒检查有无烧焦、进水痕迹",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "500V 兆欧表测绕组对地绝缘",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 6,
+      "is_safety_warning": false,
+      "action": "核对断路器整定值与电机额定电流是否匹配。",
+      "requires_certificate": "高压电工证"
+    }
+  ],
+  "fault_type": "电机启动即跳闸（绕组相间短路/回路短路）",
+  "primary_section": "案例 1：电机启动即跳闸",
+  "system": "电机故障",
+  "confidence_detail": {
+    "score": 0.274,
+    "components": {
+      "retrieval": 0.533,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75
+    },
+    "penalty": 0.2,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "ACC-DIAG-02-1795779861",
+    "session_id": "ACC-DIAG-02-1795779861",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "电机故障",
+      "fault_type": "电机启动即跳闸（绕组相间短路/回路短路）",
+      "fault_code": "",
+      "root_cause": "接线盒密封失效进水受潮，绕组相间短路。",
+      "root_cause_candidates": [
+        {
+          "candidate": "接线盒密封失效进水受潮，绕组相间短路。",
+          "status": "待现场补充验证",
+          "support": "历史案例（不可直接认定为当前故障）"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.274,
+    "confidence_basis": {
+      "retrieval": 0.533,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75,
+      "penalty": 0.2,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "section": "案例 1：电机启动即跳闸",
+        "evidence_type": "HISTORICAL_CASE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-9FCF1862D9-C01-A00",
+        "snippet": "【案例 1：电机启动即跳闸】\n来源：故障库/50个故障案例库.md\n故障现象：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n根本原因：接线盒密封失效进水受潮，绕组相间短路。\n处理方案：拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。\n预防措施：接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。\n排",
+        "match_rate": 0.599
+      },
+      {
+        "source": "应急演练/电机烧毁应急演练方案.md",
+        "section": "三、报警流程（发现→确认→上报→启动）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-84412F0952-G03-A00",
+        "snippet": "【三、报警流程（发现→确认→上报→启动）】\n来源：应急演练/电机烧毁应急演练方案.md\n## 三、报警流程（发现→确认→上报→启动）\n\n```mermaid\nflowchart TD\n    A[操作工发现电机冒烟/焦味] --> B[立即按现场急停 并呼喊示警]\n    B --> C[班长 1 分钟内到场确认 断开主回路电源]\n    C --> D[报",
+        "match_rate": 0.498
+      },
+      {
+        "source": "应急演练/电气设备应急预案.md",
+        "section": "三、报警与启动程序",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-C164DA31E3-G03-A00",
+        "snippet": "【三、报警与启动程序】\n来源：应急演练/电气设备应急预案.md\n## 三、报警与启动程序\n\n1. **发现**：任何人发现冒烟、焦味、异响、跳闸、人员触电等异常，立即按下急停或断开就近电源，并呼喊示警；\n2. **上报**：口头报警必须包含**四要素**——时间、地点（设备编号）、现象、是否伤人；报设备部值班电话（内线 XXX）；\n3. **判级启动**：现",
+        "match_rate": 0.419
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:22",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:22",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:22",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:22",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:22",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "测回路三相电压是否缺相、偏低",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "停电测电机绕组直流电阻，三相不平衡应 <5%",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "打开接线盒检查有无烧焦、进水痕迹",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "500V 兆欧表测绕组对地绝缘",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 6,
+        "is_safety_warning": false,
+        "action": "核对断路器整定值与电机额定电流是否匹配。",
+        "requires_certificate": "高压电工证"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-LV-MCCB-NSX100F",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.0,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  },
+  "_id": "ACC-DIAG-02-1795779861"
+}

@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-10AB259B04-G03",
+  "doc_id": "DOC-10AB259B04",
+  "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+  "section": "三、亮点（做得好的 3 条）",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "三、亮点（做得好的 3 条）",
+  "content": "## 三、亮点（做得好的 3 条）\n\n1. \"严禁盲目强送\"执行到位：先查保护动作与故障指示，判明电缆头击穿并隔离后，方转入倒闸送电；\n2. ATS 闭锁异常工况下按操作票手动切换，唱票—复诵—手指口述全程无缺项；\n3. 分批恢复负荷顺序正确：应急照明/消防→关键工艺→一般负荷，与预案 4.5 一致。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电缆"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-10AB259B04-G03"
+}

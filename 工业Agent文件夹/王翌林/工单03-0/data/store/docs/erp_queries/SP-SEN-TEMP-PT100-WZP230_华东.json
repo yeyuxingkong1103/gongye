@@ -1,0 +1,28 @@
+{
+  "part_no": "SP-SEN-TEMP-PT100-WZP230",
+  "name": "PT100 温度传感器",
+  "model": "WZP-230 三线制 螺纹 M12×1",
+  "local_stock": 4,
+  "safety_stock": 2,
+  "is_shortage": false,
+  "bin_location": "A-04-02",
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "stock": 4,
+      "eta_days": 1.5
+    },
+    {
+      "site": "Southwest_China",
+      "stock": 2,
+      "eta_days": 2.0
+    }
+  ],
+  "stock_status": "INSTOCK",
+  "stock_data_status": "MOCK",
+  "site": "华东",
+  "source": "ERP(mock)",
+  "timestamp": "2026-11-27T19:56:36",
+  "cache_hit": false,
+  "_id": "SP-SEN-TEMP-PT100-WZP230_华东"
+}

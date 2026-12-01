@@ -1,0 +1,28 @@
+{
+  "part_no": "SP-CAB-FAN-120",
+  "name": "柜顶轴流风扇",
+  "model": "380V Φ120 带滤网整套",
+  "local_stock": 6,
+  "safety_stock": 3,
+  "is_shortage": false,
+  "bin_location": "A-05-01",
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "stock": 4,
+      "eta_days": 1.5
+    },
+    {
+      "site": "Southwest_China",
+      "stock": 2,
+      "eta_days": 2.0
+    }
+  ],
+  "stock_status": "INSTOCK",
+  "stock_data_status": "MOCK",
+  "site": "华东",
+  "source": "ERP(mock)",
+  "timestamp": "2026-11-27T19:56:36",
+  "cache_hit": false,
+  "_id": "SP-CAB-FAN-120_华东"
+}

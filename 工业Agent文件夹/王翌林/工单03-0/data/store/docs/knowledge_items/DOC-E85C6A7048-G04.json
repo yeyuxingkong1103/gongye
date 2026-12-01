@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-E85C6A7048-G04",
+  "doc_id": "DOC-E85C6A7048",
+  "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+  "section": "四、单张工单 MTTR 构成示例（WX-2508-04，合计 2.5h = 150 min）",
+  "doc_type": "reference",
+  "category": "台账与票样",
+  "system": "通用",
+  "title": "四、单张工单 MTTR 构成示例（WX-2508-04，合计 2.5h = 150 min）",
+  "content": "## 四、单张工单 MTTR 构成示例（WX-2508-04，合计 2.5h = 150 min）\n\n| 阶段 | 历时 |\n|---|---|\n| 发现与上报 | 5 min |\n| 判故定位（读 OB86 诊断缓冲区、测总线电平、逐段隔离） | 50 min |\n| 备件到场（DP 接头 6ES7 972-0BB41-0XA0，库存 4→3，未破安全线 2） | 10 min |\n| 修复（重做 DP 头屏蔽 360° 压接） | 60 min |\n| 试车与验收（总线诊断测试、生产验证） | 25 min |\n| **合计** | **150 min = 2.5 h**（5+50+10+60+25） |\n\n> 构成复算方法与《应急演练/演练复盘报告样例》一致；演练推演值不计入本统计（仅统计真实故障工单）。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [
+    "OB86"
+  ],
+  "components": [],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-E85C6A7048-G04"
+}

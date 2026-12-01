@@ -1,0 +1,1442 @@
+{
+  "session_id": "ACC-DIAG-03-1795780063",
+  "raw_query": "电机缺相嗡嗡响而且还发烫",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "电机缺相嗡嗡响而且还发烫 三相异步电动机缺相运行 交流接触器主触头烧蚀或线圈欠压 交流接触器线圈欠压/铁芯短路环断裂 —",
+  "evidence": [
+    {
+      "chunk_id": "DOC-9FCF1862D9-C02-A00",
+      "doc_id": "DOC-9FCF1862D9",
+      "doc_path": "故障库/50个故障案例库.md",
+      "section": "案例 2：电机缺相运行",
+      "text": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。\n排查步骤：测三相电流确认缺相相别；检查熔断器、断路器该相；停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；测电机接线盒端子三相电压；检查电缆中间接头。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n- **排查步骤**：①测三相电流确认缺相相别；②检查熔断器、断路器该相；③停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；④测电机接线盒端子三相电压；⑤检查电缆中间接头。\n- **根本原因**：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n- **处理方案**：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n- **预防措施**：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "断路器",
+        "熔断器",
+        "电机",
+        "端子",
+        "电缆"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7",
+        "SP-LV-MCCB-NSX100F",
+        "SP-LV-FUSE-RT16-32"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 1.4523,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-5BF9595D20-G03-A00",
+      "doc_id": "DOC-5BF9595D20",
+      "doc_path": "点检标准/日点检表.md",
+      "section": "二、电机（三相异步电机 / 变频电机）",
+      "text": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 U/V/W |\n| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |\n| 3 | 声音 | 有无扫膛、轴承\"沙沙\"声、电磁\"嗡嗡\"声 | 声音均匀无周期性异响 | 听诊棒抵轴承座听诊 |\n| 4 | 振动 | 机身及地脚振动 | 振动速度有效值 ≤4.5mm/s（ISO 10816 B 级）；地脚螺栓无松动、无位移 | 手感 + 振动笔（月度定检数值） |\n| 5 | 接线盒与电缆 | 接线盒盖、电源电缆、接地线 | 盒盖齐全密封、无烧焦变色；电缆无破皮挤压；接地线连接牢固 | 目视（停机时手感检查接地螺栓） |\n| 6 | 冷却与清洁 | 风罩、散热筋、独立风扇 | 风罩无堵塞、散热筋无明显粉尘覆盖；风扇运转正常 | 目视、听声 |",
+      "fault_codes": [],
+      "components": [
+        "电机",
+        "电缆",
+        "轴承"
+      ],
+      "spares": [
+        "SP-MECH-BEARING-6208"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "电机",
+      "level": "chunk",
+      "score": 0.9316,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-E85C6A7048-G02-A01",
+      "doc_id": "DOC-E85C6A7048",
+      "doc_path": "台账与票样/MTTR与MTBF月度统计示例.md",
+      "section": "二、示例月度统计表（2025 年 8 月，示例）",
+      "text": "隔离 | 1.0 |\n| WX-2508-09 | 08-23 | 5# 风机电机 | 案例 02 | 缺相运行，更换接触器 LC1D18M7 | 1.5 |\n| WX-2508-10 | 08-26 | 成品秤台 | 案例 49 | 限位顶死+传感器电缆受潮，调限位换件 | 2.0 |\n| WX-2508-11 | 08-28 | 2# 输送线电机 | 案例 06 | 绕组绝缘 0.4MΩ，烘干处理至 ≥1MΩ | 4.0 |\n| WX-2508-12 | 08-30 | 循环水 Modbus 仪表 | 案例 33 | 485 超时，补装终端电阻并等电位联结 | 1.5 |\n| WX-2508-13 | 08-31 | 输送线 DO 回路 | 案例 18 | 电磁阀线圈短路致公共端熔丝熔断 | 1.0 |\n| **合计** | — | — | — | — | **26.83** |\n\n> \\* WX-2508-01 历时构成：08:40 点检发现并开票上报 → 当日批次生产不能立即停机，等待停机窗口至 13:30 → 办票检修 1.5 h（清除多余润滑脂、复测对中）→ 15:00 复测合格关闭。工单历时按本表口径（发现报障至试车验收合格）计 380 min = 6.33 h，其中等待停机窗口约 4.8 h、纯检修 1.5 h；叙事详见《点检记录台账示例》异常记录。",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "变频器",
+        "伺服",
+        "电机",
+        "PLC",
+        "传感器",
+        "电缆",
+        "轴承",
+        "绕组",
+        "交换机",
+        "熔丝"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7",
+        "SP-DRV-VFD-G120-5K5",
+        "SP-PLC-CPU-S71200-1214C",
+        "SP-MECH-BEARING-6208"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 0.8088,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": false,
+    "causes": [],
+    "measures": [],
+    "spares": [],
+    "safety": [],
+    "paths": []
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.24,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:47:44",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "confidence": 0.2529,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:47:44",
+  "rewrite": {
+    "original": "电机缺相嗡嗡响而且还发烫",
+    "normalized": "电机缺相嗡嗡响而且还发烫 三相异步电动机缺相运行 交流接触器主触头烧蚀或线圈欠压 交流接触器线圈欠压/铁芯短路环断裂 —",
+    "matched_entries": [
+      {
+        "id": "JY-003",
+        "colloquial": "电机哼哼不转且发烫",
+        "standard_term": "三相异步电动机缺相运行",
+        "fault_code": "—",
+        "component": "熔断器、接触器触点、热继电器",
+        "case_reference": "案例02",
+        "confidence": 0.95,
+        "matched_phrases": [
+          "电机缺相",
+          "发烫",
+          "缺相"
+        ],
+        "score": 5.4
+      },
+      {
+        "id": "JY-002",
+        "colloquial": "接触器打火吸不上",
+        "standard_term": "交流接触器主触头烧蚀或线圈欠压",
+        "fault_code": "—",
+        "component": "KM1交流接触器、辅助触点、线圈",
+        "case_reference": "案例02",
+        "confidence": 0.92,
+        "matched_phrases": [
+          "嗡嗡"
+        ],
+        "score": 1.0
+      },
+      {
+        "id": "JY-055",
+        "colloquial": "接触器嗡嗡响",
+        "standard_term": "交流接触器线圈欠压/铁芯短路环断裂",
+        "fault_code": "—",
+        "component": "接触器线圈、短路环、控制电压",
+        "case_reference": "案例02",
+        "confidence": 0.9,
+        "matched_phrases": [
+          "嗡嗡"
+        ],
+        "score": 1.0
+      }
+    ],
+    "codes": [],
+    "candidates": [
+      "—"
+    ],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "电机缺相嗡嗡响而且还发烫",
+    "rewrite": {
+      "original": "电机缺相嗡嗡响而且还发烫",
+      "normalized": "电机缺相嗡嗡响而且还发烫 三相异步电动机缺相运行 交流接触器主触头烧蚀或线圈欠压 交流接触器线圈欠压/铁芯短路环断裂 —",
+      "matched_entries": [
+        {
+          "id": "JY-003",
+          "colloquial": "电机哼哼不转且发烫",
+          "standard_term": "三相异步电动机缺相运行",
+          "fault_code": "—",
+          "component": "熔断器、接触器触点、热继电器",
+          "case_reference": "案例02",
+          "confidence": 0.95,
+          "matched_phrases": [
+            "电机缺相",
+            "发烫",
+            "缺相"
+          ],
+          "score": 5.4
+        },
+        {
+          "id": "JY-002",
+          "colloquial": "接触器打火吸不上",
+          "standard_term": "交流接触器主触头烧蚀或线圈欠压",
+          "fault_code": "—",
+          "component": "KM1交流接触器、辅助触点、线圈",
+          "case_reference": "案例02",
+          "confidence": 0.92,
+          "matched_phrases": [
+            "嗡嗡"
+          ],
+          "score": 1.0
+        },
+        {
+          "id": "JY-055",
+          "colloquial": "接触器嗡嗡响",
+          "standard_term": "交流接触器线圈欠压/铁芯短路环断裂",
+          "fault_code": "—",
+          "component": "接触器线圈、短路环、控制电压",
+          "case_reference": "案例02",
+          "confidence": 0.9,
+          "matched_phrases": [
+            "嗡嗡"
+          ],
+          "score": 1.0
+        }
+      ],
+      "codes": [],
+      "candidates": [
+        "—"
+      ],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-9FCF1862D9-C02-A00",
+        "doc_id": "DOC-9FCF1862D9",
+        "doc_path": "故障库/50个故障案例库.md",
+        "section": "案例 2：电机缺相运行",
+        "text": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。\n排查步骤：测三相电流确认缺相相别；检查熔断器、断路器该相；停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；测电机接线盒端子三相电压；检查电缆中间接头。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n- **排查步骤**：①测三相电流确认缺相相别；②检查熔断器、断路器该相；③停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；④测电机接线盒端子三相电压；⑤检查电缆中间接头。\n- **根本原因**：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n- **处理方案**：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n- **预防措施**：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "断路器",
+          "熔断器",
+          "电机",
+          "端子",
+          "电缆"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7",
+          "SP-LV-MCCB-NSX100F",
+          "SP-LV-FUSE-RT16-32"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 1.4523,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-5BF9595D20-G03-A00",
+        "doc_id": "DOC-5BF9595D20",
+        "doc_path": "点检标准/日点检表.md",
+        "section": "二、电机（三相异步电机 / 变频电机）",
+        "text": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 U/V/W |\n| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |\n| 3 | 声音 | 有无扫膛、轴承\"沙沙\"声、电磁\"嗡嗡\"声 | 声音均匀无周期性异响 | 听诊棒抵轴承座听诊 |\n| 4 | 振动 | 机身及地脚振动 | 振动速度有效值 ≤4.5mm/s（ISO 10816 B 级）；地脚螺栓无松动、无位移 | 手感 + 振动笔（月度定检数值） |\n| 5 | 接线盒与电缆 | 接线盒盖、电源电缆、接地线 | 盒盖齐全密封、无烧焦变色；电缆无破皮挤压；接地线连接牢固 | 目视（停机时手感检查接地螺栓） |\n| 6 | 冷却与清洁 | 风罩、散热筋、独立风扇 | 风罩无堵塞、散热筋无明显粉尘覆盖；风扇运转正常 | 目视、听声 |",
+        "fault_codes": [],
+        "components": [
+          "电机",
+          "电缆",
+          "轴承"
+        ],
+        "spares": [
+          "SP-MECH-BEARING-6208"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "电机",
+        "level": "chunk",
+        "score": 0.9316,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-E85C6A7048-G02-A01",
+        "doc_id": "DOC-E85C6A7048",
+        "doc_path": "台账与票样/MTTR与MTBF月度统计示例.md",
+        "section": "二、示例月度统计表（2025 年 8 月，示例）",
+        "text": "隔离 | 1.0 |\n| WX-2508-09 | 08-23 | 5# 风机电机 | 案例 02 | 缺相运行，更换接触器 LC1D18M7 | 1.5 |\n| WX-2508-10 | 08-26 | 成品秤台 | 案例 49 | 限位顶死+传感器电缆受潮，调限位换件 | 2.0 |\n| WX-2508-11 | 08-28 | 2# 输送线电机 | 案例 06 | 绕组绝缘 0.4MΩ，烘干处理至 ≥1MΩ | 4.0 |\n| WX-2508-12 | 08-30 | 循环水 Modbus 仪表 | 案例 33 | 485 超时，补装终端电阻并等电位联结 | 1.5 |\n| WX-2508-13 | 08-31 | 输送线 DO 回路 | 案例 18 | 电磁阀线圈短路致公共端熔丝熔断 | 1.0 |\n| **合计** | — | — | — | — | **26.83** |\n\n> \\* WX-2508-01 历时构成：08:40 点检发现并开票上报 → 当日批次生产不能立即停机，等待停机窗口至 13:30 → 办票检修 1.5 h（清除多余润滑脂、复测对中）→ 15:00 复测合格关闭。工单历时按本表口径（发现报障至试车验收合格）计 380 min = 6.33 h，其中等待停机窗口约 4.8 h、纯检修 1.5 h；叙事详见《点检记录台账示例》异常记录。",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "变频器",
+          "伺服",
+          "电机",
+          "PLC",
+          "传感器",
+          "电缆",
+          "轴承",
+          "绕组",
+          "交换机",
+          "熔丝"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7",
+          "SP-DRV-VFD-G120-5K5",
+          "SP-PLC-CPU-S71200-1214C",
+          "SP-MECH-BEARING-6208"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 0.8088,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 66,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C02-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 2：电机缺相运行",
+          "text": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。\n排查步骤：测三相电流确认缺相相别；检查熔断器、断路器该相；停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；测电机接线盒端子三相电压；检查电缆中间接头。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n- **排查步骤**：①测三相电流确认缺相相别；②检查熔断器、断路器该相；③停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；④测电机接线盒端子三相电压；⑤检查电缆中间接头。\n- **根本原因**：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n- **处理方案**：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n- **预防措施**：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C02",
+          "category": "电机故障",
+          "fault_codes": [],
+          "components": [
+            "接触器",
+            "断路器",
+            "熔断器",
+            "电机",
+            "端子",
+            "电缆"
+          ],
+          "spares": [
+            "SP-LV-CONT-LC1D18M7",
+            "SP-LV-MCCB-NSX100F",
+            "SP-LV-FUSE-RT16-32"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "接触器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.73594
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G06-A00",
+          "doc_id": "DOC-981331FE1C",
+          "section": "六、经验反馈",
+          "text": "【六、经验反馈】\n来源：应急演练/演练复盘报告样例1-电机烧毁.md\n## 六、经验反馈\n\n- 本次案例是否入库故障库：**否**——绕组短路口径见案例 01、端子过热见案例 09；本次\"烧毁应急更换流程\"要点已回填《电机烧毁应急演练方案》第五节作业要点；\n- 是否需要修订点检表/保养计划：**是**——建议《年度保养计划》5 月电机专项增加\"主输送线驱动电机每半年一次激光对中复测\"（已提交设备工程师评审）。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-981331FE1C-G06",
+          "category": "应急演练",
+          "fault_codes": [],
+          "components": [
+            "电机",
+            "端子",
+            "绕组"
+          ],
+          "spares": [],
+          "memory_type": "long_term",
+          "entity_id": "电机",
+          "has_safety": false,
+          "version": "v1.0",
+          "score": 0.628862
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C10-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 10：绕线式电机集电环冒火花",
+          "text": "【案例 10：绕线式电机集电环冒火花】\n来源：故障库/50个故障案例库.md\n故障现象：绕线式电机集电环表面冒火花，碳刷磨损快，刷握发热。\n根本原因：碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。\n处理方案：上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整各刷压力均匀。\n预防措施：月检碳刷长度与压力；保持集电环与刷握清洁无油污。\n排查步骤：测碳刷弹簧压力（应为 15～25kPa 且各刷均匀）；核对碳刷牌号是否与原厂一致、长度是否 <1/2；检查集电环表面粗糙度、椭圆度与烧蚀麻点；检查刷握与集电环间隙是否偏斜。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：绕线式电机集电环表面冒火花，碳刷磨损快，刷握发热。\n- **排查步骤**：①测碳刷弹簧压力（应为 15～25kPa 且各刷均匀）；②核对碳刷牌号是否与原厂一致、长度是否 <1/2；③检查集电环表面粗糙度、椭圆度与烧蚀麻点；④检查刷握与集电环间隙是否偏斜。\n- **根本原因**：碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。\n- **处理方案**：上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整各刷压力均匀。\n- **预防措施**：月检碳刷长度与压力；保持集电环与刷握清洁无油污。\n\n---\n\n<a id=\"cat-plc\"></a>",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C10",
+          "category": "PLC 故障",
+          "fault_codes": [],
+          "components": [
+            "电机",
+            "碳刷",
+            "集电环"
+          ],
+          "spares": [],
+          "memory_type": "long_term",
+          "entity_id": "电机",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.613933
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C02-A00",
+          "score": 43.793908,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 2：电机缺相运行",
+          "text": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。\n排查步骤：测三相电流",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C02-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 2：电机缺相运行",
+            "text": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。\n排查步骤：测三相电流确认缺相相别；检查熔断器、断路器该相；停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；测电机接线盒端子三相电压；检查电缆中间接头。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n- **排查步骤**：①测三相电流确认缺相相别；②检查熔断器、断路器该相；③停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；④测电机接线盒端子三相电压；⑤检查电缆中间接头。\n- **根本原因**：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n- **处理方案**：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n- **预防措施**：接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C02",
+            "category": "电机故障",
+            "fault_codes": [],
+            "components": [
+              "接触器",
+              "断路器",
+              "熔断器",
+              "电机",
+              "端子",
+              "电缆"
+            ],
+            "spares": [
+              "SP-LV-CONT-LC1D18M7",
+              "SP-LV-MCCB-NSX100F",
+              "SP-LV-FUSE-RT16-32"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "接触器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C23-A00",
+          "score": 38.071193,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 23：伺服报欠压",
+          "text": "【案例 23：伺服报欠压】\n来源：故障库/50个故障案例库.md\n故障现象：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n根本原因：主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。\n处理方案：三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。\n预防措施：熔断器年检测温+目视；驱动器 5 年返厂评估电容。\n排查步骤：测驱动器三相进线电压及瞬间跌落；检查主回路熔断器（含半熔",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C23-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 23：伺服报欠压",
+            "text": "【案例 23：伺服报欠压】\n来源：故障库/50个故障案例库.md\n故障现象：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n根本原因：主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。\n处理方案：三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。\n预防措施：熔断器年检测温+目视；驱动器 5 年返厂评估电容。\n排查步骤：测驱动器三相进线电压及瞬间跌落；检查主回路熔断器（含半熔：阻值增大）；目视母线电解电容有无鼓包漏液；核对伺服变压器容量与线径。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n- **排查步骤**：①测驱动器三相进线电压及瞬间跌落；②检查主回路熔断器（含半熔：阻值增大）；③目视母线电解电容有无鼓包漏液；④核对伺服变压器容量与线径。\n- **根本原因**：主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。\n- **处理方案**：三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。\n- **预防措施**：熔断器年检测温+目视；驱动器 5 年返厂评估电容。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C23",
+            "category": "伺服系统故障",
+            "fault_codes": [
+              "A.410"
+            ],
+            "components": [
+              "接触器",
+              "熔断器",
+              "伺服"
+            ],
+            "spares": [
+              "SP-LV-CONT-LC1D18M7",
+              "SP-LV-FUSE-RT16-32"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "A.410",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "score": 29.52059,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "text": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧焦变色、无焦味 | 每周（高频动作回路优",
+          "payload": {
+            "chunk_id": "DOC-133C59E2B4-G02-A01",
+            "doc_id": "DOC-133C59E2B4",
+            "section": "周点检项目（12 项）",
+            "text": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧焦变色、无焦味 | 每周（高频动作回路优先） |  | √/× |\n| 7 | **UPS / 直流电源检查** | 查看 UPS 面板自检数据：输入/输出电压、负载率、电池自检结果；记录旁路指示 | 输出 220V ±3%；负载率 ≤70%；电池自检通过、无更换告警 | 每周 |  | √/× |\n| 8 | **PLC 备份电池/保持数据检查** | 带后备电池机型（如老线 S7-300）：在上电状态下测电池电压（或通过 HMI 诊断读取）；S7-1200 无用户可更换后备电池（保持数据靠保持性存储器+超级电容），核对程序/保持数据最近备份日期 | S7-300 电池 ≥3.0V 正常；2.8～3.0V 计划更换；<2.8V 立即更换（上电状态更换；电池备件见《备件安全库存表》第 27 项）。S7-1200 最近一次备份 ≤1 个月 | 每周巡测（S7-300 电池 3 年强制更换）；S7-1200 备份每月核验 |  | √/× |\n| 9 | **电缆桥架 / 穿线管检查** | 目视桥架盖板、支架、穿线管出口护口，重点查拖链入口、高温源附近 | 桥架盖板齐全、电缆无外露磨破、无热源烘烤变色；护口完好 | 每周 |  | √/× |\n| 10 | **红外测温普查** | 运行状态下用红外热像仪/测温枪普查配电柜端子、接触器、电机接线盒、插头 | 同回路三相温差 ≤15K；绝对温度：端子 ≤70℃、有异常热点即开单处理 | 每周（负荷高峰时段测） |  | √/× |",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-133C59E2B4-G02",
+            "category": "点检标准",
+            "fault_codes": [],
+            "components": [
+              "接触器",
+              "变频器",
+              "电机",
+              "PLC",
+              "端子",
+              "电缆",
+              "轴承",
+              "绕组",
+              "散热风扇"
+            ],
+            "spares": [
+              "SP-LV-CONT-LC1D18M7",
+              "SP-DRV-VFD-G120-5K5",
+              "SP-PLC-CPU-S71200-1214C",
+              "SP-MECH-BEARING-6208",
+              "SP-INV-FAN-01"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "接触器",
+            "has_safety": false,
+            "version": "v1.0",
+            "doc_path": "点检标准/周点检表.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C02-A00",
+          "rrf_score": 0.03278688524590164,
+          "dense_rank": 1,
+          "dense_score": 0.73594,
+          "bm25_rank": 1,
+          "bm25_score": 43.793908,
+          "rerank_score": 1.4522548222057061,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 2：电机缺相运行",
+          "score": 1.4523
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G03-A00",
+          "rrf_score": 0.026856524873828405,
+          "dense_rank": 16,
+          "dense_score": 0.590437,
+          "bm25_rank": 13,
+          "bm25_score": 18.156143,
+          "rerank_score": 0.9316021078560064,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "二、电机（三相异步电机 / 变频电机）",
+          "score": 0.9316
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C01-A00",
+          "rrf_score": 0.027417840375586856,
+          "dense_rank": 11,
+          "dense_score": 0.594917,
+          "bm25_rank": 15,
+          "bm25_score": 17.252198,
+          "rerank_score": 0.9174977083304625,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 1：电机启动即跳闸",
+          "score": 0.9175
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A01",
+          "rrf_score": 0.026916221033868093,
+          "dense_rank": 25,
+          "dense_score": 0.577672,
+          "bm25_rank": 6,
+          "bm25_score": 26.74784,
+          "rerank_score": 0.8087912023614936,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.8088
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C09-A00",
+          "rrf_score": 0.02694394213381555,
+          "dense_rank": 10,
+          "dense_score": 0.596742,
+          "bm25_rank": 19,
+          "bm25_score": 13.827989,
+          "rerank_score": 0.5855130319704461,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 9：电机接线盒端子烧黑",
+          "score": 0.5855
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G06-A00",
+          "rrf_score": 0.026881720430107527,
+          "dense_rank": 2,
+          "dense_score": 0.628862,
+          "bm25_rank": 33,
+          "bm25_score": 8.550228,
+          "rerank_score": 0.5312385938518749,
+          "doc_id": "DOC-981331FE1C",
+          "section": "六、经验反馈",
+          "score": 0.5312
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C30-A00",
+          "rrf_score": 0.02287199480181936,
+          "dense_rank": 35,
+          "dense_score": 0.555915,
+          "bm25_rank": 21,
+          "bm25_score": 13.090351,
+          "rerank_score": 0.5297112245200926,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 30：使能即报过载且电机不转",
+          "score": 0.5297
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G02-A00",
+          "rrf_score": 0.014492753623188406,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 9,
+          "bm25_score": 25.277633,
+          "rerank_score": 0.5249129106603021,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "一、配电柜（低压配电柜 / 动力柜）",
+          "score": 0.5249
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C07-A00",
+          "rrf_score": 0.027119252873563218,
+          "dense_rank": 27,
+          "dense_score": 0.572943,
+          "bm25_rank": 4,
+          "bm25_score": 28.86664,
+          "rerank_score": 0.4840819729953677,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 7：星三角启动切换瞬间跳闸",
+          "score": 0.4841
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G01-A00",
+          "rrf_score": 0.023403679653679656,
+          "dense_rank": 17,
+          "dense_score": 0.588196,
+          "bm25_rank": 36,
+          "bm25_score": 7.451268,
+          "rerank_score": 0.48270659637945484,
+          "doc_id": "DOC-84412F0952",
+          "section": "一、演练基本信息",
+          "score": 0.4827
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C10-A00",
+          "rrf_score": 0.015873015873015872,
+          "dense_rank": 3,
+          "dense_score": 0.613933,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.45302638158869,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 10：绕线式电机集电环冒火花",
+          "score": 0.453
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C23-A00",
+          "rrf_score": 0.029827662395050816,
+          "dense_rank": 13,
+          "dense_score": 0.591765,
+          "bm25_rank": 2,
+          "bm25_score": 38.071193,
+          "rerank_score": 0.45266223121961996,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 23：伺服报欠压",
+          "score": 0.4527
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C08-A00",
+          "rrf_score": 0.015625,
+          "dense_rank": 4,
+          "dense_score": 0.610355,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.44946388793789643,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+          "score": 0.4495
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G05-A00",
+          "rrf_score": 0.015151515151515152,
+          "dense_rank": 6,
+          "dense_score": 0.607532,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4432639227863812,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《电机烧毁应急演练方案》）",
+          "score": 0.4433
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G08-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": 24,
+          "dense_score": 0.581179,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.44136724984265835,
+          "doc_id": "DOC-981331FE1C",
+          "section": "附：评估得分表（对照《电机烧毁应急演练方案》第八节）",
+          "score": 0.4414
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G00-A00",
+          "rrf_score": 0.02020408163265306,
+          "dense_rank": 38,
+          "dense_score": 0.553428,
+          "bm25_rank": 40,
+          "bm25_score": 6.88814,
+          "rerank_score": 0.4384563005229304,
+          "doc_id": "DOC-981331FE1C",
+          "section": "文档概述",
+          "score": 0.4385
+        },
+        {
+          "chunk_id": "DOC-A0B0A53422-T01-A02",
+          "rrf_score": 0.022357471121599803,
+          "dense_rank": 23,
+          "dense_score": 0.582238,
+          "bm25_rank": 37,
+          "bm25_score": 7.434731,
+          "rerank_score": 0.427382485621414,
+          "doc_id": "DOC-A0B0A53422",
+          "section": "变频器ERR04故障专题",
+          "score": 0.4274
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C04-A00",
+          "rrf_score": 0.013513513513513514,
+          "dense_rank": 14,
+          "dense_score": 0.591553,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.42088345280276124,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 4：电机轴承温度过高",
+          "score": 0.4209
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G08-A00",
+          "rrf_score": 0.0125,
+          "dense_rank": 20,
+          "dense_score": 0.586046,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4076925379378964,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+          "score": 0.4077
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C28-A00",
+          "rrf_score": 0.02094757622285589,
+          "dense_rank": 37,
+          "dense_score": 0.55467,
+          "bm25_rank": 34,
+          "bm25_score": 7.787217,
+          "rerank_score": 0.4060465678567382,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 28：伺服低速抖动异响",
+          "score": 0.406
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C05-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": 22,
+          "dense_score": 0.5849,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4038011257427745,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 5：电机振动超标",
+          "score": 0.4038
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G03-A00",
+          "rrf_score": 0.015384615384615385,
+          "dense_rank": 5,
+          "dense_score": 0.60852,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3879226122968708,
+          "doc_id": "DOC-84412F0952",
+          "section": "三、报警流程（发现→确认→上报→启动）",
+          "score": 0.3879
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G01-A00",
+          "rrf_score": 0.014705882352941176,
+          "dense_rank": 8,
+          "dense_score": 0.600037,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.37836961931044544,
+          "doc_id": "DOC-981331FE1C",
+          "section": "一、演练概况",
+          "score": 0.3784
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G04-A00",
+          "rrf_score": 0.014492753623188406,
+          "dense_rank": 9,
+          "dense_score": 0.59736,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.37536789880746163,
+          "doc_id": "DOC-84412F0952",
+          "section": "四、演练脚本（时间轴）",
+          "score": 0.3754
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G05-A00",
+          "rrf_score": 0.013888888888888888,
+          "dense_rank": 12,
+          "dense_score": 0.593928,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3674859490490075,
+          "doc_id": "DOC-84412F0952",
+          "section": "五、抢修步骤标准（作业要点）",
+          "score": 0.3675
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G05-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": 19,
+          "dense_score": 0.586063,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.35129213435139856,
+          "doc_id": "DOC-981331FE1C",
+          "section": "五、预案与资源改进",
+          "score": 0.3513
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G04-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": 21,
+          "dense_score": 0.585835,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3474448385551804,
+          "doc_id": "DOC-981331FE1C",
+          "section": "四、问题与不足（对照评估表逐条）",
+          "score": 0.3474
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C03-A00",
+          "rrf_score": 0.014925373134328358,
+          "dense_rank": 7,
+          "dense_score": 0.602379,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3397320401767024,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 3：三相电流不平衡",
+          "score": 0.3397
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": 15,
+          "dense_score": 0.591246,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3186392046045631,
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "score": 0.3186
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C06-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": 18,
+          "dense_score": 0.586548,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3116780943481528,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 6：绕组绝缘电阻偏低",
+          "score": 0.3117
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "rrf_score": 0.015873015873015872,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 3,
+          "bm25_score": 29.52059,
+          "rerank_score": 0.26093643158869007,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 0.2609
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G04-A00",
+          "rrf_score": 0.015384615384615385,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 5,
+          "bm25_score": 27.552075,
+          "rerank_score": 0.25497794563020415,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "四、预防性更换周期表",
+          "score": 0.255
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G01-A00",
+          "rrf_score": 0.014285714285714285,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 10,
+          "bm25_score": 22.788821,
+          "rerank_score": 0.24157135222361067,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.2416
+        },
+        {
+          "chunk_id": "DOC-3C008EECF3-G01-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 18,
+          "bm25_score": 13.954053,
+          "rerank_score": 0.22369589434815282,
+          "doc_id": "DOC-3C008EECF3",
+          "section": "一、静态信息表（示例节选 6 条）",
+          "score": 0.2237
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G03-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 24,
+          "bm25_score": 11.828141,
+          "rerank_score": 0.21252373317599166,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "三、KPI 复算（可加法验证）",
+          "score": 0.2125
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C12-A00",
+          "rrf_score": 0.014925373134328358,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 7,
+          "bm25_score": 26.224282,
+          "rerank_score": 0.18208955223880596,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 12：PLC 数字量输出点不动作",
+          "score": 0.1821
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C35-A00",
+          "rrf_score": 0.014705882352941176,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 8,
+          "bm25_score": 25.580498,
+          "rerank_score": 0.17941176470588235,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 35：总线传输模拟量偶发跳满量程",
+          "score": 0.1794
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G03-A00",
+          "rrf_score": 0.014084507042253521,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 11,
+          "bm25_score": 22.205225,
+          "rerank_score": 0.17183098591549295,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "三、常用备件消耗统计（示例，用于动态修订安全线）",
+          "score": 0.1718
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C18-A00",
+          "rrf_score": 0.013888888888888888,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 12,
+          "bm25_score": 19.50875,
+          "rerank_score": 0.16944444444444443,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 18：输出公共端熔丝熔断整排失效",
+          "score": 0.1694
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C22-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 17,
+          "bm25_score": 15.638681,
+          "rerank_score": 0.15844155844155847,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 22：减速时直流母线过压",
+          "score": 0.1584
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 60.72,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 166.14,
+      "rerank": 61.28,
+      "total": 227.43
+    },
+    "embed_tokens": 30,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "",
+  "causes": [
+    {
+      "candidate": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-LV-CONT-LC1D18M7",
+      "name": "待ERP校验"
+    },
+    {
+      "part_no": "SP-LV-MCCB-NSX100F",
+      "name": "待ERP校验"
+    },
+    {
+      "part_no": "SP-LV-FUSE-RT16-32",
+      "name": "待ERP校验"
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "测三相电流确认缺相相别",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "检查熔断器、断路器该相",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "测电机接线盒端子三相电压",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 6,
+      "is_safety_warning": false,
+      "action": "检查电缆中间接头。",
+      "requires_certificate": "高压电工证"
+    }
+  ],
+  "fault_type": "三相异步电动机缺相运行",
+  "primary_section": "案例 2：电机缺相运行",
+  "system": "电机故障",
+  "confidence_detail": {
+    "score": 0.2529,
+    "components": {
+      "retrieval": 0.473,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75
+    },
+    "penalty": 0.2,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "ACC-DIAG-03-1795780063",
+    "session_id": "ACC-DIAG-03-1795780063",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "电机故障",
+      "fault_type": "三相异步电动机缺相运行",
+      "fault_code": "",
+      "root_cause": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+      "root_cause_candidates": [
+        {
+          "candidate": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+          "status": "待现场补充验证",
+          "support": "历史案例（不可直接认定为当前故障）"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.2529,
+    "confidence_basis": {
+      "retrieval": 0.473,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75,
+      "penalty": 0.2,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "section": "案例 2：电机缺相运行",
+        "evidence_type": "HISTORICAL_CASE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-9FCF1862D9-C02-A00",
+        "snippet": "【案例 2：电机缺相运行】\n来源：故障库/50个故障案例库.md\n故障现象：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\n根本原因：接触器一相触点烧蚀氧化，接触电阻过大近乎断路。\n处理方案：更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。\n预防措施：接触器触点纳入周检；大功率电机回路加装断相与",
+        "match_rate": 0.415
+      },
+      {
+        "source": "点检标准/日点检表.md",
+        "section": "二、电机（三相异步电机 / 变频电机）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-5BF9595D20-G03-A00",
+        "snippet": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 ",
+        "match_rate": 0.266
+      },
+      {
+        "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+        "section": "二、示例月度统计表（2025 年 8 月，示例）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-E85C6A7048-G02-A01",
+        "snippet": "隔离 | 1.0 |\n| WX-2508-09 | 08-23 | 5# 风机电机 | 案例 02 | 缺相运行，更换接触器 LC1D18M7 | 1.5 |\n| WX-2508-10 | 08-26 | 成品秤台 | 案例 49 | 限位顶死+传感器电缆受潮，调限位换件 | 2.0 |\n| WX-2508-11 | 08-28 | 2# 输送线电机 | 案",
+        "match_rate": 0.231
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:44",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:44",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:44",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:44",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:44",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "测三相电流确认缺相相别",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "检查熔断器、断路器该相",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "测电机接线盒端子三相电压",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 6,
+        "is_safety_warning": false,
+        "action": "检查电缆中间接头。",
+        "requires_certificate": "高压电工证"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-LV-CONT-LC1D18M7",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      },
+      {
+        "part_no": "SP-LV-MCCB-NSX100F",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      },
+      {
+        "part_no": "SP-LV-FUSE-RT16-32",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.0,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  },
+  "_id": "ACC-DIAG-03-1795780063"
+}

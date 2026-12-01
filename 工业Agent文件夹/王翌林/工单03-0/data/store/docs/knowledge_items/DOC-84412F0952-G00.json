@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-84412F0952-G00",
+  "doc_id": "DOC-84412F0952",
+  "source": "应急演练/电机烧毁应急演练方案.md",
+  "section": "文档概述",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "文档概述",
+  "content": "# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **演练目的**：检验《电气设备应急预案》的可操作性，锻炼运行发现、报警上报、倒闸隔离、抢修更换、备件调用、验收复产、复盘改进的全流程协同能力，确保真实事故下 MTTR 控制在 2 小时以内。\n\n---",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电机"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-84412F0952-G00"
+}

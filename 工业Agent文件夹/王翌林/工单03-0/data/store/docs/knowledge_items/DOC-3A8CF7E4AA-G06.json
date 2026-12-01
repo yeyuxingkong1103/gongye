@@ -1,0 +1,30 @@
+{
+  "item_id": "DOC-3A8CF7E4AA-G06",
+  "doc_id": "DOC-3A8CF7E4AA",
+  "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+  "section": "六、经验反馈",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "六、经验反馈",
+  "content": "## 六、经验反馈\n\n- 本次案例是否入库故障库：**是**——在案例 11 追加\"补充记录\"（验无压要点与二级库建议，见故障库维护记录示例）；\n- 是否需要修订点检表/保养计划：**是**——日点检表 PLC 第 2 项（DC24V ±5%）维持现状；将\"电源失电致掉站\"判故路径写入培训大纲第 4 课时场景 B 讲评要点。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "PLC"
+  ],
+  "spares": [
+    "SP-PLC-CPU-S71200-1214C"
+  ],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-3A8CF7E4AA-G06"
+}

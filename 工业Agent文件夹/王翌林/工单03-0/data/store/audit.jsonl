@@ -1,0 +1,603 @@
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-002", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-002", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-002", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-002", "mismatch": true, "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-002", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:26"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-002", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:26"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194426", "workorder_id": "WO-20261127-002", "item_id": "CASE-AUTO-001", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-003", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-003", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-003", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-003", "mismatch": true, "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-003", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:26"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-003", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:26"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194426", "workorder_id": "WO-20261127-003", "item_id": "CASE-AUTO-002", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-004", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-004", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-004", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-004", "mismatch": true, "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-004", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:26"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-004", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:26"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194426", "workorder_id": "WO-20261127-004", "item_id": "CASE-AUTO-003", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-005", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-005", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-005", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:26"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-005", "mismatch": true, "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-005", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:26"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-005", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:26"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194426", "workorder_id": "WO-20261127-005", "item_id": "CASE-AUTO-004", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-006", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:26"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-006", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-006", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-006", "mismatch": true, "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-006", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:27"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-006", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:27"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194427", "workorder_id": "WO-20261127-006", "item_id": "CASE-AUTO-005", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-007", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-007", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-007", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-007", "mismatch": true, "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-007", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:27"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-007", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:27"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194427", "workorder_id": "WO-20261127-007", "item_id": "CASE-AUTO-006", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-008", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-008", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-008", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-008", "mismatch": true, "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-008", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:27"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-008", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:27"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194427", "workorder_id": "WO-20261127-008", "item_id": "CASE-AUTO-007", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-009", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-009", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-009", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-009", "mismatch": true, "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-009", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:27"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-009", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:27"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194427", "workorder_id": "WO-20261127-009", "item_id": "CASE-AUTO-008", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-010", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-010", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-010", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:27"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-010", "mismatch": true, "ts": "2026-11-27T19:44:27"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-010", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:27"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-010", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:27"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194427", "workorder_id": "WO-20261127-010", "item_id": "CASE-AUTO-009", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-011", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-011", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-011", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-011", "mismatch": true, "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-011", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:28"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-011", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:28"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194428", "workorder_id": "WO-20261127-011", "item_id": "CASE-AUTO-010", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-012", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-012", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-012", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-012", "mismatch": true, "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-012", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:28"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-012", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:28"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194428", "workorder_id": "WO-20261127-012", "item_id": "CASE-AUTO-011", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-013", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-013", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-013", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-013", "mismatch": true, "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-013", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:28"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-013", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:28"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194428", "workorder_id": "WO-20261127-013", "item_id": "CASE-AUTO-012", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-014", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-014", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-014", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:28"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-014", "mismatch": true, "ts": "2026-11-27T19:44:28"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-014", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:28"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-014", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:28"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194428", "workorder_id": "WO-20261127-014", "item_id": "CASE-AUTO-013", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-015", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-015", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-015", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-015", "mismatch": true, "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-015", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:29"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-015", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:29"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194429", "workorder_id": "WO-20261127-015", "item_id": "CASE-AUTO-014", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-016", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-016", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-016", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-016", "mismatch": true, "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-016", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:29"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-016", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:29"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194429", "workorder_id": "WO-20261127-016", "item_id": "CASE-AUTO-015", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-017", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-017", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-017", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-017", "mismatch": true, "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-017", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:29"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-017", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:29"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194429", "workorder_id": "WO-20261127-017", "item_id": "CASE-AUTO-016", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-018", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-018", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-018", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-018", "mismatch": true, "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-018", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:29"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-018", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:29"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194429", "workorder_id": "WO-20261127-018", "item_id": "CASE-AUTO-017", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-019", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-019", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-019", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-019", "mismatch": true, "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-019", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:29"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-019", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:29"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194429", "workorder_id": "WO-20261127-019", "item_id": "CASE-AUTO-018", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-020", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-020", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-020", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:29"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-020", "mismatch": true, "ts": "2026-11-27T19:44:29"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-020", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:29"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-020", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:29"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194429", "workorder_id": "WO-20261127-020", "item_id": "CASE-AUTO-019", "ts": "2026-11-27T19:44:30"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-021", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:44:30"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-021", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:30"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-021", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:44:30"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-021", "mismatch": true, "ts": "2026-11-27T19:44:30"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-021", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:44:30"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-021", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:44:30"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194430", "workorder_id": "WO-20261127-021", "item_id": "CASE-AUTO-020", "ts": "2026-11-27T19:44:30"}
+{"event": "TOOL_UNAUTHORIZED", "tool": "eam.create_workorder", "role": "technician", "ts": "2026-11-27T19:44:30"}
+{"event": "TOOL_APPROVAL_REQUIRED", "tool": "eam.create_workorder", "role": "supervisor", "ts": "2026-11-27T19:44:30"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-023", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:32"}
+{"event": "TOOL_CALL", "tool": "eam.approve_dispatch", "role": "supervisor", "approved_by": "王主管", "ok": true, "params": {"workorder_id": "WO-20261127-023", "technician_id": "T-1004", "supervisor": "王主管"}, "ts": "2026-11-27T19:47:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-023", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-023", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:32"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-023", "mismatch": true, "ts": "2026-11-27T19:47:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-023", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家（高级工程师）", "role": "expert", "ts": "2026-11-27T19:47:32"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-023", "reviewer": "李专家（高级工程师）", "decision": "APPROVE", "ts": "2026-11-27T19:47:32"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-194732", "workorder_id": "WO-20261127-023", "item_id": "CASE-AUTO-021", "ts": "2026-11-27T19:47:33"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-024", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:43"}
+{"event": "TOOL_CALL", "tool": "eam.approve_dispatch", "role": "supervisor", "approved_by": "王主管", "ok": true, "params": {"workorder_id": "WO-20261127-024", "technician_id": "T-1004", "supervisor": "王主管"}, "ts": "2026-11-27T19:47:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-024", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-024", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:44"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-024", "mismatch": true, "ts": "2026-11-27T19:47:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-024", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家（高级工程师）", "role": "expert", "ts": "2026-11-27T19:47:44"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-024", "reviewer": "李专家（高级工程师）", "decision": "APPROVE", "ts": "2026-11-27T19:47:44"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-024", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-021 重复", "ts": "2026-11-27T19:47:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-025", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-025", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-025", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-025", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-025", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-025", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-025", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-001 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-026", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-026", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-026", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-026", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-026", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-026", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-026", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-002 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-027", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-027", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-027", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-027", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-027", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-027", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-027", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-003 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-028", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-028", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-028", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-028", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-028", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-028", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-028", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-004 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-029", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-029", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-029", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-029", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-029", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-029", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-029", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-005 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-030", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-030", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-030", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-030", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-030", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-030", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-030", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-006 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-031", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-031", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-031", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:48"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-031", "mismatch": true, "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-031", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:48"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-031", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:48"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-031", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-007 重复", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-032", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:48"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-032", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-032", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-032", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-032", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-032", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-032", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-008 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-033", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-033", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-033", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-033", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-033", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-033", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-033", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-009 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-034", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-034", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-034", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-034", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-034", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-034", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-034", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-010 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-035", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-035", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-035", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-035", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-035", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-035", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-035", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-011 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-036", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-036", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-036", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-036", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-036", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-036", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-036", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-012 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-037", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-037", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-037", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-037", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-037", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-037", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-037", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-013 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-038", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-038", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-038", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-038", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-038", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-038", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-038", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-014 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-039", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-039", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-039", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-039", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-039", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:49"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-039", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:49"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-039", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-015 重复", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-040", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-040", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-040", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:49"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-040", "mismatch": true, "ts": "2026-11-27T19:47:49"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-040", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:50"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-040", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:50"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-040", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-016 重复", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-041", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-041", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-041", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-041", "mismatch": true, "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-041", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:50"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-041", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:50"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-041", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-017 重复", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-042", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-042", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-042", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-042", "mismatch": true, "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-042", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:50"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-042", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:50"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-042", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-018 重复", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-043", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-043", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-043", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-043", "mismatch": true, "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-043", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:50"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-043", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:50"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-043", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-019 重复", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-044", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-044", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-044", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-044", "mismatch": true, "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-044", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:47:50"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-044", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:47:50"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-044", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-020 重复", "ts": "2026-11-27T19:47:50"}
+{"event": "TOOL_UNAUTHORIZED", "tool": "eam.create_workorder", "role": "technician", "ts": "2026-11-27T19:47:50"}
+{"event": "TOOL_APPROVAL_REQUIRED", "tool": "eam.create_workorder", "role": "supervisor", "ts": "2026-11-27T19:47:50"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-045", "error_type": "NOT_APPROVED_OR_NOT_CLOSED", "reason": "工单未关闭或专家未审核通过，禁止入库", "ts": "2026-11-27T19:47:50"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-046", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:35"}
+{"event": "TOOL_CALL", "tool": "eam.approve_dispatch", "role": "supervisor", "approved_by": "王主管", "ok": true, "params": {"workorder_id": "WO-20261127-046", "technician_id": "T-1004", "supervisor": "王主管"}, "ts": "2026-11-27T19:51:35"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-046", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:35"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-046", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:35"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-046", "mismatch": true, "ts": "2026-11-27T19:51:35"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-046", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家（高级工程师）", "role": "expert", "ts": "2026-11-27T19:51:35"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-046", "reviewer": "李专家（高级工程师）", "decision": "APPROVE", "ts": "2026-11-27T19:51:35"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-046", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-021 重复", "ts": "2026-11-27T19:51:35"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-047", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-047", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-047", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:39"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-047", "mismatch": true, "ts": "2026-11-27T19:51:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-047", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:39"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-047", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:39"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195139", "workorder_id": "WO-20261127-047", "item_id": "CASE-AUTO-022", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-048", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-048", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-048", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-048", "mismatch": true, "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-048", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-048", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195140", "workorder_id": "WO-20261127-048", "item_id": "CASE-AUTO-023", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-049", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-049", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-049", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-049", "mismatch": true, "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-049", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-049", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195140", "workorder_id": "WO-20261127-049", "item_id": "CASE-AUTO-024", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-050", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-050", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-050", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-050", "mismatch": true, "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-050", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-050", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195140", "workorder_id": "WO-20261127-050", "item_id": "CASE-AUTO-025", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-051", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-051", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-051", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-051", "mismatch": true, "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-051", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-051", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195140", "workorder_id": "WO-20261127-051", "item_id": "CASE-AUTO-026", "ts": "2026-11-27T19:51:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-052", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-052", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-052", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-052", "mismatch": true, "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-052", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:41"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-052", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:41"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195141", "workorder_id": "WO-20261127-052", "item_id": "CASE-AUTO-027", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-053", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-053", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-053", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-053", "mismatch": true, "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-053", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:41"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-053", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:41"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195141", "workorder_id": "WO-20261127-053", "item_id": "CASE-AUTO-028", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-054", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-054", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-054", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-054", "mismatch": true, "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-054", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:41"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-054", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:41"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195141", "workorder_id": "WO-20261127-054", "item_id": "CASE-AUTO-029", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-055", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-055", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-055", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:41"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-055", "mismatch": true, "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-055", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:41"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-055", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:41"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195141", "workorder_id": "WO-20261127-055", "item_id": "CASE-AUTO-030", "ts": "2026-11-27T19:51:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-056", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-056", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-056", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-056", "mismatch": true, "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-056", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:42"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-056", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:42"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195142", "workorder_id": "WO-20261127-056", "item_id": "CASE-AUTO-031", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-057", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-057", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-057", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-057", "mismatch": true, "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-057", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:42"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-057", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:42"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195142", "workorder_id": "WO-20261127-057", "item_id": "CASE-AUTO-032", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-058", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-058", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-058", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-058", "mismatch": true, "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-058", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:42"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-058", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:42"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195142", "workorder_id": "WO-20261127-058", "item_id": "CASE-AUTO-033", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-059", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-059", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-059", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:42"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-059", "mismatch": true, "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-059", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:42"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-059", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:42"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195142", "workorder_id": "WO-20261127-059", "item_id": "CASE-AUTO-034", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-060", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:42"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-060", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-060", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-060", "mismatch": true, "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-060", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:43"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-060", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:43"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195143", "workorder_id": "WO-20261127-060", "item_id": "CASE-AUTO-035", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-061", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-061", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-061", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-061", "mismatch": true, "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-061", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:43"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-061", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:43"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195143", "workorder_id": "WO-20261127-061", "item_id": "CASE-AUTO-036", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-062", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-062", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-062", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-062", "mismatch": true, "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-062", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:43"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-062", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:43"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195143", "workorder_id": "WO-20261127-062", "item_id": "CASE-AUTO-037", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-063", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-063", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-063", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-063", "mismatch": true, "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-063", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:43"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-063", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:43"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195143", "workorder_id": "WO-20261127-063", "item_id": "CASE-AUTO-038", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-064", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-064", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-064", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:43"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-064", "mismatch": true, "ts": "2026-11-27T19:51:43"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-064", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:44"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-064", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:44"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195144", "workorder_id": "WO-20261127-064", "item_id": "CASE-AUTO-039", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-065", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-065", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-065", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:44"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-065", "mismatch": true, "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-065", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:44"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-065", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:44"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195144", "workorder_id": "WO-20261127-065", "item_id": "CASE-AUTO-040", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-066", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-066", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-066", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:51:44"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-066", "mismatch": true, "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-066", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:51:44"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-066", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:51:44"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195144", "workorder_id": "WO-20261127-066", "item_id": "CASE-AUTO-041", "ts": "2026-11-27T19:51:44"}
+{"event": "TOOL_UNAUTHORIZED", "tool": "eam.create_workorder", "role": "technician", "ts": "2026-11-27T19:51:44"}
+{"event": "TOOL_APPROVAL_REQUIRED", "tool": "eam.create_workorder", "role": "supervisor", "ts": "2026-11-27T19:51:44"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-067", "error_type": "NOT_APPROVED_OR_NOT_CLOSED", "reason": "工单未关闭或专家未审核通过，禁止入库", "ts": "2026-11-27T19:51:44"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-068", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:32"}
+{"event": "TOOL_CALL", "tool": "eam.approve_dispatch", "role": "supervisor", "approved_by": "王主管", "ok": true, "params": {"workorder_id": "WO-20261127-068", "technician_id": "T-1004", "supervisor": "王主管"}, "ts": "2026-11-27T19:56:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-068", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-068", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:32"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-068", "mismatch": true, "ts": "2026-11-27T19:56:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-068", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家（高级工程师）", "role": "expert", "ts": "2026-11-27T19:56:32"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-068", "reviewer": "李专家（高级工程师）", "decision": "APPROVE", "ts": "2026-11-27T19:56:32"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-068", "error_type": "DUPLICATE", "reason": "与已有知识 CASE-AUTO-021 重复", "ts": "2026-11-27T19:56:32"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-069", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-069", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-069", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:36"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-069", "mismatch": true, "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-069", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:36"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-069", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:36"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195636", "workorder_id": "WO-20261127-069", "item_id": "CASE-AUTO-042", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-070", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-070", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-070", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:36"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-070", "mismatch": true, "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-070", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:36"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-070", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:36"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195636", "workorder_id": "WO-20261127-070", "item_id": "CASE-AUTO-043", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-071", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-071", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-071", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:36"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-071", "mismatch": true, "ts": "2026-11-27T19:56:36"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-071", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:36"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-071", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:36"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195636", "workorder_id": "WO-20261127-071", "item_id": "CASE-AUTO-044", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-072", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-072", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-072", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-072", "mismatch": true, "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-072", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:37"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-072", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:37"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195637", "workorder_id": "WO-20261127-072", "item_id": "CASE-AUTO-045", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-073", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-073", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-073", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-073", "mismatch": true, "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-073", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:37"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-073", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:37"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195637", "workorder_id": "WO-20261127-073", "item_id": "CASE-AUTO-046", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-074", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-074", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-074", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-074", "mismatch": true, "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-074", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:37"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-074", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:37"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195637", "workorder_id": "WO-20261127-074", "item_id": "CASE-AUTO-047", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-075", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-075", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-075", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:37"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-075", "mismatch": true, "ts": "2026-11-27T19:56:37"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-075", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:37"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-075", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:37"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195637", "workorder_id": "WO-20261127-075", "item_id": "CASE-AUTO-048", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-076", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-076", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-076", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-076", "mismatch": true, "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-076", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:38"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-076", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:38"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195638", "workorder_id": "WO-20261127-076", "item_id": "CASE-AUTO-049", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-077", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-077", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-077", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-077", "mismatch": true, "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-077", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:38"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-077", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:38"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195638", "workorder_id": "WO-20261127-077", "item_id": "CASE-AUTO-050", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-078", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-078", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-078", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-078", "mismatch": true, "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-078", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:38"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-078", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:38"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195638", "workorder_id": "WO-20261127-078", "item_id": "CASE-AUTO-051", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-079", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-079", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-079", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:38"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-079", "mismatch": true, "ts": "2026-11-27T19:56:38"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-079", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:38"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-079", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:38"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195638", "workorder_id": "WO-20261127-079", "item_id": "CASE-AUTO-052", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-080", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-080", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-080", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-080", "mismatch": true, "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-080", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:39"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-080", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:39"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195639", "workorder_id": "WO-20261127-080", "item_id": "CASE-AUTO-053", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-081", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-081", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-081", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-081", "mismatch": true, "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-081", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:39"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-081", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:39"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195639", "workorder_id": "WO-20261127-081", "item_id": "CASE-AUTO-054", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-082", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-082", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-082", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-082", "mismatch": true, "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-082", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:39"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-082", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:39"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195639", "workorder_id": "WO-20261127-082", "item_id": "CASE-AUTO-055", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-083", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-083", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-083", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:39"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-083", "mismatch": true, "ts": "2026-11-27T19:56:39"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-083", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:39"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-083", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:39"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195639", "workorder_id": "WO-20261127-083", "item_id": "CASE-AUTO-056", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-084", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-084", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-084", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-084", "mismatch": true, "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-084", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-084", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195640", "workorder_id": "WO-20261127-084", "item_id": "CASE-AUTO-057", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-085", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-085", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-085", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-085", "mismatch": true, "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-085", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-085", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195640", "workorder_id": "WO-20261127-085", "item_id": "CASE-AUTO-058", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-086", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-086", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-086", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-086", "mismatch": true, "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-086", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-086", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195640", "workorder_id": "WO-20261127-086", "item_id": "CASE-AUTO-059", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-087", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-087", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-087", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:40"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-087", "mismatch": true, "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-087", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:40"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-087", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:40"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195640", "workorder_id": "WO-20261127-087", "item_id": "CASE-AUTO-060", "ts": "2026-11-27T19:56:40"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-088", "from": "PENDING_APPROVAL", "to": "ASSIGNED", "operator": "王主管", "role": "supervisor", "ts": "2026-11-27T19:56:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-088", "from": "ASSIGNED", "to": "IN_PROGRESS", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-088", "from": "IN_PROGRESS", "to": "PENDING_REVIEW", "operator": "T-1004", "role": "technician", "ts": "2026-11-27T19:56:41"}
+{"event": "FEEDBACK_SUBMITTED", "workorder_id": "WO-20261127-088", "mismatch": true, "ts": "2026-11-27T19:56:41"}
+{"event": "STATUS_CHANGE", "workorder_id": "WO-20261127-088", "from": "PENDING_REVIEW", "to": "CLOSED", "operator": "李专家", "role": "expert", "ts": "2026-11-27T19:56:41"}
+{"event": "EXPERT_REVIEW", "workorder_id": "WO-20261127-088", "reviewer": "李专家", "decision": "APPROVE", "ts": "2026-11-27T19:56:41"}
+{"event": "KNOWLEDGE_PROMOTED", "version": "KV-20261127-195641", "workorder_id": "WO-20261127-088", "item_id": "CASE-AUTO-061", "ts": "2026-11-27T19:56:41"}
+{"event": "TOOL_UNAUTHORIZED", "tool": "eam.create_workorder", "role": "technician", "ts": "2026-11-27T19:56:41"}
+{"event": "TOOL_APPROVAL_REQUIRED", "tool": "eam.create_workorder", "role": "supervisor", "ts": "2026-11-27T19:56:41"}
+{"event": "FLYWHEEL_EXCEPTION", "workorder_id": "WO-20261127-089", "error_type": "NOT_APPROVED_OR_NOT_CLOSED", "reason": "工单未关闭或专家未审核通过，禁止入库", "ts": "2026-11-27T19:56:41"}

@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-84412F0952-G06",
+  "doc_id": "DOC-84412F0952",
+  "source": "应急演练/电机烧毁应急演练方案.md",
+  "section": "六、备件调用流程",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "六、备件调用流程",
+  "content": "## 六、备件调用流程\n\n1. 抢修组判故确认需用备件后，立即开具《紧急领料单》→ 现场指挥签字确认（备件到位时间自判故确认需用备件起算 ≤10 分钟）；\n2. 库管员按\"紧急抢修绿色通道\"**先发货、后补手续**（2 小时内补办出库单）；\n3. 出库后库管员核对台账：库存 **低于安全库存线立即触发补货**（本例：7.5kW 电机安全线 1 台，出库后为 0 → 当即在采购系统下单，采购周期 30 天）；\n4. 无库存时启动紧急采购：联系供应商调货/兄弟工厂调拨，同时评估同型号替代方案（功率、机座号、轴径兼容性）；\n5. 备件费用月度汇总计入设备维修成本，纳入复盘分析。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电机"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-84412F0952-G06"
+}

@@ -1,0 +1,29 @@
+{
+  "item_id": "DOC-84412F0952-G01",
+  "doc_id": "DOC-84412F0952",
+  "source": "应急演练/电机烧毁应急演练方案.md",
+  "section": "一、演练基本信息",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "一、演练基本信息",
+  "content": "## 一、演练基本信息\n\n| 项目 | 内容 |\n|---|---|\n| 演练时间 | 202X 年 X 月 X 日 14:00—16:30（含复盘会） |\n| 演练地点 | 二车间主输送线 3# 驱动站 + 备件库 + 设备部会议室 |\n| 演练形式 | 现场实战演练（真机停电操作，模拟故障卡件，不真烧电机） |\n| 演练场景 | 3# 输送线主驱动电机（YE3-132M-4，7.5kW）运行中冒烟、焦味并跳闸，确认绕组烧毁，需紧急更换 |\n| 参演人数 | 13 人（分组见下） |",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电机",
+    "绕组"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-84412F0952-G01"
+}

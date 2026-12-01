@@ -1,0 +1,1397 @@
+{
+  "session_id": "ACC-DIAG-08-1795779861",
+  "raw_query": "变频电机轴承频繁损坏，滚道有搓板纹",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "变频电机轴承频繁损坏，滚道有搓板纹 变频电机轴电流电蚀轴承 电机轴承温度过高（润滑/对中异常） 电机扫膛（轴承磨损/气隙不均） —",
+  "evidence": [
+    {
+      "chunk_id": "DOC-9FCF1862D9-C08-A00",
+      "doc_id": "DOC-9FCF1862D9",
+      "doc_path": "故障库/50个故障案例库.md",
+      "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+      "text": "【案例 8：变频电机轴承频繁损坏（电蚀）】\n来源：故障库/50个故障案例库.md\n故障现象：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n根本原因：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n处理方案：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n预防措施：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。\n排查步骤：查变频器载波频率设置是否过高；核对电机是否配置绝缘轴承或轴接地电刷；检查电机电缆屏蔽层是否两端可靠接地；示波器/轴电压表测轴电压。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n- **根本原因**：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n- **处理方案**：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n- **预防措施**：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+      "fault_codes": [],
+      "components": [
+        "变频器",
+        "电机",
+        "电缆",
+        "轴承",
+        "碳刷"
+      ],
+      "spares": [
+        "SP-DRV-VFD-G120-5K5",
+        "SP-MECH-BEARING-6208"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "变频器",
+      "level": "chunk",
+      "score": 1.9413,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-29DFEF4458-G04-A01",
+      "doc_id": "DOC-29DFEF4458",
+      "doc_path": "保养计划/年度保养计划.md",
+      "section": "四、预防性更换周期表",
+      "text": "电伴热带 | 3 年 | 绝缘 <1MΩ、局部不热 | 视损坏 |\n| 13 | 密封圈/干燥剂（室外箱、接线盒） | 1 年 | 秋检统一更换 | 全量 |\n| 14 | 防雷模块（SPD） | 雷击后即换 / 5 年 | 灰色窗口指示 | 按指示 |\n| 15 | 绝缘手套等安全工器具 | 按试验周期 | 绝缘手套 6 个月耐压试验不合格即换 | 按试验结果 |\n| 16 | 核心交换机等关键网络设备 | 5～6 年 | 电源电容老化、频繁死机、配置丢失 | 按状态监测（故障库案例 36 闭环项） |\n\n> 注①：润滑脂填充口径（以本表为全库唯一基准）：**运行中补脂**按轴承腔自由空间的 1/3～1/2（转速高取下限，严禁超过 2/3——故障库案例 04 的\"补脂过量\"即为反例）；**清洗换脂初次填充**按轴承及轴承室自由空间的 1/2～2/3（中低速工况；高速电机按电机制造商说明书执行）。取值依据轴承制造商通用润滑指南（如 SKF 润滑手册），全库统一引用本注，不得另行口径。",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "熔断器",
+        "变频器",
+        "伺服",
+        "电机",
+        "编码器",
+        "PLC",
+        "轴承",
+        "散热风扇",
+        "交换机"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7",
+        "SP-LV-FUSE-RT16-32",
+        "SP-DRV-VFD-G120-5K5",
+        "SP-SEN-ENC-E6B2-CWZ6C",
+        "SP-PLC-CPU-S71200-1214C",
+        "SP-MECH-BEARING-6208",
+        "SP-INV-FAN-01"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 0.8963,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-5BF9595D20-G03-A00",
+      "doc_id": "DOC-5BF9595D20",
+      "doc_path": "点检标准/日点检表.md",
+      "section": "二、电机（三相异步电机 / 变频电机）",
+      "text": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 U/V/W |\n| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |\n| 3 | 声音 | 有无扫膛、轴承\"沙沙\"声、电磁\"嗡嗡\"声 | 声音均匀无周期性异响 | 听诊棒抵轴承座听诊 |\n| 4 | 振动 | 机身及地脚振动 | 振动速度有效值 ≤4.5mm/s（ISO 10816 B 级）；地脚螺栓无松动、无位移 | 手感 + 振动笔（月度定检数值） |\n| 5 | 接线盒与电缆 | 接线盒盖、电源电缆、接地线 | 盒盖齐全密封、无烧焦变色；电缆无破皮挤压；接地线连接牢固 | 目视（停机时手感检查接地螺栓） |\n| 6 | 冷却与清洁 | 风罩、散热筋、独立风扇 | 风罩无堵塞、散热筋无明显粉尘覆盖；风扇运转正常 | 目视、听声 |",
+      "fault_codes": [],
+      "components": [
+        "电机",
+        "电缆",
+        "轴承"
+      ],
+      "spares": [
+        "SP-MECH-BEARING-6208"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "电机",
+      "level": "chunk",
+      "score": 0.8576,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": false,
+    "causes": [],
+    "measures": [],
+    "spares": [],
+    "safety": [],
+    "paths": []
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.22,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:44:23",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "confidence": 0.2623,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:44:23",
+  "rewrite": {
+    "original": "变频电机轴承频繁损坏，滚道有搓板纹",
+    "normalized": "变频电机轴承频繁损坏，滚道有搓板纹 变频电机轴电流电蚀轴承 电机轴承温度过高（润滑/对中异常） 电机扫膛（轴承磨损/气隙不均） —",
+    "matched_entries": [
+      {
+        "id": "JY-012",
+        "colloquial": "变频电机轴承老坏、滚道有搓板纹",
+        "standard_term": "变频电机轴电流电蚀轴承",
+        "fault_code": "—",
+        "component": "绝缘轴承、轴接地碳刷、屏蔽层",
+        "case_reference": "案例08",
+        "confidence": 0.94,
+        "matched_phrases": [
+          "搓板纹"
+        ],
+        "score": 1.5
+      },
+      {
+        "id": "JY-008",
+        "colloquial": "轴承烫手、沙沙响",
+        "standard_term": "电机轴承温度过高（润滑/对中异常）",
+        "fault_code": "—",
+        "component": "轴承、润滑脂、联轴器",
+        "case_reference": "案例04",
+        "confidence": 0.95,
+        "matched_phrases": [
+          "轴承"
+        ],
+        "score": 1.0
+      },
+      {
+        "id": "JY-061",
+        "colloquial": "电机扫膛",
+        "standard_term": "电机扫膛（轴承磨损/气隙不均）",
+        "fault_code": "—",
+        "component": "轴承、转子、定子",
+        "case_reference": "案例05",
+        "confidence": 0.93,
+        "matched_phrases": [
+          "轴承"
+        ],
+        "score": 1.0
+      }
+    ],
+    "codes": [],
+    "candidates": [
+      "—"
+    ],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "变频电机轴承频繁损坏，滚道有搓板纹",
+    "rewrite": {
+      "original": "变频电机轴承频繁损坏，滚道有搓板纹",
+      "normalized": "变频电机轴承频繁损坏，滚道有搓板纹 变频电机轴电流电蚀轴承 电机轴承温度过高（润滑/对中异常） 电机扫膛（轴承磨损/气隙不均） —",
+      "matched_entries": [
+        {
+          "id": "JY-012",
+          "colloquial": "变频电机轴承老坏、滚道有搓板纹",
+          "standard_term": "变频电机轴电流电蚀轴承",
+          "fault_code": "—",
+          "component": "绝缘轴承、轴接地碳刷、屏蔽层",
+          "case_reference": "案例08",
+          "confidence": 0.94,
+          "matched_phrases": [
+            "搓板纹"
+          ],
+          "score": 1.5
+        },
+        {
+          "id": "JY-008",
+          "colloquial": "轴承烫手、沙沙响",
+          "standard_term": "电机轴承温度过高（润滑/对中异常）",
+          "fault_code": "—",
+          "component": "轴承、润滑脂、联轴器",
+          "case_reference": "案例04",
+          "confidence": 0.95,
+          "matched_phrases": [
+            "轴承"
+          ],
+          "score": 1.0
+        },
+        {
+          "id": "JY-061",
+          "colloquial": "电机扫膛",
+          "standard_term": "电机扫膛（轴承磨损/气隙不均）",
+          "fault_code": "—",
+          "component": "轴承、转子、定子",
+          "case_reference": "案例05",
+          "confidence": 0.93,
+          "matched_phrases": [
+            "轴承"
+          ],
+          "score": 1.0
+        }
+      ],
+      "codes": [],
+      "candidates": [
+        "—"
+      ],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-9FCF1862D9-C08-A00",
+        "doc_id": "DOC-9FCF1862D9",
+        "doc_path": "故障库/50个故障案例库.md",
+        "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+        "text": "【案例 8：变频电机轴承频繁损坏（电蚀）】\n来源：故障库/50个故障案例库.md\n故障现象：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n根本原因：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n处理方案：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n预防措施：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。\n排查步骤：查变频器载波频率设置是否过高；核对电机是否配置绝缘轴承或轴接地电刷；检查电机电缆屏蔽层是否两端可靠接地；示波器/轴电压表测轴电压。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n- **根本原因**：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n- **处理方案**：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n- **预防措施**：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+        "fault_codes": [],
+        "components": [
+          "变频器",
+          "电机",
+          "电缆",
+          "轴承",
+          "碳刷"
+        ],
+        "spares": [
+          "SP-DRV-VFD-G120-5K5",
+          "SP-MECH-BEARING-6208"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "变频器",
+        "level": "chunk",
+        "score": 1.9413,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-29DFEF4458-G04-A01",
+        "doc_id": "DOC-29DFEF4458",
+        "doc_path": "保养计划/年度保养计划.md",
+        "section": "四、预防性更换周期表",
+        "text": "电伴热带 | 3 年 | 绝缘 <1MΩ、局部不热 | 视损坏 |\n| 13 | 密封圈/干燥剂（室外箱、接线盒） | 1 年 | 秋检统一更换 | 全量 |\n| 14 | 防雷模块（SPD） | 雷击后即换 / 5 年 | 灰色窗口指示 | 按指示 |\n| 15 | 绝缘手套等安全工器具 | 按试验周期 | 绝缘手套 6 个月耐压试验不合格即换 | 按试验结果 |\n| 16 | 核心交换机等关键网络设备 | 5～6 年 | 电源电容老化、频繁死机、配置丢失 | 按状态监测（故障库案例 36 闭环项） |\n\n> 注①：润滑脂填充口径（以本表为全库唯一基准）：**运行中补脂**按轴承腔自由空间的 1/3～1/2（转速高取下限，严禁超过 2/3——故障库案例 04 的\"补脂过量\"即为反例）；**清洗换脂初次填充**按轴承及轴承室自由空间的 1/2～2/3（中低速工况；高速电机按电机制造商说明书执行）。取值依据轴承制造商通用润滑指南（如 SKF 润滑手册），全库统一引用本注，不得另行口径。",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "熔断器",
+          "变频器",
+          "伺服",
+          "电机",
+          "编码器",
+          "PLC",
+          "轴承",
+          "散热风扇",
+          "交换机"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7",
+          "SP-LV-FUSE-RT16-32",
+          "SP-DRV-VFD-G120-5K5",
+          "SP-SEN-ENC-E6B2-CWZ6C",
+          "SP-PLC-CPU-S71200-1214C",
+          "SP-MECH-BEARING-6208",
+          "SP-INV-FAN-01"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 0.8963,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-5BF9595D20-G03-A00",
+        "doc_id": "DOC-5BF9595D20",
+        "doc_path": "点检标准/日点检表.md",
+        "section": "二、电机（三相异步电机 / 变频电机）",
+        "text": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 U/V/W |\n| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |\n| 3 | 声音 | 有无扫膛、轴承\"沙沙\"声、电磁\"嗡嗡\"声 | 声音均匀无周期性异响 | 听诊棒抵轴承座听诊 |\n| 4 | 振动 | 机身及地脚振动 | 振动速度有效值 ≤4.5mm/s（ISO 10816 B 级）；地脚螺栓无松动、无位移 | 手感 + 振动笔（月度定检数值） |\n| 5 | 接线盒与电缆 | 接线盒盖、电源电缆、接地线 | 盒盖齐全密封、无烧焦变色；电缆无破皮挤压；接地线连接牢固 | 目视（停机时手感检查接地螺栓） |\n| 6 | 冷却与清洁 | 风罩、散热筋、独立风扇 | 风罩无堵塞、散热筋无明显粉尘覆盖；风扇运转正常 | 目视、听声 |",
+        "fault_codes": [],
+        "components": [
+          "电机",
+          "电缆",
+          "轴承"
+        ],
+        "spares": [
+          "SP-MECH-BEARING-6208"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "电机",
+        "level": "chunk",
+        "score": 0.8576,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 58,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C08-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+          "text": "【案例 8：变频电机轴承频繁损坏（电蚀）】\n来源：故障库/50个故障案例库.md\n故障现象：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n根本原因：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n处理方案：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n预防措施：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。\n排查步骤：查变频器载波频率设置是否过高；核对电机是否配置绝缘轴承或轴接地电刷；检查电机电缆屏蔽层是否两端可靠接地；示波器/轴电压表测轴电压。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n- **根本原因**：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n- **处理方案**：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n- **预防措施**：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C08",
+          "category": "电机故障",
+          "fault_codes": [],
+          "components": [
+            "变频器",
+            "电机",
+            "电缆",
+            "轴承",
+            "碳刷"
+          ],
+          "spares": [
+            "SP-DRV-VFD-G120-5K5",
+            "SP-MECH-BEARING-6208"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "变频器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.751831
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C04-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 4：电机轴承温度过高",
+          "text": "【案例 4：电机轴承温度过高】\n来源：故障库/50个故障案例库.md\n故障现象：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n根本原因：补脂过量（超过轴承腔 2/3）+ 联轴器不对中。\n处理方案：清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～1/2 执行），激光找正对中偏差 ≤0.05mm；轴承损伤则更换。\n预防措施：按 2000h 定量补脂并做记录；年度保养做激光对中复校。\n排查步骤：红外测温定位驱动端/非驱动端；听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）；检查补脂记录与脂型号是否混用；检查联轴器对中与皮带张紧力；盘车检查预紧力。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）；③检查补脂记录与脂型号是否混用；④检查联轴器对中与皮带张紧力；⑤盘车检查预紧力。\n- **根本原因**：补脂过量（超过轴承腔 2/3）+ 联轴器不对中。\n- **处理方案**：清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～1/2 执行），激光找正对中偏差 ≤0.05mm；轴承损伤则更换。\n- **预防措施**：按 2000h 定量补脂并做记录；年度保养做激光对中复校。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C04",
+          "category": "电机故障",
+          "fault_codes": [],
+          "components": [
+            "轴承"
+          ],
+          "spares": [
+            "SP-MECH-BEARING-6208"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "轴承",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.665682
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "text": "【一、日点检记录示例（2025-08-02 早班）】\n来源：台账与票样/点检记录台账示例.md\n## 一、日点检记录示例（2025-08-02 早班）\n\n表头信息：设备编号 EJ2-A01-M-003｜名称 3# 输送线电机｜区域 二车间｜点检人 张工（示例）｜复核 班长 周工（示例）\n\n| 序号 | 检查项目 | 实测 / 观察 | 判定 | 依据（日点检表标准） |\n|---|---|---|---|---|\n| 1 | 三相电流 | 14.8 / 15.1 / 14.9 A（不平衡度约 2%） | √ | ≤铭牌额定 15.4A；不平衡 ≤10% |\n| 2 | 温升（轴承座/外壳） | 驱动端轴承座 82℃、外壳 61℃ | × | 轴承座 ≤80℃ |\n| 3 | 声音 | 驱动端偶发\"沙沙\"声 | × | 无周期性异响 |\n| 4 | 振动 | 手感无明显异常（月度数值测量另录） | √ | ≤4.5mm/s（ISO 10816 B 级） |\n| 5 | 接线盒与电缆 | 盒盖密封完好、无烧焦变色 | √ | — |\n| 6 | 冷却与清洁 | 风罩少量积尘，风扇运转正常 | √ | — |\n\n**异常记录与闭环（对应日点检表表尾）**：\n\n| 序号 | 发现时间 | 设备编号 | 异常描述 | 处理方式 | 上报工单号 | 处理人 | 确认人 |\n|---|---|---|---|---|---|---|---|\n| 1 | 08-02 08:40 | EJ2-A01-M-003 | 驱动端轴承座 82℃ 超标伴异音 | ☑ 开票检修 | WX-2508-01 | 张工（示例） | 王工（示例） |\n\n> 闭环说明：08:40 发现后即开票上报（WX-2508-01），当日按故障库案例 04 排查，确认为补脂过量+对中超差；因当日批次生产不能立即停机，与生产调度协调至 13:30 具备停机窗口后办票检修，清除多余润滑脂、复测对中 0.04mm，15:00 复测轴承座 71℃，工单关闭。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-8B05CA4268-G01",
+          "category": "台账与票样",
+          "fault_codes": [],
+          "components": [
+            "电机",
+            "电缆",
+            "轴承"
+          ],
+          "spares": [
+            "SP-MECH-BEARING-6208"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "电机",
+          "has_safety": false,
+          "version": "v1.0",
+          "score": 0.611386
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C08-A00",
+          "score": 86.235283,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+          "text": "【案例 8：变频电机轴承频繁损坏（电蚀）】\n来源：故障库/50个故障案例库.md\n故障现象：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n根本原因：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n处理方案：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n预防措施：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C08-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+            "text": "【案例 8：变频电机轴承频繁损坏（电蚀）】\n来源：故障库/50个故障案例库.md\n故障现象：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n根本原因：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n处理方案：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n预防措施：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。\n排查步骤：查变频器载波频率设置是否过高；核对电机是否配置绝缘轴承或轴接地电刷；检查电机电缆屏蔽层是否两端可靠接地；示波器/轴电压表测轴电压。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n- **排查步骤**：①查变频器载波频率设置是否过高；②核对电机是否配置绝缘轴承或轴接地电刷；③检查电机电缆屏蔽层是否两端可靠接地；④示波器/轴电压表测轴电压。\n- **根本原因**：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n- **处理方案**：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n- **预防措施**：变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C08",
+            "category": "电机故障",
+            "fault_codes": [],
+            "components": [
+              "变频器",
+              "电机",
+              "电缆",
+              "轴承",
+              "碳刷"
+            ],
+            "spares": [
+              "SP-DRV-VFD-G120-5K5",
+              "SP-MECH-BEARING-6208"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "变频器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C04-A00",
+          "score": 45.350016,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 4：电机轴承温度过高",
+          "text": "【案例 4：电机轴承温度过高】\n来源：故障库/50个故障案例库.md\n故障现象：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n根本原因：补脂过量（超过轴承腔 2/3）+ 联轴器不对中。\n处理方案：清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～1/2 执",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C04-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 4：电机轴承温度过高",
+            "text": "【案例 4：电机轴承温度过高】\n来源：故障库/50个故障案例库.md\n故障现象：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n根本原因：补脂过量（超过轴承腔 2/3）+ 联轴器不对中。\n处理方案：清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～1/2 执行），激光找正对中偏差 ≤0.05mm；轴承损伤则更换。\n预防措施：按 2000h 定量补脂并做记录；年度保养做激光对中复校。\n排查步骤：红外测温定位驱动端/非驱动端；听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）；检查补脂记录与脂型号是否混用；检查联轴器对中与皮带张紧力；盘车检查预紧力。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）；③检查补脂记录与脂型号是否混用；④检查联轴器对中与皮带张紧力；⑤盘车检查预紧力。\n- **根本原因**：补脂过量（超过轴承腔 2/3）+ 联轴器不对中。\n- **处理方案**：清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～1/2 执行），激光找正对中偏差 ≤0.05mm；轴承损伤则更换。\n- **预防措施**：按 2000h 定量补脂并做记录；年度保养做激光对中复校。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C04",
+            "category": "电机故障",
+            "fault_codes": [],
+            "components": [
+              "轴承"
+            ],
+            "spares": [
+              "SP-MECH-BEARING-6208"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "轴承",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G03-A00",
+          "score": 38.936691,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "二、电机（三相异步电机 / 变频电机）",
+          "text": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 U/V/W |\n| 2 | 温升 | 电",
+          "payload": {
+            "chunk_id": "DOC-5BF9595D20-G03-A00",
+            "doc_id": "DOC-5BF9595D20",
+            "section": "二、电机（三相异步电机 / 变频电机）",
+            "text": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 U/V/W |\n| 2 | 温升 | 电机外壳、前后轴承座温度 | 外壳 ≤70℃（B 级绝缘），轴承座 ≤80℃；手感可停留 3 秒以上 | 红外测温枪（测驱动端/非驱动端两点） |\n| 3 | 声音 | 有无扫膛、轴承\"沙沙\"声、电磁\"嗡嗡\"声 | 声音均匀无周期性异响 | 听诊棒抵轴承座听诊 |\n| 4 | 振动 | 机身及地脚振动 | 振动速度有效值 ≤4.5mm/s（ISO 10816 B 级）；地脚螺栓无松动、无位移 | 手感 + 振动笔（月度定检数值） |\n| 5 | 接线盒与电缆 | 接线盒盖、电源电缆、接地线 | 盒盖齐全密封、无烧焦变色；电缆无破皮挤压；接地线连接牢固 | 目视（停机时手感检查接地螺栓） |\n| 6 | 冷却与清洁 | 风罩、散热筋、独立风扇 | 风罩无堵塞、散热筋无明显粉尘覆盖；风扇运转正常 | 目视、听声 |",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-5BF9595D20-G03",
+            "category": "点检标准",
+            "fault_codes": [],
+            "components": [
+              "电机",
+              "电缆",
+              "轴承"
+            ],
+            "spares": [
+              "SP-MECH-BEARING-6208"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "电机",
+            "has_safety": false,
+            "version": "v1.0",
+            "doc_path": "点检标准/日点检表.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C08-A00",
+          "rrf_score": 0.03278688524590164,
+          "dense_rank": 1,
+          "dense_score": 0.751831,
+          "bm25_rank": 1,
+          "bm25_score": 86.235283,
+          "rerank_score": 1.9413460785714287,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+          "score": 1.9413
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G04-A01",
+          "rrf_score": 0.029910714285714284,
+          "dense_rank": 10,
+          "dense_score": 0.568671,
+          "bm25_rank": 4,
+          "bm25_score": 36.118431,
+          "rerank_score": 0.8962978413543801,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "四、预防性更换周期表",
+          "score": 0.8963
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G03-A00",
+          "rrf_score": 0.03057889822595705,
+          "dense_rank": 8,
+          "dense_score": 0.573456,
+          "bm25_rank": 3,
+          "bm25_score": 38.936691,
+          "rerank_score": 0.8575525633366685,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "二、电机（三相异步电机 / 变频电机）",
+          "score": 0.8576
+        },
+        {
+          "chunk_id": "DOC-A0B0A53422-T01-A01",
+          "rrf_score": 0.027242401779095628,
+          "dense_rank": 11,
+          "dense_score": 0.567482,
+          "bm25_rank": 16,
+          "bm25_score": 21.016321,
+          "rerank_score": 0.8060661229540893,
+          "doc_id": "DOC-A0B0A53422",
+          "section": "变频器ERR04故障专题",
+          "score": 0.8061
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C04-A00",
+          "rrf_score": 0.03225806451612903,
+          "dense_rank": 2,
+          "dense_score": 0.665682,
+          "bm25_rank": 2,
+          "bm25_score": 45.350016,
+          "rerank_score": 0.8012583190223658,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 4：电机轴承温度过高",
+          "score": 0.8013
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C05-A00",
+          "rrf_score": 0.029877369007803793,
+          "dense_rank": 9,
+          "dense_score": 0.573024,
+          "bm25_rank": 5,
+          "bm25_score": 31.456568,
+          "rerank_score": 0.6726008481065121,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 5：电机振动超标",
+          "score": 0.6726
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A00",
+          "rrf_score": 0.026992753623188405,
+          "dense_rank": 20,
+          "dense_score": 0.533744,
+          "bm25_rank": 9,
+          "bm25_score": 27.11376,
+          "rerank_score": 0.6364162277543196,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.6364
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "rrf_score": 0.031024531024531024,
+          "dense_rank": 3,
+          "dense_score": 0.611386,
+          "bm25_rank": 6,
+          "bm25_score": 31.225562,
+          "rerank_score": 0.6066362389962986,
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "score": 0.6066
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C10-A00",
+          "rrf_score": 0.028958333333333336,
+          "dense_rank": 4,
+          "dense_score": 0.589857,
+          "bm25_rank": 15,
+          "bm25_score": 21.515693,
+          "rerank_score": 0.5645068994349669,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 10：绕线式电机集电环冒火花",
+          "score": 0.5645
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C28-A00",
+          "rrf_score": 0.027777777777777776,
+          "dense_rank": 12,
+          "dense_score": 0.559862,
+          "bm25_rank": 12,
+          "bm25_score": 26.035926,
+          "rerank_score": 0.5592972493859091,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 28：伺服低速抖动异响",
+          "score": 0.5593
+        },
+        {
+          "chunk_id": "DOC-3C008EECF3-G02-A00",
+          "rrf_score": 0.028404512489927477,
+          "dense_rank": 13,
+          "dense_score": 0.555439,
+          "bm25_rank": 8,
+          "bm25_score": 27.34834,
+          "rerank_score": 0.529257565820121,
+          "doc_id": "DOC-3C008EECF3",
+          "section": "二、动态信息表（以 EJ2-A01-M-003 为例）",
+          "score": 0.5293
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "rrf_score": 0.023346828609986506,
+          "dense_rank": 35,
+          "dense_score": 0.506039,
+          "bm25_rank": 18,
+          "bm25_score": 19.707248,
+          "rerank_score": 0.48837352915025073,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 0.4884
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C30-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": 23,
+          "dense_score": 0.526486,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.48821911428766507,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 30：使能即报过载且电机不转",
+          "score": 0.4882
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G06-A00",
+          "rrf_score": 0.025384615384615387,
+          "dense_rank": 5,
+          "dense_score": 0.586933,
+          "bm25_rank": 40,
+          "bm25_score": 11.532451,
+          "rerank_score": 0.47046894046060783,
+          "doc_id": "DOC-981331FE1C",
+          "section": "六、经验反馈",
+          "score": 0.4705
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G05-A00",
+          "rrf_score": 0.021968787515006,
+          "dense_rank": 25,
+          "dense_score": 0.52271,
+          "bm25_rank": 38,
+          "bm25_score": 11.775579,
+          "rerank_score": 0.46916239045137337,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《电机烧毁应急演练方案》）",
+          "score": 0.4692
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C19-A00",
+          "rrf_score": 0.010638297872340425,
+          "dense_rank": 34,
+          "dense_score": 0.512711,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4625440066163487,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 19：PLC 柜高温频繁重启",
+          "score": 0.4625
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C24-A00",
+          "rrf_score": 0.027583600982429624,
+          "dense_rank": 7,
+          "dense_score": 0.575792,
+          "bm25_rank": 19,
+          "bm25_score": 19.672926,
+          "rerank_score": 0.4599111290396558,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 24：伺服过载/过热",
+          "score": 0.4599
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C20-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": 24,
+          "dense_score": 0.523442,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4000826540067819,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 20：变频器运行时 PLC 输入误动作",
+          "score": 0.4001
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C27-A00",
+          "rrf_score": 0.022347066167290888,
+          "dense_rank": 29,
+          "dense_score": 0.51662,
+          "bm25_rank": 30,
+          "bm25_score": 14.36698,
+          "rerank_score": 0.38714960429496326,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 27：定位精度超差",
+          "score": 0.3871
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C02-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": 19,
+          "dense_score": 0.539806,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3581379625151356,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 2：电机缺相运行",
+          "score": 0.3581
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C09-A00",
+          "rrf_score": 0.01098901098901099,
+          "dense_rank": 31,
+          "dense_score": 0.515342,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.33410391683423424,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 9：电机接线盒端子烧黑",
+          "score": 0.3341
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G05-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": 16,
+          "dense_score": 0.544757,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.31497654855777385,
+          "doc_id": "DOC-981331FE1C",
+          "section": "五、预案与资源改进",
+          "score": 0.315
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C41-A00",
+          "rrf_score": 0.011363636363636364,
+          "dense_rank": 28,
+          "dense_score": 0.520184,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.30727793669076453,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 41：接近开关误动作",
+          "score": 0.3073
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G01-A01",
+          "rrf_score": 0.013513513513513514,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 14,
+          "bm25_score": 22.498504,
+          "rerank_score": 0.30129392536188504,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.3013
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G00-A00",
+          "rrf_score": 0.011494252873563218,
+          "dense_rank": 27,
+          "dense_score": 0.521315,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2911638178257714,
+          "doc_id": "DOC-84412F0952",
+          "section": "文档概述",
+          "score": 0.2912
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G01-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 21,
+          "bm25_score": 18.857651,
+          "rerank_score": 0.28704634444763744,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "一、全年任务总览表",
+          "score": 0.287
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G04-A00",
+          "rrf_score": 0.011111111111111112,
+          "dense_rank": 30,
+          "dense_score": 0.516246,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2857291383238557,
+          "doc_id": "DOC-981331FE1C",
+          "section": "四、问题与不足（对照评估表逐条）",
+          "score": 0.2857
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G03-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 23,
+          "bm25_score": 17.630286,
+          "rerank_score": 0.2834170123042491,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "三、KPI 复算（可加法验证）",
+          "score": 0.2834
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C50-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 26,
+          "bm25_score": 15.873331,
+          "rerank_score": 0.2782895256132992,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 50：限位开关不复位",
+          "score": 0.2783
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G05-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": 17,
+          "dense_score": 0.544566,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2771488554955729,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "四、伺服驱动器",
+          "score": 0.2771
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C03-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": 18,
+          "dense_score": 0.540249,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.27447000346427086,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 3：三相电流不平衡",
+          "score": 0.2745
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G01-A00",
+          "rrf_score": 0.010309278350515464,
+          "dense_rank": 37,
+          "dense_score": 0.499142,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2733811786445888,
+          "doc_id": "DOC-981331FE1C",
+          "section": "一、演练概况",
+          "score": 0.2734
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C21-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": 22,
+          "dense_score": 0.530781,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2654200348588925,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 21：伺服使能即报过流",
+          "score": 0.2654
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G00-A00",
+          "rrf_score": 0.010752688172043012,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 33,
+          "bm25_score": 12.69083,
+          "rerank_score": 0.2588191658073401,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "文档概述",
+          "score": 0.2588
+        },
+        {
+          "chunk_id": "DOC-A7CFEC2EEE-G02-A00",
+          "rrf_score": 0.010638297872340425,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 34,
+          "bm25_score": 12.394824,
+          "rerank_score": 0.25742360415096854,
+          "doc_id": "DOC-A7CFEC2EEE",
+          "section": "第二条 范围",
+          "score": 0.2574
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C06-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": 26,
+          "dense_score": 0.522523,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.25726131217029347,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 6：绕组绝缘电阻偏低",
+          "score": 0.2573
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G02-A00",
+          "rrf_score": 0.010526315789473684,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 35,
+          "bm25_score": 12.284953,
+          "rerank_score": 0.2560574227399943,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "二、库存管理规则",
+          "score": 0.2561
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C01-A00",
+          "rrf_score": 0.010416666666666666,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 36,
+          "bm25_score": 12.050563,
+          "rerank_score": 0.24982001610163349,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 1：电机启动即跳闸",
+          "score": 0.2498
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C29-A00",
+          "rrf_score": 0.010869565217391304,
+          "dense_rank": 32,
+          "dense_score": 0.51526,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.20989769565217392,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 29：再生电阻过热烧毁",
+          "score": 0.2099
+        },
+        {
+          "chunk_id": "DOC-7361402400-G04-A00",
+          "rrf_score": 0.01098901098901099,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 31,
+          "bm25_score": 13.966216,
+          "rerank_score": 0.17108833111994853,
+          "doc_id": "DOC-7361402400",
+          "section": "第 4 课时：点检实务与故障上报（45 分钟）",
+          "score": 0.1711
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 49.13,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 154.85,
+      "rerank": 49.58,
+      "total": 204.44
+    },
+    "embed_tokens": 32,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "",
+  "causes": [
+    {
+      "candidate": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-DRV-VFD-G120-5K5",
+      "name": "待ERP校验"
+    },
+    {
+      "part_no": "SP-MECH-BEARING-6208",
+      "name": "待ERP校验"
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "查变频器载波频率设置是否过高",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "核对电机是否配置绝缘轴承或轴接地电刷",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "检查电机电缆屏蔽层是否两端可靠接地",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "示波器/轴电压表测轴电压。",
+      "requires_certificate": "高压电工证"
+    }
+  ],
+  "fault_type": "变频电机轴电流电蚀轴承",
+  "primary_section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+  "system": "电机故障",
+  "confidence_detail": {
+    "score": 0.2623,
+    "components": {
+      "retrieval": 0.499,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75
+    },
+    "penalty": 0.2,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "ACC-DIAG-08-1795779861",
+    "session_id": "ACC-DIAG-08-1795779861",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "电机故障",
+      "fault_type": "变频电机轴电流电蚀轴承",
+      "fault_code": "",
+      "root_cause": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+      "root_cause_candidates": [
+        {
+          "candidate": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+          "status": "待现场补充验证",
+          "support": "历史案例（不可直接认定为当前故障）"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.2623,
+    "confidence_basis": {
+      "retrieval": 0.499,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75,
+      "penalty": 0.2,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+        "evidence_type": "HISTORICAL_CASE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-9FCF1862D9-C08-A00",
+        "snippet": "【案例 8：变频电机轴承频繁损坏（电蚀）】\n来源：故障库/50个故障案例库.md\n故障现象：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板纹\"暗色条纹。\n根本原因：变频器共模电压产生轴电流，放电电蚀轴承滚道。\n处理方案：非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。\n预防措施：变频电机采购规范中明",
+        "match_rate": 0.555
+      },
+      {
+        "source": "保养计划/年度保养计划.md",
+        "section": "四、预防性更换周期表",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-29DFEF4458-G04-A01",
+        "snippet": "电伴热带 | 3 年 | 绝缘 <1MΩ、局部不热 | 视损坏 |\n| 13 | 密封圈/干燥剂（室外箱、接线盒） | 1 年 | 秋检统一更换 | 全量 |\n| 14 | 防雷模块（SPD） | 雷击后即换 / 5 年 | 灰色窗口指示 | 按指示 |\n| 15 | 绝缘手套等安全工器具 | 按试验周期 | 绝缘手套 6 个月耐压试验不合格即换 | 按试验",
+        "match_rate": 0.256
+      },
+      {
+        "source": "点检标准/日点检表.md",
+        "section": "二、电机（三相异步电机 / 变频电机）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-5BF9595D20-G03-A00",
+        "snippet": "【二、电机（三相异步电机 / 变频电机）】\n来源：点检标准/日点检表.md\n## 二、电机（三相异步电机 / 变频电机）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 运行电流 | 三相运行电流 | ≤ 铭牌额定电流；三相不平衡度 ≤10% | 钳形电流表分别测 ",
+        "match_rate": 0.245
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:23",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:23",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:23",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:23",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:23",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "查变频器载波频率设置是否过高",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "核对电机是否配置绝缘轴承或轴接地电刷",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "检查电机电缆屏蔽层是否两端可靠接地",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "示波器/轴电压表测轴电压。",
+        "requires_certificate": "高压电工证"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-DRV-VFD-G120-5K5",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      },
+      {
+        "part_no": "SP-MECH-BEARING-6208",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.0,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  }
+}

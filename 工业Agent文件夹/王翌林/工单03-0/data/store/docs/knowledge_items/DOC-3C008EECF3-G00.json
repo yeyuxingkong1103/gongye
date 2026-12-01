@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-3C008EECF3-G00",
+  "doc_id": "DOC-3C008EECF3",
+  "source": "台账与票样/设备台账示例.md",
+  "section": "文档概述",
+  "doc_type": "reference",
+  "category": "台账与票样",
+  "system": "通用",
+  "title": "文档概述",
+  "content": "# 设备台账（示例）\n\n> **用途**：演示《电气设备管理制度汇编》第一章第四条台账字段的填写口径，配套《设备台账管理制度》使用。\n> **数据性质**：**示例数据（虚构）**，型号、日期、编号仅作演示；使用时替换为本厂设备实际。\n> **编码规则**：设备编号按\"区域-产线-类型-序号\"编码（示例：EJ2-A01-M-003 = 二车间-A01 主输送线-电机-3#，与制度第一章第四条一致）。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电机"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-3C008EECF3-G00"
+}

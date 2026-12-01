@@ -1,0 +1,29 @@
+{
+  "item_id": "DOC-133C59E2B4-G03",
+  "doc_id": "DOC-133C59E2B4",
+  "source": "点检标准/周点检表.md",
+  "section": "周点检轮换说明",
+  "doc_type": "reference",
+  "category": "点检标准",
+  "system": "通用",
+  "title": "周点检轮换说明",
+  "content": "## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每月全量覆盖一轮；雨季（6～8 月）增加配电室电缆沟湿度检查。\n2. **端子紧固**重点覆盖上周出现过高热（红外温差 >10K）的回路。\n3. 测试仪器（兆欧表、接地电阻仪、测温枪）每月自检一次，兆欧表开路试验指针/读数应达 ∞。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "端子",
+    "电缆"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-133C59E2B4-G03"
+}

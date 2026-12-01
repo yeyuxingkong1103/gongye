@@ -1,0 +1,1473 @@
+{
+  "session_id": "ACC-DIAG-18-1795780591",
+  "raw_query": "编码器报警，插头进切削液",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "编码器报警，插头进切削液 编码器断线/通讯错误（插头腐蚀） 伺服飞车（反馈丢失/编码器电池失效） 增量编码器丢脉冲（干扰/联轴器打滑） A.810 —",
+  "evidence": [
+    {
+      "chunk_id": "DOC-9FCF1862D9-C25-A00",
+      "doc_id": "DOC-9FCF1862D9",
+      "doc_path": "故障库/50个故障案例库.md",
+      "section": "案例 25：编码器报警",
+      "text": "【案例 25：编码器报警】\n来源：故障库/50个故障案例库.md\n故障现象：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n根本原因：编码器插头被切削液渗入腐蚀，针脚接触不良。\n处理方案：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n预防措施：插头密封纳入点检；编码器线独立金属管敷设。\n排查步骤：检查电机端编码器插头是否松动、进油进水氧化；测编码器电缆通断与屏蔽；检查编码器线是否与动力线同槽敷设；用备用线临时跨接验证；交换同型号电机编码器定位坏件。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n- **排查步骤**：①检查电机端编码器插头是否松动、进油进水氧化；②测编码器电缆通断与屏蔽；③检查编码器线是否与动力线同槽敷设；④用备用线临时跨接验证；⑤交换同型号电机编码器定位坏件。\n- **根本原因**：编码器插头被切削液渗入腐蚀，针脚接触不良。\n- **处理方案**：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n- **预防措施**：插头密封纳入点检；编码器线独立金属管敷设。",
+      "fault_codes": [
+        "A.810"
+      ],
+      "components": [
+        "伺服",
+        "电机",
+        "编码器",
+        "电缆"
+      ],
+      "spares": [
+        "SP-SEN-ENC-E6B2-CWZ6C"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "A.810",
+      "level": "chunk",
+      "score": 1.8447,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-5BF9595D20-G05-A00",
+      "doc_id": "DOC-5BF9595D20",
+      "doc_path": "点检标准/日点检表.md",
+      "section": "四、伺服驱动器",
+      "text": "【四、伺服驱动器】\n来源：点检标准/日点检表.md\n## 四、伺服驱动器\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 驱动器状态显示 | 面板数码管 / 状态灯 | 无报警代码（如 OC/OV/OL/编码器类代码均不出现），待机显示正常 | 目视（柜门观察窗） |\n| 2 | 负载率 | 运行负载率（转矩百分比） | 稳态 ≤60%，瞬时峰值 ≤80% | HMI / 驱动器面板查看 |\n| 3 | 温度与通风 | 驱动器散热器、风扇 | 散热器 ≤70℃（手感不超过 3 秒为异常）；风扇运转无异响 | 测温枪 / 听诊 |\n| 4 | 动力与反馈电缆 | U/V/W 动力线、编码器线外观 | 无破损、无油污浸泡、插头无松动脱出 | 目视（重点拖链入口处） |\n| 5 | 运行声音与平稳性 | 电机运转平稳性 | 无啸叫、无低速爬行抖动、无周期性冲击声 | 听声 + 观察运行画面 |\n| 6 | 再生单元 | 制动电阻温度 | 无变色、无焦味，表面 ≤150℃（点检以不变色、无异味为判据） | 目视 + 嗅辨 |",
+      "fault_codes": [
+        "OC",
+        "OV"
+      ],
+      "components": [
+        "伺服驱动器",
+        "伺服",
+        "电机",
+        "编码器",
+        "电缆"
+      ],
+      "spares": [
+        "SP-DRV-SERVO-MRJE40A",
+        "SP-SEN-ENC-E6B2-CWZ6C"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "OC",
+      "level": "chunk",
+      "score": 1.043,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-EFDA381EA5-G01-A02",
+      "doc_id": "DOC-EFDA381EA5",
+      "doc_path": "备件管理/备件安全库存表.md",
+      "section": "一、备件安全库存总表（27 项）",
+      "text": "B |\n| 20 | 三相异步电机 | YE3-132M-4 7.5kW B35 | 皖南电机 | 台 | 1 | 1 | 30 | 电机厂直购 | A |\n| 21 | 柜顶轴流风扇 | 380V Φ120 带滤网整套 | 通用 | 套 | 6 | 3 | 7 | 柜体配套商 | C |\n| 22 | 熔断器+熔芯 | RT16-32A 底座 + 32A 熔芯 | 国标 | 套 | 10 | 4 | 7 | 电气商行 | C |\n| 23 | PROFIBUS 总线接头 | 6ES7 972-0BB41-0XA0 带编程口 | 西门子 | 个 | 4 | 2 | 14 | 西门子授权代理 | B |\n| 24 | 工业交换机 | SCALANCE XB008（8 口） | 西门子 | 台 | 1 | 1 | 21 | 西门子授权代理 | B |\n| 25 | 拖链动力电缆 | 4G2.5 PUR 高柔性 | 通用 | 米 | 100 | 50 | 10 | 电缆厂直购 | B |\n| 26 | 屏蔽控制电缆 | RVVP 2×0.75 | 通用 | 米 | 200 | 100 | 7 | 电缆厂直购 | C |\n| 27 | CPU 锂电池（S7-300 用） | 6ES7971-0BA00 | 西门子 | 只 | 3 | 1 | 14 | 西门子授权代理 | C |\n\n> **型号口径说明**：\n> 1. **编码器（第 15 项）**：倍加福（P+F）产品系列中 FVM58N 为**增量型**、PVM58N 为单圈绝对值型、AVM58N 为**多圈绝对值型**。本项用于定位轴的多圈位置保持（掉电后多圈数据依赖电池维持，见故障库案例 26/44），故按多圈绝对值型 AVM58N 系列选型；订货号以当期选型样本为准（本表为示例数据）。\n> 2. **CPU 锂电池（第 27 项）**：6ES7971-0BA00 用于全厂早期产线仍在服役的 **S7-300 系列 CPU**（见《台账与票样/设备台账示例》EJ2-C01-P-004）。",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "断路器",
+        "熔断器",
+        "热继电器",
+        "变频器",
+        "伺服驱动器",
+        "伺服",
+        "电机",
+        "编码器",
+        "PLC",
+        "传感器",
+        "电缆",
+        "轴承",
+        "开关电源",
+        "光幕",
+        "交换机"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7",
+        "SP-LV-MCCB-NSX100F",
+        "SP-LV-FUSE-RT16-32",
+        "SP-DRV-VFD-G120-5K5",
+        "SP-DRV-SERVO-MRJE40A",
+        "SP-SEN-ENC-E6B2-CWZ6C",
+        "SP-PLC-CPU-S71200-1214C",
+        "SP-MECH-BEARING-6208"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 0.7741,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": true,
+    "fault_code": "A.810",
+    "title": "编码器报警",
+    "causes": [
+      {
+        "name": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+        "status": "待检测确认",
+        "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警"
+      }
+    ],
+    "measures": [
+      {
+        "name": "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。",
+        "evidence": "案例 25：编码器报警"
+      }
+    ],
+    "spares": [
+      {
+        "part_no": "SP-SEN-ENC-E6B2-CWZ6C",
+        "name": "增量编码器",
+        "local_stock": 2
+      }
+    ],
+    "safety": [
+      {
+        "name": "LOTO 停送电与防坠落安全红线",
+        "evidence": "故障库/50个故障案例库.md 案例 25：编码器报警"
+      }
+    ],
+    "paths": [
+      [
+        "A.810",
+        "CAUSED_BY",
+        "编码器插头被切削液渗入腐蚀，针脚接触不良。"
+      ],
+      [
+        "A.810",
+        "CAUSED_BY",
+        "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+        "FIXED_BY",
+        "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。"
+      ]
+    ]
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.34,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:56:36",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "status": "待检测确认",
+      "support": "知识图谱"
+    }
+  ],
+  "confidence": 0.6944,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:56:36",
+  "rewrite": {
+    "original": "编码器报警，插头进切削液",
+    "normalized": "编码器报警，插头进切削液 编码器断线/通讯错误（插头腐蚀） 伺服飞车（反馈丢失/编码器电池失效） 增量编码器丢脉冲（干扰/联轴器打滑） A.810 —",
+    "matched_entries": [
+      {
+        "id": "JY-029",
+        "colloquial": "编码器报警、时好时坏",
+        "standard_term": "编码器断线/通讯错误（插头腐蚀）",
+        "fault_code": "A.810",
+        "component": "编码器电缆、插头、屏蔽",
+        "case_reference": "案例25",
+        "confidence": 0.95,
+        "matched_phrases": [
+          "编码器",
+          "报警"
+        ],
+        "score": 2.5
+      },
+      {
+        "id": "JY-030",
+        "colloquial": "伺服飞车",
+        "standard_term": "伺服飞车（反馈丢失/编码器电池失效）",
+        "fault_code": "—",
+        "component": "编码器电池、反馈线、软限位",
+        "case_reference": "案例26",
+        "confidence": 0.98,
+        "matched_phrases": [
+          "编码器"
+        ],
+        "score": 1.5
+      },
+      {
+        "id": "JY-047",
+        "colloquial": "编码器丢脉冲、越走越偏",
+        "standard_term": "增量编码器丢脉冲（干扰/联轴器打滑）",
+        "fault_code": "—",
+        "component": "编码器、屏蔽层、高速计数器",
+        "case_reference": "案例43",
+        "confidence": 0.93,
+        "matched_phrases": [
+          "编码器"
+        ],
+        "score": 1.5
+      }
+    ],
+    "codes": [],
+    "candidates": [
+      "A.810",
+      "—"
+    ],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "编码器报警，插头进切削液",
+    "rewrite": {
+      "original": "编码器报警，插头进切削液",
+      "normalized": "编码器报警，插头进切削液 编码器断线/通讯错误（插头腐蚀） 伺服飞车（反馈丢失/编码器电池失效） 增量编码器丢脉冲（干扰/联轴器打滑） A.810 —",
+      "matched_entries": [
+        {
+          "id": "JY-029",
+          "colloquial": "编码器报警、时好时坏",
+          "standard_term": "编码器断线/通讯错误（插头腐蚀）",
+          "fault_code": "A.810",
+          "component": "编码器电缆、插头、屏蔽",
+          "case_reference": "案例25",
+          "confidence": 0.95,
+          "matched_phrases": [
+            "编码器",
+            "报警"
+          ],
+          "score": 2.5
+        },
+        {
+          "id": "JY-030",
+          "colloquial": "伺服飞车",
+          "standard_term": "伺服飞车（反馈丢失/编码器电池失效）",
+          "fault_code": "—",
+          "component": "编码器电池、反馈线、软限位",
+          "case_reference": "案例26",
+          "confidence": 0.98,
+          "matched_phrases": [
+            "编码器"
+          ],
+          "score": 1.5
+        },
+        {
+          "id": "JY-047",
+          "colloquial": "编码器丢脉冲、越走越偏",
+          "standard_term": "增量编码器丢脉冲（干扰/联轴器打滑）",
+          "fault_code": "—",
+          "component": "编码器、屏蔽层、高速计数器",
+          "case_reference": "案例43",
+          "confidence": 0.93,
+          "matched_phrases": [
+            "编码器"
+          ],
+          "score": 1.5
+        }
+      ],
+      "codes": [],
+      "candidates": [
+        "A.810",
+        "—"
+      ],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-9FCF1862D9-C25-A00",
+        "doc_id": "DOC-9FCF1862D9",
+        "doc_path": "故障库/50个故障案例库.md",
+        "section": "案例 25：编码器报警",
+        "text": "【案例 25：编码器报警】\n来源：故障库/50个故障案例库.md\n故障现象：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n根本原因：编码器插头被切削液渗入腐蚀，针脚接触不良。\n处理方案：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n预防措施：插头密封纳入点检；编码器线独立金属管敷设。\n排查步骤：检查电机端编码器插头是否松动、进油进水氧化；测编码器电缆通断与屏蔽；检查编码器线是否与动力线同槽敷设；用备用线临时跨接验证；交换同型号电机编码器定位坏件。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n- **排查步骤**：①检查电机端编码器插头是否松动、进油进水氧化；②测编码器电缆通断与屏蔽；③检查编码器线是否与动力线同槽敷设；④用备用线临时跨接验证；⑤交换同型号电机编码器定位坏件。\n- **根本原因**：编码器插头被切削液渗入腐蚀，针脚接触不良。\n- **处理方案**：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n- **预防措施**：插头密封纳入点检；编码器线独立金属管敷设。",
+        "fault_codes": [
+          "A.810"
+        ],
+        "components": [
+          "伺服",
+          "电机",
+          "编码器",
+          "电缆"
+        ],
+        "spares": [
+          "SP-SEN-ENC-E6B2-CWZ6C"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "A.810",
+        "level": "chunk",
+        "score": 1.8447,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-5BF9595D20-G05-A00",
+        "doc_id": "DOC-5BF9595D20",
+        "doc_path": "点检标准/日点检表.md",
+        "section": "四、伺服驱动器",
+        "text": "【四、伺服驱动器】\n来源：点检标准/日点检表.md\n## 四、伺服驱动器\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 驱动器状态显示 | 面板数码管 / 状态灯 | 无报警代码（如 OC/OV/OL/编码器类代码均不出现），待机显示正常 | 目视（柜门观察窗） |\n| 2 | 负载率 | 运行负载率（转矩百分比） | 稳态 ≤60%，瞬时峰值 ≤80% | HMI / 驱动器面板查看 |\n| 3 | 温度与通风 | 驱动器散热器、风扇 | 散热器 ≤70℃（手感不超过 3 秒为异常）；风扇运转无异响 | 测温枪 / 听诊 |\n| 4 | 动力与反馈电缆 | U/V/W 动力线、编码器线外观 | 无破损、无油污浸泡、插头无松动脱出 | 目视（重点拖链入口处） |\n| 5 | 运行声音与平稳性 | 电机运转平稳性 | 无啸叫、无低速爬行抖动、无周期性冲击声 | 听声 + 观察运行画面 |\n| 6 | 再生单元 | 制动电阻温度 | 无变色、无焦味，表面 ≤150℃（点检以不变色、无异味为判据） | 目视 + 嗅辨 |",
+        "fault_codes": [
+          "OC",
+          "OV"
+        ],
+        "components": [
+          "伺服驱动器",
+          "伺服",
+          "电机",
+          "编码器",
+          "电缆"
+        ],
+        "spares": [
+          "SP-DRV-SERVO-MRJE40A",
+          "SP-SEN-ENC-E6B2-CWZ6C"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "OC",
+        "level": "chunk",
+        "score": 1.043,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-EFDA381EA5-G01-A02",
+        "doc_id": "DOC-EFDA381EA5",
+        "doc_path": "备件管理/备件安全库存表.md",
+        "section": "一、备件安全库存总表（27 项）",
+        "text": "B |\n| 20 | 三相异步电机 | YE3-132M-4 7.5kW B35 | 皖南电机 | 台 | 1 | 1 | 30 | 电机厂直购 | A |\n| 21 | 柜顶轴流风扇 | 380V Φ120 带滤网整套 | 通用 | 套 | 6 | 3 | 7 | 柜体配套商 | C |\n| 22 | 熔断器+熔芯 | RT16-32A 底座 + 32A 熔芯 | 国标 | 套 | 10 | 4 | 7 | 电气商行 | C |\n| 23 | PROFIBUS 总线接头 | 6ES7 972-0BB41-0XA0 带编程口 | 西门子 | 个 | 4 | 2 | 14 | 西门子授权代理 | B |\n| 24 | 工业交换机 | SCALANCE XB008（8 口） | 西门子 | 台 | 1 | 1 | 21 | 西门子授权代理 | B |\n| 25 | 拖链动力电缆 | 4G2.5 PUR 高柔性 | 通用 | 米 | 100 | 50 | 10 | 电缆厂直购 | B |\n| 26 | 屏蔽控制电缆 | RVVP 2×0.75 | 通用 | 米 | 200 | 100 | 7 | 电缆厂直购 | C |\n| 27 | CPU 锂电池（S7-300 用） | 6ES7971-0BA00 | 西门子 | 只 | 3 | 1 | 14 | 西门子授权代理 | C |\n\n> **型号口径说明**：\n> 1. **编码器（第 15 项）**：倍加福（P+F）产品系列中 FVM58N 为**增量型**、PVM58N 为单圈绝对值型、AVM58N 为**多圈绝对值型**。本项用于定位轴的多圈位置保持（掉电后多圈数据依赖电池维持，见故障库案例 26/44），故按多圈绝对值型 AVM58N 系列选型；订货号以当期选型样本为准（本表为示例数据）。\n> 2. **CPU 锂电池（第 27 项）**：6ES7971-0BA00 用于全厂早期产线仍在服役的 **S7-300 系列 CPU**（见《台账与票样/设备台账示例》EJ2-C01-P-004）。",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "断路器",
+          "熔断器",
+          "热继电器",
+          "变频器",
+          "伺服驱动器",
+          "伺服",
+          "电机",
+          "编码器",
+          "PLC",
+          "传感器",
+          "电缆",
+          "轴承",
+          "开关电源",
+          "光幕",
+          "交换机"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7",
+          "SP-LV-MCCB-NSX100F",
+          "SP-LV-FUSE-RT16-32",
+          "SP-DRV-VFD-G120-5K5",
+          "SP-DRV-SERVO-MRJE40A",
+          "SP-SEN-ENC-E6B2-CWZ6C",
+          "SP-PLC-CPU-S71200-1214C",
+          "SP-MECH-BEARING-6208"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 0.7741,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 61,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C25-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 25：编码器报警",
+          "text": "【案例 25：编码器报警】\n来源：故障库/50个故障案例库.md\n故障现象：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n根本原因：编码器插头被切削液渗入腐蚀，针脚接触不良。\n处理方案：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n预防措施：插头密封纳入点检；编码器线独立金属管敷设。\n排查步骤：检查电机端编码器插头是否松动、进油进水氧化；测编码器电缆通断与屏蔽；检查编码器线是否与动力线同槽敷设；用备用线临时跨接验证；交换同型号电机编码器定位坏件。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n- **排查步骤**：①检查电机端编码器插头是否松动、进油进水氧化；②测编码器电缆通断与屏蔽；③检查编码器线是否与动力线同槽敷设；④用备用线临时跨接验证；⑤交换同型号电机编码器定位坏件。\n- **根本原因**：编码器插头被切削液渗入腐蚀，针脚接触不良。\n- **处理方案**：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n- **预防措施**：插头密封纳入点检；编码器线独立金属管敷设。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C25",
+          "category": "伺服系统故障",
+          "fault_codes": [
+            "A.810"
+          ],
+          "components": [
+            "伺服",
+            "电机",
+            "编码器",
+            "电缆"
+          ],
+          "spares": [
+            "SP-SEN-ENC-E6B2-CWZ6C"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "A.810",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.679066
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "text": "【案例 26：伺服飞车】\n来源：故障库/50个故障案例库.md\n故障现象：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n根本原因：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n处理方案：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n预防措施：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。\n排查步骤：检查编码器电池与绝对位置数据有效性；检查反馈线焊点与屏蔽；核对驱动器与电机相序/代码匹配；检查速度/转矩给定模拟量线路有无窜入干扰；检查接地系统。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n- **处理方案**：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n- **预防措施**：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C26",
+          "category": "伺服系统故障",
+          "fault_codes": [],
+          "components": [
+            "电机",
+            "编码器"
+          ],
+          "spares": [
+            "SP-SEN-ENC-E6B2-CWZ6C"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "电机",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.612245
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C43-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 43：增量编码器丢脉冲",
+          "text": "【案例 43：增量编码器丢脉冲】\n来源：故障库/50个故障案例库.md\n故障现象：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n根本原因：干扰毛刺被高速计数器计入，多计脉冲造成累计误差。\n处理方案：编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。\n预防措施：编码器电缆与动力电缆分离敷设；供电纹波 <5%；每月做定位精度比对。\n排查步骤：示波器看 A/B/Z 波形幅值（应 ≈24V 方波）与 90° 相位差；检查屏蔽层接地与干扰源；检查编码器联轴器/胀紧套是否打滑；核对高速计数器滤波/抗干扰设置；测编码器供电纹波。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n- **排查步骤**：①示波器看 A/B/Z 波形幅值（应 ≈24V 方波）与 90° 相位差；②检查屏蔽层接地与干扰源；③检查编码器联轴器/胀紧套是否打滑；④核对高速计数器滤波/抗干扰设置；⑤测编码器供电纹波。\n- **根本原因**：干扰毛刺被高速计数器计入，多计脉冲造成累计误差。\n- **处理方案**：编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。\n- **预防措施**：编码器电缆与动力电缆分离敷设；供电纹波 <5%；每月做定位精度比对。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C43",
+          "category": "传感器故障",
+          "fault_codes": [],
+          "components": [
+            "编码器",
+            "电缆"
+          ],
+          "spares": [
+            "SP-SEN-ENC-E6B2-CWZ6C"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "编码器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.575768
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C25-A00",
+          "score": 140.214741,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 25：编码器报警",
+          "text": "【案例 25：编码器报警】\n来源：故障库/50个故障案例库.md\n故障现象：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n根本原因：编码器插头被切削液渗入腐蚀，针脚接触不良。\n处理方案：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n预防措施：插头密封纳入点检；编码器线独立金属管敷设。\n排查步骤：检查电机端编码器插头是否松动、进油进水氧化；测编码器电缆",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C25-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 25：编码器报警",
+            "text": "【案例 25：编码器报警】\n来源：故障库/50个故障案例库.md\n故障现象：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n根本原因：编码器插头被切削液渗入腐蚀，针脚接触不良。\n处理方案：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n预防措施：插头密封纳入点检；编码器线独立金属管敷设。\n排查步骤：检查电机端编码器插头是否松动、进油进水氧化；测编码器电缆通断与屏蔽；检查编码器线是否与动力线同槽敷设；用备用线临时跨接验证；交换同型号电机编码器定位坏件。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n- **排查步骤**：①检查电机端编码器插头是否松动、进油进水氧化；②测编码器电缆通断与屏蔽；③检查编码器线是否与动力线同槽敷设；④用备用线临时跨接验证；⑤交换同型号电机编码器定位坏件。\n- **根本原因**：编码器插头被切削液渗入腐蚀，针脚接触不良。\n- **处理方案**：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n- **预防措施**：插头密封纳入点检；编码器线独立金属管敷设。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C25",
+            "category": "伺服系统故障",
+            "fault_codes": [
+              "A.810"
+            ],
+            "components": [
+              "伺服",
+              "电机",
+              "编码器",
+              "电缆"
+            ],
+            "spares": [
+              "SP-SEN-ENC-E6B2-CWZ6C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "A.810",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "score": 98.77361,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "text": "【案例 26：伺服飞车】\n来源：故障库/50个故障案例库.md\n故障现象：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n根本原因：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n处理方案：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n预防措施：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。\n排查步骤：检查编码器电池与绝对",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C26-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 26：伺服飞车",
+            "text": "【案例 26：伺服飞车】\n来源：故障库/50个故障案例库.md\n故障现象：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n根本原因：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n处理方案：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n预防措施：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。\n排查步骤：检查编码器电池与绝对位置数据有效性；检查反馈线焊点与屏蔽；核对驱动器与电机相序/代码匹配；检查速度/转矩给定模拟量线路有无窜入干扰；检查接地系统。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n- **处理方案**：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n- **预防措施**：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C26",
+            "category": "伺服系统故障",
+            "fault_codes": [],
+            "components": [
+              "电机",
+              "编码器"
+            ],
+            "spares": [
+              "SP-SEN-ENC-E6B2-CWZ6C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "电机",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C43-A00",
+          "score": 98.19151,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 43：增量编码器丢脉冲",
+          "text": "【案例 43：增量编码器丢脉冲】\n来源：故障库/50个故障案例库.md\n故障现象：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n根本原因：干扰毛刺被高速计数器计入，多计脉冲造成累计误差。\n处理方案：编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。\n预防措施：编码器电缆与动力电缆分离敷设；供电纹波 <5%；每月做定位精度比对。\n排查步骤：示波器看 A/B/Z 波形幅值（应 ≈",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C43-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 43：增量编码器丢脉冲",
+            "text": "【案例 43：增量编码器丢脉冲】\n来源：故障库/50个故障案例库.md\n故障现象：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n根本原因：干扰毛刺被高速计数器计入，多计脉冲造成累计误差。\n处理方案：编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。\n预防措施：编码器电缆与动力电缆分离敷设；供电纹波 <5%；每月做定位精度比对。\n排查步骤：示波器看 A/B/Z 波形幅值（应 ≈24V 方波）与 90° 相位差；检查屏蔽层接地与干扰源；检查编码器联轴器/胀紧套是否打滑；核对高速计数器滤波/抗干扰设置；测编码器供电纹波。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n- **排查步骤**：①示波器看 A/B/Z 波形幅值（应 ≈24V 方波）与 90° 相位差；②检查屏蔽层接地与干扰源；③检查编码器联轴器/胀紧套是否打滑；④核对高速计数器滤波/抗干扰设置；⑤测编码器供电纹波。\n- **根本原因**：干扰毛刺被高速计数器计入，多计脉冲造成累计误差。\n- **处理方案**：编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。\n- **预防措施**：编码器电缆与动力电缆分离敷设；供电纹波 <5%；每月做定位精度比对。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C43",
+            "category": "传感器故障",
+            "fault_codes": [],
+            "components": [
+              "编码器",
+              "电缆"
+            ],
+            "spares": [
+              "SP-SEN-ENC-E6B2-CWZ6C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "编码器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C25-A00",
+          "rrf_score": 0.03278688524590164,
+          "dense_rank": 1,
+          "dense_score": 0.679066,
+          "bm25_rank": 1,
+          "bm25_score": 140.214741,
+          "rerank_score": 1.8447170428571429,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 25：编码器报警",
+          "score": 1.8447
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C43-A00",
+          "rrf_score": 0.031746031746031744,
+          "dense_rank": 3,
+          "dense_score": 0.575768,
+          "bm25_rank": 3,
+          "bm25_score": 98.19151,
+          "rerank_score": 1.0968335499845026,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 43：增量编码器丢脉冲",
+          "score": 1.0968
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "rrf_score": 0.03225806451612903,
+          "dense_rank": 2,
+          "dense_score": 0.612245,
+          "bm25_rank": 2,
+          "bm25_score": 98.77361,
+          "rerank_score": 1.0942346090875543,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "score": 1.0942
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C44-A00",
+          "rrf_score": 0.03125,
+          "dense_rank": 4,
+          "dense_score": 0.558214,
+          "bm25_rank": 4,
+          "bm25_score": 93.865644,
+          "rerank_score": 1.0881488626829154,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 44：绝对值编码器数据跳变",
+          "score": 1.0881
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G05-A00",
+          "rrf_score": 0.029273504273504274,
+          "dense_rank": 12,
+          "dense_score": 0.513377,
+          "bm25_rank": 5,
+          "bm25_score": 66.385695,
+          "rerank_score": 1.0429927741275322,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "四、伺服驱动器",
+          "score": 1.043
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G06-A00",
+          "rrf_score": 0.015151515151515152,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 6,
+          "bm25_score": 64.027227,
+          "rerank_score": 0.8080152475314003,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "五、传感器（接近/光电/编码器/过程仪表）",
+          "score": 0.808
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C27-A00",
+          "rrf_score": 0.029211087420042643,
+          "dense_rank": 10,
+          "dense_score": 0.513697,
+          "bm25_rank": 7,
+          "bm25_score": 61.314185,
+          "rerank_score": 0.7994537220645785,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 27：定位精度超差",
+          "score": 0.7995
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G01-A02",
+          "rrf_score": 0.027313266443701224,
+          "dense_rank": 18,
+          "dense_score": 0.498922,
+          "bm25_rank": 9,
+          "bm25_score": 45.244442,
+          "rerank_score": 0.7740840561532133,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.7741
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G04-A00",
+          "rrf_score": 0.014285714285714285,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 10,
+          "bm25_score": 43.575527,
+          "rerank_score": 0.6307416049954733,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "四、预防性更换周期表",
+          "score": 0.6307
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C41-A00",
+          "rrf_score": 0.0253441802252816,
+          "dense_rank": 8,
+          "dense_score": 0.515087,
+          "bm25_rank": 34,
+          "bm25_score": 6.802035,
+          "rerank_score": 0.574228945648431,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 41：接近开关误动作",
+          "score": 0.5742
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C50-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 24,
+          "bm25_score": 9.574912,
+          "rerank_score": 0.5363886232473151,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 50：限位开关不复位",
+          "score": 0.5364
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C21-A00",
+          "rrf_score": 0.026021080368906456,
+          "dense_rank": 6,
+          "dense_score": 0.542166,
+          "bm25_rank": 32,
+          "bm25_score": 6.957879,
+          "rerank_score": 0.4892140656703594,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 21：伺服使能即报过流",
+          "score": 0.4892
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C11-A00",
+          "rrf_score": 0.022809278350515466,
+          "dense_rank": 20,
+          "dense_score": 0.498012,
+          "bm25_rank": 37,
+          "bm25_score": 6.368803,
+          "rerank_score": 0.44340698104598936,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 11：CPU 报 SF/ERR 红灯停机",
+          "score": 0.4434
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G08-A00",
+          "rrf_score": 0.022108843537414963,
+          "dense_rank": 24,
+          "dense_score": 0.494515,
+          "bm25_rank": 38,
+          "bm25_score": 5.966788,
+          "rerank_score": 0.4343371263261633,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+          "score": 0.4343
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C14-A00",
+          "rrf_score": 0.027417840375586856,
+          "dense_rank": 11,
+          "dense_score": 0.513427,
+          "bm25_rank": 15,
+          "bm25_score": 14.51773,
+          "rerank_score": 0.41151170258215963,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 14：PLC 掉电后数据丢失",
+          "score": 0.4115
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C23-A00",
+          "rrf_score": 0.02674825174825175,
+          "dense_rank": 5,
+          "dense_score": 0.551597,
+          "bm25_rank": 28,
+          "bm25_score": 8.395722,
+          "rerank_score": 0.4090682213286713,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 23：伺服报欠压",
+          "score": 0.4091
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C24-A00",
+          "rrf_score": 0.026992753623188405,
+          "dense_rank": 9,
+          "dense_score": 0.51427,
+          "bm25_rank": 20,
+          "bm25_score": 10.983401,
+          "rerank_score": 0.4064520942028986,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 24：伺服过载/过热",
+          "score": 0.4065
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C31-A00",
+          "rrf_score": 0.025278219395866455,
+          "dense_rank": 14,
+          "dense_score": 0.505523,
+          "bm25_rank": 25,
+          "bm25_score": 8.740584,
+          "rerank_score": 0.38422272662957074,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 31：PROFIBUS 从站周期性掉站",
+          "score": 0.3842
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C28-A00",
+          "rrf_score": 0.023859649122807018,
+          "dense_rank": 15,
+          "dense_score": 0.50418,
+          "bm25_rank": 35,
+          "bm25_score": 6.592576,
+          "rerank_score": 0.3667147192982456,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 28：伺服低速抖动异响",
+          "score": 0.3667
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C30-A00",
+          "rrf_score": 0.0238230289279637,
+          "dense_rank": 22,
+          "dense_score": 0.497468,
+          "bm25_rank": 26,
+          "bm25_score": 8.529908,
+          "rerank_score": 0.36526115292115713,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 30：使能即报过载且电机不转",
+          "score": 0.3653
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A00",
+          "rrf_score": 0.02368937482478273,
+          "dense_rank": 27,
+          "dense_score": 0.484683,
+          "bm25_rank": 22,
+          "bm25_score": 10.127467,
+          "rerank_score": 0.3617128228623493,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.3617
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C16-A00",
+          "rrf_score": 0.02247191011235955,
+          "dense_rank": 29,
+          "dense_score": 0.483718,
+          "bm25_rank": 29,
+          "bm25_score": 8.204293,
+          "rerank_score": 0.3467150033707865,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 16：PLC 扫描周期过长",
+          "score": 0.3467
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G05-A00",
+          "rrf_score": 0.0136986301369863,
+          "dense_rank": 13,
+          "dense_score": 0.512329,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.33440462284093353,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "五、预案与资源改进",
+          "score": 0.3344
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 21,
+          "bm25_score": 10.210763,
+          "rerank_score": 0.30301086523163834,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 0.303
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G06-A00",
+          "rrf_score": 0.011494252873563218,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 27,
+          "bm25_score": 8.437079,
+          "rerank_score": 0.29262346633849234,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.2 人身触电",
+          "score": 0.2926
+        },
+        {
+          "chunk_id": "DOC-3C008EECF3-G00-A00",
+          "rrf_score": 0.013513513513513514,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 14,
+          "bm25_score": 17.101382,
+          "rerank_score": 0.28066366151888333,
+          "doc_id": "DOC-3C008EECF3",
+          "section": "文档概述",
+          "score": 0.2807
+        },
+        {
+          "chunk_id": "DOC-A7CFEC2EEE-G04-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 18,
+          "bm25_score": 12.712424,
+          "rerank_score": 0.2722090530642749,
+          "doc_id": "DOC-A7CFEC2EEE",
+          "section": "第四条 台账内容",
+          "score": 0.2722
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C13-A00",
+          "rrf_score": 0.014925373134328358,
+          "dense_rank": 7,
+          "dense_score": 0.529607,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.261530602238806,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 13：PLC 数字量输入信号丢失",
+          "score": 0.2615
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G02-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 16,
+          "bm25_score": 14.458134,
+          "rerank_score": 0.2509583009591744,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "二、响应分级",
+          "score": 0.251
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G04-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 19,
+          "bm25_score": 12.473323,
+          "rerank_score": 0.24486236491653612,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "三、PLC 控制柜",
+          "score": 0.2449
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C45-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 23,
+          "bm25_score": 9.612629,
+          "rerank_score": 0.23741993697692965,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 45：温度显示异常",
+          "score": 0.2374
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G06-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": 16,
+          "dense_score": 0.503376,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23603271578947368,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "六、经验反馈",
+          "score": 0.236
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C08-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": 17,
+          "dense_score": 0.499756,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23340495844155845,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 8：变频电机轴承频繁损坏（电蚀）",
+          "score": 0.2334
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G03-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": 19,
+          "dense_score": 0.498275,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22917162974683541,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.2292
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G01-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": 23,
+          "dense_score": 0.495215,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22127020180722892,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "一、演练概况",
+          "score": 0.2213
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C18-A00",
+          "rrf_score": 0.011764705882352941,
+          "dense_rank": 25,
+          "dense_score": 0.490511,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.21710606176470587,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 18：输出公共端熔丝熔断整排失效",
+          "score": 0.2171
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C20-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": 26,
+          "dense_score": 0.487714,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.21501756511627906,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 20：变频器运行时 PLC 输入误动作",
+          "score": 0.215
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C33-A00",
+          "rrf_score": 0.011363636363636364,
+          "dense_rank": 28,
+          "dense_score": 0.484213,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.21126831363636364,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 33：Modbus RTU 通讯超时",
+          "score": 0.2113
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "rrf_score": 0.011111111111111112,
+          "dense_rank": 30,
+          "dense_score": 0.483442,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.20807185555555557,
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "score": 0.2081
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C34-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 17,
+          "bm25_score": 14.261387,
+          "rerank_score": 0.15844155844155847,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 34：上位机与 PLC 以太网丢包",
+          "score": 0.1584
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 59.34,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 169.58,
+      "rerank": 59.87,
+      "total": 229.46
+    },
+    "embed_tokens": 37,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "A.810",
+  "causes": [
+    {
+      "candidate": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "status": "待检测确认",
+      "support": "知识图谱"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-SEN-ENC-E6B2-CWZ6C",
+      "name": "增量编码器",
+      "local_stock": 2
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "检查电机端编码器插头是否松动、进油进水氧化",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "测编码器电缆通断与屏蔽",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "检查编码器线是否与动力线同槽敷设",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "用备用线临时跨接验证",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 6,
+      "is_safety_warning": false,
+      "action": "交换同型号电机编码器定位坏件。",
+      "requires_certificate": "高压电工证"
+    }
+  ],
+  "fault_type": "编码器断线/通讯错误（插头腐蚀）",
+  "primary_section": "案例 25：编码器报警",
+  "system": "伺服系统故障",
+  "confidence_detail": {
+    "score": 0.6944,
+    "components": {
+      "retrieval": 0.698,
+      "graph": 1.0,
+      "scada": 0.5,
+      "evidence_completeness": 1.0
+    },
+    "penalty": 0.1,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "ACC-DIAG-18-1795780591",
+    "session_id": "ACC-DIAG-18-1795780591",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "伺服系统故障",
+      "fault_type": "编码器断线/通讯错误（插头腐蚀）",
+      "fault_code": "A.810",
+      "root_cause": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "root_cause_candidates": [
+        {
+          "candidate": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+          "status": "待检测确认",
+          "support": "知识图谱"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.6944,
+    "confidence_basis": {
+      "retrieval": 0.698,
+      "graph": 1.0,
+      "scada": 0.5,
+      "evidence_completeness": 1.0,
+      "penalty": 0.1,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "section": "案例 25：编码器报警",
+        "evidence_type": "HISTORICAL_CASE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-9FCF1862D9-C25-A00",
+        "snippet": "【案例 25：编码器报警】\n来源：故障库/50个故障案例库.md\n故障现象：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n根本原因：编码器插头被切削液渗入腐蚀，针脚接触不良。\n处理方案：更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。\n预防措施：插头密封纳入点检；编码器线独立金属管敷设。\n排查步骤：检查电机端编码器",
+        "match_rate": 0.527
+      },
+      {
+        "source": "点检标准/日点检表.md",
+        "section": "四、伺服驱动器",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-5BF9595D20-G05-A00",
+        "snippet": "【四、伺服驱动器】\n来源：点检标准/日点检表.md\n## 四、伺服驱动器\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 驱动器状态显示 | 面板数码管 / 状态灯 | 无报警代码（如 OC/OV/OL/编码器类代码均不出现），待机显示正常 | 目视（柜门观察窗） ",
+        "match_rate": 0.298
+      },
+      {
+        "source": "备件管理/备件安全库存表.md",
+        "section": "一、备件安全库存总表（27 项）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-EFDA381EA5-G01-A02",
+        "snippet": "B |\n| 20 | 三相异步电机 | YE3-132M-4 7.5kW B35 | 皖南电机 | 台 | 1 | 1 | 30 | 电机厂直购 | A |\n| 21 | 柜顶轴流风扇 | 380V Φ120 带滤网整套 | 通用 | 套 | 6 | 3 | 7 | 柜体配套商 | C |\n| 22 | 熔断器+熔芯 | RT16-32A 底座 + 32A ",
+        "match_rate": 0.221
+      },
+      {
+        "source": "Neo4j知识图谱",
+        "section": "故障码 A.810",
+        "evidence_type": "GRAPH",
+        "data_status": "KNOWLEDGE",
+        "snippet": "A.810→CAUSED_BY→编码器插头被切削液渗入腐蚀，针脚接触不良。；A.810→CAUSED_BY→编码器插头被切削液渗入腐蚀，针脚接触不良。→FIXED_BY→更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:56:36",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:56:36",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:56:36",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:56:36",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:56:36",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "检查电机端编码器插头是否松动、进油进水氧化",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "测编码器电缆通断与屏蔽",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "检查编码器线是否与动力线同槽敷设",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "用备用线临时跨接验证",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 6,
+        "is_safety_warning": false,
+        "action": "交换同型号电机编码器定位坏件。",
+        "requires_certificate": "高压电工证"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-SEN-ENC-E6B2-CWZ6C",
+        "part_name": "增量编码器",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  }
+}

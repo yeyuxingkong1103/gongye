@@ -1,0 +1,37 @@
+{
+  "item_id": "DOC-9FCF1862D9-C34",
+  "doc_id": "DOC-9FCF1862D9",
+  "source": "故障库/50个故障案例库.md",
+  "section": "案例 34：上位机与 PLC 以太网丢包",
+  "doc_type": "fault_case",
+  "category": "工业通讯故障",
+  "system": "工业通讯故障",
+  "title": "上位机与 PLC 以太网丢包",
+  "content": "- **现象**：HMI 数据刷新偶尔卡顿、偶发通讯超时，但设备不停机。\n- **排查步骤**：①长时间 ping 统计丢包率与时延抖动；②读交换机端口错误计数（CRC/FCS 错误）；③检查光口收发光功率；④排查 IP 冲突（ping 空闲 IP 应无响应）；⑤用抓包工具统计广播流量占比。\n- **根本原因**：办公网电脑私接入生产交换机，广播流量挤占带宽。\n- **处理方案**：生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端口 shutdown。\n- **预防措施**：生产网络管理制度宣贯+端口安全策略；网络拓扑图归档。",
+  "phenomenon": "HMI 数据刷新偶尔卡顿、偶发通讯超时，但设备不停机。",
+  "inspection_steps": [
+    "长时间 ping 统计丢包率与时延抖动",
+    "读交换机端口错误计数（CRC/FCS 错误）",
+    "检查光口收发光功率",
+    "排查 IP 冲突（ping 空闲 IP 应无响应）",
+    "用抓包工具统计广播流量占比。"
+  ],
+  "root_cause": "办公网电脑私接入生产交换机，广播流量挤占带宽。",
+  "root_cause_candidates": [],
+  "solution": "生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端口 shutdown。",
+  "prevention": "生产网络管理制度宣贯+端口安全策略；网络拓扑图归档。",
+  "fault_codes": [],
+  "components": [
+    "交换机"
+  ],
+  "spares": [],
+  "safety": "必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。",
+  "confidence": 0.96,
+  "needs_review": true,
+  "missing_fields": [
+    "故障码",
+    "备件"
+  ],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-9FCF1862D9-C34"
+}

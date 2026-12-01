@@ -1,0 +1,29 @@
+{
+  "item_id": "DOC-981331FE1C-G01",
+  "doc_id": "DOC-981331FE1C",
+  "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+  "section": "一、演练概况",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "一、演练概况",
+  "content": "## 一、演练概况\n\n| 项目 | 内容 |\n|---|---|\n| 演练形式 | 现场实战（真机停电操作、模拟烟雾与故障判定卡件，不真烧电机） |\n| 演练场景 | 3# 输送线主驱动电机冒烟、焦味并跳闸，确认绕组烧毁，紧急更换 |\n| 参演人数 | 13 人（分组与《电机烧毁应急演练方案》一致） |\n| 总历时 | 115 min（14:00—15:55，16:00 起复盘会另计） |\n| MTTR | **100 min**（发现 14:05 → 三级验收合格 15:45，构成见表二） |\n| 演练结论 | ☑ 成功（得分 **96** 分，≥90 分判成功） |",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电机",
+    "绕组"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-981331FE1C-G01"
+}

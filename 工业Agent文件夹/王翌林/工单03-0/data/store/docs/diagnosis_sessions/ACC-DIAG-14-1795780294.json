@@ -1,0 +1,1341 @@
+{
+  "session_id": "ACC-DIAG-14-1795780294",
+  "raw_query": "停电后配方没了，PLC掉电数据丢失",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "停电后配方没了，PLC掉电数据丢失 PLC掉电保持数据丢失（CPU电池失效） PLC数字量输入信号丢失 —",
+  "evidence": [
+    {
+      "chunk_id": "DOC-9FCF1862D9-C14-A00",
+      "doc_id": "DOC-9FCF1862D9",
+      "doc_path": "故障库/50个故障案例库.md",
+      "section": "案例 14：PLC 掉电后数据丢失",
+      "text": "【案例 14：PLC 掉电后数据丢失】\n来源：故障库/50个故障案例库.md\n故障现象：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n根本原因：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n处理方案：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n预防措施：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。\n排查步骤：检查 CPU 电池状态位/告警历史；上电状态测电池电压（<2.8V 判失效）；核对停电时长是否超出电容+电池保持能力；比对最近程序与数据备份时间。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n- **排查步骤**：①检查 CPU 电池状态位/告警历史；②上电状态测电池电压（<2.8V 判失效）；③核对停电时长是否超出电容+电池保持能力；④比对最近程序与数据备份时间。\n- **根本原因**：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n- **处理方案**：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n- **预防措施**：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。",
+      "fault_codes": [],
+      "components": [
+        "PLC"
+      ],
+      "spares": [
+        "SP-PLC-CPU-S71200-1214C"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "PLC",
+      "level": "chunk",
+      "score": 1.914,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-C164DA31E3-G08-A00",
+      "doc_id": "DOC-C164DA31E3",
+      "doc_path": "应急演练/电气设备应急预案.md",
+      "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+      "text": "【4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）】\n来源：应急演练/电气设备应急预案.md\n### 4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）\n\n① 判级：确认停机范围与设备是否处于危险状态；② 诊断：编程软件读诊断缓冲区，定位首故障；③ 处置：电源类故障更换开关电源/恢复供电，模块类故障按备件清单更换；④ 数据：涉及掉电数据丢失的，从最近备份恢复（备份口径见故障库案例 14 预防措施）；⑤ 复位试车：确认报警消除后按程序恢复，严禁强行复位带故障运行。",
+      "fault_codes": [],
+      "components": [
+        "PLC",
+        "开关电源"
+      ],
+      "spares": [
+        "SP-PLC-CPU-S71200-1214C"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "PLC",
+      "level": "chunk",
+      "score": 1.1958,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-E85C6A7048-G02-A00",
+      "doc_id": "DOC-E85C6A7048",
+      "doc_path": "台账与票样/MTTR与MTBF月度统计示例.md",
+      "section": "二、示例月度统计表（2025 年 8 月，示例）",
+      "text": "【二、示例月度统计表（2025 年 8 月，示例）】\n来源：台账与票样/MTTR与MTBF月度统计示例.md\n## 二、示例月度统计表（2025 年 8 月，示例）\n\n全厂在册运行设备 300 台/套；当月故障工单 13 张，无 30 天内同设备同故障再发。\n\n| 工单号 | 日期 | 设备 | 对应故障库案例 | 故障现象与处理 | 修复历时(h) |\n|---|---|---|---|---|---|\n| WX-2508-01 | 08-02 | EJ2-A01-M-003 3# 输送线电机 | 案例 04 | 轴承座 82℃ 超标，清除多余润滑脂并复测对中（延时构成见表下注\\*） | 6.33\\* |\n| WX-2508-02 | 08-05 | EJ2-C01-P-004 老线 PLC | 案例 14 | 电池失效致保持数据丢失，换电池并恢复备份 | 3.0 |\n| WX-2508-03 | 08-07 | 机加工线接近开关 | 案例 41 | 感应面铁屑误动作，清洁并调检测距离 | 0.5 |\n| WX-2508-04 | 08-09 | 3# 输送线 DP 从站 | 案例 31 | PROFIBUS 周期性掉站，重做 DP 头压接 | 2.5 |\n| WX-2508-05 | 08-12 | 变频器控制柜 | 案例 19 | 柜温过热，清洗滤网、更换 1 台柜顶风扇 | 1.0 |\n| WX-2508-06 | 08-14 | 包装线光电开关 | 案例 42 | 透镜积尘漏检，清洁并重标定灵敏度 | 0.5 |\n| WX-2508-07 | 08-18 | 装配单元伺服轴 | 案例 24 | 抱闸未全开致过载，调间隙 0.1～0.3mm | 2.0 |\n| WX-2508-08 | 08-21 | 车间交换机 | 案例 34 | 网络丢包，办公终端 VLAN 隔离 | 1.0 |\n| WX-2508-09 | 08-23 | 5# 风机电机 | 案例 02 | 缺相运行，更换接触器 LC1D18M7 | 1.5 |",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "变频器",
+        "伺服",
+        "电机",
+        "PLC",
+        "传感器",
+        "电缆",
+        "轴承",
+        "绕组",
+        "交换机",
+        "熔丝"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7",
+        "SP-DRV-VFD-G120-5K5",
+        "SP-PLC-CPU-S71200-1214C",
+        "SP-MECH-BEARING-6208"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 0.8061,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": false,
+    "causes": [],
+    "measures": [],
+    "spares": [],
+    "safety": [],
+    "paths": []
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.23,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:51:38",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "confidence": 0.2632,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:51:38",
+  "rewrite": {
+    "original": "停电后配方没了，PLC掉电数据丢失",
+    "normalized": "停电后配方没了，PLC掉电数据丢失 PLC掉电保持数据丢失（CPU电池失效） PLC数字量输入信号丢失 —",
+    "matched_entries": [
+      {
+        "id": "JY-018",
+        "colloquial": "停电后配方没了",
+        "standard_term": "PLC掉电保持数据丢失（CPU电池失效）",
+        "fault_code": "—",
+        "component": "CPU锂电池、保持性存储器",
+        "case_reference": "案例14",
+        "confidence": 0.96,
+        "matched_phrases": [
+          "停电后配方没了",
+          "掉电数据丢失",
+          "数据丢失",
+          "掉电"
+        ],
+        "score": 15.1
+      },
+      {
+        "id": "JY-017",
+        "colloquial": "限位到了PLC没反应",
+        "standard_term": "PLC数字量输入信号丢失",
+        "fault_code": "—",
+        "component": "输入模块、拖链电缆、传感器",
+        "case_reference": "案例13",
+        "confidence": 0.94,
+        "matched_phrases": [
+          "丢失"
+        ],
+        "score": 1.0
+      }
+    ],
+    "codes": [],
+    "candidates": [
+      "—"
+    ],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "停电后配方没了，PLC掉电数据丢失",
+    "rewrite": {
+      "original": "停电后配方没了，PLC掉电数据丢失",
+      "normalized": "停电后配方没了，PLC掉电数据丢失 PLC掉电保持数据丢失（CPU电池失效） PLC数字量输入信号丢失 —",
+      "matched_entries": [
+        {
+          "id": "JY-018",
+          "colloquial": "停电后配方没了",
+          "standard_term": "PLC掉电保持数据丢失（CPU电池失效）",
+          "fault_code": "—",
+          "component": "CPU锂电池、保持性存储器",
+          "case_reference": "案例14",
+          "confidence": 0.96,
+          "matched_phrases": [
+            "停电后配方没了",
+            "掉电数据丢失",
+            "数据丢失",
+            "掉电"
+          ],
+          "score": 15.1
+        },
+        {
+          "id": "JY-017",
+          "colloquial": "限位到了PLC没反应",
+          "standard_term": "PLC数字量输入信号丢失",
+          "fault_code": "—",
+          "component": "输入模块、拖链电缆、传感器",
+          "case_reference": "案例13",
+          "confidence": 0.94,
+          "matched_phrases": [
+            "丢失"
+          ],
+          "score": 1.0
+        }
+      ],
+      "codes": [],
+      "candidates": [
+        "—"
+      ],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-9FCF1862D9-C14-A00",
+        "doc_id": "DOC-9FCF1862D9",
+        "doc_path": "故障库/50个故障案例库.md",
+        "section": "案例 14：PLC 掉电后数据丢失",
+        "text": "【案例 14：PLC 掉电后数据丢失】\n来源：故障库/50个故障案例库.md\n故障现象：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n根本原因：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n处理方案：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n预防措施：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。\n排查步骤：检查 CPU 电池状态位/告警历史；上电状态测电池电压（<2.8V 判失效）；核对停电时长是否超出电容+电池保持能力；比对最近程序与数据备份时间。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n- **排查步骤**：①检查 CPU 电池状态位/告警历史；②上电状态测电池电压（<2.8V 判失效）；③核对停电时长是否超出电容+电池保持能力；④比对最近程序与数据备份时间。\n- **根本原因**：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n- **处理方案**：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n- **预防措施**：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。",
+        "fault_codes": [],
+        "components": [
+          "PLC"
+        ],
+        "spares": [
+          "SP-PLC-CPU-S71200-1214C"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "PLC",
+        "level": "chunk",
+        "score": 1.914,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-C164DA31E3-G08-A00",
+        "doc_id": "DOC-C164DA31E3",
+        "doc_path": "应急演练/电气设备应急预案.md",
+        "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+        "text": "【4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）】\n来源：应急演练/电气设备应急预案.md\n### 4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）\n\n① 判级：确认停机范围与设备是否处于危险状态；② 诊断：编程软件读诊断缓冲区，定位首故障；③ 处置：电源类故障更换开关电源/恢复供电，模块类故障按备件清单更换；④ 数据：涉及掉电数据丢失的，从最近备份恢复（备份口径见故障库案例 14 预防措施）；⑤ 复位试车：确认报警消除后按程序恢复，严禁强行复位带故障运行。",
+        "fault_codes": [],
+        "components": [
+          "PLC",
+          "开关电源"
+        ],
+        "spares": [
+          "SP-PLC-CPU-S71200-1214C"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "PLC",
+        "level": "chunk",
+        "score": 1.1958,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-E85C6A7048-G02-A00",
+        "doc_id": "DOC-E85C6A7048",
+        "doc_path": "台账与票样/MTTR与MTBF月度统计示例.md",
+        "section": "二、示例月度统计表（2025 年 8 月，示例）",
+        "text": "【二、示例月度统计表（2025 年 8 月，示例）】\n来源：台账与票样/MTTR与MTBF月度统计示例.md\n## 二、示例月度统计表（2025 年 8 月，示例）\n\n全厂在册运行设备 300 台/套；当月故障工单 13 张，无 30 天内同设备同故障再发。\n\n| 工单号 | 日期 | 设备 | 对应故障库案例 | 故障现象与处理 | 修复历时(h) |\n|---|---|---|---|---|---|\n| WX-2508-01 | 08-02 | EJ2-A01-M-003 3# 输送线电机 | 案例 04 | 轴承座 82℃ 超标，清除多余润滑脂并复测对中（延时构成见表下注\\*） | 6.33\\* |\n| WX-2508-02 | 08-05 | EJ2-C01-P-004 老线 PLC | 案例 14 | 电池失效致保持数据丢失，换电池并恢复备份 | 3.0 |\n| WX-2508-03 | 08-07 | 机加工线接近开关 | 案例 41 | 感应面铁屑误动作，清洁并调检测距离 | 0.5 |\n| WX-2508-04 | 08-09 | 3# 输送线 DP 从站 | 案例 31 | PROFIBUS 周期性掉站，重做 DP 头压接 | 2.5 |\n| WX-2508-05 | 08-12 | 变频器控制柜 | 案例 19 | 柜温过热，清洗滤网、更换 1 台柜顶风扇 | 1.0 |\n| WX-2508-06 | 08-14 | 包装线光电开关 | 案例 42 | 透镜积尘漏检，清洁并重标定灵敏度 | 0.5 |\n| WX-2508-07 | 08-18 | 装配单元伺服轴 | 案例 24 | 抱闸未全开致过载，调间隙 0.1～0.3mm | 2.0 |\n| WX-2508-08 | 08-21 | 车间交换机 | 案例 34 | 网络丢包，办公终端 VLAN 隔离 | 1.0 |\n| WX-2508-09 | 08-23 | 5# 风机电机 | 案例 02 | 缺相运行，更换接触器 LC1D18M7 | 1.5 |",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "变频器",
+          "伺服",
+          "电机",
+          "PLC",
+          "传感器",
+          "电缆",
+          "轴承",
+          "绕组",
+          "交换机",
+          "熔丝"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7",
+          "SP-DRV-VFD-G120-5K5",
+          "SP-PLC-CPU-S71200-1214C",
+          "SP-MECH-BEARING-6208"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 0.8061,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 63,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C14-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 14：PLC 掉电后数据丢失",
+          "text": "【案例 14：PLC 掉电后数据丢失】\n来源：故障库/50个故障案例库.md\n故障现象：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n根本原因：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n处理方案：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n预防措施：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。\n排查步骤：检查 CPU 电池状态位/告警历史；上电状态测电池电压（<2.8V 判失效）；核对停电时长是否超出电容+电池保持能力；比对最近程序与数据备份时间。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n- **排查步骤**：①检查 CPU 电池状态位/告警历史；②上电状态测电池电压（<2.8V 判失效）；③核对停电时长是否超出电容+电池保持能力；④比对最近程序与数据备份时间。\n- **根本原因**：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n- **处理方案**：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n- **预防措施**：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C14",
+          "category": "PLC 故障",
+          "fault_codes": [],
+          "components": [
+            "PLC"
+          ],
+          "spares": [
+            "SP-PLC-CPU-S71200-1214C"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "PLC",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.760134
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C13-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 13：PLC 数字量输入信号丢失",
+          "text": "【案例 13：PLC 数字量输入信号丢失】\n来源：故障库/50个故障案例库.md\n故障现象：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\n根本原因：拖链内电缆长期弯折疲劳断芯。\n处理方案：更换高柔性拖链电缆并重新穿管固定；预留备用芯。\n预防措施：拖链电缆按弯曲寿命选型（≥500 万次）；布线预留 20% 备芯。\n排查步骤：在现场端短接信号线与 0V，看输入灯是否亮（区分现场/柜内）；测输入通道端子电压（应≈24V）；二线制传感器检查剩余电流是否使输入处于临界；测电缆通断（重点拖链段）；把信号线换到备用通道交叉验证。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\n- **排查步骤**：①在现场端短接信号线与 0V，看输入灯是否亮（区分现场/柜内）；②测输入通道端子电压（应≈24V）；③二线制传感器检查剩余电流是否使输入处于临界；④测电缆通断（重点拖链段）；⑤把信号线换到备用通道交叉验证。\n- **根本原因**：拖链内电缆长期弯折疲劳断芯。\n- **处理方案**：更换高柔性拖链电缆并重新穿管固定；预留备用芯。\n- **预防措施**：拖链电缆按弯曲寿命选型（≥500 万次）；布线预留 20% 备芯。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C13",
+          "category": "PLC 故障",
+          "fault_codes": [],
+          "components": [
+            "PLC",
+            "传感器",
+            "端子",
+            "电缆",
+            "限位开关"
+          ],
+          "spares": [
+            "SP-PLC-CPU-S71200-1214C"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "PLC",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.669406
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G03-A00",
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "三、亮点（做得好的 3 条）",
+          "text": "【三、亮点（做得好的 3 条）】\n来源：应急演练/演练复盘报告样例2-PLC掉站.md\n安全要求：## 三、亮点（做得好的 3 条）\n\n1. 判故路径清晰：先读诊断缓冲区、再定位从站、后测电源输出，未走弯路；\n2. 更换电源严格执行\"停电→验无压→挂牌上锁\"（整改补做到位后继续作业）；\n3. 备件台账联动核对：DR-120-24 库存 4→3，未破安全线 2，不触发补货（口径与《备件安全库存表》一致）。\n## 三、亮点（做得好的 3 条）\n\n1. 判故路径清晰：先读诊断缓冲区、再定位从站、后测电源输出，未走弯路；\n2. 更换电源严格执行\"停电→验无压→挂牌上锁\"（整改补做到位后继续作业）；\n3. 备件台账联动核对：DR-120-24 库存 4→3，未破安全线 2，不触发补货（口径与《备件安全库存表》一致）。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-3A8CF7E4AA-G03",
+          "category": "应急演练",
+          "fault_codes": [],
+          "components": [],
+          "spares": [],
+          "memory_type": "long_term",
+          "entity_id": "DOC-3A8CF7E4AA",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.656578
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C14-A00",
+          "score": 71.097102,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 14：PLC 掉电后数据丢失",
+          "text": "【案例 14：PLC 掉电后数据丢失】\n来源：故障库/50个故障案例库.md\n故障现象：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n根本原因：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n处理方案：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n预防措施：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C14-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 14：PLC 掉电后数据丢失",
+            "text": "【案例 14：PLC 掉电后数据丢失】\n来源：故障库/50个故障案例库.md\n故障现象：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n根本原因：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n处理方案：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n预防措施：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。\n排查步骤：检查 CPU 电池状态位/告警历史；上电状态测电池电压（<2.8V 判失效）；核对停电时长是否超出电容+电池保持能力；比对最近程序与数据备份时间。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n- **排查步骤**：①检查 CPU 电池状态位/告警历史；②上电状态测电池电压（<2.8V 判失效）；③核对停电时长是否超出电容+电池保持能力；④比对最近程序与数据备份时间。\n- **根本原因**：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n- **处理方案**：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n- **预防措施**：电池列入预防性更换周期表第 3 项（3 年强换，仅 S7-300 等带电池机型；S7-1200 无用户可更换的后备电池，以按月异机备份为数据安全手段）；程序与配方每月异机备份。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C14",
+            "category": "PLC 故障",
+            "fault_codes": [],
+            "components": [
+              "PLC"
+            ],
+            "spares": [
+              "SP-PLC-CPU-S71200-1214C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "PLC",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C13-A00",
+          "score": 46.608608,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 13：PLC 数字量输入信号丢失",
+          "text": "【案例 13：PLC 数字量输入信号丢失】\n来源：故障库/50个故障案例库.md\n故障现象：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\n根本原因：拖链内电缆长期弯折疲劳断芯。\n处理方案：更换高柔性拖链电缆并重新穿管固定；预留备用芯。\n预防措施：拖链电缆按弯曲寿命选型（≥500 万次）；布线预留 20% 备芯。\n排查步骤：在现场端短接信号线与 0V，看输入灯是否亮（区分现场/",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C13-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 13：PLC 数字量输入信号丢失",
+            "text": "【案例 13：PLC 数字量输入信号丢失】\n来源：故障库/50个故障案例库.md\n故障现象：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\n根本原因：拖链内电缆长期弯折疲劳断芯。\n处理方案：更换高柔性拖链电缆并重新穿管固定；预留备用芯。\n预防措施：拖链电缆按弯曲寿命选型（≥500 万次）；布线预留 20% 备芯。\n排查步骤：在现场端短接信号线与 0V，看输入灯是否亮（区分现场/柜内）；测输入通道端子电压（应≈24V）；二线制传感器检查剩余电流是否使输入处于临界；测电缆通断（重点拖链段）；把信号线换到备用通道交叉验证。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\n- **排查步骤**：①在现场端短接信号线与 0V，看输入灯是否亮（区分现场/柜内）；②测输入通道端子电压（应≈24V）；③二线制传感器检查剩余电流是否使输入处于临界；④测电缆通断（重点拖链段）；⑤把信号线换到备用通道交叉验证。\n- **根本原因**：拖链内电缆长期弯折疲劳断芯。\n- **处理方案**：更换高柔性拖链电缆并重新穿管固定；预留备用芯。\n- **预防措施**：拖链电缆按弯曲寿命选型（≥500 万次）；布线预留 20% 备芯。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C13",
+            "category": "PLC 故障",
+            "fault_codes": [],
+            "components": [
+              "PLC",
+              "传感器",
+              "端子",
+              "电缆",
+              "限位开关"
+            ],
+            "spares": [
+              "SP-PLC-CPU-S71200-1214C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "PLC",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C44-A00",
+          "score": 35.800694,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 44：绝对值编码器数据跳变",
+          "text": "【案例 44：绝对值编码器数据跳变】\n来源：故障库/50个故障案例库.md\n故障现象：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n根本原因：编码器电池电压临界，掉电时多圈数据部分丢失。\n处理方案：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n预防措施：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。\n排查步骤：读编码器电池告警位；测电池电压；排查传输干扰（同丢脉冲方法）；核对多圈",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C44-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 44：绝对值编码器数据跳变",
+            "text": "【案例 44：绝对值编码器数据跳变】\n来源：故障库/50个故障案例库.md\n故障现象：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n根本原因：编码器电池电压临界，掉电时多圈数据部分丢失。\n处理方案：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n预防措施：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。\n排查步骤：读编码器电池告警位；测电池电压；排查传输干扰（同丢脉冲方法）；核对多圈圈数是否超量程溢出。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干扰（同丢脉冲方法）；④核对多圈圈数是否超量程溢出。\n- **根本原因**：编码器电池电压临界，掉电时多圈数据部分丢失。\n- **处理方案**：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n- **预防措施**：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C44",
+            "category": "传感器故障",
+            "fault_codes": [],
+            "components": [
+              "编码器"
+            ],
+            "spares": [
+              "SP-SEN-ENC-E6B2-CWZ6C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "编码器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C14-A00",
+          "rrf_score": 0.03278688524590164,
+          "dense_rank": 1,
+          "dense_score": 0.760134,
+          "bm25_rank": 1,
+          "bm25_score": 71.097102,
+          "rerank_score": 1.9140201,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 14：PLC 掉电后数据丢失",
+          "score": 1.914
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G08-A00",
+          "rrf_score": 0.030117753623188408,
+          "dense_rank": 9,
+          "dense_score": 0.626545,
+          "bm25_rank": 4,
+          "bm25_score": 35.496575,
+          "rerank_score": 1.1957904834263855,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+          "score": 1.1958
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C44-A00",
+          "rrf_score": 0.026625704045058884,
+          "dense_rank": 33,
+          "dense_score": 0.568899,
+          "bm25_rank": 3,
+          "bm25_score": 35.800694,
+          "rerank_score": 1.1049571177196653,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 44：绝对值编码器数据跳变",
+          "score": 1.105
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C13-A00",
+          "rrf_score": 0.03225806451612903,
+          "dense_rank": 2,
+          "dense_score": 0.669406,
+          "bm25_rank": 2,
+          "bm25_score": 46.608608,
+          "rerank_score": 1.0458576075075796,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 13：PLC 数字量输入信号丢失",
+          "score": 1.0459
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "rrf_score": 0.0264957264957265,
+          "dense_rank": 30,
+          "dense_score": 0.573003,
+          "bm25_rank": 5,
+          "bm25_score": 31.837439,
+          "rerank_score": 1.0039869916178101,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "score": 1.004
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A00",
+          "rrf_score": 0.025987006496751626,
+          "dense_rank": 27,
+          "dense_score": 0.574762,
+          "bm25_rank": 9,
+          "bm25_score": 27.956206,
+          "rerank_score": 0.8060951861914136,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.8061
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G04-A00",
+          "rrf_score": 0.027651515151515153,
+          "dense_rank": 20,
+          "dense_score": 0.588326,
+          "bm25_rank": 6,
+          "bm25_score": 31.801964,
+          "rerank_score": 0.716887260728684,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "三、PLC 控制柜",
+          "score": 0.7169
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C34-A00",
+          "rrf_score": 0.023284147827264113,
+          "dense_rank": 23,
+          "dense_score": 0.582538,
+          "bm25_rank": 29,
+          "bm25_score": 10.481784,
+          "rerank_score": 0.7131198436260318,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 34：上位机与 PLC 以太网丢包",
+          "score": 0.7131
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "rrf_score": 0.027745885954841176,
+          "dense_rank": 18,
+          "dense_score": 0.591505,
+          "bm25_rank": 7,
+          "bm25_score": 31.117407,
+          "rerank_score": 0.668898098782472,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 0.6689
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G00-A00",
+          "rrf_score": 0.027783137179239824,
+          "dense_rank": 11,
+          "dense_score": 0.618427,
+          "bm25_rank": 13,
+          "bm25_score": 16.928189,
+          "rerank_score": 0.6646748661335917,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "文档概述",
+          "score": 0.6647
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C12-A00",
+          "rrf_score": 0.025252525252525252,
+          "dense_rank": 28,
+          "dense_score": 0.574627,
+          "bm25_rank": 12,
+          "bm25_score": 22.28477,
+          "rerank_score": 0.6346236474407689,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 12：PLC 数字量输出点不动作",
+          "score": 0.6346
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G01-A03",
+          "rrf_score": 0.028594771241830064,
+          "dense_rank": 12,
+          "dense_score": 0.614441,
+          "bm25_rank": 8,
+          "bm25_score": 29.041519,
+          "rerank_score": 0.6323122350305259,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.6323
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C20-A00",
+          "rrf_score": 0.02456928838951311,
+          "dense_rank": 29,
+          "dense_score": 0.573256,
+          "bm25_rank": 15,
+          "bm25_score": 16.446863,
+          "rerank_score": 0.6260825077120208,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 20：变频器运行时 PLC 输入误动作",
+          "score": 0.6261
+        },
+        {
+          "chunk_id": "DOC-3C008EECF3-G01-A01",
+          "rrf_score": 0.025155279503105588,
+          "dense_rank": 32,
+          "dense_score": 0.569978,
+          "bm25_rank": 10,
+          "bm25_score": 25.499521,
+          "rerank_score": 0.5836809858180875,
+          "doc_id": "DOC-3C008EECF3",
+          "section": "一、静态信息表（示例节选 6 条）",
+          "score": 0.5837
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C11-A00",
+          "rrf_score": 0.027651515151515153,
+          "dense_rank": 6,
+          "dense_score": 0.646622,
+          "bm25_rank": 20,
+          "bm25_score": 13.040883,
+          "rerank_score": 0.5746905742084458,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 11：CPU 报 SF/ERR 红灯停机",
+          "score": 0.5747
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G06-A00",
+          "rrf_score": 0.026419626007891578,
+          "dense_rank": 7,
+          "dense_score": 0.645727,
+          "bm25_rank": 27,
+          "bm25_score": 10.781193,
+          "rerank_score": 0.5508112790696943,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "六、经验反馈",
+          "score": 0.5508
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C41-A00",
+          "rrf_score": 0.02296750619861673,
+          "dense_rank": 37,
+          "dense_score": 0.566889,
+          "bm25_rank": 19,
+          "bm25_score": 13.701837,
+          "rerank_score": 0.505585714983085,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 41：接近开关误动作",
+          "score": 0.5056
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C16-A00",
+          "rrf_score": 0.011764705882352941,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 25,
+          "bm25_score": 11.422651,
+          "rerank_score": 0.48520195189811555,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 16：PLC 扫描周期过长",
+          "score": 0.4852
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G03-A00",
+          "rrf_score": 0.015873015873015872,
+          "dense_rank": 3,
+          "dense_score": 0.656578,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4741529496774212,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.4742
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G08-A00",
+          "rrf_score": 0.015384615384615385,
+          "dense_rank": 5,
+          "dense_score": 0.646647,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4667048137189353,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+          "score": 0.4667
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G01-A00",
+          "rrf_score": 0.015625,
+          "dense_rank": 4,
+          "dense_score": 0.646672,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4192585917734172,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "一、演练概况",
+          "score": 0.4193
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G05-A00",
+          "rrf_score": 0.014705882352941176,
+          "dense_rank": 8,
+          "dense_score": 0.637188,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4066227564792995,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "五、预案与资源改进",
+          "score": 0.4066
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G05-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": 22,
+          "dense_score": 0.584204,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.38811750283153723,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《电机烧毁应急演练方案》）",
+          "score": 0.3881
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G02-A00",
+          "rrf_score": 0.013513513513513514,
+          "dense_rank": 14,
+          "dense_score": 0.608763,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.38781210663828203,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "二、时间线记录与 MTTR 构成复算",
+          "score": 0.3878
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G04-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": 16,
+          "dense_score": 0.598169,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.38188445756289086,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "四、问题与不足（对照评估表逐条）",
+          "score": 0.3819
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G04-A01",
+          "rrf_score": 0.013513513513513514,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 14,
+          "bm25_score": 16.825037,
+          "rerank_score": 0.37641439591570935,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "四、预防性更换周期表",
+          "score": 0.3764
+        },
+        {
+          "chunk_id": "DOC-7361402400-G04-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 16,
+          "bm25_score": 15.89936,
+          "rerank_score": 0.35181619166967293,
+          "doc_id": "DOC-7361402400",
+          "section": "第 4 课时：点检实务与故障上报（45 分钟）",
+          "score": 0.3518
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G08-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": 15,
+          "dense_score": 0.599527,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3029783809198771,
+          "doc_id": "DOC-10AB259B04",
+          "section": "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）",
+          "score": 0.303
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C17-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": 17,
+          "dense_score": 0.593935,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2979144726947689,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 17：扩展模块无法识别",
+          "score": 0.2979
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G03-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": 19,
+          "dense_score": 0.589278,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.29320474400004587,
+          "doc_id": "DOC-981331FE1C",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.2932
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G00-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 24,
+          "bm25_score": 11.831382,
+          "rerank_score": 0.28558688459805615,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "文档概述",
+          "score": 0.2856
+        },
+        {
+          "chunk_id": "DOC-981331FE1C-G02-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": 26,
+          "dense_score": 0.577471,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2788637793694895,
+          "doc_id": "DOC-981331FE1C",
+          "section": "二、时间线记录与 MTTR 构成复算",
+          "score": 0.2789
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G06-A00",
+          "rrf_score": 0.014285714285714285,
+          "dense_rank": 10,
+          "dense_score": 0.6256,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2681257142857143,
+          "doc_id": "DOC-10AB259B04",
+          "section": "六、经验反馈",
+          "score": 0.2681
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G05-A00",
+          "rrf_score": 0.0136986301369863,
+          "dense_rank": 13,
+          "dense_score": 0.609914,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.25861038767123284,
+          "doc_id": "DOC-10AB259B04",
+          "section": "五、预案与资源改进",
+          "score": 0.2586
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G02-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 18,
+          "bm25_score": 14.710269,
+          "rerank_score": 0.24637638151700691,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "二、库存管理规则",
+          "score": 0.2464
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G02-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 21,
+          "bm25_score": 12.734929,
+          "rerank_score": 0.24058340905736775,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "二、响应分级",
+          "score": 0.2406
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G02-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": 21,
+          "dense_score": 0.585916,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23850468395061725,
+          "doc_id": "DOC-10AB259B04",
+          "section": "二、时间线记录与 MTTR 构成复算",
+          "score": 0.2385
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G03-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": 24,
+          "dense_score": 0.58147,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23245859523809526,
+          "doc_id": "DOC-10AB259B04",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.2325
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G03-A00",
+          "rrf_score": 0.011764705882352941,
+          "dense_rank": 25,
+          "dense_score": 0.578283,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23027186176470588,
+          "doc_id": "DOC-84412F0952",
+          "section": "三、报警流程（发现→确认→上报→启动）",
+          "score": 0.2303
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C15-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 17,
+          "bm25_score": 15.840955,
+          "rerank_score": 0.2088242226947689,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 15：模拟量输入漂移跳变",
+          "score": 0.2088
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 51.51,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 138.98,
+      "rerank": 52.02,
+      "total": 191.01
+    },
+    "embed_tokens": 26,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "",
+  "causes": [
+    {
+      "candidate": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-PLC-CPU-S71200-1214C",
+      "name": "待ERP校验"
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "检查 CPU 电池状态位/告警历史",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "上电状态测电池电压（<2.8V 判失效）",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "核对停电时长是否超出电容+电池保持能力",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "比对最近程序与数据备份时间。",
+      "requires_certificate": "高压电工证"
+    }
+  ],
+  "fault_type": "PLC掉电保持数据丢失（CPU电池失效）",
+  "primary_section": "案例 14：PLC 掉电后数据丢失",
+  "system": "PLC 故障",
+  "confidence_detail": {
+    "score": 0.2632,
+    "components": {
+      "retrieval": 0.502,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75
+    },
+    "penalty": 0.2,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "ACC-DIAG-14-1795780294",
+    "session_id": "ACC-DIAG-14-1795780294",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "PLC 故障",
+      "fault_type": "PLC掉电保持数据丢失（CPU电池失效）",
+      "fault_code": "",
+      "root_cause": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。",
+      "root_cause_candidates": [
+        {
+          "candidate": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。",
+          "status": "待现场补充验证",
+          "support": "历史案例（不可直接认定为当前故障）"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.2632,
+    "confidence_basis": {
+      "retrieval": 0.502,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75,
+      "penalty": 0.2,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "section": "案例 14：PLC 掉电后数据丢失",
+        "evidence_type": "HISTORICAL_CASE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-9FCF1862D9-C14-A00",
+        "snippet": "【案例 14：PLC 掉电后数据丢失】\n来源：故障库/50个故障案例库.md\n故障现象：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n根本原因：CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。\n处理方案：在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。\n预防措施：电池列入预防性更换周期表第 3",
+        "match_rate": 0.547
+      },
+      {
+        "source": "应急演练/电气设备应急预案.md",
+        "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-C164DA31E3-G08-A00",
+        "snippet": "【4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）】\n来源：应急演练/电气设备应急预案.md\n### 4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）\n\n① 判级：确认停机范围与设备是否处于危险状态；② 诊断：编程软件读诊断缓冲区，定位首故障；③ 处置：电源类故障更换开关电源/恢复供电，模块类故障按备件清单",
+        "match_rate": 0.342
+      },
+      {
+        "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+        "section": "二、示例月度统计表（2025 年 8 月，示例）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-E85C6A7048-G02-A00",
+        "snippet": "【二、示例月度统计表（2025 年 8 月，示例）】\n来源：台账与票样/MTTR与MTBF月度统计示例.md\n## 二、示例月度统计表（2025 年 8 月，示例）\n\n全厂在册运行设备 300 台/套；当月故障工单 13 张，无 30 天内同设备同故障再发。\n\n| 工单号 | 日期 | 设备 | 对应故障库案例 | 故障现象与处理 | 修复历时(h) |\n|",
+        "match_rate": 0.23
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:51:38",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:51:38",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:51:38",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:51:38",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:51:38",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "检查 CPU 电池状态位/告警历史",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "上电状态测电池电压（<2.8V 判失效）",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "核对停电时长是否超出电容+电池保持能力",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "比对最近程序与数据备份时间。",
+        "requires_certificate": "高压电工证"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-PLC-CPU-S71200-1214C",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.0,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  },
+  "_id": "ACC-DIAG-14-1795780294"
+}

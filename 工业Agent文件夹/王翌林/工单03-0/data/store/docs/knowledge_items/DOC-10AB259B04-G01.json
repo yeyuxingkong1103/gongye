@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-10AB259B04-G01",
+  "doc_id": "DOC-10AB259B04",
+  "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+  "section": "一、演练概况",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "一、演练概况",
+  "content": "## 一、演练概况\n\n| 项目 | 内容 |\n|---|---|\n| 演练形式 | 桌面推演（沙盘图板 + 角色扮演；倒闸正确性按操作票逐项口述验证） |\n| 情景注入 | 雷雨夜 10kV I 段进线电缆头击穿接地，I 段进线开关跳闸；备自投（ATS）装置闭锁未动作（推演注入），全厂失电停产；UPS/EPS 正常切换保障应急照明与消防负荷 |\n| 判级 | I 级（重大）：全厂失电（按《电气设备应急预案》响应分级，报公司应急指挥部） |\n| 参演人数 | 13 人 |\n| 总历时 | 100 min（20:00 宣布开始—21:40 宣布结束，复盘会另计） |\n| MTTR | **80 min**（故障注入 20:10 → 全部负荷恢复并确认复产 21:30，为沙盘推演值） |\n| 演练结论 | ☑ 成功（得分 **94** 分，≥90 分判成功） |",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "电缆"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-10AB259B04-G01"
+}

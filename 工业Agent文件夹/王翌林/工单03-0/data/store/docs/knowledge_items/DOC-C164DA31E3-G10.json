@@ -1,0 +1,28 @@
+{
+  "item_id": "DOC-C164DA31E3-G10",
+  "doc_id": "DOC-C164DA31E3",
+  "source": "应急演练/电气设备应急预案.md",
+  "section": "4.6 工业网络瘫痪（对应故障库案例 34/36/39）",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "4.6 工业网络瘫痪（对应故障库案例 34/36/39）",
+  "content": "### 4.6 工业网络瘫痪（对应故障库案例 34/36/39）\n\n① 用备用交换机（导入配置备份）替换故障节点；② 排查环路/广播风暴（逐段拔线、端口镜像抓包）；③ 恢复后核对 MES 采集数据完整性。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "交换机"
+  ],
+  "spares": [],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-C164DA31E3-G10"
+}

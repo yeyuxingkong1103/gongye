@@ -1,0 +1,30 @@
+{
+  "item_id": "DOC-C164DA31E3-G11",
+  "doc_id": "DOC-C164DA31E3",
+  "source": "应急演练/电气设备应急预案.md",
+  "section": "五、恢复送电与复产步骤（通用收尾）",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "五、恢复送电与复产步骤（通用收尾）",
+  "content": "## 五、恢复送电与复产步骤（通用收尾）\n\n1. 确认《检修作业票》已终结、工作班人员全部撤离；\n2. 拆除接地线（**先拆导体端、后拆接地端**），清点工具与人员；\n3. 拆牌解锁：**谁挂牌、谁摘牌**，逐级拆除；\n4. 按操作票反向顺序送电：先合电源侧刀闸→再合负荷侧刀闸→最后合断路器；**严禁约时停送电**；\n5. 试车：空载点动确认转向→空载 5 分钟→带载 15 分钟，每 5 分钟记录温度/电流/振动；\n6. 三级验收（操作工→班长→设备工程师）签字，MES 关单，更换件与故障数据录入台账；\n7. 24 小时内提交复盘报告（模板见《演练复盘报告样例1—3》），按\"四不放过\"原则分析。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "断路器"
+  ],
+  "spares": [
+    "SP-LV-MCCB-NSX100F"
+  ],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-C164DA31E3-G11"
+}

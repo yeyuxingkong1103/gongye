@@ -1,0 +1,28 @@
+{
+  "part_no": "SP-MOT-SERVO-HGKN43J",
+  "name": "伺服电机",
+  "model": "HG-KN43J-S100（含编码器）",
+  "local_stock": 1,
+  "safety_stock": 1,
+  "is_shortage": false,
+  "bin_location": "A-02-03",
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "stock": 4,
+      "eta_days": 1.5
+    },
+    {
+      "site": "Southwest_China",
+      "stock": 2,
+      "eta_days": 2.0
+    }
+  ],
+  "stock_status": "INSTOCK",
+  "stock_data_status": "MOCK",
+  "site": "华东",
+  "source": "ERP(mock)",
+  "timestamp": "2026-11-27T19:56:36",
+  "cache_hit": false,
+  "_id": "SP-MOT-SERVO-HGKN43J_华东"
+}

@@ -1,0 +1,1344 @@
+{
+  "session_id": "ACC-DIAG-15-1795779861",
+  "raw_query": "模拟量乱跳，温度值一直跳变",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "模拟量乱跳，温度值一直跳变 模拟量输入通道漂移/干扰 总线传输模拟量偶发跳变 绝对值编码器数据跳变（电池临界） — CRC校验错误 位置非法 CRC",
+  "evidence": [
+    {
+      "chunk_id": "DOC-9FCF1862D9-C35-A00",
+      "doc_id": "DOC-9FCF1862D9",
+      "doc_path": "故障库/50个故障案例库.md",
+      "section": "案例 35：总线传输模拟量偶发跳满量程",
+      "text": "【案例 35：总线传输模拟量偶发跳满量程】\n来源：故障库/50个故障案例库.md\n故障现象：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n根本原因：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n处理方案：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n预防措施：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。\n排查步骤：总线诊断工具抓包统计 CRC 校验错误；检查总线电缆屏蔽与接地；检查从站供电电压跌落；比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n- **排查步骤**：①总线诊断工具抓包统计 CRC 校验错误；②检查总线电缆屏蔽与接地；③检查从站供电电压跌落；④比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n- **根本原因**：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n- **处理方案**：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n- **预防措施**：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "电缆"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 1.6609,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-5BF9595D20-G06-A00",
+      "doc_id": "DOC-5BF9595D20",
+      "doc_path": "点检标准/日点检表.md",
+      "section": "五、传感器（接近/光电/编码器/过程仪表）",
+      "text": "【五、传感器（接近/光电/编码器/过程仪表）】\n来源：点检标准/日点检表.md\n## 五、传感器（接近/光电/编码器/过程仪表）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 信号状态 | 传感器指示灯与物料通过节拍 | 有物亮、无物灭（或按逻辑），无乱闪、无常亮/常灭 | 目视 + 对比 HMI 信号 |\n| 2 | 感应面/镜头清洁 | 接近开关感应面、光电镜头 | 无金属屑、粉尘、水膜、油污附着 | 目视（清洁须停机或用擦镜纸轻拭） |\n| 3 | 安装状态 | 传感器支架、锁紧螺母 | 无松动、无移位，检测距离在额定值 70% 以内 | 目视 + 手感（停机时） |\n| 4 | 电缆与接头 | 电缆护套、M12 接头 | 无破皮、无被工件刮蹭痕迹，接头拧紧无进水氧化 | 目视 |\n| 5 | 编码器 | 联轴器/安装同心、电缆 | 联轴器无裂纹松动，数值无跳变、累计无丢步 | 目视 + 观察 HMI 计数 |\n| 6 | 过程仪表显示 | 温度/压力/液位显示值 | 与工艺正常范围一致，无 \"- -\" 、无满量程、无负值 | 对比工艺参数表 |\n\n---",
+      "fault_codes": [],
+      "components": [
+        "编码器",
+        "传感器",
+        "电缆"
+      ],
+      "spares": [
+        "SP-SEN-ENC-E6B2-CWZ6C"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "编码器",
+      "level": "chunk",
+      "score": 0.6232,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-3A8CF7E4AA-G01-A00",
+      "doc_id": "DOC-3A8CF7E4AA",
+      "doc_path": "应急演练/演练复盘报告样例2-PLC掉站.md",
+      "section": "一、演练概况",
+      "text": "【一、演练概况】\n来源：应急演练/演练复盘报告样例2-PLC掉站.md\n## 一、演练概况\n\n| 项目 | 内容 |\n|---|---|\n| 演练形式 | 现场实战（教员在 ET200 远程站注入\"开关电源失电\"模拟卡件） |\n| 判级 | II 级（紧急）：产线联锁停机（按《电气设备应急预案》响应分级） |\n| 参演人数 | 13 人 |\n| 总历时 | 96 min（08:55 宣布开始—10:31 宣布结束，复盘会另计） |\n| MTTR | **83 min**（发现 09:00 → 三级验收合格 10:23） |\n| 演练结论 | ☑ 基本成功（得分 **88** 分，75～89 分判基本成功，需整改） |",
+      "fault_codes": [],
+      "components": [
+        "开关电源"
+      ],
+      "spares": [],
+      "memory_type": "long_term",
+      "entity_id": "开关电源",
+      "level": "chunk",
+      "score": 0.4977,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": false,
+    "causes": [],
+    "measures": [],
+    "spares": [],
+    "safety": [],
+    "paths": []
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.25,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:44:25",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "confidence": 0.2412,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:44:24",
+  "rewrite": {
+    "original": "模拟量乱跳，温度值一直跳变",
+    "normalized": "模拟量乱跳，温度值一直跳变 模拟量输入通道漂移/干扰 总线传输模拟量偶发跳变 绝对值编码器数据跳变（电池临界） — CRC校验错误 位置非法 CRC",
+    "matched_entries": [
+      {
+        "id": "JY-019",
+        "colloquial": "模拟量乱跳",
+        "standard_term": "模拟量输入通道漂移/干扰",
+        "fault_code": "—",
+        "component": "AI模块、屏蔽层、变送器",
+        "case_reference": "案例15",
+        "confidence": 0.92,
+        "matched_phrases": [
+          "模拟量乱跳",
+          "模拟量",
+          "跳变"
+        ],
+        "score": 7.5
+      },
+      {
+        "id": "JY-039",
+        "colloquial": "温度压力偶尔满量程",
+        "standard_term": "总线传输模拟量偶发跳变",
+        "fault_code": "CRC校验错误",
+        "component": "总线屏蔽、接触器浪涌吸收",
+        "case_reference": "案例35",
+        "confidence": 0.9,
+        "matched_phrases": [
+          "跳变"
+        ],
+        "score": 1.0
+      },
+      {
+        "id": "JY-048",
+        "colloquial": "绝对值编码器位置乱跳",
+        "standard_term": "绝对值编码器数据跳变（电池临界）",
+        "fault_code": "位置非法",
+        "component": "编码器电池、多圈数据",
+        "case_reference": "案例44",
+        "confidence": 0.95,
+        "matched_phrases": [
+          "跳变"
+        ],
+        "score": 1.0
+      }
+    ],
+    "codes": [],
+    "candidates": [
+      "—",
+      "CRC校验错误",
+      "位置非法",
+      "CRC"
+    ],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "模拟量乱跳，温度值一直跳变",
+    "rewrite": {
+      "original": "模拟量乱跳，温度值一直跳变",
+      "normalized": "模拟量乱跳，温度值一直跳变 模拟量输入通道漂移/干扰 总线传输模拟量偶发跳变 绝对值编码器数据跳变（电池临界） — CRC校验错误 位置非法 CRC",
+      "matched_entries": [
+        {
+          "id": "JY-019",
+          "colloquial": "模拟量乱跳",
+          "standard_term": "模拟量输入通道漂移/干扰",
+          "fault_code": "—",
+          "component": "AI模块、屏蔽层、变送器",
+          "case_reference": "案例15",
+          "confidence": 0.92,
+          "matched_phrases": [
+            "模拟量乱跳",
+            "模拟量",
+            "跳变"
+          ],
+          "score": 7.5
+        },
+        {
+          "id": "JY-039",
+          "colloquial": "温度压力偶尔满量程",
+          "standard_term": "总线传输模拟量偶发跳变",
+          "fault_code": "CRC校验错误",
+          "component": "总线屏蔽、接触器浪涌吸收",
+          "case_reference": "案例35",
+          "confidence": 0.9,
+          "matched_phrases": [
+            "跳变"
+          ],
+          "score": 1.0
+        },
+        {
+          "id": "JY-048",
+          "colloquial": "绝对值编码器位置乱跳",
+          "standard_term": "绝对值编码器数据跳变（电池临界）",
+          "fault_code": "位置非法",
+          "component": "编码器电池、多圈数据",
+          "case_reference": "案例44",
+          "confidence": 0.95,
+          "matched_phrases": [
+            "跳变"
+          ],
+          "score": 1.0
+        }
+      ],
+      "codes": [],
+      "candidates": [
+        "—",
+        "CRC校验错误",
+        "位置非法",
+        "CRC"
+      ],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-9FCF1862D9-C35-A00",
+        "doc_id": "DOC-9FCF1862D9",
+        "doc_path": "故障库/50个故障案例库.md",
+        "section": "案例 35：总线传输模拟量偶发跳满量程",
+        "text": "【案例 35：总线传输模拟量偶发跳满量程】\n来源：故障库/50个故障案例库.md\n故障现象：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n根本原因：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n处理方案：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n预防措施：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。\n排查步骤：总线诊断工具抓包统计 CRC 校验错误；检查总线电缆屏蔽与接地；检查从站供电电压跌落；比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n- **排查步骤**：①总线诊断工具抓包统计 CRC 校验错误；②检查总线电缆屏蔽与接地；③检查从站供电电压跌落；④比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n- **根本原因**：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n- **处理方案**：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n- **预防措施**：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "电缆"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 1.6609,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-5BF9595D20-G06-A00",
+        "doc_id": "DOC-5BF9595D20",
+        "doc_path": "点检标准/日点检表.md",
+        "section": "五、传感器（接近/光电/编码器/过程仪表）",
+        "text": "【五、传感器（接近/光电/编码器/过程仪表）】\n来源：点检标准/日点检表.md\n## 五、传感器（接近/光电/编码器/过程仪表）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 信号状态 | 传感器指示灯与物料通过节拍 | 有物亮、无物灭（或按逻辑），无乱闪、无常亮/常灭 | 目视 + 对比 HMI 信号 |\n| 2 | 感应面/镜头清洁 | 接近开关感应面、光电镜头 | 无金属屑、粉尘、水膜、油污附着 | 目视（清洁须停机或用擦镜纸轻拭） |\n| 3 | 安装状态 | 传感器支架、锁紧螺母 | 无松动、无移位，检测距离在额定值 70% 以内 | 目视 + 手感（停机时） |\n| 4 | 电缆与接头 | 电缆护套、M12 接头 | 无破皮、无被工件刮蹭痕迹，接头拧紧无进水氧化 | 目视 |\n| 5 | 编码器 | 联轴器/安装同心、电缆 | 联轴器无裂纹松动，数值无跳变、累计无丢步 | 目视 + 观察 HMI 计数 |\n| 6 | 过程仪表显示 | 温度/压力/液位显示值 | 与工艺正常范围一致，无 \"- -\" 、无满量程、无负值 | 对比工艺参数表 |\n\n---",
+        "fault_codes": [],
+        "components": [
+          "编码器",
+          "传感器",
+          "电缆"
+        ],
+        "spares": [
+          "SP-SEN-ENC-E6B2-CWZ6C"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "编码器",
+        "level": "chunk",
+        "score": 0.6232,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-3A8CF7E4AA-G01-A00",
+        "doc_id": "DOC-3A8CF7E4AA",
+        "doc_path": "应急演练/演练复盘报告样例2-PLC掉站.md",
+        "section": "一、演练概况",
+        "text": "【一、演练概况】\n来源：应急演练/演练复盘报告样例2-PLC掉站.md\n## 一、演练概况\n\n| 项目 | 内容 |\n|---|---|\n| 演练形式 | 现场实战（教员在 ET200 远程站注入\"开关电源失电\"模拟卡件） |\n| 判级 | II 级（紧急）：产线联锁停机（按《电气设备应急预案》响应分级） |\n| 参演人数 | 13 人 |\n| 总历时 | 96 min（08:55 宣布开始—10:31 宣布结束，复盘会另计） |\n| MTTR | **83 min**（发现 09:00 → 三级验收合格 10:23） |\n| 演练结论 | ☑ 基本成功（得分 **88** 分，75～89 分判基本成功，需整改） |",
+        "fault_codes": [],
+        "components": [
+          "开关电源"
+        ],
+        "spares": [],
+        "memory_type": "long_term",
+        "entity_id": "开关电源",
+        "level": "chunk",
+        "score": 0.4977,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 60,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C44-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 44：绝对值编码器数据跳变",
+          "text": "【案例 44：绝对值编码器数据跳变】\n来源：故障库/50个故障案例库.md\n故障现象：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n根本原因：编码器电池电压临界，掉电时多圈数据部分丢失。\n处理方案：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n预防措施：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。\n排查步骤：读编码器电池告警位；测电池电压；排查传输干扰（同丢脉冲方法）；核对多圈圈数是否超量程溢出。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干扰（同丢脉冲方法）；④核对多圈圈数是否超量程溢出。\n- **根本原因**：编码器电池电压临界，掉电时多圈数据部分丢失。\n- **处理方案**：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n- **预防措施**：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C44",
+          "category": "传感器故障",
+          "fault_codes": [],
+          "components": [
+            "编码器"
+          ],
+          "spares": [
+            "SP-SEN-ENC-E6B2-CWZ6C"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "编码器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.681134
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C35-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 35：总线传输模拟量偶发跳满量程",
+          "text": "【案例 35：总线传输模拟量偶发跳满量程】\n来源：故障库/50个故障案例库.md\n故障现象：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n根本原因：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n处理方案：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n预防措施：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。\n排查步骤：总线诊断工具抓包统计 CRC 校验错误；检查总线电缆屏蔽与接地；检查从站供电电压跌落；比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n- **排查步骤**：①总线诊断工具抓包统计 CRC 校验错误；②检查总线电缆屏蔽与接地；③检查从站供电电压跌落；④比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n- **根本原因**：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n- **处理方案**：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n- **预防措施**：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C35",
+          "category": "工业通讯故障",
+          "fault_codes": [],
+          "components": [
+            "接触器",
+            "电缆"
+          ],
+          "spares": [
+            "SP-LV-CONT-LC1D18M7"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "接触器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.658014
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C15-A00",
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 15：模拟量输入漂移跳变",
+          "text": "【案例 15：模拟量输入漂移跳变】\n来源：故障库/50个故障案例库.md\n故障现象：AI 通道读数无规律跳变（如 4～20mA 信号在 30%～90% 间波动）。\n根本原因：屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。\n处理方案：屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。\n预防措施：施工规范规定信号/动力分层敷设；AI 信号纳入趋势监控自动报警。\n排查步骤：信号发生器分别注入 4/8/12/16/20mA 标准信号看读数；检查信号电缆屏蔽层接地方式（应单端接地）；检查信号线与动力电缆是否同槽敷设；检查变送器供电纹波；与完好通道对调模块接线定位漂移源。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：AI 通道读数无规律跳变（如 4～20mA 信号在 30%～90% 间波动）。\n- **排查步骤**：①信号发生器分别注入 4/8/12/16/20mA 标准信号看读数；②检查信号电缆屏蔽层接地方式（应单端接地）；③检查信号线与动力电缆是否同槽敷设；④检查变送器供电纹波；⑤与完好通道对调模块接线定位漂移源。\n- **根本原因**：屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。\n- **处理方案**：屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。\n- **预防措施**：施工规范规定信号/动力分层敷设；AI 信号纳入趋势监控自动报警。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-9FCF1862D9-C15",
+          "category": "PLC 故障",
+          "fault_codes": [],
+          "components": [
+            "变频器",
+            "电缆"
+          ],
+          "spares": [
+            "SP-DRV-VFD-G120-5K5"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "变频器",
+          "has_safety": true,
+          "version": "v1.0",
+          "score": 0.654922
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C35-A00",
+          "score": 98.687842,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 35：总线传输模拟量偶发跳满量程",
+          "text": "【案例 35：总线传输模拟量偶发跳满量程】\n来源：故障库/50个故障案例库.md\n故障现象：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n根本原因：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n处理方案：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n预防措施：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C35-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 35：总线传输模拟量偶发跳满量程",
+            "text": "【案例 35：总线传输模拟量偶发跳满量程】\n来源：故障库/50个故障案例库.md\n故障现象：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n根本原因：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n处理方案：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n预防措施：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。\n排查步骤：总线诊断工具抓包统计 CRC 校验错误；检查总线电缆屏蔽与接地；检查从站供电电压跌落；比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n- **排查步骤**：①总线诊断工具抓包统计 CRC 校验错误；②检查总线电缆屏蔽与接地；③检查从站供电电压跌落；④比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。\n- **根本原因**：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n- **处理方案**：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n- **预防措施**：大电感负载统一配浪涌吸收器；模拟量跳变逻辑滤波标准化。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C35",
+            "category": "工业通讯故障",
+            "fault_codes": [],
+            "components": [
+              "接触器",
+              "电缆"
+            ],
+            "spares": [
+              "SP-LV-CONT-LC1D18M7"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "接触器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C44-A00",
+          "score": 89.466153,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 44：绝对值编码器数据跳变",
+          "text": "【案例 44：绝对值编码器数据跳变】\n来源：故障库/50个故障案例库.md\n故障现象：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n根本原因：编码器电池电压临界，掉电时多圈数据部分丢失。\n处理方案：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n预防措施：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。\n排查步骤：读编码器电池告警位；测电池电压；排查传输干扰（同丢脉冲方法）；核对多圈",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C44-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 44：绝对值编码器数据跳变",
+            "text": "【案例 44：绝对值编码器数据跳变】\n来源：故障库/50个故障案例库.md\n故障现象：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n根本原因：编码器电池电压临界，掉电时多圈数据部分丢失。\n处理方案：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n预防措施：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。\n排查步骤：读编码器电池告警位；测电池电压；排查传输干扰（同丢脉冲方法）；核对多圈圈数是否超量程溢出。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干扰（同丢脉冲方法）；④核对多圈圈数是否超量程溢出。\n- **根本原因**：编码器电池电压临界，掉电时多圈数据部分丢失。\n- **处理方案**：更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。\n- **预防措施**：绝对值编码器电池 2 年强制更换；电压纳入趋势监视。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C44",
+            "category": "传感器故障",
+            "fault_codes": [],
+            "components": [
+              "编码器"
+            ],
+            "spares": [
+              "SP-SEN-ENC-E6B2-CWZ6C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "编码器",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "score": 63.257646,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "text": "【案例 26：伺服飞车】\n来源：故障库/50个故障案例库.md\n故障现象：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n根本原因：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n处理方案：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n预防措施：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。\n排查步骤：检查编码器电池与绝对",
+          "payload": {
+            "chunk_id": "DOC-9FCF1862D9-C26-A00",
+            "doc_id": "DOC-9FCF1862D9",
+            "section": "案例 26：伺服飞车",
+            "text": "【案例 26：伺服飞车】\n来源：故障库/50个故障案例库.md\n故障现象：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n根本原因：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n处理方案：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n预防措施：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。\n排查步骤：检查编码器电池与绝对位置数据有效性；检查反馈线焊点与屏蔽；核对驱动器与电机相序/代码匹配；检查速度/转矩给定模拟量线路有无窜入干扰；检查接地系统。\n安全要求：必须执行停电→验电→放电→挂接地线→挂牌上锁；高压场景母线电容放电15分钟、实测残压<36V后方可开盖。\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。\n- **处理方案**：重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。\n- **预防措施**：编码器电池电压趋势监视、2 年强换；使能前强制低速试运行宏。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-9FCF1862D9-C26",
+            "category": "伺服系统故障",
+            "fault_codes": [],
+            "components": [
+              "电机",
+              "编码器"
+            ],
+            "spares": [
+              "SP-SEN-ENC-E6B2-CWZ6C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "电机",
+            "has_safety": true,
+            "version": "v1.0",
+            "doc_path": "故障库/50个故障案例库.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-9FCF1862D9-C35-A00",
+          "rrf_score": 0.03252247488101534,
+          "dense_rank": 2,
+          "dense_score": 0.658014,
+          "bm25_rank": 1,
+          "bm25_score": 98.687842,
+          "rerank_score": 1.6609023967613463,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 35：总线传输模拟量偶发跳满量程",
+          "score": 1.6609
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C15-A00",
+          "rrf_score": 0.03149801587301587,
+          "dense_rank": 3,
+          "dense_score": 0.654922,
+          "bm25_rank": 4,
+          "bm25_score": 60.197173,
+          "rerank_score": 1.613473752716035,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 15：模拟量输入漂移跳变",
+          "score": 1.6135
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C45-A00",
+          "rrf_score": 0.03055037313432836,
+          "dense_rank": 4,
+          "dense_score": 0.623712,
+          "bm25_rank": 7,
+          "bm25_score": 28.769775,
+          "rerank_score": 1.0232450060997555,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 45：温度显示异常",
+          "score": 1.0232
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C26-A00",
+          "rrf_score": 0.030798389007344232,
+          "dense_rank": 7,
+          "dense_score": 0.563272,
+          "bm25_rank": 3,
+          "bm25_score": 63.257646,
+          "rerank_score": 0.9515427879617717,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 26：伺服飞车",
+          "score": 0.9515
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C44-A00",
+          "rrf_score": 0.03252247488101534,
+          "dense_rank": 1,
+          "dense_score": 0.681134,
+          "bm25_rank": 2,
+          "bm25_score": 89.466153,
+          "rerank_score": 0.9017487231088318,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 44：绝对值编码器数据跳变",
+          "score": 0.9017
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G06-A00",
+          "rrf_score": 0.015384615384615385,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 5,
+          "bm25_score": 30.545966,
+          "rerank_score": 0.6231617156626355,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "五、传感器（接近/光电/编码器/过程仪表）",
+          "score": 0.6232
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C11-A00",
+          "rrf_score": 0.022657450076804916,
+          "dense_rank": 33,
+          "dense_score": 0.51503,
+          "bm25_rank": 24,
+          "bm25_score": 11.669109,
+          "rerank_score": 0.5102875463940015,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 11：CPU 报 SF/ERR 红灯停机",
+          "score": 0.5103
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C04-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": 22,
+          "dense_score": 0.527873,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.5035358664071268,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 4：电机轴承温度过高",
+          "score": 0.5035
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G01-A00",
+          "rrf_score": 0.020101010101010102,
+          "dense_rank": 39,
+          "dense_score": 0.51305,
+          "bm25_rank": 40,
+          "bm25_score": 8.498579,
+          "rerank_score": 0.49769749286555576,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "一、演练概况",
+          "score": 0.4977
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G05-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 22,
+          "bm25_score": 12.68151,
+          "rerank_score": 0.4435039961744728,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "五、保养工时测算示例（模拟测算）",
+          "score": 0.4435
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C43-A00",
+          "rrf_score": 0.02919863597612958,
+          "dense_rank": 8,
+          "dense_score": 0.560638,
+          "bm25_rank": 9,
+          "bm25_score": 22.868834,
+          "rerank_score": 0.44321518377795793,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 43：增量编码器丢脉冲",
+          "score": 0.4432
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C20-A00",
+          "rrf_score": 0.028850145288501453,
+          "dense_rank": 6,
+          "dense_score": 0.565027,
+          "bm25_rank": 13,
+          "bm25_score": 16.55588,
+          "rerank_score": 0.4395873816458942,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 20：变频器运行时 PLC 输入误动作",
+          "score": 0.4396
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C13-A00",
+          "rrf_score": 0.028006267136701922,
+          "dense_rank": 9,
+          "dense_score": 0.554788,
+          "bm25_rank": 14,
+          "bm25_score": 16.365169,
+          "rerank_score": 0.4276725164585583,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 13：PLC 数字量输入信号丢失",
+          "score": 0.4277
+        },
+        {
+          "chunk_id": "DOC-A0B0A53422-T01-A01",
+          "rrf_score": 0.014084507042253521,
+          "dense_rank": 11,
+          "dense_score": 0.547195,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.4096720669414052,
+          "doc_id": "DOC-A0B0A53422",
+          "section": "变频器ERR04故障专题",
+          "score": 0.4097
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C33-A00",
+          "rrf_score": 0.026050420168067225,
+          "dense_rank": 10,
+          "dense_score": 0.547398,
+          "bm25_rank": 25,
+          "bm25_score": 11.639995,
+          "rerank_score": 0.40250868886383817,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 33：Modbus RTU 通讯超时",
+          "score": 0.4025
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G04-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": 15,
+          "dense_score": 0.533228,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.39833819103201934,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "异常处理闭环",
+          "score": 0.3983
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C31-A00",
+          "rrf_score": 0.02564102564102564,
+          "dense_rank": 18,
+          "dense_score": 0.530326,
+          "bm25_rank": 18,
+          "bm25_score": 14.947239,
+          "rerank_score": 0.39491266902230554,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 31：PROFIBUS 从站周期性掉站",
+          "score": 0.3949
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C25-A00",
+          "rrf_score": 0.024501173708920188,
+          "dense_rank": 36,
+          "dense_score": 0.513954,
+          "bm25_rank": 11,
+          "bm25_score": 21.796265,
+          "rerank_score": 0.3784376169662964,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 25：编码器报警",
+          "score": 0.3784
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C34-A00",
+          "rrf_score": 0.024489795918367346,
+          "dense_rank": 38,
+          "dense_score": 0.513091,
+          "bm25_rank": 10,
+          "bm25_score": 22.175268,
+          "rerank_score": 0.3781682293927327,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 34：上位机与 PLC 以太网丢包",
+          "score": 0.3782
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C41-A00",
+          "rrf_score": 0.02402186421173763,
+          "dense_rank": 19,
+          "dense_score": 0.52969,
+          "bm25_rank": 28,
+          "bm25_score": 10.238859,
+          "rerank_score": 0.374902899833469,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 41：接近开关误动作",
+          "score": 0.3749
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C46-A00",
+          "rrf_score": 0.023856578204404292,
+          "dense_rank": 17,
+          "dense_score": 0.53119,
+          "bm25_rank": 32,
+          "bm25_score": 9.552246,
+          "rerank_score": 0.37309501632213665,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 46：压力变送器零点漂移",
+          "score": 0.3731
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C17-A00",
+          "rrf_score": 0.02325895875591616,
+          "dense_rank": 25,
+          "dense_score": 0.521894,
+          "bm25_rank": 27,
+          "bm25_score": 10.617027,
+          "rerank_score": 0.36435038297520295,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 17：扩展模块无法识别",
+          "score": 0.3644
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C14-A00",
+          "rrf_score": 0.021052631578947368,
+          "dense_rank": 35,
+          "dense_score": 0.514295,
+          "bm25_rank": 35,
+          "bm25_score": 9.101815,
+          "rerank_score": 0.33607450246041926,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 14：PLC 掉电后数据丢失",
+          "score": 0.3361
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C16-A00",
+          "rrf_score": 0.02098901098901099,
+          "dense_rank": 40,
+          "dense_score": 0.511122,
+          "bm25_rank": 31,
+          "bm25_score": 9.713809,
+          "rerank_score": 0.3348160709282587,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 16：PLC 扫描周期过长",
+          "score": 0.3348
+        },
+        {
+          "chunk_id": "DOC-7361402400-G03-A01",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 26,
+          "bm25_score": 11.175682,
+          "rerank_score": 0.316527713138812,
+          "doc_id": "DOC-7361402400",
+          "section": "第 3 课时：两票三制与停送电/检修作业（45 分钟）",
+          "score": 0.3165
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G05-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 16,
+          "bm25_score": 15.772613,
+          "rerank_score": 0.3161962389281825,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "四、伺服驱动器",
+          "score": 0.3162
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G04-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 19,
+          "bm25_score": 14.684541,
+          "rerank_score": 0.31005074242991304,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "三、PLC 控制柜",
+          "score": 0.3101
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "rrf_score": 0.0125,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 20,
+          "bm25_score": 14.323371,
+          "rerank_score": 0.3081046685387944,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 0.3081
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A01",
+          "rrf_score": 0.013888888888888888,
+          "dense_rank": 12,
+          "dense_score": 0.54519,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.25260054155374884,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.2526
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C18-A00",
+          "rrf_score": 0.013513513513513514,
+          "dense_rank": 14,
+          "dense_score": 0.537265,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.24679497961986374,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 18：输出公共端熔丝熔断整排失效",
+          "score": 0.2468
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": 16,
+          "dense_score": 0.5314,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.24154140778776206,
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "score": 0.2415
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C12-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": 21,
+          "dense_score": 0.528354,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23109491471444343,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 12：PLC 数字量输出点不动作",
+          "score": 0.2311
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C03-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": 23,
+          "dense_score": 0.526712,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22718977580566166,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 3：三相电流不平衡",
+          "score": 0.2272
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G06-A00",
+          "rrf_score": 0.011904761904761904,
+          "dense_rank": 24,
+          "dense_score": 0.525085,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22518164276035618,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "六、经验反馈",
+          "score": 0.2252
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G03-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": 26,
+          "dense_score": 0.52181,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22128530223104553,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.2213
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G08-A00",
+          "rrf_score": 0.011494252873563218,
+          "dense_rank": 27,
+          "dense_score": 0.52006,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.21937896542379215,
+          "doc_id": "DOC-10AB259B04",
+          "section": "附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）",
+          "score": 0.2194
+        },
+        {
+          "chunk_id": "DOC-EFDA381EA5-G01-A02",
+          "rrf_score": 0.015151515151515152,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 6,
+          "bm25_score": 29.143777,
+          "rerank_score": 0.18635131805863514,
+          "doc_id": "DOC-EFDA381EA5",
+          "section": "一、备件安全库存总表（27 项）",
+          "score": 0.1864
+        },
+        {
+          "chunk_id": "DOC-29DFEF4458-G04-A00",
+          "rrf_score": 0.013888888888888888,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 12,
+          "bm25_score": 18.23214,
+          "rerank_score": 0.17082204155374886,
+          "doc_id": "DOC-29DFEF4458",
+          "section": "四、预防性更换周期表",
+          "score": 0.1708
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C42-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 15,
+          "bm25_score": 15.859665,
+          "rerank_score": 0.1639891598915989,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 42：光电开关漏检",
+          "score": 0.164
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C27-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 23,
+          "bm25_score": 11.742178,
+          "rerank_score": 0.14818297580566167,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 27：定位精度超差",
+          "score": 0.1482
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 62.61,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 189.69,
+      "rerank": 63.17,
+      "total": 252.86
+    },
+    "embed_tokens": 37,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "",
+  "causes": [
+    {
+      "candidate": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+      "status": "待现场补充验证",
+      "support": "历史案例（不可直接认定为当前故障）"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-LV-CONT-LC1D18M7",
+      "name": "待ERP校验"
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "总线诊断工具抓包统计 CRC 校验错误",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "检查总线电缆屏蔽与接地",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "检查从站供电电压跌落",
+      "requires_certificate": "高压电工证"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。",
+      "requires_certificate": "高压电工证"
+    }
+  ],
+  "fault_type": "模拟量输入通道漂移/干扰",
+  "primary_section": "案例 35：总线传输模拟量偶发跳满量程",
+  "system": "工业通讯故障",
+  "confidence_detail": {
+    "score": 0.2412,
+    "components": {
+      "retrieval": 0.439,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75
+    },
+    "penalty": 0.2,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "ACC-DIAG-15-1795779861",
+    "session_id": "ACC-DIAG-15-1795779861",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "工业通讯故障",
+      "fault_type": "模拟量输入通道漂移/干扰",
+      "fault_code": "",
+      "root_cause": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+      "root_cause_candidates": [
+        {
+          "candidate": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+          "status": "待现场补充验证",
+          "support": "历史案例（不可直接认定为当前故障）"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.2412,
+    "confidence_basis": {
+      "retrieval": 0.439,
+      "graph": 0.15,
+      "scada": 0.5,
+      "evidence_completeness": 0.75,
+      "penalty": 0.2,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "section": "案例 35：总线传输模拟量偶发跳满量程",
+        "evidence_type": "HISTORICAL_CASE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-9FCF1862D9-C35-A00",
+        "snippet": "【案例 35：总线传输模拟量偶发跳满量程】\n来源：故障库/50个故障案例库.md\n故障现象：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n根本原因：大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。\n处理方案：接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。\n预防措施：大电感负载统",
+        "match_rate": 0.475
+      },
+      {
+        "source": "点检标准/日点检表.md",
+        "section": "五、传感器（接近/光电/编码器/过程仪表）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-5BF9595D20-G06-A00",
+        "snippet": "【五、传感器（接近/光电/编码器/过程仪表）】\n来源：点检标准/日点检表.md\n## 五、传感器（接近/光电/编码器/过程仪表）\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 信号状态 | 传感器指示灯与物料通过节拍 | 有物亮、无物灭（或按逻辑），无乱闪、无常亮",
+        "match_rate": 0.178
+      },
+      {
+        "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+        "section": "一、演练概况",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-3A8CF7E4AA-G01-A00",
+        "snippet": "【一、演练概况】\n来源：应急演练/演练复盘报告样例2-PLC掉站.md\n## 一、演练概况\n\n| 项目 | 内容 |\n|---|---|\n| 演练形式 | 现场实战（教员在 ET200 远程站注入\"开关电源失电\"模拟卡件） |\n| 判级 | II 级（紧急）：产线联锁停机（按《电气设备应急预案》响应分级） |\n| 参演人数 | 13 人 |\n| 总历时 | ",
+        "match_rate": 0.142
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:25",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:25",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:25",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:25",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:44:25",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "总线诊断工具抓包统计 CRC 校验错误",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "检查总线电缆屏蔽与接地",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "检查从站供电电压跌落",
+        "requires_certificate": "高压电工证"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "比对跳变时刻与附近大接触器/电磁阀动作时刻的相关性。",
+        "requires_certificate": "高压电工证"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-LV-CONT-LC1D18M7",
+        "part_name": "待ERP校验",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.0,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  }
+}

@@ -1,0 +1,1475 @@
+{
+  "session_id": "S-CHK-2",
+  "raw_query": "设备最近运行有点异常，帮我看看",
+  "role": "technician",
+  "node": "output",
+  "device_id": "EQ-PORT-CRANE-03",
+  "normalized_query": "设备最近运行有点异常，帮我看看",
+  "evidence": [
+    {
+      "chunk_id": "DOC-133C59E2B4-G02-A01",
+      "doc_id": "DOC-133C59E2B4",
+      "doc_path": "点检标准/周点检表.md",
+      "section": "周点检项目（12 项）",
+      "text": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧焦变色、无焦味 | 每周（高频动作回路优先） |  | √/× |\n| 7 | **UPS / 直流电源检查** | 查看 UPS 面板自检数据：输入/输出电压、负载率、电池自检结果；记录旁路指示 | 输出 220V ±3%；负载率 ≤70%；电池自检通过、无更换告警 | 每周 |  | √/× |\n| 8 | **PLC 备份电池/保持数据检查** | 带后备电池机型（如老线 S7-300）：在上电状态下测电池电压（或通过 HMI 诊断读取）；S7-1200 无用户可更换后备电池（保持数据靠保持性存储器+超级电容），核对程序/保持数据最近备份日期 | S7-300 电池 ≥3.0V 正常；2.8～3.0V 计划更换；<2.8V 立即更换（上电状态更换；电池备件见《备件安全库存表》第 27 项）。S7-1200 最近一次备份 ≤1 个月 | 每周巡测（S7-300 电池 3 年强制更换）；S7-1200 备份每月核验 |  | √/× |\n| 9 | **电缆桥架 / 穿线管检查** | 目视桥架盖板、支架、穿线管出口护口，重点查拖链入口、高温源附近 | 桥架盖板齐全、电缆无外露磨破、无热源烘烤变色；护口完好 | 每周 |  | √/× |\n| 10 | **红外测温普查** | 运行状态下用红外热像仪/测温枪普查配电柜端子、接触器、电机接线盒、插头 | 同回路三相温差 ≤15K；绝对温度：端子 ≤70℃、有异常热点即开单处理 | 每周（负荷高峰时段测） |  | √/× |",
+      "fault_codes": [],
+      "components": [
+        "接触器",
+        "变频器",
+        "电机",
+        "PLC",
+        "端子",
+        "电缆",
+        "轴承",
+        "绕组",
+        "散热风扇"
+      ],
+      "spares": [
+        "SP-LV-CONT-LC1D18M7",
+        "SP-DRV-VFD-G120-5K5",
+        "SP-PLC-CPU-S71200-1214C",
+        "SP-MECH-BEARING-6208",
+        "SP-INV-FAN-01"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "接触器",
+      "level": "chunk",
+      "score": 1.1515,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-5BF9595D20-G04-A00",
+      "doc_id": "DOC-5BF9595D20",
+      "doc_path": "点检标准/日点检表.md",
+      "section": "三、PLC 控制柜",
+      "text": "【三、PLC 控制柜】\n来源：点检标准/日点检表.md\n## 三、PLC 控制柜\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | CPU 状态 | CPU 及各模块状态指示灯 | RUN/DC5V 常亮，SF/ERR/BF 熄灭；无红灯、无闪烁报警 | 透过观察窗 / 开柜目视（断电开柜除外，观察窗读数优先） |\n| 2 | 供电电压 | 导轨电源 / 24V 开关电源输出 | DC 24V ±5%（22.8～25.2V）；电源模块无过热变色 | 万用表测端子（在仪表端子排处） |\n| 3 | 柜内温度 | 柜内温度与风扇 | 柜内 ≤40℃；柜顶风扇运转、滤网无明显积灰发黑 | 温度计 / 测温枪；目视滤网颜色 |\n| 4 | 通讯状态 | 通讯接口/交换机指示灯 | 通讯灯按通讯节拍规律闪烁，无常灭、无常红 | 目视 |\n| 5 | I/O 信号 | 输入/输出指示灯与现场状态一致性 | 现场元件动作与 DI/DO 灯一致，无输入悬空闪烁 | 目视比对（联动运行时观察） |\n| 6 | 电池与备份状态 | CPU 电池告警信号（带电池机型，如 S7-300）；程序/保持数据备份日期（S7-1200 无用户可更换电池） | 无电池低报警（电池电压细测见周点检表第 8 项，≥3.0V）；S7-1200 最近一次程序/保持数据备份 ≤1 个月 | HMI 报警查看 / 备份台账核对 |",
+      "fault_codes": [
+        "SF",
+        "BF"
+      ],
+      "components": [
+        "PLC",
+        "端子",
+        "开关电源",
+        "交换机"
+      ],
+      "spares": [
+        "SP-PLC-CPU-S71200-1214C"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "SF",
+      "level": "chunk",
+      "score": 0.9286,
+      "parent_expanded": false
+    },
+    {
+      "chunk_id": "DOC-A0B0A53422-T01-A01",
+      "doc_id": "DOC-A0B0A53422",
+      "doc_path": "故障库/变频器ERR04故障专题.md",
+      "section": "变频器ERR04故障专题",
+      "text": "工作票与操作票制度，禁止约时停送电。\n- 更换功率器件时佩戴防静电手环，禁止带电插拔驱动排线。\n- 试运行前必须恢复所有接地与防护罩，确认无人员进入危险区域。\n# 变频器 ERR04（加速运行过电流）故障专题\n\n> **文档性质**：专家校订教学知识（基于汇川 MD500 系列变频器公开手册口径与厂内案例 21/22 归纳），用于 Agent 诊断时的知识依据。\n> **适用设备**：港口门式起重机主起升机构（设备编号 EQ-PORT-CRANE-03），主起升变频器。\n> **边界声明**：本文描述的是\"可能性与排查方法\"，不构成对当前设备故障的确认结论；当前故障必须以现场检测与 SCADA 数据为准。\n\n## 一、故障现象\n\n- 变频器面板红灯闪烁，显示 `ERR04`（部分机型显示 `OC` 或 `E.OC.A`），设备启动瞬间跳停。\n- 复位后再次启动仍复现，负载越大越容易触发；空载有时可运行。\n- 可能伴随直流母线电压跌落、输出电流瞬时冲高、IGBT 散热温度上升。\n\n## 二、可能根因（按排查优先级）\n\n1. **IGBT 模块异常或驱动电路失效**：模块击穿、驱动光耦损坏，导致输出短路或桥臂直通。需停电后用万用表/专用测试仪检测，属于待检测确认项。\n2. **变频器输出电缆相间短路或对地绝缘偏低**：电缆破损、拖链弯折疲劳、接线端子受潮。需摇测绝缘确认。\n3. **加速时间设置过短或负载突变**：加速斜率小于现场惯量需求，启动电流超过限值。需核对参数组与工艺负载。\n4. **电机绕组匝间短路或对地绝缘下降**：需测绕组直流电阻与绝缘电阻。\n5. **制动单元/制动电阻异常**：制动回路短路亦可能触发过流保护。\n\n> 注意：以上为候选根因集合，禁止仅凭\"历史案例相似\"直接认定为当前故障。\n\n## 三、排查步骤\n\n1. **执行 LOTO 安全隔离**：停电→验电→等待母线电容放电 15 分钟→实测残压 <36V→挂接地线→挂牌上锁。作业须由持高压电工证人员执行，并办理作业票。",
+      "fault_codes": [
+        "ERR04",
+        "OC"
+      ],
+      "components": [
+        "IGBT",
+        "变频器",
+        "伺服",
+        "电机",
+        "端子",
+        "电缆",
+        "绕组",
+        "驱动板",
+        "散热风扇"
+      ],
+      "spares": [
+        "SP-INV-IGBT-03",
+        "SP-INV-FAN-01",
+        "SP-INV-DRV-BOARD-01"
+      ],
+      "memory_type": "long_term",
+      "entity_id": "ERR04",
+      "level": "chunk",
+      "score": 0.8444,
+      "parent_expanded": false
+    }
+  ],
+  "graph": {
+    "found": true,
+    "fault_code": "SF",
+    "title": "验收沉淀故障17",
+    "causes": [
+      {
+        "name": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+        "status": "待检测确认",
+        "evidence": "故障库/50个故障案例库.md 案例 11：CPU 报 SF/ERR 红灯停机"
+      },
+      {
+        "name": "IGBT模块击穿分支2（专家确认）",
+        "status": "已确认",
+        "evidence": "维修工单 WO-20261127-004（专家审核通过）"
+      },
+      {
+        "name": "IGBT模块击穿分支7（专家确认）",
+        "status": "已确认",
+        "evidence": "维修工单 WO-20261127-009（专家审核通过）"
+      },
+      {
+        "name": "IGBT模块击穿分支12（专家确认）",
+        "status": "已确认",
+        "evidence": "维修工单 WO-20261127-014（专家审核通过）"
+      },
+      {
+        "name": "IGBT模块击穿分支17（专家确认）",
+        "status": "已确认",
+        "evidence": "维修工单 WO-20261127-019（专家审核通过）"
+      }
+    ],
+    "measures": [
+      {
+        "name": "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。",
+        "evidence": "案例 11：CPU 报 SF/ERR 红灯停机"
+      },
+      {
+        "name": "LOTO 隔离；更换IGBT模块；带载试运行",
+        "evidence": "维修工单 WO-20261127-004（专家审核通过）"
+      }
+    ],
+    "spares": [
+      {
+        "part_no": "SP-PLC-CPU-S71200-1214C",
+        "name": "PLC CPU",
+        "local_stock": 1
+      },
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "name": "IGBT模块",
+        "local_stock": 0
+      }
+    ],
+    "safety": [
+      {
+        "name": "LOTO 停送电与防坠落安全红线",
+        "evidence": "故障库/50个故障案例库.md 案例 11：CPU 报 SF/ERR 红灯停机"
+      }
+    ],
+    "paths": [
+      [
+        "SF",
+        "CAUSED_BY",
+        "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+        "FIXED_BY",
+        "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支2（专家确认）"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支2（专家确认）",
+        "FIXED_BY",
+        "LOTO 隔离；更换IGBT模块；带载试运行"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支7（专家确认）"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支7（专家确认）",
+        "FIXED_BY",
+        "LOTO 隔离；更换IGBT模块；带载试运行"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支12（专家确认）"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支12（专家确认）",
+        "FIXED_BY",
+        "LOTO 隔离；更换IGBT模块；带载试运行"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支17（专家确认）"
+      ],
+      [
+        "SF",
+        "CAUSED_BY",
+        "IGBT模块击穿分支17（专家确认）",
+        "FIXED_BY",
+        "LOTO 隔离；更换IGBT模块；带载试运行"
+      ]
+    ]
+  },
+  "scada": {
+    "points": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_U",
+          "value": 410.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_V",
+          "value": 395.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_CURRENT_W",
+          "value": 402.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 512.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_FREQ",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 92.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_U",
+          "value": 210.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_V",
+          "value": 205.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_CURRENT_W",
+          "value": 208.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_BEARING_TEMP",
+          "value": 58.0,
+          "unit": "°C",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        },
+        {
+          "xid": "DP_MOTOR_01_VIBRATION",
+          "value": 2.1,
+          "unit": "mm/s",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)",
+          "error": null
+        }
+      ],
+      "concurrency": 8,
+      "point_count": 11,
+      "elapsed_ms": 0.26,
+      "data_status": "MOCK",
+      "scada_mode": "auto",
+      "degraded": true
+    },
+    "alarms": {
+      "alarms": [
+        {
+          "code": "ERR04",
+          "severity": "CRITICAL",
+          "device_id": "EQ-PORT-CRANE-03",
+          "message": "主起升变频器加速运行过电流，设备跳停",
+          "active": true,
+          "timestamp": "2026-11-27T19:47:32",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(mock)"
+        }
+      ],
+      "data_status": "MOCK",
+      "source": "Scada-LTS(mock)",
+      "degraded": true
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+      "status": "待检测确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支2（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支7（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支12（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支17（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    }
+  ],
+  "confidence": 0.6641,
+  "safety": {
+    "passed": true,
+    "violations": [],
+    "loto": {
+      "first_is_safety": true,
+      "covered": [
+        "停电",
+        "验电",
+        "放电",
+        "挂接地线",
+        "挂牌上锁"
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "high_risk": false,
+    "requires_approval": false,
+    "injection_blocked": []
+  },
+  "human_review": {
+    "required": true,
+    "status": "PENDING",
+    "reason": "置信度低于阈值，必须人工审核"
+  },
+  "steps": 7,
+  "tool_calls": 1,
+  "started_at": "2026-11-27T19:47:32",
+  "rewrite": {
+    "original": "设备最近运行有点异常，帮我看看",
+    "normalized": "设备最近运行有点异常，帮我看看",
+    "matched_entries": [],
+    "codes": [],
+    "candidates": [],
+    "injections": [],
+    "cache_hit": false
+  },
+  "injections": [],
+  "retrieval": {
+    "query": "设备最近运行有点异常，帮我看看",
+    "rewrite": {
+      "original": "设备最近运行有点异常，帮我看看",
+      "normalized": "设备最近运行有点异常，帮我看看",
+      "matched_entries": [],
+      "codes": [],
+      "candidates": [],
+      "injections": [],
+      "cache_hit": true
+    },
+    "mode": "hybrid",
+    "top3": [
+      {
+        "chunk_id": "DOC-133C59E2B4-G02-A01",
+        "doc_id": "DOC-133C59E2B4",
+        "doc_path": "点检标准/周点检表.md",
+        "section": "周点检项目（12 项）",
+        "text": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧焦变色、无焦味 | 每周（高频动作回路优先） |  | √/× |\n| 7 | **UPS / 直流电源检查** | 查看 UPS 面板自检数据：输入/输出电压、负载率、电池自检结果；记录旁路指示 | 输出 220V ±3%；负载率 ≤70%；电池自检通过、无更换告警 | 每周 |  | √/× |\n| 8 | **PLC 备份电池/保持数据检查** | 带后备电池机型（如老线 S7-300）：在上电状态下测电池电压（或通过 HMI 诊断读取）；S7-1200 无用户可更换后备电池（保持数据靠保持性存储器+超级电容），核对程序/保持数据最近备份日期 | S7-300 电池 ≥3.0V 正常；2.8～3.0V 计划更换；<2.8V 立即更换（上电状态更换；电池备件见《备件安全库存表》第 27 项）。S7-1200 最近一次备份 ≤1 个月 | 每周巡测（S7-300 电池 3 年强制更换）；S7-1200 备份每月核验 |  | √/× |\n| 9 | **电缆桥架 / 穿线管检查** | 目视桥架盖板、支架、穿线管出口护口，重点查拖链入口、高温源附近 | 桥架盖板齐全、电缆无外露磨破、无热源烘烤变色；护口完好 | 每周 |  | √/× |\n| 10 | **红外测温普查** | 运行状态下用红外热像仪/测温枪普查配电柜端子、接触器、电机接线盒、插头 | 同回路三相温差 ≤15K；绝对温度：端子 ≤70℃、有异常热点即开单处理 | 每周（负荷高峰时段测） |  | √/× |",
+        "fault_codes": [],
+        "components": [
+          "接触器",
+          "变频器",
+          "电机",
+          "PLC",
+          "端子",
+          "电缆",
+          "轴承",
+          "绕组",
+          "散热风扇"
+        ],
+        "spares": [
+          "SP-LV-CONT-LC1D18M7",
+          "SP-DRV-VFD-G120-5K5",
+          "SP-PLC-CPU-S71200-1214C",
+          "SP-MECH-BEARING-6208",
+          "SP-INV-FAN-01"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "接触器",
+        "level": "chunk",
+        "score": 1.1515,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-5BF9595D20-G04-A00",
+        "doc_id": "DOC-5BF9595D20",
+        "doc_path": "点检标准/日点检表.md",
+        "section": "三、PLC 控制柜",
+        "text": "【三、PLC 控制柜】\n来源：点检标准/日点检表.md\n## 三、PLC 控制柜\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | CPU 状态 | CPU 及各模块状态指示灯 | RUN/DC5V 常亮，SF/ERR/BF 熄灭；无红灯、无闪烁报警 | 透过观察窗 / 开柜目视（断电开柜除外，观察窗读数优先） |\n| 2 | 供电电压 | 导轨电源 / 24V 开关电源输出 | DC 24V ±5%（22.8～25.2V）；电源模块无过热变色 | 万用表测端子（在仪表端子排处） |\n| 3 | 柜内温度 | 柜内温度与风扇 | 柜内 ≤40℃；柜顶风扇运转、滤网无明显积灰发黑 | 温度计 / 测温枪；目视滤网颜色 |\n| 4 | 通讯状态 | 通讯接口/交换机指示灯 | 通讯灯按通讯节拍规律闪烁，无常灭、无常红 | 目视 |\n| 5 | I/O 信号 | 输入/输出指示灯与现场状态一致性 | 现场元件动作与 DI/DO 灯一致，无输入悬空闪烁 | 目视比对（联动运行时观察） |\n| 6 | 电池与备份状态 | CPU 电池告警信号（带电池机型，如 S7-300）；程序/保持数据备份日期（S7-1200 无用户可更换电池） | 无电池低报警（电池电压细测见周点检表第 8 项，≥3.0V）；S7-1200 最近一次程序/保持数据备份 ≤1 个月 | HMI 报警查看 / 备份台账核对 |",
+        "fault_codes": [
+          "SF",
+          "BF"
+        ],
+        "components": [
+          "PLC",
+          "端子",
+          "开关电源",
+          "交换机"
+        ],
+        "spares": [
+          "SP-PLC-CPU-S71200-1214C"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "SF",
+        "level": "chunk",
+        "score": 0.9286,
+        "parent_expanded": false
+      },
+      {
+        "chunk_id": "DOC-A0B0A53422-T01-A01",
+        "doc_id": "DOC-A0B0A53422",
+        "doc_path": "故障库/变频器ERR04故障专题.md",
+        "section": "变频器ERR04故障专题",
+        "text": "工作票与操作票制度，禁止约时停送电。\n- 更换功率器件时佩戴防静电手环，禁止带电插拔驱动排线。\n- 试运行前必须恢复所有接地与防护罩，确认无人员进入危险区域。\n# 变频器 ERR04（加速运行过电流）故障专题\n\n> **文档性质**：专家校订教学知识（基于汇川 MD500 系列变频器公开手册口径与厂内案例 21/22 归纳），用于 Agent 诊断时的知识依据。\n> **适用设备**：港口门式起重机主起升机构（设备编号 EQ-PORT-CRANE-03），主起升变频器。\n> **边界声明**：本文描述的是\"可能性与排查方法\"，不构成对当前设备故障的确认结论；当前故障必须以现场检测与 SCADA 数据为准。\n\n## 一、故障现象\n\n- 变频器面板红灯闪烁，显示 `ERR04`（部分机型显示 `OC` 或 `E.OC.A`），设备启动瞬间跳停。\n- 复位后再次启动仍复现，负载越大越容易触发；空载有时可运行。\n- 可能伴随直流母线电压跌落、输出电流瞬时冲高、IGBT 散热温度上升。\n\n## 二、可能根因（按排查优先级）\n\n1. **IGBT 模块异常或驱动电路失效**：模块击穿、驱动光耦损坏，导致输出短路或桥臂直通。需停电后用万用表/专用测试仪检测，属于待检测确认项。\n2. **变频器输出电缆相间短路或对地绝缘偏低**：电缆破损、拖链弯折疲劳、接线端子受潮。需摇测绝缘确认。\n3. **加速时间设置过短或负载突变**：加速斜率小于现场惯量需求，启动电流超过限值。需核对参数组与工艺负载。\n4. **电机绕组匝间短路或对地绝缘下降**：需测绕组直流电阻与绝缘电阻。\n5. **制动单元/制动电阻异常**：制动回路短路亦可能触发过流保护。\n\n> 注意：以上为候选根因集合，禁止仅凭\"历史案例相似\"直接认定为当前故障。\n\n## 三、排查步骤\n\n1. **执行 LOTO 安全隔离**：停电→验电→等待母线电容放电 15 分钟→实测残压 <36V→挂接地线→挂牌上锁。作业须由持高压电工证人员执行，并办理作业票。",
+        "fault_codes": [
+          "ERR04",
+          "OC"
+        ],
+        "components": [
+          "IGBT",
+          "变频器",
+          "伺服",
+          "电机",
+          "端子",
+          "电缆",
+          "绕组",
+          "驱动板",
+          "散热风扇"
+        ],
+        "spares": [
+          "SP-INV-IGBT-03",
+          "SP-INV-FAN-01",
+          "SP-INV-DRV-BOARD-01"
+        ],
+        "memory_type": "long_term",
+        "entity_id": "ERR04",
+        "level": "chunk",
+        "score": 0.8444,
+        "parent_expanded": false
+      }
+    ],
+    "routes": {
+      "dense_count": 40,
+      "bm25_count": 40,
+      "rrf_count": 64,
+      "dense_top": [
+        {
+          "chunk_id": "DOC-5BF9595D20-G07-A00",
+          "doc_id": "DOC-5BF9595D20",
+          "section": "异常记录与闭环",
+          "text": "【异常记录与闭环】\n来源：点检标准/日点检表.md\n## 异常记录与闭环\n\n| 序号 | 发现时间 | 设备编号 | 异常描述 | 处理方式 | 上报工单号 | 处理人 | 确认人 |\n|---|---|---|---|---|---|---|---|\n| 1 |  |  |  | □现场处理 □开票检修 □继续观察 |  |  |  |\n\n**点检结果确认**：\n\n- 本班共点检设备 ___ 台，异常 ___ 项，其中现场处理 ___ 项、转维修工单 ___ 项。\n- 点检人签字：__________　班组长签字：__________　日期：__________\n\n> **管理要求**：\n> 1. 点检表每班一份，纸质保存 1 年，同步录入 MES 电子点检模块；\n> 2. 异常项必须当班闭环：现场处理不了的，30 分钟内提交 MES 工单，紧急异常（冒烟、焦味、异响剧烈、跳闸）立即电话上报当班班长与设备工程师；\n> 3. 连续三天出现同一\"观察项\"，自动升级为异常，必须查明原因；\n> 4. 点检数据每月汇总，用于修订点检阈值与保养周期（经验反馈闭环）。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-5BF9595D20-G07",
+          "category": "点检标准",
+          "fault_codes": [],
+          "components": [],
+          "spares": [],
+          "memory_type": "long_term",
+          "entity_id": "DOC-5BF9595D20",
+          "has_safety": false,
+          "version": "v1.0",
+          "score": 0.533808
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "text": "【一、日点检记录示例（2025-08-02 早班）】\n来源：台账与票样/点检记录台账示例.md\n## 一、日点检记录示例（2025-08-02 早班）\n\n表头信息：设备编号 EJ2-A01-M-003｜名称 3# 输送线电机｜区域 二车间｜点检人 张工（示例）｜复核 班长 周工（示例）\n\n| 序号 | 检查项目 | 实测 / 观察 | 判定 | 依据（日点检表标准） |\n|---|---|---|---|---|\n| 1 | 三相电流 | 14.8 / 15.1 / 14.9 A（不平衡度约 2%） | √ | ≤铭牌额定 15.4A；不平衡 ≤10% |\n| 2 | 温升（轴承座/外壳） | 驱动端轴承座 82℃、外壳 61℃ | × | 轴承座 ≤80℃ |\n| 3 | 声音 | 驱动端偶发\"沙沙\"声 | × | 无周期性异响 |\n| 4 | 振动 | 手感无明显异常（月度数值测量另录） | √ | ≤4.5mm/s（ISO 10816 B 级） |\n| 5 | 接线盒与电缆 | 盒盖密封完好、无烧焦变色 | √ | — |\n| 6 | 冷却与清洁 | 风罩少量积尘，风扇运转正常 | √ | — |\n\n**异常记录与闭环（对应日点检表表尾）**：\n\n| 序号 | 发现时间 | 设备编号 | 异常描述 | 处理方式 | 上报工单号 | 处理人 | 确认人 |\n|---|---|---|---|---|---|---|---|\n| 1 | 08-02 08:40 | EJ2-A01-M-003 | 驱动端轴承座 82℃ 超标伴异音 | ☑ 开票检修 | WX-2508-01 | 张工（示例） | 王工（示例） |\n\n> 闭环说明：08:40 发现后即开票上报（WX-2508-01），当日按故障库案例 04 排查，确认为补脂过量+对中超差；因当日批次生产不能立即停机，与生产调度协调至 13:30 具备停机窗口后办票检修，清除多余润滑脂、复测对中 0.04mm，15:00 复测轴承座 71℃，工单关闭。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-8B05CA4268-G01",
+          "category": "台账与票样",
+          "fault_codes": [],
+          "components": [
+            "电机",
+            "电缆",
+            "轴承"
+          ],
+          "spares": [
+            "SP-MECH-BEARING-6208"
+          ],
+          "memory_type": "long_term",
+          "entity_id": "电机",
+          "has_safety": false,
+          "version": "v1.0",
+          "score": 0.523756
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G06-A00",
+          "doc_id": "DOC-10AB259B04",
+          "section": "六、经验反馈",
+          "text": "【六、经验反馈】\n来源：应急演练/演练复盘报告样例3-全厂失电桌面推演.md\n## 六、经验反馈\n\n- 本次案例是否入库故障库：**否**——全厂失电属预案情景而非设备案例，处置经验直接回填《电气设备应急预案》4.5 与秋检计划；\n- 是否需要修订点检表/保养计划：**是**——建议秋检在\"备自投（ATS）切换试验\"基础上增加\"ATS 闭锁工况模拟试验\"项（已提交设备工程师评审）。",
+          "strategy": "anchor",
+          "level": "chunk",
+          "parent_id": null,
+          "page": 1,
+          "item_id": "DOC-10AB259B04-G06",
+          "category": "应急演练",
+          "fault_codes": [],
+          "components": [],
+          "spares": [],
+          "memory_type": "long_term",
+          "entity_id": "DOC-10AB259B04",
+          "has_safety": false,
+          "version": "v1.0",
+          "score": 0.511712
+        }
+      ],
+      "bm25_top": [
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "score": 7.040032,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "text": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧焦变色、无焦味 | 每周（高频动作回路优",
+          "payload": {
+            "chunk_id": "DOC-133C59E2B4-G02-A01",
+            "doc_id": "DOC-133C59E2B4",
+            "section": "周点检项目（12 项）",
+            "text": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧焦变色、无焦味 | 每周（高频动作回路优先） |  | √/× |\n| 7 | **UPS / 直流电源检查** | 查看 UPS 面板自检数据：输入/输出电压、负载率、电池自检结果；记录旁路指示 | 输出 220V ±3%；负载率 ≤70%；电池自检通过、无更换告警 | 每周 |  | √/× |\n| 8 | **PLC 备份电池/保持数据检查** | 带后备电池机型（如老线 S7-300）：在上电状态下测电池电压（或通过 HMI 诊断读取）；S7-1200 无用户可更换后备电池（保持数据靠保持性存储器+超级电容），核对程序/保持数据最近备份日期 | S7-300 电池 ≥3.0V 正常；2.8～3.0V 计划更换；<2.8V 立即更换（上电状态更换；电池备件见《备件安全库存表》第 27 项）。S7-1200 最近一次备份 ≤1 个月 | 每周巡测（S7-300 电池 3 年强制更换）；S7-1200 备份每月核验 |  | √/× |\n| 9 | **电缆桥架 / 穿线管检查** | 目视桥架盖板、支架、穿线管出口护口，重点查拖链入口、高温源附近 | 桥架盖板齐全、电缆无外露磨破、无热源烘烤变色；护口完好 | 每周 |  | √/× |\n| 10 | **红外测温普查** | 运行状态下用红外热像仪/测温枪普查配电柜端子、接触器、电机接线盒、插头 | 同回路三相温差 ≤15K；绝对温度：端子 ≤70℃、有异常热点即开单处理 | 每周（负荷高峰时段测） |  | √/× |",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-133C59E2B4-G02",
+            "category": "点检标准",
+            "fault_codes": [],
+            "components": [
+              "接触器",
+              "变频器",
+              "电机",
+              "PLC",
+              "端子",
+              "电缆",
+              "轴承",
+              "绕组",
+              "散热风扇"
+            ],
+            "spares": [
+              "SP-LV-CONT-LC1D18M7",
+              "SP-DRV-VFD-G120-5K5",
+              "SP-PLC-CPU-S71200-1214C",
+              "SP-MECH-BEARING-6208",
+              "SP-INV-FAN-01"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "接触器",
+            "has_safety": false,
+            "version": "v1.0",
+            "doc_path": "点检标准/周点检表.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G08-A00",
+          "score": 6.951601,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+          "text": "【4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）】\n来源：应急演练/电气设备应急预案.md\n### 4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）\n\n① 判级：确认停机范围与设备是否处于危险状态；② 诊断：编程软件读诊断缓冲区，定位首故障；③ 处置：电源类故障更换开关电源/恢复供电，模块类故障按备件清单更换；④ 数据：涉及掉电数据丢失的，从最",
+          "payload": {
+            "chunk_id": "DOC-C164DA31E3-G08-A00",
+            "doc_id": "DOC-C164DA31E3",
+            "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+            "text": "【4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）】\n来源：应急演练/电气设备应急预案.md\n### 4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）\n\n① 判级：确认停机范围与设备是否处于危险状态；② 诊断：编程软件读诊断缓冲区，定位首故障；③ 处置：电源类故障更换开关电源/恢复供电，模块类故障按备件清单更换；④ 数据：涉及掉电数据丢失的，从最近备份恢复（备份口径见故障库案例 14 预防措施）；⑤ 复位试车：确认报警消除后按程序恢复，严禁强行复位带故障运行。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-C164DA31E3-G08",
+            "category": "应急演练",
+            "fault_codes": [],
+            "components": [
+              "PLC",
+              "开关电源"
+            ],
+            "spares": [
+              "SP-PLC-CPU-S71200-1214C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "PLC",
+            "has_safety": false,
+            "version": "v1.0",
+            "doc_path": "应急演练/电气设备应急预案.md"
+          }
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G00-A00",
+          "score": 6.19109,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "文档概述",
+          "text": "【文档概述】\n来源：点检标准/日点检表.md\n# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后 30 分钟内完成），单台设备点检时间约 5～10 分钟。**覆盖口径**：在运设备按片区分组包干、每班全量点检；备用/封存设备每周轮检一次。执行方式为全员点检（TPM）——",
+          "payload": {
+            "chunk_id": "DOC-5BF9595D20-G00-A00",
+            "doc_id": "DOC-5BF9595D20",
+            "section": "文档概述",
+            "text": "【文档概述】\n来源：点检标准/日点检表.md\n# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后 30 分钟内完成），单台设备点检时间约 5～10 分钟。**覆盖口径**：在运设备按片区分组包干、每班全量点检；备用/封存设备每周轮检一次。执行方式为全员点检（TPM）——操作工做岗位点检、电气人员按片区巡检并抽检复核，电气班组每班投入工时测算见《年度保养计划》第五节。\n> **判定规则**：✅ 正常 = 打\"√\"；❌ 异常 = 打\"×\"并在表尾\"异常记录\"栏描述；⚠ 观察项 = 打\"△\"，连续三天出现即升级为异常上报。\n> **安全提示**：日点检为**运行状态外观检查**，严禁打开带电柜门、严禁触碰任何裸露端子；需要开柜检查的项目必须在停机、验电、挂牌后进行。",
+            "strategy": "anchor",
+            "level": "chunk",
+            "parent_id": null,
+            "page": 1,
+            "item_id": "DOC-5BF9595D20-G00",
+            "category": "点检标准",
+            "fault_codes": [],
+            "components": [
+              "伺服驱动器",
+              "伺服",
+              "电机",
+              "PLC",
+              "传感器",
+              "端子"
+            ],
+            "spares": [
+              "SP-DRV-SERVO-MRJE40A",
+              "SP-PLC-CPU-S71200-1214C"
+            ],
+            "memory_type": "long_term",
+            "entity_id": "伺服驱动器",
+            "has_safety": false,
+            "version": "v1.0",
+            "doc_path": "点检标准/日点检表.md"
+          }
+        }
+      ]
+    },
+    "reranker": {
+      "items": [
+        {
+          "chunk_id": "DOC-133C59E2B4-G02-A01",
+          "rrf_score": 0.02788769549651404,
+          "dense_rank": 27,
+          "dense_score": 0.458809,
+          "bm25_rank": 1,
+          "bm25_score": 7.040032,
+          "rerank_score": 1.1515351001489607,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "周点检项目（12 项）",
+          "score": 1.1515
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G04-A00",
+          "rrf_score": 0.026631393298059962,
+          "dense_rank": 21,
+          "dense_score": 0.463547,
+          "bm25_rank": 10,
+          "bm25_score": 4.612618,
+          "rerank_score": 0.9285763268935407,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "三、PLC 控制柜",
+          "score": 0.9286
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G00-A00",
+          "rrf_score": 0.03125763125763126,
+          "dense_rank": 5,
+          "dense_score": 0.505141,
+          "bm25_rank": 3,
+          "bm25_score": 6.19109,
+          "rerank_score": 0.8844733938509738,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "文档概述",
+          "score": 0.8845
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G07-A00",
+          "rrf_score": 0.03177805800756621,
+          "dense_rank": 1,
+          "dense_score": 0.533808,
+          "bm25_rank": 5,
+          "bm25_score": 5.579502,
+          "rerank_score": 0.8544069635220807,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "异常记录与闭环",
+          "score": 0.8544
+        },
+        {
+          "chunk_id": "DOC-A0B0A53422-T01-A01",
+          "rrf_score": 0.028438886647841874,
+          "dense_rank": 14,
+          "dense_score": 0.474509,
+          "bm25_rank": 7,
+          "bm25_score": 5.110115,
+          "rerank_score": 0.8443982053499741,
+          "doc_id": "DOC-A0B0A53422",
+          "section": "变频器ERR04故障专题",
+          "score": 0.8444
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G08-A00",
+          "rrf_score": 0.016129032258064516,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 2,
+          "bm25_score": 6.951601,
+          "rerank_score": 0.8349943026944503,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+          "score": 0.835
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G04-A00",
+          "rrf_score": 0.030117753623188408,
+          "dense_rank": 4,
+          "dense_score": 0.507268,
+          "bm25_rank": 9,
+          "bm25_score": 4.832859,
+          "rerank_score": 0.8295272115091982,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "异常处理闭环",
+          "score": 0.8295
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C14-A00",
+          "rrf_score": 0.025934278350515462,
+          "dense_rank": 37,
+          "dense_score": 0.44999,
+          "bm25_rank": 4,
+          "bm25_score": 5.995846,
+          "rerank_score": 0.7768507320233587,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 14：PLC 掉电后数据丢失",
+          "score": 0.7769
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G02-A01",
+          "rrf_score": 0.027056277056277056,
+          "dense_rank": 6,
+          "dense_score": 0.501825,
+          "bm25_rank": 24,
+          "bm25_score": 3.252316,
+          "rerank_score": 0.7646125365200599,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "二、示例月度统计表（2025 年 8 月，示例）",
+          "score": 0.7646
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C23-A00",
+          "rrf_score": 0.02638888888888889,
+          "dense_rank": 20,
+          "dense_score": 0.463777,
+          "bm25_rank": 12,
+          "bm25_score": 4.498532,
+          "rerank_score": 0.7505047203813485,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 23：伺服报欠压",
+          "score": 0.7505
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G05-A00",
+          "rrf_score": 0.02541827541827542,
+          "dense_rank": 24,
+          "dense_score": 0.460431,
+          "bm25_rank": 14,
+          "bm25_score": 4.313379,
+          "rerank_score": 0.7377854159020393,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "四、伺服驱动器",
+          "score": 0.7378
+        },
+        {
+          "chunk_id": "DOC-3C008EECF3-G02-A00",
+          "rrf_score": 0.02658450704225352,
+          "dense_rank": 11,
+          "dense_score": 0.477738,
+          "bm25_rank": 20,
+          "bm25_score": 3.769054,
+          "rerank_score": 0.7222903378793352,
+          "doc_id": "DOC-3C008EECF3",
+          "section": "二、动态信息表（以 EJ2-A01-M-003 为例）",
+          "score": 0.7223
+        },
+        {
+          "chunk_id": "DOC-8B05CA4268-G01-A00",
+          "rrf_score": 0.029116045245077504,
+          "dense_rank": 2,
+          "dense_score": 0.523756,
+          "bm25_rank": 17,
+          "bm25_score": 3.905389,
+          "rerank_score": 0.7193916060513894,
+          "doc_id": "DOC-8B05CA4268",
+          "section": "一、日点检记录示例（2025-08-02 早班）",
+          "score": 0.7194
+        },
+        {
+          "chunk_id": "DOC-7361402400-G04-A00",
+          "rrf_score": 0.028083267871170464,
+          "dense_rank": 7,
+          "dense_score": 0.482944,
+          "bm25_rank": 16,
+          "bm25_score": 4.095257,
+          "rerank_score": 0.7002699257734802,
+          "doc_id": "DOC-7361402400",
+          "section": "第 4 课时：点检实务与故障上报（45 分钟）",
+          "score": 0.7003
+        },
+        {
+          "chunk_id": "DOC-A7CFEC2EEE-G04-A00",
+          "rrf_score": 0.015151515151515152,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 6,
+          "bm25_score": 5.514038,
+          "rerank_score": 0.6476363696898615,
+          "doc_id": "DOC-A7CFEC2EEE",
+          "section": "第四条 台账内容",
+          "score": 0.6476
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C45-A00",
+          "rrf_score": 0.020869565217391306,
+          "dense_rank": 32,
+          "dense_score": 0.455895,
+          "bm25_rank": 40,
+          "bm25_score": 2.245795,
+          "rerank_score": 0.6389317799858523,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 45：温度显示异常",
+          "score": 0.6389
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G01-A00",
+          "rrf_score": 0.014084507042253521,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 11,
+          "bm25_score": 4.537246,
+          "rerank_score": 0.6342056168224889,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "一、应急组织机构与职责",
+          "score": 0.6342
+        },
+        {
+          "chunk_id": "DOC-84412F0952-G02-A00",
+          "rrf_score": 0.014705882352941176,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 8,
+          "bm25_score": 5.095,
+          "rerank_score": 0.600360388590351,
+          "doc_id": "DOC-84412F0952",
+          "section": "二、组织机构与职责",
+          "score": 0.6004
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G03-A00",
+          "rrf_score": 0.025,
+          "dense_rank": 12,
+          "dense_score": 0.476715,
+          "bm25_rank": 30,
+          "bm25_score": 2.700599,
+          "rerank_score": 0.5940458082812283,
+          "doc_id": "DOC-10AB259B04",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.594
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C24-A00",
+          "rrf_score": 0.0136986301369863,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 13,
+          "bm25_score": 4.322215,
+          "rerank_score": 0.5212020562502572,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 24：伺服过载/过热",
+          "score": 0.5212
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G02-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 23,
+          "bm25_score": 3.266076,
+          "rerank_score": 0.5004275033746975,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "一、配电柜（低压配电柜 / 动力柜）",
+          "score": 0.5004
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G03-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 22,
+          "bm25_score": 3.41776,
+          "rerank_score": 0.46950610808266907,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "三、报警与启动程序",
+          "score": 0.4695
+        },
+        {
+          "chunk_id": "DOC-133C59E2B4-G00-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 18,
+          "bm25_score": 3.834511,
+          "rerank_score": 0.43571142489774195,
+          "doc_id": "DOC-133C59E2B4",
+          "section": "文档概述",
+          "score": 0.4357
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G03-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": 26,
+          "dense_score": 0.45896,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.42306399054405597,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "三、KPI 复算（可加法验证）",
+          "score": 0.4231
+        },
+        {
+          "chunk_id": "DOC-3C008EECF3-G01-A00",
+          "rrf_score": 0.012345679012345678,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 21,
+          "bm25_score": 3.485492,
+          "rerank_score": 0.40446244540289683,
+          "doc_id": "DOC-3C008EECF3",
+          "section": "一、静态信息表（示例节选 6 条）",
+          "score": 0.4045
+        },
+        {
+          "chunk_id": "DOC-A7CFEC2EEE-G11-A00",
+          "rrf_score": 0.011764705882352941,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 25,
+          "bm25_score": 3.148552,
+          "rerank_score": 0.39714956140155966,
+          "doc_id": "DOC-A7CFEC2EEE",
+          "section": "第四条 办票流程",
+          "score": 0.3971
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G01-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 15,
+          "bm25_score": 4.10822,
+          "rerank_score": 0.3752276815385033,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "一、统计口径",
+          "score": 0.3752
+        },
+        {
+          "chunk_id": "DOC-2AE9D542B6-G01-A00",
+          "rrf_score": 0.011627906976744186,
+          "dense_rank": null,
+          "dense_score": null,
+          "bm25_rank": 26,
+          "bm25_score": 3.089348,
+          "rerank_score": 0.35376096565318277,
+          "doc_id": "DOC-2AE9D542B6",
+          "section": "样式一：检修作业票（二类票，示例填写）",
+          "score": 0.3538
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G06-A00",
+          "rrf_score": 0.015873015873015872,
+          "dense_rank": 3,
+          "dense_score": 0.511712,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3430349828170679,
+          "doc_id": "DOC-10AB259B04",
+          "section": "六、经验反馈",
+          "score": 0.343
+        },
+        {
+          "chunk_id": "DOC-C164DA31E3-G09-A00",
+          "rrf_score": 0.012195121951219513,
+          "dense_rank": 22,
+          "dense_score": 0.462514,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.3310271894839804,
+          "doc_id": "DOC-C164DA31E3",
+          "section": "4.5 全厂失电/变压器故障（秋检第二次演练情景，见复盘样例 3）",
+          "score": 0.331
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C40-A00",
+          "rrf_score": 0.014285714285714285,
+          "dense_rank": 10,
+          "dense_score": 0.478456,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.31806673902770033,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 40：新增远程 IO 站无法组态",
+          "score": 0.3181
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C16-A00",
+          "rrf_score": 0.013157894736842105,
+          "dense_rank": 16,
+          "dense_score": 0.470645,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.30269888422999175,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 16：PLC 扫描周期过长",
+          "score": 0.3027
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C11-A00",
+          "rrf_score": 0.011363636363636364,
+          "dense_rank": 28,
+          "dense_score": 0.458667,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.27831731296091,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 11：CPU 报 SF/ERR 红灯停机",
+          "score": 0.2783
+        },
+        {
+          "chunk_id": "DOC-E85C6A7048-G05-A00",
+          "rrf_score": 0.014705882352941176,
+          "dense_rank": 8,
+          "dense_score": 0.482853,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.25753532628384684,
+          "doc_id": "DOC-E85C6A7048",
+          "section": "五、修订记录",
+          "score": 0.2575
+        },
+        {
+          "chunk_id": "DOC-10AB259B04-G05-A00",
+          "rrf_score": 0.013333333333333334,
+          "dense_rank": 15,
+          "dense_score": 0.47146,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2385496878306878,
+          "doc_id": "DOC-10AB259B04",
+          "section": "五、预案与资源改进",
+          "score": 0.2385
+        },
+        {
+          "chunk_id": "DOC-3A8CF7E4AA-G03-A00",
+          "rrf_score": 0.012987012987012988,
+          "dense_rank": 17,
+          "dense_score": 0.470166,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23399634918573486,
+          "doc_id": "DOC-3A8CF7E4AA",
+          "section": "三、亮点（做得好的 3 条）",
+          "score": 0.234
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C33-A00",
+          "rrf_score": 0.01282051282051282,
+          "dense_rank": 18,
+          "dense_score": 0.46751,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.23150216137566137,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 33：Modbus RTU 通讯超时",
+          "score": 0.2315
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C17-A00",
+          "rrf_score": 0.012658227848101266,
+          "dense_rank": 19,
+          "dense_score": 0.467082,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22939523148483018,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 17：扩展模块无法识别",
+          "score": 0.2294
+        },
+        {
+          "chunk_id": "DOC-9FCF1862D9-C41-A00",
+          "rrf_score": 0.012048192771084338,
+          "dense_rank": 23,
+          "dense_score": 0.461608,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.22089543599158537,
+          "doc_id": "DOC-9FCF1862D9",
+          "section": "案例 41：接近开关误动作",
+          "score": 0.2209
+        },
+        {
+          "chunk_id": "DOC-5BF9595D20-G06-A00",
+          "rrf_score": 0.011764705882352941,
+          "dense_rank": 25,
+          "dense_score": 0.460122,
+          "bm25_rank": null,
+          "bm25_score": null,
+          "rerank_score": 0.2171042010270775,
+          "doc_id": "DOC-5BF9595D20",
+          "section": "五、传感器（接近/光电/编码器/过程仪表）",
+          "score": 0.2171
+        }
+      ],
+      "status": "rule_reranker",
+      "latency_ms": 49.75,
+      "retries": 0,
+      "error": null
+    },
+    "timing_ms": {
+      "rewrite": 0.01,
+      "recall_parallel": 118.09,
+      "rerank": 50.24,
+      "total": 168.34
+    },
+    "embed_tokens": 7,
+    "config_version": "ret-v1.1-v1.0-k60-b3.0",
+    "cache_hit": false
+  },
+  "fault_code": "SF",
+  "causes": [
+    {
+      "candidate": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+      "status": "待检测确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支2（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支7（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支12（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    },
+    {
+      "candidate": "IGBT模块击穿分支17（专家确认）",
+      "status": "已确认",
+      "support": "知识图谱"
+    }
+  ],
+  "spares_candidates": [
+    {
+      "part_no": "SP-PLC-CPU-S71200-1214C",
+      "name": "PLC CPU",
+      "local_stock": 1
+    },
+    {
+      "part_no": "SP-INV-IGBT-03",
+      "name": "IGBT模块",
+      "local_stock": 0
+    }
+  ],
+  "repair_steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+      "warning_source": "电气安全红线十条.md 第3条",
+      "approved": false
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "按知识库排查步骤逐项检测并记录实测值"
+    }
+  ],
+  "fault_type": "验收沉淀故障17",
+  "primary_section": "周点检项目（12 项）",
+  "system": "通用",
+  "confidence_detail": {
+    "score": 0.6641,
+    "components": {
+      "retrieval": 0.612,
+      "graph": 1.0,
+      "scada": 0.5,
+      "evidence_completeness": 1.0
+    },
+    "penalty": 0.1,
+    "threshold": 0.75,
+    "strategy": "manual_review",
+    "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+  },
+  "result": {
+    "workorder_no": "",
+    "trace_id": "S-CHK-2",
+    "session_id": "S-CHK-2",
+    "data_status": "MOCK",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "site_id": "华东",
+      "system": "通用",
+      "fault_type": "验收沉淀故障17",
+      "fault_code": "SF",
+      "root_cause": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。；IGBT模块击穿分支2（专家确认）",
+      "root_cause_candidates": [
+        {
+          "candidate": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+          "status": "待检测确认",
+          "support": "知识图谱"
+        },
+        {
+          "candidate": "IGBT模块击穿分支2（专家确认）",
+          "status": "已确认",
+          "support": "知识图谱"
+        },
+        {
+          "candidate": "IGBT模块击穿分支7（专家确认）",
+          "status": "已确认",
+          "support": "知识图谱"
+        },
+        {
+          "candidate": "IGBT模块击穿分支12（专家确认）",
+          "status": "已确认",
+          "support": "知识图谱"
+        },
+        {
+          "candidate": "IGBT模块击穿分支17（专家确认）",
+          "status": "已确认",
+          "support": "知识图谱"
+        }
+      ],
+      "location": "主起升变频器柜"
+    },
+    "confidence_score": 0.6641,
+    "confidence_basis": {
+      "retrieval": 0.612,
+      "graph": 1.0,
+      "scada": 0.5,
+      "evidence_completeness": 1.0,
+      "penalty": 0.1,
+      "formula": "0.35*检索 + 0.25*图谱 + 0.20*SCADA + 0.20*证据完整 - 惩罚（阈值 0.75）"
+    },
+    "evidence_sources": [
+      {
+        "source": "点检标准/周点检表.md",
+        "section": "周点检项目（12 项）",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-133C59E2B4-G02-A01",
+        "snippet": "柜内粉尘，吸尘器配合，严禁吹向 PLC 模块插槽（先遮护） | 柜内、元器件表面、母线槽无明显积尘；无金属异物 | 每周（重点变频器柜） |  | √/× |\n| 6 | **接触器 / 继电器触点检查** | 停电后打开灭弧罩目视触点，触点烧蚀用细砂纸（00 号）修磨，严重烧蚀更换；检查线圈外观与异味 | 触点接触面 ≥80%、无熔焊、无严重麻点；线圈无烧",
+        "match_rate": 0.329
+      },
+      {
+        "source": "点检标准/日点检表.md",
+        "section": "三、PLC 控制柜",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-5BF9595D20-G04-A00",
+        "snippet": "【三、PLC 控制柜】\n来源：点检标准/日点检表.md\n## 三、PLC 控制柜\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | CPU 状态 | CPU 及各模块状态指示灯 | RUN/DC5V 常亮，SF/ERR/BF 熄灭；无红灯、无闪烁报警 | 透过观察窗 ",
+        "match_rate": 0.265
+      },
+      {
+        "source": "故障库/变频器ERR04故障专题.md",
+        "section": "变频器ERR04故障专题",
+        "evidence_type": "KNOWLEDGE",
+        "data_status": "KNOWLEDGE",
+        "chunk_id": "DOC-A0B0A53422-T01-A01",
+        "snippet": "工作票与操作票制度，禁止约时停送电。\n- 更换功率器件时佩戴防静电手环，禁止带电插拔驱动排线。\n- 试运行前必须恢复所有接地与防护罩，确认无人员进入危险区域。\n# 变频器 ERR04（加速运行过电流）故障专题\n\n> **文档性质**：专家校订教学知识（基于汇川 MD500 系列变频器公开手册口径与厂内案例 21/22 归纳），用于 Agent 诊断时的知识依",
+        "match_rate": 0.241
+      },
+      {
+        "source": "Neo4j知识图谱",
+        "section": "故障码 SF",
+        "evidence_type": "GRAPH",
+        "data_status": "KNOWLEDGE",
+        "snippet": "SF→CAUSED_BY→某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。；SF→CAUSED_BY→某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。→FIXED_BY→恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。；SF→CAUSED_BY→IGBT模块击穿分支2（专家确认）"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 410.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:32",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 512.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:32",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_FREQ",
+        "value": 0.0,
+        "unit": "Hz",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:32",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 92.0,
+        "unit": "°C",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:32",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_MOTOR_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "timestamp": "2026-11-27T19:47:32",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "电气安全红线十条.md",
+        "section": "LOTO 第3条",
+        "evidence_type": "MANUAL",
+        "data_status": "KNOWLEDGE",
+        "snippet": "停电→验电→放电→挂接地线→挂牌上锁"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按照电气安全红线执行 LOTO：停电→验电→等待母线电容放电 15 分钟→实测残压<36V→挂接地线→挂牌上锁（依据：电气安全红线十条.md 第3条）",
+        "warning_source": "电气安全红线十条.md 第3条",
+        "approved": false
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "按知识库排查步骤逐项检测并记录实测值"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-PLC-CPU-S71200-1214C",
+        "part_name": "PLC CPU",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      },
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "part_name": "IGBT模块",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "source": "GRAPH"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "assignee_skill_required": "低压电工持证",
+      "downtime_cost_per_hour": 12000
+    },
+    "dispatch": {
+      "strategy": "manual_review",
+      "status": "REVIEW",
+      "rule": "confidence>=0.75 允许自动派工；低于阈值强制人工审核"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "injection_blocked": [],
+      "requires_approval": false
+    },
+    "schema_valid": true,
+    "schema_errors": []
+  }
+}

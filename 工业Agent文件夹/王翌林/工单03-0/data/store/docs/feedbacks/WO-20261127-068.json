@@ -1,0 +1,35 @@
+{
+  "workorder_id": "WO-20261127-068",
+  "actual_fault": {
+    "fault_type": "变频器加速运行过电流故障",
+    "confirmed_root_cause": "IGBT 模块击穿（A 相上桥臂），驱动板光耦老化"
+  },
+  "repair_record": {
+    "actual_steps": [
+      "执行 LOTO 停电验电放电挂牌上锁",
+      "摇测输出电缆绝缘合格",
+      "拆检 IGBT 模块，确认 A 相上桥臂击穿",
+      "更换 IGBT 模块与驱动板，涂覆导热硅脂",
+      "复装后空载与带载试运行，三相电流平衡"
+    ],
+    "actual_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "quantity": 1
+      }
+    ],
+    "actual_hours": 3.0,
+    "test_run_result": "空载/带载试运行正常，三相电流不平衡度 <3%"
+  },
+  "technician_feedback": "维修完成，设备已通过试运行",
+  "expert_review": {
+    "status": "APPROVED",
+    "reviewer": "李专家（高级工程师）",
+    "comment": "现场确认为 IGBT 模块击穿，维修步骤与安全措施合规",
+    "reviewed_at": "2026-11-27T19:56:32",
+    "mismatch_with_agent": true
+  },
+  "submitted_by": "T-1004",
+  "submitted_at": "2026-11-27T19:56:32",
+  "_id": "WO-20261127-068"
+}

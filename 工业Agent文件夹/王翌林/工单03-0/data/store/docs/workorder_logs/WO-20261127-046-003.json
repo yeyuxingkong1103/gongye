@@ -1,0 +1,10 @@
+{
+  "workorder_id": "WO-20261127-046",
+  "from_status": "ASSIGNED",
+  "to_status": "IN_PROGRESS",
+  "operator": "T-1004",
+  "role": "technician",
+  "reason": "维修技师开始作业",
+  "created_at": "2026-11-27T19:51:35",
+  "_id": "WO-20261127-046-003"
+}

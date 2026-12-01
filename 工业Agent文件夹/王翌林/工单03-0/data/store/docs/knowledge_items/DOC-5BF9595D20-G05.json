@@ -1,0 +1,38 @@
+{
+  "item_id": "DOC-5BF9595D20-G05",
+  "doc_id": "DOC-5BF9595D20",
+  "source": "点检标准/日点检表.md",
+  "section": "四、伺服驱动器",
+  "doc_type": "reference",
+  "category": "点检标准",
+  "system": "通用",
+  "title": "四、伺服驱动器",
+  "content": "## 四、伺服驱动器\n\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|---|\n| 1 | 驱动器状态显示 | 面板数码管 / 状态灯 | 无报警代码（如 OC/OV/OL/编码器类代码均不出现），待机显示正常 | 目视（柜门观察窗） |\n| 2 | 负载率 | 运行负载率（转矩百分比） | 稳态 ≤60%，瞬时峰值 ≤80% | HMI / 驱动器面板查看 |\n| 3 | 温度与通风 | 驱动器散热器、风扇 | 散热器 ≤70℃（手感不超过 3 秒为异常）；风扇运转无异响 | 测温枪 / 听诊 |\n| 4 | 动力与反馈电缆 | U/V/W 动力线、编码器线外观 | 无破损、无油污浸泡、插头无松动脱出 | 目视（重点拖链入口处） |\n| 5 | 运行声音与平稳性 | 电机运转平稳性 | 无啸叫、无低速爬行抖动、无周期性冲击声 | 听声 + 观察运行画面 |\n| 6 | 再生单元 | 制动电阻温度 | 无变色、无焦味，表面 ≤150℃（点检以不变色、无异味为判据） | 目视 + 嗅辨 |",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [
+    "OC",
+    "OV"
+  ],
+  "components": [
+    "伺服驱动器",
+    "伺服",
+    "电机",
+    "编码器",
+    "电缆"
+  ],
+  "spares": [
+    "SP-DRV-SERVO-MRJE40A",
+    "SP-SEN-ENC-E6B2-CWZ6C"
+  ],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-5BF9595D20-G05"
+}

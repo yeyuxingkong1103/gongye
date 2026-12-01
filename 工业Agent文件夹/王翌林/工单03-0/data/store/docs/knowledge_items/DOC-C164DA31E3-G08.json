@@ -1,0 +1,31 @@
+{
+  "item_id": "DOC-C164DA31E3-G08",
+  "doc_id": "DOC-C164DA31E3",
+  "source": "应急演练/电气设备应急预案.md",
+  "section": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+  "doc_type": "reference",
+  "category": "应急演练",
+  "system": "通用",
+  "title": "4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）",
+  "content": "### 4.4 PLC/控制系统故障致联锁停机（对应故障库案例 11/14/17）\n\n① 判级：确认停机范围与设备是否处于危险状态；② 诊断：编程软件读诊断缓冲区，定位首故障；③ 处置：电源类故障更换开关电源/恢复供电，模块类故障按备件清单更换；④ 数据：涉及掉电数据丢失的，从最近备份恢复（备份口径见故障库案例 14 预防措施）；⑤ 复位试车：确认报警消除后按程序恢复，严禁强行复位带故障运行。",
+  "phenomenon": null,
+  "inspection_steps": [],
+  "root_cause": null,
+  "root_cause_candidates": [],
+  "solution": null,
+  "prevention": null,
+  "fault_codes": [],
+  "components": [
+    "PLC",
+    "开关电源"
+  ],
+  "spares": [
+    "SP-PLC-CPU-S71200-1214C"
+  ],
+  "safety": null,
+  "confidence": 0.9,
+  "needs_review": false,
+  "missing_fields": [],
+  "extracted_at": "2026-11-27T19:25:48",
+  "_id": "DOC-C164DA31E3-G08"
+}
