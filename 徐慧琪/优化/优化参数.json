@@ -1,0 +1,21 @@
+{
+  "cache": {
+    "algorithm": "TTL_LRU",
+    "capacity": 256,
+    "ttl_seconds": 300,
+    "invalidation": "缓存键包含知识版本，重载后旧结果自动失效"
+  },
+  "retrieval": {
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "rrf_k": 60,
+    "top_k": 3,
+    "fault_code_exact_bonus": 0.2
+  },
+  "runtime": {
+    "max_request_body_bytes": 1048576,
+    "sqlite_busy_timeout_seconds": 5,
+    "metrics_latency_window": 1000
+  },
+  "production_note": "这些参数已经用于当前可运行实现；未经过企业全量数据压测，不得解释为生产SLA。"
+}

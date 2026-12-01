@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>工业设备故障智能诊断平台 · 前端原型</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- 应用外壳：左侧边栏 + 主区域（顶栏 + 内容） -->
+  <div class="app">
+    <!-- ========== 左侧深色侧边栏 ========== -->
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <div class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+        <span>智慧港口·智能诊断</span>
+      </div>
+      <nav class="sidebar__nav" id="sidebar-nav">
+        <div class="sidebar__group">主导航</div>
+        <!-- 导航项由 app.js 渲染 -->
+      </nav>
+      <div class="sidebar__foot">
+        工业设备故障智能诊断 Agent<br/>
+        前端原型 v1.0.0 · 演示数据
+      </div>
+    </aside>
+
+    <!-- ========== 主区域 ========== -->
+    <div class="main">
+      <!-- 顶部导航栏 -->
+      <header class="header">
+        <div class="header__title">工业设备故障智能诊断平台</div>
+        <div class="header__tabs" id="header-tabs"><!-- 由 app.js 渲染 --></div>
+        <div class="header__right">
+          <a class="btn btn--ghost btn--sm" href="verification.html">联调验证台</a>
+          <span id="api-health" class="tag tag--gray">API 检查中</span>
+          <div class="header__search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            搜索设备 / 故障码 / 工单号…
+          </div>
+          <button class="icon-btn" title="通知">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+            <span class="dot"></span>
+          </button>
+          <div class="user-chip">
+            <div class="avatar">张</div>
+            <div><div class="name">张工</div><div class="role">设备主管</div></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- 内容挂载点 -->
+      <main class="content" id="app-view"></main>
+    </div>
+  </div>
+
+  <!-- JS 依赖（按顺序加载） -->
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/views.js"></script>
+  <script src="assets/js/views-kb.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
