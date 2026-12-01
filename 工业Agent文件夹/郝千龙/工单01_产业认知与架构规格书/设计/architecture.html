@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>技术架构</title><style>
+*{box-sizing:border-box} body{margin:0;padding:28px;background:#eef3f9;color:#0f172a;
+font-family:'Microsoft YaHei','PingFang SC',Arial,sans-serif}
+.page{max-width:1240px;margin:0 auto}
+h1{font-size:24px;margin:0 0 6px} h2{font-size:18px;margin:26px 0 12px;color:#1e3a8a}
+.sub{color:#64748b;font-size:13px;margin-bottom:18px}
+.card{background:#fff;border:1px solid #dbe4f0;border-radius:16px;padding:20px 22px;margin-bottom:18px;
+box-shadow:0 8px 24px rgba(30,64,175,.05)}
+.layer{display:flex;gap:14px;align-items:stretch;margin-bottom:10px}
+.layer-name{width:118px;flex:none;background:#1e3a8a;color:#fff;border-radius:10px;display:flex;
+align-items:center;justify-content:center;font-size:13px;font-weight:700;text-align:center;padding:8px}
+.layer-body{flex:1;display:flex;gap:10px;flex-wrap:wrap}
+.box{flex:1;min-width:120px;background:#f8fbff;border:1px solid #bfdbfe;border-radius:10px;padding:10px 12px;
+font-size:13px;line-height:1.45}
+.box b{display:block;font-size:14px;color:#1d4ed8;margin-bottom:3px}
+.box small{color:#64748b;font-size:11px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tag{background:#e0f2fe;color:#075985;border-radius:999px;padding:2px 9px;font-size:11px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.step{background:#fff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:8px;
+padding:9px 12px;font-size:12.5px;min-width:108px;text-align:center}
+.step b{display:block;color:#1e3a8a;font-size:13px}
+.arrow{color:#2563eb;font-weight:700;font-size:18px}
+.mind{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.branch{background:#f8fbff;border:1px solid #bfdbfe;border-radius:12px;padding:12px}
+.branch h3{margin:0 0 8px;font-size:14px;color:#1d4ed8}
+.branch li{font-size:12.5px;margin:4px 0;color:#334155}
+.center{grid-column:1/-1;background:#1e3a8a;color:#fff;border-radius:12px;padding:12px;
+text-align:center;font-weight:700;letter-spacing:1px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid #e8eef6;text-align:center}
+th{background:#f1f5f9;color:#334155;font-weight:600}
+.good{color:#15803d;font-weight:700} .bad{color:#b91c1c;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:linear-gradient(180deg,#eff6ff,#ffffff);border:1px solid #bfdbfe;border-radius:12px;padding:14px}
+.kpi .v{font-size:26px;font-weight:800;color:#1d4ed8} .kpi .l{font-size:12px;color:#64748b;margin-top:2px}
+.bar{height:14px;background:#dbeafe;border-radius:7px;overflow:hidden}
+.bar span{display:block;height:100%;background:#2563eb;border-radius:7px}
+.foot{color:#94a3b8;font-size:11px;margin-top:10px}
+</style></head><body><div class="page">
+<h1>工业设备故障智能诊断与工单管理 Agent</h1>
+<div class="sub">技术架构｜数据与推理分层解耦 · 私有化部署 · 安全门禁优先</div>
+<div class="card" id="arch"><h2>一、技术组件与分层架构</h2><div class="layer"><div class="layer-name">渠道层</div><div class="layer-body"><div class="box"><b>Web 白盒工作台</b>Streamlit 调试 / Badcase 标记<div class="tags"><span class="tag">工单02</span></div></div><div class="box"><b>移动端 / 大屏</b>HTTP JSON 契约复用<div class="tags"><span class="tag">工单04</span></div></div><div class="box"><b>语音 / 图像</b>预留多模态入口<div class="tags"><span class="tag">工单03-1</span></div></div></div></div><div class="layer"><div class="layer-name">接入层</div><div class="layer-body"><div class="box"><b>Nginx</b>TLS / 反向代理 / 限流<div class="tags"><span class="tag">工单04</span></div></div><div class="box"><b>FastAPI</b>REST + OpenAPI + 统一错误码<div class="tags"><span class="tag">工单03-4</span></div></div><div class="box"><b>鉴权与审计</b>API Key + RBAC + 越权告警<div class="tags"><span class="tag">工单03-3</span></div></div></div></div><div class="layer"><div class="layer-name">Agent 编排</div><div class="layer-body"><div class="box"><b>LangGraph</b>11 节点状态机 + Checkpointer<div class="tags"><span class="tag">工单03-3</span></div></div><div class="box"><b>置信度路由</b><0.75 转人工<div class="tags"><span class="tag">工单03-3</span></div></div><div class="box"><b>安全门禁</b>LOTO 五步 + 注入隔离<div class="tags"><span class="tag">工单03-3</span></div></div><div class="box"><b>工单闭环</b>审批 / 派工 / 状态机<div class="tags"><span class="tag">工单03-4</span></div></div></div></div><div class="layer"><div class="layer-name">检索增强</div><div class="layer-body"><div class="box"><b>Query 改写</b>黑话映射 + 短码保护 + 缓存<div class="tags"><span class="tag">工单03-2</span></div></div><div class="box"><b>向量召回</b>BGE + FAISS HNSW<div class="tags"><span class="tag">工单03-2</span></div></div><div class="box"><b>BM25</b>工业短码倒排<div class="tags"><span class="tag">工单03-2</span></div></div><div class="box"><b>RRF + Reranker</b>融合 + 超时降级<div class="tags"><span class="tag">工单03-2</span></div></div></div></div><div class="layer"><div class="layer-name">知识工程</div><div class="layer-body"><div class="box"><b>多模态解析</b>Markdown/PDF/表格/图片<div class="tags"><span class="tag">工单03-1</span></div></div><div class="box"><b>语义锚点切块</b>表格完整 + 安全绑定<div class="tags"><span class="tag">工单03-1</span></div></div><div class="box"><b>Parent-Child</b>子块召回 + 父块补全<div class="tags"><span class="tag">工单03-1</span></div></div><div class="box"><b>知识图谱</b>五元组 + Cypher 导出<div class="tags"><span class="tag">工单03-2</span></div></div></div></div><div class="layer"><div class="layer-name">数据与外部</div><div class="layer-body"><div class="box"><b>MySQL / MongoDB / Redis</b>台账 / 文档 / 热缓存<div class="tags"><span class="tag">工单03-1</span></div></div><div class="box"><b>SCADA-LTS</b>测点 + 告警（Mock 可切换）<div class="tags"><span class="tag">工单03-3</span></div></div><div class="box"><b>ERP / EAM</b>库存 / 派工 / 工单<div class="tags"><span class="tag">工单03-4</span></div></div><div class="box"><b>vLLM</b>Qwen2.5 OpenAI 兼容<div class="tags"><span class="tag">工单04</span></div></div></div></div><div class="layer"><div class="layer-name">可观测</div><div class="layer-body"><div class="box"><b>Trace</b>OTel GenAI 兼容字段<div class="tags"><span class="tag">工单05</span></div></div><div class="box"><b>Prometheus/Grafana</b>/metrics + 看板<div class="tags"><span class="tag">工单04</span></div></div><div class="box"><b>质量门禁</b>RAG 指标 + CI 阻断<div class="tags"><span class="tag">工单05</span></div></div><div class="box"><b>Badcase 飞轮</b>反馈 → 审核 → 版本回滚<div class="tags"><span class="tag">工单03-4</span></div></div></div></div>
+<div class="foot">实线分层为运行链路；外部系统默认 Mock（清晰标记 data_status），生产替换 base_url 即可切换。</div></div>
+<div class="card" id="flow"><h2>二、端到端业务流程图</h2><div class="flow"><div class="step"><b>① 输入</b>黑话/短码</div><span class="arrow">→</span><div class="step"><b>② 改写</b>实体+注入剥离</div><span class="arrow">→</span><div class="step"><b>③ 检索</b>Dense+BM25</div><span class="arrow">→</span><div class="step"><b>④ 融合</b>RRF</div><span class="arrow">→</span><div class="step"><b>⑤ 精排</b>Reranker</div><span class="arrow">→</span><div class="step"><b>⑥ 现场</b>SCADA</div><span class="arrow">→</span><div class="step"><b>⑦ 图谱</b>根因/备件</div><span class="arrow">→</span><div class="step"><b>⑧ 推理</b>六要素</div><span class="arrow">→</span><div class="step"><b>⑨ 安全</b>LOTO 门禁</div><span class="arrow">→</span><div class="step"><b>⑩ 置信度</b>≥0.75?</div><span class="arrow">→</span><div class="step"><b>⑪ 工单</b>审批/派工</div><span class="arrow">→</span><div class="step"><b>⑫ 反馈</b>飞轮/回滚</div></div>
+<div class="foot">①→⑫ 全链路可观测；⑨ 安全门禁失败或 ⑩ 置信度 &lt;0.75 时进入人工审核，不输出维修步骤。</div></div>
+<div class="card" id="mind"><h2>三、能力思维导图</h2><div class="mind"><div class="center">工业设备故障诊断 Agent 能力地图</div><div class="branch"><h3>知识工程</h3><ul><li>资产盘点 + SHA256</li><li>8 大分类 / 25 文档</li><li>锚点切块（表格不切）</li><li>Parent-Child 分层</li><li>五元组知识图谱</li><li>飞轮增量入库</li></ul></div><div class="branch"><h3>检索与推理</h3><ul><li>黑话/短码改写</li><li>Dense + BM25 并发</li><li>RRF 融合 + 短码保护</li><li>BGE Reranker 3s 超时</li><li>图谱根因路径</li><li>四类证据融合</li></ul></div><div class="branch"><h3>安全与业务</h3><ul><li>LOTO 五步强校验</li><li>提示注入隔离</li><li>高危转人工</li><li>备件缺件调拨</li><li>工单状态机</li><li>库存未知阻断派工</li></ul></div><div class="branch"><h3>质量与运维</h3><ul><li>Trace 全链路</li><li>Prometheus /metrics</li><li>RAG 质量门禁</li><li>压测 QPS/P95</li><li>版本快照回滚</li><li>审计日志</li></ul></div></div></div>
+</div></body></html>

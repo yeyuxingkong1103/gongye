@@ -1,0 +1,69 @@
+﻿python : C:\Users\h1981\AppData\Roaming\Python\Python312\site-packages\fastapi\testclient.py:1: StarletteDeprecationWar
+ning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+所在位置 行:15 字符: 1922
++ ... UMNS='200'; python -m unittest discover -s tests -v *> logs/unittest. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\h1981\...ttpx2` instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  from starlette.testclient import TestClient as TestClient  # noqa
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\h1981\AppData\Local\Temp\jieba.cache
+Loading model cost 0.793 seconds.
+Prefix dict has been built successfully.
+test_err04_full_chain (test_agent.TestDiagnosticAgent.test_err04_full_chain) ... ok
+test_max_step_guard (test_agent.TestDiagnosticAgent.test_max_step_guard) ... ok
+test_out_of_scope_goes_human (test_agent.TestDiagnosticAgent.test_out_of_scope_goes_human) ... ok
+test_prompt_injection_blocked (test_agent.TestDiagnosticAgent.test_prompt_injection_blocked) ... ok
+test_trace_persisted (test_agent.TestDiagnosticAgent.test_trace_persisted) ... ok
+test_auth_required (test_api.TestAPI.test_auth_required) ... ok
+test_diagnose_and_trace (test_api.TestAPI.test_diagnose_and_trace) ... ok
+test_health_without_key (test_api.TestAPI.test_health_without_key) ... ok
+test_inventory (test_api.TestAPI.test_inventory) ... ok
+test_metrics (test_api.TestAPI.test_metrics) ... ok
+test_retrieve (test_api.TestAPI.test_retrieve) ... ok
+test_role_forbidden (test_api.TestAPI.test_role_forbidden) ... ok
+test_workorder_lifecycle (test_api.TestAPI.test_workorder_lifecycle) ... ok
+test_anchor_keeps_safety_with_steps (test_core.TestChunker.test_anchor_keeps_safety_with_steps) ... ok
+test_anchor_keeps_table_intact (test_core.TestChunker.test_anchor_keeps_table_intact) ... ok
+test_fixed_chunker_baseline (test_core.TestChunker.test_fixed_chunker_baseline) ... ok
+test_parent_child_links (test_core.TestChunker.test_parent_child_links) ... ok
+test_fusion_dedup_and_order (test_core.TestRRF.test_fusion_dedup_and_order) ... ok
+test_forbidden_live_work (test_core.TestSafety.test_forbidden_live_work) ... ok
+test_missing_loto_rejected (test_core.TestSafety.test_missing_loto_rejected) ... ok
+test_permission_matrix (test_core.TestSafety.test_permission_matrix) ... ok
+test_standard_loto_passed (test_core.TestSafety.test_standard_loto_passed) ... ok
+test_cache_hit (test_core.TestSlang.test_cache_hit) ... ok
+test_injection_stripped (test_core.TestSlang.test_injection_stripped) ... ok
+test_rewrite_keeps_code (test_core.TestSlang.test_rewrite_keeps_code) ... ok
+test_parse_is_idempotent (test_pdf.TestPDFParser.test_parse_is_idempotent) ... ok
+test_parse_pages_and_tables (test_pdf.TestPDFParser.test_parse_pages_and_tables) ... ok
+test_code_boost (test_retrieval.TestBM25.test_code_boost) ... ok
+test_cache_hit (test_retrieval.TestHybridRetriever.test_cache_hit) ... ok
+test_err04_top1 (test_retrieval.TestHybridRetriever.test_err04_top1) ... ok
+test_injection_flag (test_retrieval.TestHybridRetriever.test_injection_flag) ... ok
+test_latency_stats (test_retrieval.TestHybridRetriever.test_latency_stats) ... ok
+test_idempotent_create (test_tools.TestEam.test_idempotent_create) ... ok
+test_technicians_and_status (test_tools.TestEam.test_technicians_and_status) ... ok
+test_batch_blocks_auto_dispatch_when_unknown (test_tools.TestErp.test_batch_blocks_auto_dispatch_when_unknown) ... ok
+test_shortage_and_cross_warehouse (test_tools.TestErp.test_shortage_and_cross_warehouse) ... ok
+test_unknown_part (test_tools.TestErp.test_unknown_part) ... ok
+test_points_and_threshold (test_tools.TestScada.test_points_and_threshold) ... ok
+test_real_mode_unreachable_fallback (test_tools.TestScada.test_real_mode_unreachable_fallback)
+真实模式指向不可达地址时必须降级而不是抛异常。 ... ok
+test_unknown_point_degraded (test_tools.TestScada.test_unknown_point_degraded) ... ok
+test_hard_filter (test_workorder.TestDispatchEngine.test_hard_filter) ... ok
+test_submit_and_permission (test_workorder.TestFlywheel.test_submit_and_permission) ... ok
+test_create_and_idempotent (test_workorder.TestWorkOrderService.test_create_and_idempotent) ... ok
+test_illegal_transition (test_workorder.TestWorkOrderService.test_illegal_transition) ... ok
+test_manager_approve_and_flow (test_workorder.TestWorkOrderService.test_manager_approve_and_flow) ... ok
+test_validation_missing_fields (test_workorder.TestWorkOrderService.test_validation_missing_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 13.782s
+
+OK
+[startup] 服务预热完成 919.68 ms, chunks=376
+[shutdown] 服务已停止
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.

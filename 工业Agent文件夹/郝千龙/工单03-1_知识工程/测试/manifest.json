@@ -1,0 +1,48 @@
+{
+  "project_version": "1.0.0",
+  "commit_sha": "local-snapshot",
+  "embedding_backend": "bge",
+  "embedding_model": "BAAI/bge-base-zh-v1.5",
+  "parse_stats": {
+    "files": 25,
+    "success": 25,
+    "failed": 0,
+    "concurrency": 8,
+    "total_ms": 36.65,
+    "serial_ms": 209.75,
+    "speedup": 5.72,
+    "avg_file_ms": 8.39
+  },
+  "schemes": {
+    "fixed": {
+      "indexed": 473,
+      "skipped_duplicates": 0,
+      "backend": "faiss-hnsw",
+      "chunks": 473,
+      "build_ms": 81.15
+    },
+    "anchor": {
+      "indexed": 376,
+      "skipped_duplicates": 0,
+      "backend": "faiss-hnsw",
+      "chunks": 376,
+      "build_ms": 1491.76
+    },
+    "parent_child": {
+      "indexed": 953,
+      "skipped_duplicates": 0,
+      "backend": "faiss-hnsw",
+      "chunks": 953,
+      "build_ms": 1037.79
+    }
+  },
+  "built_at": "2026-11-27T14:10:06",
+  "total_ms": 9089.29,
+  "embedding_cost": {
+    "backend": "bge",
+    "dim": 768,
+    "embedding_tokens": 826294,
+    "embedding_ms": 2372.18,
+    "cache_entries": 1413
+  }
+}

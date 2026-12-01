@@ -1,0 +1,192 @@
+# =============================================================================
+# 生产化编排（私有化单机/小集群）
+# 启动：docker compose -f deploy/docker-compose.yml --env-file .env up -d
+# 说明：vLLM 需要 NVIDIA Container Toolkit；无 GPU 时删除 vllm 服务并改用外部 API
+# =============================================================================
+version: "3.8"
+
+x-common-env: &common-env
+  TZ: Asia/Shanghai
+  HF_HUB_OFFLINE: "1"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: ia-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-industrial_agent}
+      MYSQL_USER: ${MYSQL_USER:-ia}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-ia}
+      TZ: Asia/Shanghai
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uia", "-pia"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:6
+    container_name: ia-mongo
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: ia-redis
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "2gb",
+              "--maxmemory-policy", "allkeys-lru"]
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  neo4j:
+    image: neo4j:5-community
+    container_name: ia-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-ia-neo4j}
+      NEO4J_server_memory_heap_max__size: 2G
+    volumes:
+      - neo4j_data:/data
+    ports:
+      - "7474:7474"
+    restart: unless-stopped
+
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.5
+    container_name: ia-etcd
+    environment:
+      ETCD_AUTO_COMPACTION_MODE: revision
+      ETCD_AUTO_COMPACTION_RETENTION: "1000"
+      ETCD_QUOTA_BACKEND_BYTES: "4294967296"
+    command: etcd -advertise-client-urls=http://127.0.0.1:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd
+    volumes:
+      - etcd_data:/etcd
+    restart: unless-stopped
+
+  minio:
+    image: minio/minio:RELEASE.2023-03-20T20-16-18Z
+    container_name: ia-minio
+    environment:
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+    command: minio server /minio_data --console-address ":9001"
+    volumes:
+      - minio_data:/minio_data
+    restart: unless-stopped
+
+  milvus:
+    image: milvusdb/milvus:v2.3.9
+    container_name: ia-milvus
+    command: ["milvus", "run", "standalone"]
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+    volumes:
+      - milvus_data:/var/lib/milvus
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    depends_on: [etcd, minio]
+    restart: unless-stopped
+
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: ia-vllm
+    environment:
+      <<: *common-env
+      HUGGING_FACE_HUB_TOKEN: ${HF_TOKEN:-}
+    command: >
+      --model ${VLLM_MODEL:-Qwen/Qwen2.5-14B-Instruct-AWQ}
+      --served-model-name ${IA_LLM_MODEL:-Qwen2.5-72B-Instruct}
+      --max-model-len 8192 --gpu-memory-utilization 0.90 --port 8000
+    volumes:
+      - ~/.cache/huggingface:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: ia-api
+    environment:
+      <<: *common-env
+      IA_API_KEY: ${IA_API_KEY:-change-me}
+      IA_LLM_BACKEND: ${IA_LLM_BACKEND:-openai}
+      IA_LLM_BASE_URL: http://vllm:8000/v1
+      IA_SCADA_BASE_URL: ${IA_SCADA_BASE_URL:-http://scada-lts:8080}
+      MILVUS_URI: http://milvus:19530
+      NEO4J_URI: bolt://neo4j:7687
+      MONGO_URI: mongodb://mongo:27017/industrial_agent
+      REDIS_URL: redis://redis:6379/0
+      MYSQL_DSN: mysql+pymysql://ia:ia@mysql:3306/industrial_agent
+    volumes:
+      - ../storage:/app/storage
+      - ../data:/app/data
+    ports:
+      - "8000:8000"
+    depends_on: [redis, mysql, mongo, neo4j]
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: ia-web
+    command: ["streamlit", "run", "app_mvp_debugger.py", "--server.port", "8501",
+              "--server.address", "0.0.0.0", "--server.headless", "true"]
+    environment:
+      <<: *common-env
+      IA_API_KEY: ${IA_API_KEY:-change-me}
+    volumes:
+      - ../storage:/app/storage
+      - ../data:/app/data
+    ports:
+      - "8501:8501"
+    depends_on: [api]
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:v2.51.0
+    container_name: ia-prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:10.4.0
+    container_name: ia-grafana
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:-admin}
+    volumes:
+      - grafana_data:/var/lib/grafana
+    ports:
+      - "3000:3000"
+    depends_on: [prometheus]
+    restart: unless-stopped
+
+volumes:
+  mysql_data:
+  mongo_data:
+  redis_data:
+  neo4j_data:
+  etcd_data:
+  minio_data:
+  milvus_data:
+  prometheus_data:
+  grafana_data:

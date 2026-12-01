@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>压测报告</title><style>
+body{font-family:'Microsoft YaHei',Arial,sans-serif;background:#f8fafc;margin:0;padding:28px;color:#0f172a}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px;margin-bottom:18px}
+h1{font-size:22px;margin:0 0 6px} .sub{color:#64748b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px} th,td{padding:9px 10px;border-bottom:1px solid #eef2f7;text-align:center}
+th{background:#f1f5f9;color:#334155}
+</style></head><body>
+<div class="card"><h1>工业诊断 Agent 压测报告（QPS）</h1>
+<div class="sub">目标：http://127.0.0.1:8000/api/v1/diagnose　执行器：python-asyncio (JMeter-equivalent executor)　环境：单机 CPU 推理（BGE-base + FAISS HNSW），未启用 GPU</div>
+<svg width="900" height="380" viewBox="0 0 900 380">
+<line x1="60" y1="320" x2="840" y2="320" stroke="#cbd5e1"></line>
+<rect x="32.0" y="243.06353350739772" width="56" height="76.93646649260228" fill="#2563eb" opacity="0.18" rx="4"></rect><text x="60.0" y="233.06353350739772" text-anchor="middle" font-size="13" fill="#1e3a8a">6.8</text><rect x="227.0" y="131.39251523063533" width="56" height="188.60748476936467" fill="#2563eb" opacity="0.18" rx="4"></rect><text x="255.0" y="121.39251523063533" text-anchor="middle" font-size="13" fill="#1e3a8a">16.67</text><rect x="422.0" y="98.46823324630117" width="56" height="221.53176675369883" fill="#2563eb" opacity="0.18" rx="4"></rect><text x="450.0" y="88.46823324630117" text-anchor="middle" font-size="13" fill="#1e3a8a">19.58</text><rect x="617.0" y="82.74151436031332" width="56" height="237.25848563968668" fill="#2563eb" opacity="0.18" rx="4"></rect><text x="645.0" y="72.74151436031332" text-anchor="middle" font-size="13" fill="#1e3a8a">20.97</text><rect x="812.0" y="60.0" width="56" height="260.0" fill="#2563eb" opacity="0.18" rx="4"></rect><text x="840.0" y="50.0" text-anchor="middle" font-size="13" fill="#1e3a8a">22.98</text><text x="60.0" y="342" text-anchor="middle" font-size="12" fill="#475569">并发 1</text><text x="255.0" y="342" text-anchor="middle" font-size="12" fill="#475569">并发 5</text><text x="450.0" y="342" text-anchor="middle" font-size="12" fill="#475569">并发 10</text><text x="645.0" y="342" text-anchor="middle" font-size="12" fill="#475569">并发 20</text><text x="840.0" y="342" text-anchor="middle" font-size="12" fill="#475569">并发 30</text>
+<polyline points="60.0,243.06353350739772 255.0,131.39251523063533 450.0,98.46823324630117 645.0,82.74151436031332 840.0,60.0" fill="none" stroke="#2563eb" stroke-width="3"></polyline>
+</svg></div>
+<div class="card"><table><thead><tr><th>并发</th><th>请求数</th><th>QPS</th><th>P50(ms)</th>
+<th>P95(ms)</th><th>P99(ms)</th><th>错误率</th></tr></thead><tbody><tr><td>1</td><td>42</td><td>6.8</td><td>135.07</td><td>194.77</td><td>269.99</td><td>0.00%</td></tr><tr><td>5</td><td>106</td><td>16.67</td><td>364.69</td><td>479.64</td><td>568.19</td><td>0.00%</td></tr><tr><td>10</td><td>125</td><td>19.58</td><td>365.36</td><td>1015.09</td><td>1179.99</td><td>0.00%</td></tr><tr><td>20</td><td>146</td><td>20.97</td><td>736.27</td><td>1556.44</td><td>1580.63</td><td>0.00%</td></tr><tr><td>30</td><td>167</td><td>22.98</td><td>1080.12</td><td>2214.96</td><td>2505.33</td><td>0.00%</td></tr></tbody></table></div>
+</body></html>

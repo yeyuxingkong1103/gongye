@@ -1,0 +1,123 @@
+{"query": "按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 01｜电机启动即跳闸", "expected_fault_code": null, "expected_keywords": [], "id": "G0001"}
+{"query": "电机启动即跳闸 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 01｜电机启动即跳闸", "expected_fault_code": null, "expected_keywords": [], "id": "G0002"}
+{"query": "电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 02｜电机缺相运行", "expected_fault_code": null, "expected_keywords": [], "id": "G0003"}
+{"query": "电机缺相运行 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 02｜电机缺相运行", "expected_fault_code": null, "expected_keywords": [], "id": "G0004"}
+{"query": "运行电流三相不平衡度 10%，电机温升偏高，伴轻微电，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 03｜三相电流不平衡", "expected_fault_code": null, "expected_keywords": [], "id": "G0005"}
+{"query": "三相电流不平衡 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 03｜三相电流不平衡", "expected_fault_code": null, "expected_keywords": [], "id": "G0006"}
+{"query": "轴承座温度 80℃ 且持续上升，听诊有\"沙沙\"或\"咔，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 04｜电机轴承温度过高", "expected_fault_code": null, "expected_keywords": [], "id": "G0007"}
+{"query": "电机轴承温度过高 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 04｜电机轴承温度过高", "expected_fault_code": null, "expected_keywords": [], "id": "G0008"}
+{"query": "电机机身振动速度 4.5mm/s，地脚处手感明显，联，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 05｜电机振动超标", "expected_fault_code": null, "expected_keywords": [], "id": "G0009"}
+{"query": "电机振动超标 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 05｜电机振动超标", "expected_fault_code": null, "expected_keywords": [], "id": "G0010"}
+{"query": "周检摇测绝缘电阻 <0.5MΩ（500V 兆欧表），，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 06｜绕组绝缘电阻偏低", "expected_fault_code": null, "expected_keywords": [], "id": "G0011"}
+{"query": "绕组绝缘电阻偏低 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 06｜绕组绝缘电阻偏低", "expected_fault_code": null, "expected_keywords": [], "id": "G0012"}
+{"query": "星形降压启动正常，切换至三角运行瞬间断路器跳闸，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 07｜星三角启动切换瞬间跳闸", "expected_fault_code": null, "expected_keywords": [], "id": "G0013"}
+{"query": "星三角启动切换瞬间跳闸 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 07｜星三角启动切换瞬间跳闸", "expected_fault_code": null, "expected_keywords": [], "id": "G0014"}
+{"query": "变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 08｜变频电机轴承频繁损坏（电蚀）", "expected_fault_code": null, "expected_keywords": [], "id": "G0015"}
+{"query": "变频电机轴承频繁损坏（电蚀） 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 08｜变频电机轴承频繁损坏（电蚀）", "expected_fault_code": null, "expected_keywords": [], "id": "G0016"}
+{"query": "日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 09｜电机接线盒端子烧黑", "expected_fault_code": null, "expected_keywords": [], "id": "G0017"}
+{"query": "电机接线盒端子烧黑 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 09｜电机接线盒端子烧黑", "expected_fault_code": null, "expected_keywords": [], "id": "G0018"}
+{"query": "绕线式电机集电环表面冒火花，碳刷磨损快，刷握发热，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 10｜绕线式电机集电环冒火花", "expected_fault_code": null, "expected_keywords": [], "id": "G0019"}
+{"query": "绕线式电机集电环冒火花 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 10｜绕线式电机集电环冒火花", "expected_fault_code": null, "expected_keywords": [], "id": "G0020"}
+{"query": "PLC CPU 面板 SF/ERR 红灯亮，设备联锁，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 11｜CPU 报 SF/ERR 红灯停机", "expected_fault_code": null, "expected_keywords": [], "id": "G0021"}
+{"query": "CPU 报 SF/ERR 红灯停机 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 11｜CPU 报 SF/ERR 红灯停机", "expected_fault_code": null, "expected_keywords": [], "id": "G0022"}
+{"query": "程序中输出线圈已置位，但现场接触器不吸合，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 12｜PLC 数字量输出点不动作", "expected_fault_code": null, "expected_keywords": [], "id": "G0023"}
+{"query": "PLC 数字量输出点不动作 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 12｜PLC 数字量输出点不动作", "expected_fault_code": null, "expected_keywords": [], "id": "G0024"}
+{"query": "现场限位开关动作，但 PLC 对应输入指示灯不亮，程，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 13｜PLC 数字量输入信号丢失", "expected_fault_code": null, "expected_keywords": [], "id": "G0025"}
+{"query": "PLC 数字量输入信号丢失 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 13｜PLC 数字量输入信号丢失", "expected_fault_code": null, "expected_keywords": [], "id": "G0026"}
+{"query": "车间停电再来电，PLC 保持型数据（配方、计件数）清，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 14｜PLC 掉电后数据丢失", "expected_fault_code": null, "expected_keywords": [], "id": "G0027"}
+{"query": "PLC 掉电后数据丢失 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 14｜PLC 掉电后数据丢失", "expected_fault_code": null, "expected_keywords": [], "id": "G0028"}
+{"query": "AI 通道读数无规律跳变（如 4～20mA 信号在 ，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 15｜模拟量输入漂移跳变", "expected_fault_code": null, "expected_keywords": [], "id": "G0029"}
+{"query": "模拟量输入漂移跳变 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 15｜模拟量输入漂移跳变", "expected_fault_code": null, "expected_keywords": [], "id": "G0030"}
+{"query": "设备动作迟缓、急停响应慢，偶发看门狗超时错误，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 16｜PLC 扫描周期过长", "expected_fault_code": null, "expected_keywords": [], "id": "G0031"}
+{"query": "PLC 扫描周期过长 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 16｜PLC 扫描周期过长", "expected_fault_code": null, "expected_keywords": [], "id": "G0032"}
+{"query": "上电后 CPU 报 I/O 访问错误，一排扩展模块全，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 17｜扩展模块无法识别", "expected_fault_code": null, "expected_keywords": [], "id": "G0033"}
+{"query": "扩展模块无法识别 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 17｜扩展模块无法识别", "expected_fault_code": null, "expected_keywords": [], "id": "G0034"}
+{"query": "一组 DO 通道指示灯正常但外部执行元件全部不动作，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 18｜输出公共端熔丝熔断整排失效", "expected_fault_code": null, "expected_keywords": [], "id": "G0035"}
+{"query": "输出公共端熔丝熔断整排失效 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 18｜输出公共端熔丝熔断整排失效", "expected_fault_code": null, "expected_keywords": [], "id": "G0036"}
+{"query": "夏季午后 CPU 反复重启，故障时间集中在 14:0，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 19｜PLC 柜高温频繁重启", "expected_fault_code": null, "expected_keywords": [], "id": "G0037"}
+{"query": "PLC 柜高温频繁重启 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 19｜PLC 柜高温频繁重启", "expected_fault_code": null, "expected_keywords": [], "id": "G0038"}
+{"query": "变频器一启动，PLC 部分输入点误动作、高速计数乱跳，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 20｜变频器运行时 PLC 输入误动作", "expected_fault_code": null, "expected_keywords": [], "id": "G0039"}
+{"query": "变频器运行时 PLC 输入误动作 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 20｜变频器运行时 PLC 输入误动作", "expected_fault_code": null, "expected_keywords": [], "id": "G0040"}
+{"query": "伺服驱动器一使能就跳过流报警（如 OC / F300，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 21｜伺服使能即报过流", "expected_fault_code": null, "expected_keywords": [], "id": "G0041"}
+{"query": "伺服使能即报过流 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 21｜伺服使能即报过流", "expected_fault_code": null, "expected_keywords": [], "id": "G0042"}
+{"query": "大惯量负载快速减速时报母线过压（OV / A.320，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 22｜减速时直流母线过压", "expected_fault_code": null, "expected_keywords": [], "id": "G0043"}
+{"query": "减速时直流母线过压 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 22｜减速时直流母线过压", "expected_fault_code": null, "expected_keywords": [], "id": "G0044"}
+{"query": "伺服运行中报欠压（UV / A.410 类），偶发接，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 23｜伺服报欠压", "expected_fault_code": null, "expected_keywords": [], "id": "G0045"}
+{"query": "伺服报欠压 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 23｜伺服报欠压", "expected_fault_code": null, "expected_keywords": [], "id": "G0046"}
+{"query": "运行中报电机过载/过热（OL / A.910 类），，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 24｜伺服过载/过热", "expected_fault_code": null, "expected_keywords": [], "id": "G0047"}
+{"query": "伺服过载/过热 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 24｜伺服过载/过热", "expected_fault_code": null, "expected_keywords": [], "id": "G0048"}
+{"query": "伺服报编码器断线/通讯错误（A.810 / 编码器类，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 25｜编码器报警", "expected_fault_code": null, "expected_keywords": [], "id": "G0049"}
+{"query": "编码器报警 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 25｜编码器报警", "expected_fault_code": null, "expected_keywords": [], "id": "G0050"}
+{"query": "使能瞬间电机高速飞转，撞限位后急停报警，非常危险，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 26｜伺服飞车", "expected_fault_code": null, "expected_keywords": [], "id": "G0051"}
+{"query": "伺服飞车 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 26｜伺服飞车", "expected_fault_code": null, "expected_keywords": [], "id": "G0052"}
+{"query": "机械手重复定位精度由 ±0.05mm 恶化到 ±0.，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 27｜定位精度超差", "expected_fault_code": null, "expected_keywords": [], "id": "G0053"}
+{"query": "定位精度超差 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 27｜定位精度超差", "expected_fault_code": null, "expected_keywords": [], "id": "G0054"}
+{"query": "低速进给时电机抖动、有啸叫，加工表面出现振纹，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 28｜伺服低速抖动异响", "expected_fault_code": null, "expected_keywords": [], "id": "G0055"}
+{"query": "伺服低速抖动异响 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 28｜伺服低速抖动异响", "expected_fault_code": null, "expected_keywords": [], "id": "G0056"}
+{"query": "再生（制动）电阻外壳变色、有焦味，最终烧断开路，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 29｜再生电阻过热烧毁", "expected_fault_code": null, "expected_keywords": [], "id": "G0057"}
+{"query": "再生电阻过热烧毁 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 29｜再生电阻过热烧毁", "expected_fault_code": null, "expected_keywords": [], "id": "G0058"}
+{"query": "伺服一使能即报过载/过转矩，电机纹丝不动，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 30｜使能即报过载且电机不转", "expected_fault_code": null, "expected_keywords": [], "id": "G0059"}
+{"query": "使能即报过载且电机不转 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 30｜使能即报过载且电机不转", "expected_fault_code": null, "expected_keywords": [], "id": "G0060"}
+{"query": "某 DP 从站每天掉站 1～2 次，CPU 报 OB，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 31｜PROFIBUS 从站周期性掉站", "expected_fault_code": null, "expected_keywords": [], "id": "G0061"}
+{"query": "PROFIBUS 从站周期性掉站 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 31｜PROFIBUS 从站周期性掉站", "expected_fault_code": null, "expected_keywords": [], "id": "G0062"}
+{"query": "报 PROFINET 通讯中断（RT/设备掉站），设，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 32｜PROFINET 通讯中断", "expected_fault_code": null, "expected_keywords": [], "id": "G0063"}
+{"query": "PROFINET 通讯中断 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 32｜PROFINET 通讯中断", "expected_fault_code": null, "expected_keywords": [], "id": "G0064"}
+{"query": "上位机循环读取仪表数据，频繁报\"超时\"，时好时坏，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 33｜Modbus RTU 通讯超时", "expected_fault_code": null, "expected_keywords": [], "id": "G0065"}
+{"query": "Modbus RTU 通讯超时 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 33｜Modbus RTU 通讯超时", "expected_fault_code": null, "expected_keywords": [], "id": "G0066"}
+{"query": "HMI 数据刷新偶尔卡顿、偶发通讯超时，但设备不停机，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 34｜上位机与 PLC 以太网丢包", "expected_fault_code": null, "expected_keywords": [], "id": "G0067"}
+{"query": "上位机与 PLC 以太网丢包 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 34｜上位机与 PLC 以太网丢包", "expected_fault_code": null, "expected_keywords": [], "id": "G0068"}
+{"query": "经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 35｜总线传输模拟量偶发跳满量程", "expected_fault_code": null, "expected_keywords": [], "id": "G0069"}
+{"query": "总线传输模拟量偶发跳满量程 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 35｜总线传输模拟量偶发跳满量程", "expected_fault_code": null, "expected_keywords": [], "id": "G0070"}
+{"query": "车间整段网络瘫痪，所有 HMI 黑屏、MES 采集中，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 36｜核心交换机故障整网瘫痪", "expected_fault_code": null, "expected_keywords": [], "id": "G0071"}
+{"query": "核心交换机故障整网瘫痪 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 36｜核心交换机故障整网瘫痪", "expected_fault_code": null, "expected_keywords": [], "id": "G0072"}
+{"query": "跨车间光纤链路周期性告警，雨天加重，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 37｜光纤链路告警时通时断", "expected_fault_code": null, "expected_keywords": [], "id": "G0073"}
+{"query": "光纤链路告警时通时断 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 37｜光纤链路告警时通时断", "expected_fault_code": null, "expected_keywords": [], "id": "G0074"}
+{"query": "总线上远端 4 台仪表全部失联，近端从站通信正常，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 38｜RS485 中继器损坏远端失联", "expected_fault_code": null, "expected_keywords": [], "id": "G0075"}
+{"query": "RS485 中继器损坏远端失联 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 38｜RS485 中继器损坏远端失联", "expected_fault_code": null, "expected_keywords": [], "id": "G0076"}
+{"query": "MES 数据采集中断，交换机所有端口灯齐闪，网络严重，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 39｜网络广播风暴致采集中断", "expected_fault_code": null, "expected_keywords": [], "id": "G0077"}
+{"query": "网络广播风暴致采集中断 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 39｜网络广播风暴致采集中断", "expected_fault_code": null, "expected_keywords": [], "id": "G0078"}
+{"query": "新加装 ET200/远程 IO 站始终报\"找不到设备，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 40｜新增远程 IO 站无法组态", "expected_fault_code": null, "expected_keywords": [], "id": "G0079"}
+{"query": "新增远程 IO 站无法组态 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 40｜新增远程 IO 站无法组态", "expected_fault_code": null, "expected_keywords": [], "id": "G0080"}
+{"query": "无金属物经过，接近开关仍偶发导通，PLC 收到假信号，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 41｜接近开关误动作", "expected_fault_code": null, "expected_keywords": [], "id": "G0081"}
+{"query": "接近开关误动作 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 41｜接近开关误动作", "expected_fault_code": null, "expected_keywords": [], "id": "G0082"}
+{"query": "工件通过但光电开关偶发无输出，造成漏计数/漏检测，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 42｜光电开关漏检", "expected_fault_code": null, "expected_keywords": [], "id": "G0083"}
+{"query": "光电开关漏检 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 42｜光电开关漏检", "expected_fault_code": null, "expected_keywords": [], "id": "G0084"}
+{"query": "定位累计偏差越来越大，回零后正常，运行越久偏得越多，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 43｜增量编码器丢脉冲", "expected_fault_code": null, "expected_keywords": [], "id": "G0085"}
+{"query": "增量编码器丢脉冲 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 43｜增量编码器丢脉冲", "expected_fault_code": null, "expected_keywords": [], "id": "G0086"}
+{"query": "多圈绝对位置数据偶发跳变，报\"位置非法\"，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 44｜绝对值编码器数据跳变", "expected_fault_code": null, "expected_keywords": [], "id": "G0087"}
+{"query": "绝对值编码器数据跳变 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 44｜绝对值编码器数据跳变", "expected_fault_code": null, "expected_keywords": [], "id": "G0088"}
+{"query": "温度显示 30℃、满量程或乱码跳变，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 45｜温度显示异常", "expected_fault_code": null, "expected_keywords": [], "id": "G0089"}
+{"query": "温度显示异常 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 45｜温度显示异常", "expected_fault_code": null, "expected_keywords": [], "id": "G0090"}
+{"query": "管路已泄压排空，变送器仍显示 0.4MPa 不回零，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 46｜压力变送器零点漂移", "expected_fault_code": null, "expected_keywords": [], "id": "G0091"}
+{"query": "压力变送器零点漂移 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 46｜压力变送器零点漂移", "expected_fault_code": null, "expected_keywords": [], "id": "G0092"}
+{"query": "水池液位正常但报\"低液位\"，水泵频繁启停，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 47｜液位开关误报水泵频繁启停", "expected_fault_code": null, "expected_keywords": [], "id": "G0093"}
+{"query": "液位开关误报水泵频繁启停 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 47｜液位开关误报水泵频繁启停", "expected_fault_code": null, "expected_keywords": [], "id": "G0094"}
+{"query": "无人遮光，安全光幕偶发报错使设备急停，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 48｜安全光幕误触发停机", "expected_fault_code": null, "expected_keywords": [], "id": "G0095"}
+{"query": "安全光幕误触发停机 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 48｜安全光幕误触发停机", "expected_fault_code": null, "expected_keywords": [], "id": "G0096"}
+{"query": "秤台空载显示每天漂移数公斤，去皮后缓慢变化，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 49｜称重传感器读数漂移", "expected_fault_code": null, "expected_keywords": [], "id": "G0097"}
+{"query": "称重传感器读数漂移 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 49｜称重传感器读数漂移", "expected_fault_code": null, "expected_keywords": [], "id": "G0098"}
+{"query": "机械回原点后原点开关仍保持亮，系统报\"回原点失败\"，什么原因？", "type": "colloquial", "expected_doc": "50个故障案例库.md", "expected_section": "案例 50｜限位开关不复位", "expected_fault_code": null, "expected_keywords": [], "id": "G0099"}
+{"query": "限位开关不复位 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例 50｜限位开关不复位", "expected_fault_code": null, "expected_keywords": [], "id": "G0100"}
+{"query": "案例库维护记录 怎么排查处理", "type": "code_or_title", "expected_doc": "50个故障案例库.md", "expected_section": "案例库维护记录", "expected_fault_code": null, "expected_keywords": [], "id": "G0101"}
+{"query": "设备启动瞬间变频器面板红灯闪烁，显示 ERR04，主，什么原因？", "type": "colloquial", "expected_doc": "变频器ERR04补充案例.md", "expected_section": "案例 51｜主起升变频器 ERR04 加速运行过电流报警", "expected_fault_code": "ERR04", "expected_keywords": [], "id": "G0102"}
+{"query": "ERR04 报警怎么排查处理", "type": "code_or_title", "expected_doc": "变频器ERR04补充案例.md", "expected_section": "案例 51｜主起升变频器 ERR04 加速运行过电流报警", "expected_fault_code": "ERR04", "expected_keywords": [], "id": "G0103"}
+{"query": "变频器显示 ERR02，设备低速运行或停机，面板母线，什么原因？", "type": "colloquial", "expected_doc": "变频器ERR04补充案例.md", "expected_section": "案例 52｜变频器 ERR02 欠压报警（对照案例）", "expected_fault_code": "ERR02", "expected_keywords": [], "id": "G0104"}
+{"query": "ERR02 报警怎么排查处理", "type": "code_or_title", "expected_doc": "变频器ERR04补充案例.md", "expected_section": "案例 52｜变频器 ERR02 欠压报警（对照案例）", "expected_fault_code": "ERR02", "expected_keywords": [], "id": "G0105"}
+{"query": "按下启动按钮，主接触器 KM1 发出\"哒哒\"打火声但，什么原因？", "type": "colloquial", "expected_doc": "变频器ERR04补充案例.md", "expected_section": "案例 53｜主接触器 KM1 打火吸不上", "expected_fault_code": null, "expected_keywords": [], "id": "G0106"}
+{"query": "主接触器 KM1 打火吸不上 怎么排查处理", "type": "code_or_title", "expected_doc": "变频器ERR04补充案例.md", "expected_section": "案例 53｜主接触器 KM1 打火吸不上", "expected_fault_code": null, "expected_keywords": [], "id": "G0107"}
+{"query": "高压电气检修第一步要做什么", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["停电", "验电", "放电", "接地", "挂牌"], "id": "G0108"}
+{"query": "变频器检修可以直接打开柜门吗", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["停电", "验电", "挂牌"], "id": "G0109"}
+{"query": "检修作业挂牌上锁有什么要求", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["挂牌", "上锁", "钥匙"], "id": "G0110"}
+{"query": "电气火灾能不能用水扑救", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["干粉", "二氧化碳", "断电"], "id": "G0111"}
+{"query": "高处作业需要什么防护", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["安全带", "高处作业票"], "id": "G0112"}
+{"query": "停送电能不能约时操作", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["约时", "停送电"], "id": "G0113"}
+{"query": "绝缘测试前需要做什么安全措施", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["停电", "验电", "放电"], "id": "G0114"}
+{"query": "母线电容放电要等多久", "type": "safety", "expected_doc": "电气安全红线十条.md", "expected_section": "安全", "expected_fault_code": null, "expected_keywords": ["放电", "15分钟"], "id": "G0115"}
+{"query": "交流接触器 LC1D18M7 的安全库存线是多少", "type": "table", "expected_doc": "备件安全库存表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["LC1D18M7", "3"], "id": "G0116"}
+{"query": "变频器 A 类备件采购周期多少天", "type": "table", "expected_doc": "备件安全库存表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["变频器", "30"], "id": "G0117"}
+{"query": "PLC CPU 1214C 当前库存是多少", "type": "table", "expected_doc": "备件安全库存表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["CPU1214C", "库存"], "id": "G0118"}
+{"query": "保护接地电阻的合格标准是多少", "type": "table", "expected_doc": "周点检表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["接地电阻", "4Ω"], "id": "G0119"}
+{"query": "电气设备周点检多久执行一次", "type": "table", "expected_doc": "周点检表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["每周"], "id": "G0120"}
+{"query": "点检发现实测值超过标准值怎么处理", "type": "table", "expected_doc": "周点检表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["超", "维修工单"], "id": "G0121"}
+{"query": "备件低于安全库存线如何补货", "type": "table", "expected_doc": "备件安全库存表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["安全库存", "补货"], "id": "G0122"}
+{"query": "月度备件盘点有什么要求", "type": "table", "expected_doc": "备件安全库存表.md", "expected_section": "", "expected_fault_code": null, "expected_keywords": ["盘点", "账"], "id": "G0123"}

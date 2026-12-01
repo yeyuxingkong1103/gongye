@@ -1,0 +1,132 @@
+# =============================================================================
+# 工业设备故障智能诊断与工单管理 Agent —— 统一配置文件
+# 说明：所有路径均相对于项目根目录；生产环境可用环境变量覆盖（IA_ 前缀）
+# =============================================================================
+project:
+  name: industrial-fault-diagnosis-agent
+  version: "1.0.0"
+  sites: ["East_China", "South_China", "Southwest_China"]   # 华东/华南/西南三大基地
+
+paths:
+  knowledge_dir: data/knowledge          # 原始知识资产（8 大目录 17+ 文档）
+  storage_dir: storage                   # 本地降级存储根目录
+  log_dir: logs
+  index_dir: storage/index
+  snapshot_dir: storage/snapshots
+  golden_file: data/golden/golden_test_set.jsonl
+
+# ------------------------- 知识工程（工单 03-1） -------------------------
+chunking:
+  fixed: {chunk_size: 500, chunk_overlap: 50}     # 工单02 固定切块基线
+  anchor: {max_chars: 900, min_chars: 120}        # 语义锚点切块
+  parent_child: {child_max_chars: 420, parent_max_chars: 1600}
+
+embedding:
+  backend: bge                     # bge / hashing（离线兜底，指标会标记 backend）
+  # 说明：工单 02 标准模型为 BAAI/bge-large-zh-v1.5（1024 维）。
+  # 本交付机器无法访问 HuggingFace/ModelScope 下载大模型权重，离线缓存中仅有
+  # bge-base-zh-v1.5；故演示使用 base（768 维），生产切换只需改 model_name 与 dim。
+  model_name: BAAI/bge-base-zh-v1.5
+  dim: 768
+  batch_size: 16
+  normalize: true
+  cache_file: storage/index/embedding_cache.npz
+
+# ------------------------- 混合检索（工单 03-2） -------------------------
+retrieval:
+  dense_top_k: 20
+  bm25_top_k: 20
+  final_top_k: 3
+  rrf_k: 60
+  reranker:
+    # CPU 演示默认 lexical（毫秒级）；生产 GPU 改为 bge 即启用 bge-reranker-large。
+    # 超时/重试/降级链路与 backend 无关，bge 超时后同样自动 fallback 到 RRF。
+    backend: lexical               # bge / lexical
+    model_name: BAAI/bge-reranker-large
+    timeout_seconds: 3
+    max_retries: 2
+    input_top_n: 10
+  cache_ttl_seconds: 600
+  config_version: "v1.0"           # 配置版本号，参与缓存键
+  # 工业黑话映射（可扩展为外部词表）
+  slang:
+    "跳红灯报04": "ERR04 加速运行过电流"
+    "报04": "ERR04"
+    "汇川变频器跳红灯": "汇川变频器 ERR04 过电流报警"
+    "接触器打火吸不上": "交流接触器主触头烧蚀或线圈欠压"
+    "电机哼哼不转且发烫": "三相异步电动机缺相运行"
+    "PLC从站红灯闪烁掉线": "PROFINET 现场总线通信中断"
+    "BF红灯": "PROFINET 总线故障(BF)"
+    "空开跳": "低压断路器过流跳闸"
+    "保险烧了": "熔断器熔断"
+    "热继跳": "热继电器过载动作"
+    "接触器不吸合": "接触器线圈回路故障"
+    "电机反转": "电机相序错误"
+    "电机扫膛": "电机定转子摩擦扫膛"
+    "轴承响": "电机轴承磨损异响"
+    "温度高": "设备温升超标"
+    "震动大": "设备振动超标"
+    "绝缘摇不上去": "绝缘电阻不合格"
+    "接地故障": "设备对地短路"
+    "变频器报OU": "变频器过压保护"
+    "变频器报LU": "变频器欠压保护"
+    "变频器报OH": "变频器过热保护"
+    "变频器报OC": "变频器过流保护"
+    "变频器频率上不去": "变频器频率给定异常"
+    "伺服报警AL50": "伺服驱动器过载报警"
+    "编码器跳数": "编码器信号跳变"
+    "丢步": "步进电机失步"
+    "通讯超时": "现场总线通信超时"
+    "看门狗": "PLC 看门狗复位"
+    "程序跑飞": "PLC 程序异常"
+    "电流不平衡": "三相电流不平衡"
+
+# ------------------------- 外部系统（工单 03-3 / 03-4，默认 Mock） --------
+scada:
+  base_url: "http://127.0.0.1:18888"   # 本仓库内置 Mock SCADA；生产替换为 Scada-LTS 地址
+  mode: mock                            # mock / real
+  timeout_seconds: 5
+  max_retries: 2
+  auth:
+    type: basic                         # basic / session
+    username: admin
+    password: admin
+
+erp:
+  base_url: "http://127.0.0.1:18888"
+  mode: mock
+  timeout_seconds: 3
+  max_retries: 2
+
+eam:
+  base_url: "http://127.0.0.1:18888"
+  mode: mock
+  timeout_seconds: 3
+
+# ------------------------- 诊断 Agent（工单 03-3） -------------------------
+agent:
+  max_steps: 20                    # 最大执行步数（超限转人工）
+  max_tool_calls: 15               # 最大工具调用次数
+  max_handoffs: 8                  # 多 Agent 最大交接次数
+  confidence_threshold: 0.75       # 低于阈值强制转人工
+  high_risk_requires_approval: true
+  llm:
+    backend: rule_based            # rule_based / openai（vLLM 兼容 OpenAI 协议）
+    base_url: "http://127.0.0.1:8000/v1"
+    model: "Qwen2.5-72B-Instruct"
+    temperature: 0.1
+    max_tokens: 1024
+    timeout_seconds: 60
+
+# ------------------------- 可观测性（工单 03-3 / 04 / 05） -----------------
+observability:
+  backend: local                   # local / otel / langfuse
+  trace_file: storage/traces.jsonl
+  slow_node_ms: 3000
+
+# ------------------------- 服务（工单 04） -------------------------
+api:
+  host: "0.0.0.0"
+  port: 8000
+  api_key: "dev-key"               # 生产使用密钥管理服务注入，禁止入库
+  rate_limit_per_minute: 120

@@ -1,0 +1,417 @@
+{
+  "mode": "multi_agent",
+  "trace_id": "MT-eacc0214b113",
+  "output": {
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "fault_type": "主起升变频器 ERR04 加速运行过电流报警",
+      "fault_code": "ERR04",
+      "root_cause": [
+        {
+          "candidate": "候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+          "status": "待检测确认"
+        },
+        {
+          "candidate": "候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。",
+          "status": "待检测确认"
+        },
+        {
+          "candidate": "候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+          "status": "待检测确认"
+        }
+      ]
+    },
+    "confidence_score": 0.9,
+    "evidence_sources": [
+      {
+        "source": "变频器ERR04补充案例.md",
+        "section": "案例 51｜主起升变频器 ERR04 加速运行过电流报警",
+        "evidence_type": "HISTORICAL_CASE",
+        "match_rate": 1.024,
+        "data_status": "REAL"
+      },
+      {
+        "source": "项目总结.md",
+        "section": "项目总结：我是如何把核电实习经验\"翻译\"成一套工厂电气维保体系的（教学示例项目）",
+        "evidence_type": "HISTORICAL_CASE",
+        "match_rate": 0.381,
+        "data_status": "REAL"
+      },
+      {
+        "source": "50个故障案例库.md",
+        "section": "案例 20｜变频器运行时 PLC 输入误动作",
+        "evidence_type": "HISTORICAL_CASE",
+        "match_rate": 0.286,
+        "data_status": "REAL"
+      },
+      {
+        "source": "Neo4j(等价内存图)",
+        "section": "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "evidence_type": "GRAPH",
+        "data_status": "REAL"
+      },
+      {
+        "source": "Neo4j(等价内存图)",
+        "section": "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "evidence_type": "GRAPH",
+        "data_status": "REAL"
+      },
+      {
+        "source": "Neo4j(等价内存图)",
+        "section": "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。",
+        "evidence_type": "GRAPH",
+        "data_status": "REAL"
+      },
+      {
+        "source": "Neo4j(等价内存图)",
+        "section": "ERR04 -[REPAIR]-> 更换损坏的 IGBT 模块（备件编码 SP-INV-IGBT-03，型号 FF450R12KE4），更换前必须完成 LOTO 与母线放电。",
+        "evidence_type": "GRAPH",
+        "data_status": "REAL"
+      },
+      {
+        "source": "Neo4j(等价内存图)",
+        "section": "更换损坏的 IGBT 模块（备件编码 SP-INV-IGBT-03，型号 FF450R12KE4），更换前必须完成 LOTO 与母线放电。 -[REQUIRES]-> SP-INV-IGBT-03",
+        "evidence_type": "GRAPH",
+        "data_status": "REAL"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 585.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 88.0,
+        "unit": "℃",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_CURRENT_U",
+        "value": 210.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "data_status": "MOCK",
+        "evidence_type": "SCADA"
+      },
+      {
+        "source": "ERP",
+        "evidence_type": "INVENTORY",
+        "metric": "SP-INV-IGBT-03",
+        "value": 0,
+        "unit": "件",
+        "quality": "OK",
+        "data_status": "MOCK"
+      },
+      {
+        "source": "制度文件/电气安全红线十条.md",
+        "section": "LOTO 与安全红线",
+        "evidence_type": "SAFETY",
+        "data_status": "REAL"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "warning_source": "制度文件/电气安全红线十条.md 第3/4/5条",
+        "action": "【强制高压 LOTO】①停电：切断进线断路器及上一级电源；②验电：逐相验电；③放电：装设接地线并等待母线电容放电15分钟（残压<36V）；④接地：装设接地线；⑤挂牌上锁：悬挂“有人工作，严禁合闸”警示牌并上锁。高风险作业须主管审批后执行。",
+        "requires_approval": true
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "使用 500V 兆欧表测量变频器输出 U/V/W 对地及相间绝缘电阻，低于 5MΩ 判定电缆或电机绝缘异常。"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "检查逆变侧 IGBT 模块（型号 FF450R12KE4）外观有无炸裂、发黑，使用万用表二极管档测量 IGBT 续流二极管正反向压降。"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "检查变频器散热风扇、滤网与 IGBT 散热器温度，读取历史报警记录中的 IGBT 温度是否超过 85℃。"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "检查电机侧接线端子有无松动、氧化，测量三相绕组直流电阻不平衡度应小于 5%。"
+      },
+      {
+        "step_order": 6,
+        "is_safety_warning": false,
+        "action": "复位后空载试运行，使用钳形表观察加速过程三相输出电流是否超过变频器额定电流的 150%。"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "part_name": "IGBT模块 FF450R12KE4",
+        "quantity": 1,
+        "bin_location": null,
+        "stock_status": "OK",
+        "local_stock": 0,
+        "safety_stock": 2,
+        "is_shortage": true,
+        "cross_warehouse": [
+          {
+            "site": "South_China",
+            "stock": 12,
+            "eta_days": 1.5
+          },
+          {
+            "site": "Southwest_China",
+            "stock": 3,
+            "eta_days": 2.5
+          }
+        ],
+        "data_status": "MOCK"
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 3.0,
+      "urgency_level": "P1",
+      "assignee_skill_required": "高压电工持证",
+      "basis": "rule_based_estimate（按步骤数×0.5h，需专家校准）"
+    },
+    "confidence_detail": {
+      "score": 0.9,
+      "threshold": 0.75,
+      "components": [
+        {
+          "component": "retrieval",
+          "score": 0.3,
+          "reason": "Top-1 精确命中故障码 ERR04"
+        },
+        {
+          "component": "graph",
+          "score": 0.2,
+          "reason": "图谱提供 9 条根因路径"
+        },
+        {
+          "component": "scada",
+          "score": 0.22,
+          "reason": "现场 3 个测点越限，与知识库推断一致"
+        },
+        {
+          "component": "safety",
+          "score": 0.1,
+          "reason": "安全红线校验通过"
+        },
+        {
+          "component": "completeness",
+          "score": 0.08,
+          "reason": "证据覆盖 5 类来源"
+        }
+      ],
+      "need_human_review": false,
+      "formula": "检索0.30 + 图谱0.20 + SCADA0.22 + 安全0.10 + 完整性0.08 - 冲突",
+      "calibration": "初始规则阈值，须以 Golden Test Set 校准，不作为真实概率"
+    },
+    "safety_check": {
+      "passed": true,
+      "violations": [],
+      "matched_rules": [
+        "红线3：停电五步一步不缺",
+        "红线4：严禁不验电作业",
+        "红线5：谁挂牌谁摘牌，一人一锁一钥匙"
+      ],
+      "high_risk": true,
+      "loto_keywords_present": [
+        "停电",
+        "验电",
+        "放电",
+        "接地",
+        "挂牌"
+      ]
+    },
+    "need_human_review": false,
+    "review_reason": "",
+    "trace_id": "f9f719253f8549f1a613720f10bdecec",
+    "generator_backend": "rule_based",
+    "facts": [
+      "DP_INVERTER_01_DC_VOLT=585.0V 超出标准范围 510~580（数据状态 MOCK）",
+      "DP_INVERTER_01_TEMP=88.0℃ 超出标准范围 0~85（数据状态 MOCK）",
+      "DP_INVERTER_01_CURRENT_U=210.0A 超出标准范围 0~200（数据状态 MOCK）",
+      "活跃告警 ERR04：Hardware Overcurrent（HIGH）"
+    ],
+    "pending_checks": [
+      "停电后使用万用表/兆欧表实测 IGBT 与电机电缆绝缘"
+    ],
+    "injection": {
+      "hits": [],
+      "stripped": false
+    },
+    "human_review": {},
+    "degraded": [],
+    "dispatch_draft": {
+      "draft_only": true,
+      "approval_required": true,
+      "recommended": {
+        "tech_id": "T-001",
+        "name": "张工",
+        "score": 92.0,
+        "breakdown": {
+          "skill": 40,
+          "experience": 25.0,
+          "load": 12.0,
+          "site": 15
+        },
+        "current_load": 2,
+        "max_load": 5,
+        "skills": [
+          "高压电工持证",
+          "变频器维修",
+          "IGBT更换"
+        ]
+      },
+      "rejected": [
+        {
+          "tech_id": "T-002",
+          "name": "李工",
+          "reason": "缺少资质：高压电工持证"
+        },
+        {
+          "tech_id": "T-004",
+          "name": "赵工",
+          "reason": "当前不在岗"
+        }
+      ],
+      "blocked_by_spare": true,
+      "transfer_drafts": [
+        {
+          "type": "TRANSFER_DRAFT",
+          "part_no": "SP-INV-IGBT-03",
+          "from_site": "South_China",
+          "to_site": "East_China",
+          "quantity": 1,
+          "eta_days": 1.5,
+          "status": "待主管审批（不自动扣减库存）"
+        }
+      ]
+    },
+    "multi_agent": {
+      "agents": [
+        "supervisor",
+        "diagnosis_agent",
+        "spare_agent",
+        "dispatch_agent"
+      ],
+      "handoff_count": 3,
+      "arbitration": {
+        "conflict": "备件缺货与立即派工冲突",
+        "resolution": "以【备件可用性】优先：派工挂起，先走跨仓调拨",
+        "basis": [
+          "本地缺件 1 项",
+          "推荐技师 T-001 资质满足但缺件",
+          "未审批前不得扣减库存、不得派工"
+        ],
+        "decided_by": "supervisor"
+      },
+      "context_integrity": true,
+      "draft_only": true
+    },
+    "human_approval_required": true
+  },
+  "need_human_review": false,
+  "review_reason": "",
+  "handoffs": [
+    {
+      "seq": 1,
+      "from": "supervisor",
+      "to": "diagnosis_agent",
+      "reason": "故障根因推理与六要素生成",
+      "context_digest": "e2b441685e02",
+      "context_keys": [
+        "trace_id",
+        "session_id",
+        "query",
+        "device_id",
+        "site_id",
+        "user_role"
+      ],
+      "context_complete": true,
+      "missing": [],
+      "context_summary": {
+        "query": "主起升变频器跳红灯报04，设备启动不了，帮我看看什么原因，应该怎么修？",
+        "device_id": "EQ-PORT-CRANE-03"
+      },
+      "at": "2026-11-27T16:36:41"
+    },
+    {
+      "seq": 2,
+      "from": "diagnosis_agent",
+      "to": "spare_agent",
+      "reason": "核验备件可用性并生成调拨草稿",
+      "context_digest": "5b9bb89e8ef3",
+      "context_keys": [
+        "trace_id",
+        "session_id",
+        "query",
+        "device_id",
+        "site_id",
+        "user_role",
+        "diagnosis",
+        "evidence",
+        "state"
+      ],
+      "context_complete": true,
+      "missing": [],
+      "context_summary": {
+        "fault_code": "ERR04",
+        "confidence": 0.9,
+        "spares": 1
+      },
+      "at": "2026-11-27T16:36:41"
+    },
+    {
+      "seq": 3,
+      "from": "spare_agent",
+      "to": "dispatch_agent",
+      "reason": "资质匹配与派工草案生成",
+      "context_digest": "27bd703df06c",
+      "context_keys": [
+        "trace_id",
+        "session_id",
+        "query",
+        "device_id",
+        "site_id",
+        "user_role",
+        "diagnosis",
+        "evidence",
+        "state",
+        "extras"
+      ],
+      "context_complete": true,
+      "missing": [],
+      "context_summary": {
+        "shortage": 1,
+        "blocked": false
+      },
+      "at": "2026-11-27T16:36:41"
+    }
+  ],
+  "handoff_count": 3,
+  "max_handoffs": 8,
+  "arbitration": {
+    "conflict": "备件缺货与立即派工冲突",
+    "resolution": "以【备件可用性】优先：派工挂起，先走跨仓调拨",
+    "basis": [
+      "本地缺件 1 项",
+      "推荐技师 T-001 资质满足但缺件",
+      "未审批前不得扣减库存、不得派工"
+    ],
+    "decided_by": "supervisor"
+  },
+  "token_estimate": 3273,
+  "context_integrity": true,
+  "elapsed_ms": 470.37
+}

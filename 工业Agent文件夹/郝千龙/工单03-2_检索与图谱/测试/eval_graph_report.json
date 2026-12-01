@@ -1,0 +1,130 @@
+{
+  "queries": 12,
+  "passed": 12,
+  "accuracy": 1.0,
+  "graph_stats": {
+    "nodes": 15,
+    "edges": 13,
+    "labels": {
+      "Device": 2,
+      "FaultCode": 2,
+      "RootCause": 4,
+      "Measure": 5,
+      "Spare": 1,
+      "SafetyRule": 1
+    }
+  },
+  "details": [
+    {
+      "query": "ERR04 的根因是什么",
+      "expected": "ROOT_CAUSE",
+      "passed": true,
+      "paths": [
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。"
+      ]
+    },
+    {
+      "query": "ERR04 怎么维修",
+      "expected": "REPAIR",
+      "passed": true,
+      "paths": [
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。"
+      ]
+    },
+    {
+      "query": "ERR04 需要什么备件",
+      "expected": "REQUIRES",
+      "passed": true,
+      "paths": [
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。"
+      ]
+    },
+    {
+      "query": "ERR04 受哪条安全规程约束",
+      "expected": "GOVERNED_BY",
+      "passed": true,
+      "paths": [
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。"
+      ]
+    },
+    {
+      "query": "港口门机有哪些故障",
+      "expected": "HAS_FAULT",
+      "passed": true,
+      "paths": [
+        "港口门机主起升机构 -[HAS_FAULT]-> ERR04",
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。"
+      ]
+    },
+    {
+      "query": "主起升变频器的根因链路",
+      "expected": "ROOT_CAUSE",
+      "passed": true,
+      "paths": [
+        "港口门机主起升机构 -[HAS_FAULT]-> ERR04",
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。"
+      ]
+    },
+    {
+      "query": "ERR02 的根因",
+      "expected": "ROOT_CAUSE",
+      "passed": true,
+      "paths": [
+        "ERR02 -[ROOT_CAUSE]-> 进线电源电压偏低或整流桥损坏。",
+        "ERR02 -[REPAIR]-> 恢复进线电压，更换损坏整流桥或接触器。"
+      ]
+    },
+    {
+      "query": "ERR02 的处理措施",
+      "expected": "REPAIR",
+      "passed": true,
+      "paths": [
+        "ERR02 -[ROOT_CAUSE]-> 进线电源电压偏低或整流桥损坏。",
+        "ERR02 -[REPAIR]-> 恢复进线电压，更换损坏整流桥或接触器。"
+      ]
+    },
+    {
+      "query": "KM1 打火涉及什么故障",
+      "expected": "REPAIR",
+      "passed": true,
+      "paths": [
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。"
+      ]
+    },
+    {
+      "query": "IGBT 备件关联哪个故障码",
+      "expected": "REQUIRES",
+      "passed": true,
+      "paths": [
+        "ERR04 -[ROOT_CAUSE]-> 候选一（高概率）：逆变侧 IGBT 模块过热击穿，导致输出侧短路，加速时触发过流保护。",
+        "ERR04 -[ROOT_CAUSE]-> 候选二：电机电缆对地绝缘破损，加速瞬间漏电流突增。",
+        "ERR04 -[ROOT_CAUSE]-> 候选三：加速时间参数设置过短（默认 10s 被改为 2s），负载惯量大导致加速电流超限。"
+      ]
+    },
+    {
+      "query": "不存在的故障码 ERR99",
+      "expected": null,
+      "passed": true,
+      "paths": []
+    },
+    {
+      "query": "不存在的设备 XYZ",
+      "expected": null,
+      "passed": true,
+      "paths": []
+    }
+  ],
+  "generated_at": "2026-11-27T14:18:40"
+}

@@ -1,0 +1,83 @@
+{
+  "target": "http://127.0.0.1:8000/api/v1/diagnose",
+  "mode": "python-asyncio (JMeter-equivalent executor)",
+  "levels": [
+    {
+      "concurrency": 1,
+      "duration_s": 6.18,
+      "requests": 42,
+      "success": 42,
+      "errors": 0,
+      "error_rate": 0.0,
+      "qps": 6.8,
+      "avg_ms": 147.14,
+      "p50_ms": 135.07,
+      "p95_ms": 194.77,
+      "p99_ms": 269.99,
+      "max_ms": 309.87,
+      "sample_errors": []
+    },
+    {
+      "concurrency": 5,
+      "duration_s": 6.36,
+      "requests": 106,
+      "success": 106,
+      "errors": 0,
+      "error_rate": 0.0,
+      "qps": 16.67,
+      "avg_ms": 293.7,
+      "p50_ms": 364.69,
+      "p95_ms": 479.64,
+      "p99_ms": 568.19,
+      "max_ms": 625.93,
+      "sample_errors": []
+    },
+    {
+      "concurrency": 10,
+      "duration_s": 6.39,
+      "requests": 125,
+      "success": 125,
+      "errors": 0,
+      "error_rate": 0.0,
+      "qps": 19.58,
+      "avg_ms": 497.11,
+      "p50_ms": 365.36,
+      "p95_ms": 1015.09,
+      "p99_ms": 1179.99,
+      "max_ms": 1308.67,
+      "sample_errors": []
+    },
+    {
+      "concurrency": 20,
+      "duration_s": 6.96,
+      "requests": 146,
+      "success": 146,
+      "errors": 0,
+      "error_rate": 0.0,
+      "qps": 20.97,
+      "avg_ms": 900.29,
+      "p50_ms": 736.27,
+      "p95_ms": 1556.44,
+      "p99_ms": 1580.63,
+      "max_ms": 1679.47,
+      "sample_errors": []
+    },
+    {
+      "concurrency": 30,
+      "duration_s": 7.27,
+      "requests": 167,
+      "success": 167,
+      "errors": 0,
+      "error_rate": 0.0,
+      "qps": 22.98,
+      "avg_ms": 1250.01,
+      "p50_ms": 1080.12,
+      "p95_ms": 2214.96,
+      "p99_ms": 2505.33,
+      "max_ms": 2577.65,
+      "sample_errors": []
+    }
+  ],
+  "generated_at": "2026-11-27T14:20:52",
+  "env_note": "单机 CPU 推理（BGE-base + FAISS HNSW），未启用 GPU"
+}

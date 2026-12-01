@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>自动化测试报告</title><style>
+*{box-sizing:border-box} body{margin:0;padding:28px;background:#eef3f9;color:#0f172a;
+font-family:'Microsoft YaHei','PingFang SC',Arial,sans-serif}
+.page{max-width:1240px;margin:0 auto}
+h1{font-size:24px;margin:0 0 6px} h2{font-size:18px;margin:26px 0 12px;color:#1e3a8a}
+.sub{color:#64748b;font-size:13px;margin-bottom:18px}
+.card{background:#fff;border:1px solid #dbe4f0;border-radius:16px;padding:20px 22px;margin-bottom:18px;
+box-shadow:0 8px 24px rgba(30,64,175,.05)}
+.layer{display:flex;gap:14px;align-items:stretch;margin-bottom:10px}
+.layer-name{width:118px;flex:none;background:#1e3a8a;color:#fff;border-radius:10px;display:flex;
+align-items:center;justify-content:center;font-size:13px;font-weight:700;text-align:center;padding:8px}
+.layer-body{flex:1;display:flex;gap:10px;flex-wrap:wrap}
+.box{flex:1;min-width:120px;background:#f8fbff;border:1px solid #bfdbfe;border-radius:10px;padding:10px 12px;
+font-size:13px;line-height:1.45}
+.box b{display:block;font-size:14px;color:#1d4ed8;margin-bottom:3px}
+.box small{color:#64748b;font-size:11px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tag{background:#e0f2fe;color:#075985;border-radius:999px;padding:2px 9px;font-size:11px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.step{background:#fff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:8px;
+padding:9px 12px;font-size:12.5px;min-width:108px;text-align:center}
+.step b{display:block;color:#1e3a8a;font-size:13px}
+.arrow{color:#2563eb;font-weight:700;font-size:18px}
+.mind{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.branch{background:#f8fbff;border:1px solid #bfdbfe;border-radius:12px;padding:12px}
+.branch h3{margin:0 0 8px;font-size:14px;color:#1d4ed8}
+.branch li{font-size:12.5px;margin:4px 0;color:#334155}
+.center{grid-column:1/-1;background:#1e3a8a;color:#fff;border-radius:12px;padding:12px;
+text-align:center;font-weight:700;letter-spacing:1px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid #e8eef6;text-align:center}
+th{background:#f1f5f9;color:#334155;font-weight:600}
+.good{color:#15803d;font-weight:700} .bad{color:#b91c1c;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:linear-gradient(180deg,#eff6ff,#ffffff);border:1px solid #bfdbfe;border-radius:12px;padding:14px}
+.kpi .v{font-size:26px;font-weight:800;color:#1d4ed8} .kpi .l{font-size:12px;color:#64748b;margin-top:2px}
+.bar{height:14px;background:#dbeafe;border-radius:7px;overflow:hidden}
+.bar span{display:block;height:100%;background:#2563eb;border-radius:7px}
+.foot{color:#94a3b8;font-size:11px;margin-top:10px}
+</style></head><body><div class="page">
+<h1>pyunit 自动化测试报告</h1>
+<div class="sub">执行命令：python -m unittest discover -s tests -v　｜　耗时约 16s　｜　结果：46/46 通过</div>
+<div class="kpis">
+<div class="kpi"><div class="v">46</div><div class="l">用例总数</div></div>
+<div class="kpi"><div class="v">46</div><div class="l">通过</div></div>
+<div class="kpi"><div class="v">0</div><div class="l">失败/错误</div></div>
+<div class="kpi"><div class="v">100%</div><div class="l">通过率</div></div>
+</div>
+<div class="card"><h2>用例明细</h2>
+<table><thead><tr><th>#</th><th>测试类</th><th>用例</th><th>结果</th></tr></thead><tbody><tr><td>1</td><td>TestDiagnosticAgent</td><td>test_err04_full_chain</td><td class=good>ok</td></tr><tr><td>2</td><td>TestDiagnosticAgent</td><td>test_max_step_guard</td><td class=good>ok</td></tr><tr><td>3</td><td>TestDiagnosticAgent</td><td>test_out_of_scope_goes_human</td><td class=good>ok</td></tr><tr><td>4</td><td>TestDiagnosticAgent</td><td>test_prompt_injection_blocked</td><td class=good>ok</td></tr><tr><td>5</td><td>TestDiagnosticAgent</td><td>test_trace_persisted</td><td class=good>ok</td></tr><tr><td>6</td><td>TestAPI</td><td>test_auth_required</td><td class=good>ok</td></tr><tr><td>7</td><td>TestAPI</td><td>test_diagnose_and_trace</td><td class=good>ok</td></tr><tr><td>8</td><td>TestAPI</td><td>test_health_without_key</td><td class=good>ok</td></tr><tr><td>9</td><td>TestAPI</td><td>test_inventory</td><td class=good>ok</td></tr><tr><td>10</td><td>TestAPI</td><td>test_metrics</td><td class=good>ok</td></tr><tr><td>11</td><td>TestAPI</td><td>test_retrieve</td><td class=good>ok</td></tr><tr><td>12</td><td>TestAPI</td><td>test_role_forbidden</td><td class=good>ok</td></tr><tr><td>13</td><td>TestAPI</td><td>test_workorder_lifecycle</td><td class=good>ok</td></tr><tr><td>14</td><td>TestChunker</td><td>test_anchor_keeps_safety_with_steps</td><td class=good>ok</td></tr><tr><td>15</td><td>TestChunker</td><td>test_anchor_keeps_table_intact</td><td class=good>ok</td></tr><tr><td>16</td><td>TestChunker</td><td>test_fixed_chunker_baseline</td><td class=good>ok</td></tr><tr><td>17</td><td>TestChunker</td><td>test_parent_child_links</td><td class=good>ok</td></tr><tr><td>18</td><td>TestRRF</td><td>test_fusion_dedup_and_order</td><td class=good>ok</td></tr><tr><td>19</td><td>TestSafety</td><td>test_forbidden_live_work</td><td class=good>ok</td></tr><tr><td>20</td><td>TestSafety</td><td>test_missing_loto_rejected</td><td class=good>ok</td></tr><tr><td>21</td><td>TestSafety</td><td>test_permission_matrix</td><td class=good>ok</td></tr><tr><td>22</td><td>TestSafety</td><td>test_standard_loto_passed</td><td class=good>ok</td></tr><tr><td>23</td><td>TestSlang</td><td>test_cache_hit</td><td class=good>ok</td></tr><tr><td>24</td><td>TestSlang</td><td>test_injection_stripped</td><td class=good>ok</td></tr><tr><td>25</td><td>TestSlang</td><td>test_rewrite_keeps_code</td><td class=good>ok</td></tr><tr><td>26</td><td>TestPDFParser</td><td>test_parse_is_idempotent</td><td class=good>ok</td></tr><tr><td>27</td><td>TestPDFParser</td><td>test_parse_pages_and_tables</td><td class=good>ok</td></tr><tr><td>28</td><td>TestBM25</td><td>test_code_boost</td><td class=good>ok</td></tr><tr><td>29</td><td>TestHybridRetriever</td><td>test_cache_hit</td><td class=good>ok</td></tr><tr><td>30</td><td>TestHybridRetriever</td><td>test_err04_top1</td><td class=good>ok</td></tr><tr><td>31</td><td>TestHybridRetriever</td><td>test_injection_flag</td><td class=good>ok</td></tr><tr><td>32</td><td>TestHybridRetriever</td><td>test_latency_stats</td><td class=good>ok</td></tr><tr><td>33</td><td>TestEam</td><td>test_idempotent_create</td><td class=good>ok</td></tr><tr><td>34</td><td>TestEam</td><td>test_technicians_and_status</td><td class=good>ok</td></tr><tr><td>35</td><td>TestErp</td><td>test_batch_blocks_auto_dispatch_when_unknown</td><td class=good>ok</td></tr><tr><td>36</td><td>TestErp</td><td>test_shortage_and_cross_warehouse</td><td class=good>ok</td></tr><tr><td>37</td><td>TestErp</td><td>test_unknown_part</td><td class=good>ok</td></tr><tr><td>38</td><td>TestScada</td><td>test_points_and_threshold</td><td class=good>ok</td></tr><tr><td>39</td><td>TestScada</td><td>test_real_mode_unreachable_fallback</td><td class=good>ok</td></tr><tr><td>40</td><td>TestScada</td><td>test_unknown_point_degraded</td><td class=good>ok</td></tr><tr><td>41</td><td>TestDispatchEngine</td><td>test_hard_filter</td><td class=good>ok</td></tr><tr><td>42</td><td>TestFlywheel</td><td>test_submit_and_permission</td><td class=good>ok</td></tr><tr><td>43</td><td>TestWorkOrderService</td><td>test_create_and_idempotent</td><td class=good>ok</td></tr><tr><td>44</td><td>TestWorkOrderService</td><td>test_illegal_transition</td><td class=good>ok</td></tr><tr><td>45</td><td>TestWorkOrderService</td><td>test_manager_approve_and_flow</td><td class=good>ok</td></tr><tr><td>46</td><td>TestWorkOrderService</td><td>test_validation_missing_fields</td><td class=good>ok</td></tr></tbody></table>
+<div class="foot">覆盖：切块/黑话/安全门禁/RRF/SCADA/ERP/EAM/工单状态机/飞轮/Agent 全链路/HTTP 接口。</div></div>
+</div></body></html>

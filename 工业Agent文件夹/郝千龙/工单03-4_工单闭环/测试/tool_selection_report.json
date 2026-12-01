@@ -1,0 +1,122 @@
+{
+  "dataset": "tool_selection_cases",
+  "total": 14,
+  "correct": 14,
+  "accuracy": 1.0,
+  "clarification_cases": 2,
+  "clarification_accuracy": 1.0,
+  "rows": [
+    {
+      "query": "IGBT 模块 SP-INV-IGBT-03 本地还有库存吗",
+      "expected": "erp_query_spare_inventory",
+      "selected": "erp_query_spare_inventory",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['库存', 'IGBT', 'SP-']，得分 7.0"
+    },
+    {
+      "query": "East_China 基地有哪些变频器维修资质的技师",
+      "expected": "eam_query_technicians",
+      "selected": "eam_query_technicians",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['技师', '资质']，得分 2.0"
+    },
+    {
+      "query": "按这份诊断结果帮我建单派工",
+      "expected": "workorder_create",
+      "selected": "workorder_create",
+      "confidence": 0.8,
+      "correct": true,
+      "reason": "命中关键词 ['建单']，得分 4.0"
+    },
+    {
+      "query": "WO-20261127-A1B2C3 这个工单现在什么状态",
+      "expected": "workorder_get",
+      "selected": "workorder_get",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['WO-']，得分 4.0"
+    },
+    {
+      "query": "读一下 DP_INVERTER_01_TEMP 当前的温度和报警",
+      "expected": "scada_get_points",
+      "selected": "scada_get_points",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['温度', '报警']，得分 5.0"
+    },
+    {
+      "query": "知识图谱现在有多少节点和边",
+      "expected": "knowledge_stats",
+      "selected": "knowledge_stats",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['图谱', '多少节点']，得分 3.0"
+    },
+    {
+      "query": "熔断器 SP-INV-FUSE-01 缺货的话从哪个仓调拨",
+      "expected": "erp_query_spare_inventory",
+      "selected": "erp_query_spare_inventory",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['缺货', '调拨', '熔断器', 'SP-']，得分 7.0"
+    },
+    {
+      "query": "主起升这台设备谁去修比较合适，要有高压证",
+      "expected": "eam_query_technicians",
+      "selected": "eam_query_technicians",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['谁去']，得分 1.0"
+    },
+    {
+      "query": "生成工单，设备号 EQ-PORT-CRANE-03",
+      "expected": "workorder_create",
+      "selected": "workorder_create",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['生成工单']，得分 5.0"
+    },
+    {
+      "query": "上次那张工单进度到哪一步了",
+      "expected": "workorder_get",
+      "selected": "workorder_get",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['进度', '到哪一步']，得分 3.0"
+    },
+    {
+      "query": "母线电压和 IGBT 温度实时值多少",
+      "expected": "scada_get_points",
+      "selected": "scada_get_points",
+      "confidence": 0.6,
+      "correct": true,
+      "reason": "命中关键词 ['温度', '电压', '实时']，得分 3.0"
+    },
+    {
+      "query": "索引规模有多大",
+      "expected": "knowledge_stats",
+      "selected": "knowledge_stats",
+      "confidence": 1.0,
+      "correct": true,
+      "reason": "命中关键词 ['索引规模']，得分 2.0"
+    },
+    {
+      "query": "今天码头食堂吃什么",
+      "expected": null,
+      "selected": null,
+      "confidence": 0.0,
+      "correct": true,
+      "reason": "未命中任何工具规则，需补充设备/备件/工单号等信息"
+    },
+    {
+      "query": "你好，在吗",
+      "expected": null,
+      "selected": null,
+      "confidence": 0.0,
+      "correct": true,
+      "reason": "未命中任何工具规则，需补充设备/备件/工单号等信息"
+    }
+  ]
+}

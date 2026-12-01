@@ -1,0 +1,142 @@
+{
+  "dataset": {
+    "size": 123,
+    "path": "C:\\Users\\h1981\\Desktop\\20\\industrial_agent\\data\\golden\\golden_test_set.jsonl",
+    "note": "模板化生成的初版评测集，需专家复核",
+    "types": {
+      "colloquial": 53,
+      "code_or_title": 54,
+      "safety": 8,
+      "table": 8
+    }
+  },
+  "embedding_backend": "bge",
+  "embedding_model": "BAAI/bge-base-zh-v1.5",
+  "results": {
+    "fixed": {
+      "samples": 123,
+      "hit@3": 0.9431,
+      "mrr@10": 0.8495,
+      "p50_ms": 0.03,
+      "p95_ms": 0.06,
+      "index_backend": "faiss-hnsw",
+      "by_type": {
+        "colloquial": {
+          "samples": 53,
+          "hit@3": 0.9623
+        },
+        "code_or_title": {
+          "samples": 54,
+          "hit@3": 0.9444
+        },
+        "safety": {
+          "samples": 8,
+          "hit@3": 0.75
+        },
+        "table": {
+          "samples": 8,
+          "hit@3": 1.0
+        }
+      }
+    },
+    "anchor": {
+      "samples": 123,
+      "hit@3": 0.9919,
+      "mrr@10": 0.96,
+      "p50_ms": 0.03,
+      "p95_ms": 0.06,
+      "index_backend": "faiss-hnsw",
+      "by_type": {
+        "colloquial": {
+          "samples": 53,
+          "hit@3": 1.0
+        },
+        "code_or_title": {
+          "samples": 54,
+          "hit@3": 1.0
+        },
+        "safety": {
+          "samples": 8,
+          "hit@3": 1.0
+        },
+        "table": {
+          "samples": 8,
+          "hit@3": 0.875
+        }
+      }
+    },
+    "parent_child": {
+      "samples": 123,
+      "hit@3": 0.9675,
+      "mrr@10": 0.9491,
+      "p50_ms": 0.03,
+      "p95_ms": 0.05,
+      "index_backend": "faiss-hnsw",
+      "by_type": {
+        "colloquial": {
+          "samples": 53,
+          "hit@3": 1.0
+        },
+        "code_or_title": {
+          "samples": 54,
+          "hit@3": 0.9815
+        },
+        "safety": {
+          "samples": 8,
+          "hit@3": 0.875
+        },
+        "table": {
+          "samples": 8,
+          "hit@3": 0.75
+        }
+      }
+    },
+    "anchor_hybrid": {
+      "samples": 123,
+      "hit@3": 0.9919,
+      "mrr@10": 0.9837,
+      "p50_ms": 52.77,
+      "p95_ms": 67.78,
+      "reranker": {
+        "backend": "lexical",
+        "timeout_seconds": 3.0,
+        "max_retries": 2,
+        "load_error": ""
+      },
+      "cache": {
+        "backend": "memory(redis-compatible)",
+        "hits": 0,
+        "misses": 0,
+        "hit_rate": 0.0,
+        "size": 0,
+        "version": "v1.0:anchor"
+      },
+      "by_type": {
+        "colloquial": {
+          "samples": 53,
+          "hit@3": 1.0
+        },
+        "code_or_title": {
+          "samples": 54,
+          "hit@3": 1.0
+        },
+        "safety": {
+          "samples": 8,
+          "hit@3": 1.0
+        },
+        "table": {
+          "samples": 8,
+          "hit@3": 0.875
+        }
+      }
+    }
+  },
+  "improvement": {
+    "baseline_fixed_hit@3": 0.9431,
+    "optimized_hybrid_hit@3": 0.9919,
+    "absolute_gain": 0.0488,
+    "relative_gain": 5.17
+  },
+  "elapsed_ms": 12137.04,
+  "generated_at": "2026-11-27T14:10:33"
+}
