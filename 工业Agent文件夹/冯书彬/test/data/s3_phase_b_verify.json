@@ -1,8 +1,8 @@
 {
   "schema": "s3.phase_b_verify/v1",
   "meta": {
-    "time": "2026-12-01T08:24:35",
-    "recycle_metadata_count": 87,
+    "time": "2026-12-01T09:13:00",
+    "recycle_metadata_count": 89,
     "cold_package": "s3_phase_b_cold_20261201_082244.tar.gz",
     "cold_entries": 244,
     "online_version": "1.2.9"
@@ -132,7 +132,7 @@
       "detail": ""
     },
     {
-      "name": "V25 附带发现如实记录(compose 明文口令未擅自改)",
+      "name": "V25 附带发现已由 D3 修复(compose 无明文口令、改变量注入)",
       "pass": true,
       "detail": ""
     },

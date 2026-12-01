@@ -8,10 +8,12 @@ services:
         image: docker.m.daocloud.io/mysql/mysql-server:8.0.32
         ports:
             - "3307:3306"
-        environment: 
-            - MYSQL_ROOT_PASSWORD=root
-            - MYSQL_USER=root
-            - MYSQL_PASSWORD=root
+        environment:
+            # D3：口令改由 .env / Vault 注入；未注入时 compose 直接报错（fail-fast）。
+            # 编排文件内不再出现任何明文口令，仓库与镜像均不含凭据。
+            - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:?MYSQL_ROOT_PASSWORD_REQUIRED}
+            - MYSQL_USER=${MYSQL_USER:-root}
+            - MYSQL_PASSWORD=${MYSQL_PASSWORD:?MYSQL_PASSWORD_REQUIRED}
             - MYSQL_DATABASE=scadalts
         expose: ["3306"]
         volumes:

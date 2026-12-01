@@ -1,0 +1,98 @@
+{
+  "schema": "d3.compose_verify/v1",
+  "time": "2026-12-01 09:12:34",
+  "meta": {
+    "compose": "deploy\\docker-compose.yml",
+    "docker": "Docker Compose version v5.6.1",
+    "injected_rc": 0,
+    "injected_excerpt": [],
+    "failfast_rc": 1,
+    "failfast_message": "error while interpolating services.database.environment.[]: required variable MYSQL_ROOT_PASSWORD is missing a value: MYSQL_ROOT_PASSWORD_REQUIRED\nerror while interpolating services.database.environment.[]: required variable MYSQL_PASSWORD is missing a value: MYSQL_PASSWORD_REQUIRED"
+  },
+  "cases": [
+    {
+      "name": "D01 无 MYSQL_ROOT_PASSWORD=root 字面量",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D02 无 MYSQL_PASSWORD=root 字面量",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D03 root 口令使用 :? 强制注入",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D04 应用口令使用 :? 强制注入",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D05 用户名保留默认值避免行为漂移",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D06 数据库名保持 scadalts 不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D07 .env.example 仍为占位符且无明文 root",
+      "passed": true,
+      "detail": "占位符行数=10"
+    },
+    {
+      "name": "D08 wo4 编排走 env_file 且无明文口令",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D09 wo4_backup.sh 仍使用变量引用",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D09 wo4_restore.sh 仍使用变量引用",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D10 注入测试值后 compose config 解析成功",
+      "passed": true,
+      "detail": "rc=0"
+    },
+    {
+      "name": "D11 解析结果中 root 口令来自测试变量",
+      "passed": true,
+      "detail": "命中测试假值"
+    },
+    {
+      "name": "D12 解析结果中应用口令来自测试变量",
+      "passed": true,
+      "detail": "命中测试假值"
+    },
+    {
+      "name": "D13 解析结果不含明文 root 口令",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "D14 未注入口令时 compose 报错退出(fail-fast)",
+      "passed": true,
+      "detail": "rc=1"
+    },
+    {
+      "name": "D15 报错信息指向 MYSQL_ROOT_PASSWORD",
+      "passed": true,
+      "detail": "error while interpolating services.database.environment.[]: required variable MYSQL_ROOT_PASSWORD is missing a value: MYSQL_ROOT_PASSWORD_REQUIRED\nerror while interpolating services.database.environme"
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "all_passed": true,
+  "note": "TEST_ONLY 值为插值测试假值，不是真实凭据"
+}

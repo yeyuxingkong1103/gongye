@@ -4,6 +4,23 @@
 > 本版本变更 / 修复 Badcase ID / 关联 Commit。
 > v1.0.0 以下历史条目缺失部分字段为早期记录，自 v1.1.0 起逐项补全。
 
+## D3 · compose 明文口令修复（2026-12-01 · 部署配置安全修复，不改应用代码）
+
+- `deploy/docker-compose.yml:12/14` 明文 `MYSQL_*_PASSWORD=root` 改为
+  `${MYSQL_ROOT_PASSWORD:?…}` / `${MYSQL_PASSWORD:?…}` 强制注入：未注入时
+  `docker compose config` 直接报错（fail-fast，真实实测 rc=1，报错指向变量名）；
+  `MYSQL_USER` 保留默认 root、`MYSQL_DATABASE=scadalts` 不变，避免行为漂移
+- `deploy/.env.example` 补注入说明（`__INJECT_BY_VAULT__` 仍为占位符，
+  不代表已接入 Vault/KMS）
+- 回归同步：`test/s3_phase_b_verify.py` V25 断言改为「无明文 + 已变量注入」，
+  S3 阶段 B 复跑 26/26；新增 D3 真实验证 16/16（真实 `docker compose config`：
+  注入测试假值 rc=0、值来自变量；未注入 rc=1）——证据
+  `test/data/d3_compose_verify.json`
+- 截图 110–112（CDP 真实 Edge，逐张复核；对照页历史弱口令统一脱敏遮盖）
+- 公开仓库同步：`冯书彬/deploy/docker-compose.yml` 已替换为修复后版本
+- 运行时版本不变（v1.2.9 已发布、线上实测正常）；本修复为部署配置，
+  不改应用代码；未打新 Tag
+
 ## S3 阶段 B（2026-12-01 · 部署资产处置，不改应用代码）
 
 **S3 阶段 B · 方案 A（用户确认「按方案 A + 全部执行」）**

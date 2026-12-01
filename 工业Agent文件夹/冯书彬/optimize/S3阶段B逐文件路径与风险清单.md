@@ -149,3 +149,17 @@ S3 阶段 B 原定义（D3/D4/D5/purge）只覆盖隔离副本。以下 2 个日
 - 未编写 `db_data_purge.sh`，未改线上应用；线上仍 v1.2.9 正常运行；
 - 私钥正文从未被读取正文输出、未复制到任何新位置，清单中仅列路径 / 大小 / 哈希 / 类型；
 - 未获你单独二次确认前，阶段 B 任何销毁动作一律不执行。
+
+---
+
+## 十一、D3 后续闭环补记（2026-12-01，本节为追加，上文原文不改写）
+
+- 第九节「附带发现」的 `deploy/docker-compose.yml:12/14` 明文 MySQL 口令
+  已作为独立任务修复：两处改为 `${MYSQL_ROOT_PASSWORD:?…}` /
+  `${MYSQL_PASSWORD:?…}` 强制注入（未注入时 `docker compose config` 直接报错），
+  `MYSQL_USER` 默认值与 `MYSQL_DATABASE=scadalts` 保持不变；
+- `test/s3_phase_b_verify.py` V25 断言由「明文未擅自改」同步为
+  「无明文 + 已变量注入」，复跑 26/26 全过；
+- 新增 D3 真实验证 16/16 与截图 110–112；详见
+  `optimize/D3明文口令修复执行记录.md`、`test/D3测试与验证结果.md`；
+- 公开 GitHub 仓库 `冯书彬/deploy/docker-compose.yml` 已同步替换为修复后版本。

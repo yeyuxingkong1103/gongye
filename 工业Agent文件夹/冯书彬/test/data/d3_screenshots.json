@@ -1,0 +1,27 @@
+{
+  "schema": "d3.screenshots/v1",
+  "shots": [
+    {
+      "file": "110-D3-验证证据总览.png",
+      "bytes": 75711,
+      "desc": "验证证据总览"
+    },
+    {
+      "file": "111-D3-修复前后对照.png",
+      "bytes": 62626,
+      "desc": "修复前后对照"
+    },
+    {
+      "file": "112-D3-边界与待决策.png",
+      "bytes": 76048,
+      "desc": "边界与待决策"
+    }
+  ],
+  "checks": {
+    "d3-overview_rendered": true,
+    "d3-diff_rendered": true,
+    "d3-boundary_rendered": true
+  },
+  "errors": [],
+  "all_passed": true
+}

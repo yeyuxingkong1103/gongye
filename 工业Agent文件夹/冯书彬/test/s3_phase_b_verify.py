@@ -185,8 +185,12 @@ class PhaseBVerifier:
         self.case("V24 回滚说明追加边界且原文保留",
                   "阶段 B 处置后的回滚边界" in rb and "一次反向 `mv`" in rb)
         comp = (ROOT / "deploy/docker-compose.yml").read_text(encoding="utf-8")
-        self.case("V25 附带发现如实记录(compose 明文口令未擅自改)",
-                  "MYSQL_ROOT_PASSWORD=root" in comp)
+        # D3（2026-12-01）已作为独立任务修复：断言改为「无明文 + 已变量注入」。
+        self.case("V25 附带发现已由 D3 修复(compose 无明文口令、改变量注入)",
+                  "MYSQL_ROOT_PASSWORD=root" not in comp
+                  and "MYSQL_PASSWORD=root" not in comp
+                  and "${MYSQL_ROOT_PASSWORD:?" in comp
+                  and "${MYSQL_PASSWORD:?" in comp)
 
         # 八、线上未受影响
         online = ""
