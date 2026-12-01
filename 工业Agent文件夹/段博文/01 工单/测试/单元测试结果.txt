@@ -1,0 +1,33 @@
+﻿单元测试结果（真实执行）
+执行命令：python -m pytest tests -v
+执行目录：研发\代码
+执行时间：2026-11-27 19:09:21
+Python：3.12.7 / pytest 9.1.1
+==========================================================================================
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.7.0 -- D:\an\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Homework\tests\工单\工业Agent工单成品\01 工单\研发\代码
+plugins: anyio-4.15.1, langsmith-0.14.7, locust-2.46.7, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 14 items
+
+tests/test_agent_core.py::test_safety_guard_pass_standard_loto PASSED    [  7%]
+tests/test_agent_core.py::test_safety_guard_reject_missing_loto_elements PASSED [ 14%]
+tests/test_agent_core.py::test_safety_guard_reject_danger_word PASSED    [ 21%]
+tests/test_agent_core.py::test_safety_guard_reject_missing_quantified_limits PASSED [ 28%]
+tests/test_agent_core.py::test_safety_guard_partial_completeness PASSED  [ 35%]
+tests/test_agent_core.py::test_confidence_formula_high_confidence PASSED [ 42%]
+tests/test_agent_core.py::test_confidence_formula_scada_conflict_below_threshold PASSED [ 50%]
+tests/test_agent_core.py::test_spare_shortage_rule PASSED                [ 57%]
+tests/test_agent_core.py::test_spare_cross_warehouse_available PASSED    [ 64%]
+tests/test_agent_core.py::test_schema_accepts_valid_workorder PASSED     [ 71%]
+tests/test_agent_core.py::test_schema_rejects_missing_evidence_and_bad_dispatch_mode PASSED [ 78%]
+tests/test_agent_core.py::test_normalize_and_case_selection[\u53d8\u9891\u5668\u8df3\u7ea2\u706f\u62a504-ERR04] PASSED [ 85%]
+tests/test_agent_core.py::test_normalize_and_case_selection[\u53d8\u9891\u5668\u62a502-ERR02] PASSED [ 92%]
+tests/test_agent_core.py::test_normalize_and_case_selection[KM1 \u63a5\u89e6\u5668\u6253\u706b\u5438\u4e0d\u4e0a-KM1] PASSED [100%]
+
+============================= 14 passed in 0.62s ==============================
+
+==========================================================================================
+结论：14 个用例全部通过（SafetyGuard 5 / 置信度 2 / 备件 2 / Schema 2 / 黑话归一 3），通过率 100%。

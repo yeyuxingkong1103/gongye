@@ -1,0 +1,74 @@
+# 工业诊断 Agent 三件套（Scada 兼容服务 / ERP 备件 / EAM 工单）
+# 使用：在本目录执行 docker compose up -d
+# 说明：镜像基于 部署/Dockerfile 构建，代码目录以 volume 挂载，改代码重启容器即生效
+version: "3.8"
+
+services:
+  scada:
+    build:
+      context: ../研发/代码
+      dockerfile: ../部署/Dockerfile
+    image: industrial-agent-mock:1.0
+    container_name: agent-scada
+    environment:
+      SERVICE_MODULE: scada_connector.mock_server
+      SERVICE_PORT: "18080"
+      TZ: Asia/Shanghai
+    ports:
+      - "18080:18080"
+    volumes:
+      - ../研发/代码:/app
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:18080/health', timeout=2)"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  erp:
+    image: industrial-agent-mock:1.0
+    container_name: agent-erp
+    depends_on:
+      - scada
+    environment:
+      SERVICE_MODULE: erp_eam_mock.erp_server
+      SERVICE_PORT: "18081"
+      TZ: Asia/Shanghai
+    ports:
+      - "18081:18081"
+    volumes:
+      - ../研发/代码:/app
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:18081/health', timeout=2)"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  eam:
+    image: industrial-agent-mock:1.0
+    container_name: agent-eam
+    depends_on:
+      - erp
+    environment:
+      SERVICE_MODULE: erp_eam_mock.eam_server
+      SERVICE_PORT: "18082"
+      TZ: Asia/Shanghai
+    ports:
+      - "18082:18082"
+    volumes:
+      - ../研发/代码:/app
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:18082/health', timeout=2)"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+networks:
+  default:
+    name: industrial-agent-net

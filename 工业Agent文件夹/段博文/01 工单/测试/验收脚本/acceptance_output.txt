@@ -1,0 +1,20 @@
+工业设备故障智能诊断 Agent · 端到端验收报告
+======================================================================================
+执行时间：2026-11-27 19:07:16　总耗时：0.44s
+Python：3.12.7　验收脚本：测试/验收脚本/acceptance_check.py
+--------------------------------------------------------------------------------------
+编号与验收项                            结果      说明
+--------------------------------------------------------------------------------------
+1. 服务健康                           PASS    scada:18080=UP、erp:18081=UP、eam:18082=UP
+2. Scada 8 项探查                    PASS    8/8 通过，JSON→scada_probe_output.json
+3. ERP 备件契约字段                     PASS    HTTP 200，字段缺失=无，is_shortage=False
+4. EAM 6 要素校验                     PASS    HTTP 422，错误 2 条：<root>: 'required_spares' is a required property
+5. 置信度<0.75 转人工                   PASS    WO-2025-1127-001 status=PENDING_EXPERT_REVIEW assignee=None
+6. 缺件预警+调拨草稿                      PASS    warning=True，draft=TR-2025-1127-001，from=South_China，eta=2.0天
+7. LOTO 拦截                        PASS    守卫拦截=True（首条步骤未标记 is_safety_warning=true，缺…），EAM Schema=422
+8. 场景A ERR04 过流自动派工               PASS    WO-2025-1127-003 status=DISPATCHED conf=0.973 assignee=李强
+9. 场景B ERR02 欠压转人工                PASS    WO-2025-1127-004 status=PENDING_EXPERT_REVIEW conf=0.746 assignee=待人工
+10. 场景C KM1 缺件预警派工                PASS    WO-2025-1127-002 status=DISPATCHED conf=0.8435 spares=['SP-CON-LC1D18', 'SP-THR-LRD16']
+--------------------------------------------------------------------------------------
+汇总：10/10 通过，失败 0 项
+======================================================================================

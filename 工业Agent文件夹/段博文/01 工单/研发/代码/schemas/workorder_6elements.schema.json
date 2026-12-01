@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.local/schemas/workorder_6elements.schema.json",
+  "title": "工业故障诊断工单 6 要素",
+  "description": "母胎产品强制输出结构：故障分类 / 置信度 / 溯源 / 维修步骤含安全 / 备件 / 工时与等级。additionalProperties 放开，允许扩展字段（如 site_id、spare_shortage_warning）。",
+  "type": "object",
+  "required": [
+    "fault_classification",
+    "confidence_score",
+    "evidence_sources",
+    "repair_steps_with_safety",
+    "required_spares",
+    "estimated_hours_and_level"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "fault_classification": {
+      "type": "object",
+      "required": ["device_id", "fault_type", "fault_code", "root_cause"],
+      "additionalProperties": true,
+      "properties": {
+        "device_id": {"type": "string", "minLength": 3},
+        "fault_type": {"type": "string", "minLength": 4},
+        "fault_code": {
+          "type": "string",
+          "pattern": "^(ERR[0-9]{2}|[A-Z]{2,3}[0-9]+|BF|无代码)$"
+        },
+        "root_cause": {"type": "string", "minLength": 6}
+      }
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "C = 0.45·检索 + 0.25·图谱 + 0.20·SCADA + 0.10·安全"
+    },
+    "evidence_sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "禁止空数组：每条必须可溯源到文档章节或 SCADA 实测指标",
+      "items": {
+        "type": "object",
+        "required": ["source"],
+        "additionalProperties": true,
+        "properties": {
+          "source": {"type": "string", "minLength": 2},
+          "section": {"type": "string"},
+          "metric": {"type": "string"},
+          "value": {"type": "string"},
+          "match_rate": {"type": "number", "minimum": 0, "maximum": 1}
+        },
+        "anyOf": [{"required": ["section"]}, {"required": ["metric"]}]
+      }
+    },
+    "repair_steps_with_safety": {
+      "type": "array",
+      "minItems": 1,
+      "description": "首条必须为安全警告（LOTO），step_order 从 1 连续递增",
+      "items": {
+        "type": "object",
+        "required": ["step_order", "is_safety_warning", "action"],
+        "additionalProperties": true,
+        "properties": {
+          "step_order": {"type": "integer", "minimum": 1},
+          "is_safety_warning": {"type": "boolean"},
+          "warning_source": {"type": "string"},
+          "action": {"type": "string", "minLength": 8}
+        }
+      },
+      "contains": {
+        "type": "object",
+        "required": ["is_safety_warning"],
+        "properties": {"is_safety_warning": {"const": true}}
+      }
+    },
+    "required_spares": {
+      "type": "array",
+      "description": "可为空数组（纯排查无需换件），但每项字段必须齐全",
+      "items": {
+        "type": "object",
+        "required": ["part_no", "part_name", "quantity", "bin_location", "stock_status"],
+        "additionalProperties": true,
+        "properties": {
+          "part_no": {"type": "string", "minLength": 4},
+          "part_name": {"type": "string", "minLength": 2},
+          "quantity": {"type": "integer", "minimum": 1},
+          "bin_location": {"type": "string"},
+          "stock_status": {"type": "string", "enum": ["INSTOCK", "TRANSFER", "ORDER"]}
+        }
+      }
+    },
+    "estimated_hours_and_level": {
+      "type": "object",
+      "required": ["estimated_hours", "urgency_level", "assignee_skill_required"],
+      "additionalProperties": true,
+      "properties": {
+        "estimated_hours": {"type": "number", "exclusiveMinimum": 0, "maximum": 72},
+        "urgency_level": {"type": "string", "enum": ["P0", "P1", "P2"]},
+        "assignee_skill_required": {"type": "string", "minLength": 2}
+      }
+    },
+    "spare_shortage_warning": {
+      "type": "boolean",
+      "description": "ERP 判定缺件时置 true，并附 transfer_draft 编号"
+    },
+    "transfer_draft_no": {"type": "string"},
+    "dispatch_mode": {
+      "type": "string",
+      "enum": ["AUTO", "MANUAL_REVIEW"],
+      "description": "置信度 <0.75 时必须为 MANUAL_REVIEW"
+    },
+    "site_id": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"confidence_score": {"maximum": 0.7499}},
+        "required": ["confidence_score"]
+      },
+      "then": {
+        "properties": {"dispatch_mode": {"const": "MANUAL_REVIEW"}}
+      }
+    }
+  ]
+}

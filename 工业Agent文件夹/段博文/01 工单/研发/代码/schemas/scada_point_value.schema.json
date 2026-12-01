@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.local/schemas/scada_point_value.schema.json",
+  "title": "Scada-LTS 点值响应",
+  "description": "与 DataPointValueToJSON 字段对齐，并在契约层显式补充 quality（GOOD/BAD/UNCERTAIN）。批量接口返回 {values: [...]}，元素同本 Schema。",
+  "type": "object",
+  "required": ["id", "xid", "name", "value", "ts", "type", "quality"],
+  "additionalProperties": true,
+  "properties": {
+    "id": {"type": "integer", "minimum": 1},
+    "xid": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]+$"},
+    "name": {"type": "string", "minLength": 2},
+    "value": {
+      "type": ["string", "number", "null"],
+      "description": "原生为字符串；采集异常时为 null，Agent 侧按空值降级"
+    },
+    "ts": {"type": "integer", "minimum": 1000000000000, "description": "毫秒时间戳"},
+    "type": {
+      "type": "string",
+      "enum": ["NumericValue", "BinaryValue", "MultistateValue", "AlphanumericValue", "ImageValue"]
+    },
+    "formattedValue": {"type": "string"},
+    "chartColour": {"type": "string"},
+    "enabled": {"type": "boolean"},
+    "quality": {"type": "string", "enum": ["GOOD", "BAD", "UNCERTAIN"]},
+    "unit": {"type": "string"},
+    "normal_range": {
+      "type": "array",
+      "items": {"type": "number"},
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "alarm_threshold": {"type": "string"}
+  }
+}

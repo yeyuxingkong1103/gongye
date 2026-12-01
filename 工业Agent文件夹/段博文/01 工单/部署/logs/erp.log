@@ -1,0 +1,46 @@
+===== [erp] start erp_eam_mock.erp_server on 127.0.0.1:18081 =====
+INFO:     Started server process [45480]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:9873 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13573 - "GET /health HTTP/1.1" 200 OK
+===== [erp] start erp_eam_mock.erp_server on 127.0.0.1:18081 =====
+INFO:     Started server process [45852]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:11794 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11796 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11796 - "GET / HTTP/1.1" 200 OK
+===== [erp] start erp_eam_mock.erp_server on 127.0.0.1:18081 =====
+INFO:     Started server process [46508]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:1874 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12251 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12254 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12257 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12261 - "GET /api/erp/v1/spare/stock?part_no=SP-INV-IGBT-03&site_id=East_China HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12265 - "GET /api/erp/v1/spare/stock?part_no=SP-CON-LC1D18&site_id=East_China HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12266 - "POST /api/erp/v1/spare/transfer_draft HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12267 - "GET /api/erp/v1/spare/stock?part_no=SP-THR-LRD16&site_id=East_China HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12270 - "GET /api/erp/v1/spare/stock?part_no=SP-INV-IGBT-03&site_id=East_China HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12271 - "GET /api/erp/v1/spare/stock?part_no=SP-INV-FUSE-01&site_id=East_China HTTP/1.1" 200 OK
+===== [erp] start erp_eam_mock.erp_server on 127.0.0.1:18081 =====
+INFO:     Started server process [72340]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:3090 - "GET /health HTTP/1.1" 200 OK
+===== [erp] start erp_eam_mock.erp_server on 127.0.0.1:18081 =====
+INFO:     Started server process [9624]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:8893 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10203 - "GET /api/erp/v1/spare/stock?part_no=SP-INV-IGBT-03&site_id=East_China HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10204 - "GET /api/erp/v1/spare/stock?part_no=SP-INV-FUSE-01&site_id=East_China HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10215 - "POST /api/erp/v1/spare/transfer_draft HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10225 - "GET / HTTP/1.1" 200 OK

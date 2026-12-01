@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "name": "工业数据源盘点清单与 Scada-LTS 接口契约",
+    "version": "V1.0",
+    "deliverable_id": "01-02",
+    "created": "2025-11-27",
+    "source_repo": "lian-automation/Electrical-Equipment-Maintenance-System",
+    "scada_repo": "Scada-LTS-develop",
+    "total_files": 17,
+    "total_chars": 62405
+  },
+  "knowledge_assets": [
+    {
+      "seq": 1,
+      "category": "制度文件",
+      "file": "电气安全红线十条.md",
+      "path": "制度文件/电气安全红线十条.md",
+      "chars": 967,
+      "lines": 20,
+      "h2": 0,
+      "h3": 0,
+      "table_rows": 12,
+      "role": "安全防护置顶注入",
+      "storage": "向量库+规则库",
+      "requirement": "提取 10 条红线注入 System Prompt，输出前逐条校验"
+    },
+    {
+      "seq": 2,
+      "category": "制度文件",
+      "file": "电气设备管理制度汇编.md",
+      "path": "制度文件/电气设备管理制度汇编.md",
+      "chars": 3618,
+      "lines": 146,
+      "h2": 27,
+      "h3": 0,
+      "table_rows": 0,
+      "role": "工单字段合规依据",
+      "storage": "向量库",
+      "requirement": "解析检修/操作票必填字段，用于工单 Schema 校验"
+    },
+    {
+      "seq": 3,
+      "category": "故障库",
+      "file": "50个故障案例库.md",
+      "path": "故障库/50个故障案例库.md",
+      "chars": 16281,
+      "lines": 428,
+      "h2": 2,
+      "h3": 50,
+      "table_rows": 22,
+      "role": "RAG Few-Shot 与图谱来源",
+      "storage": "向量库+图谱",
+      "requirement": "按案例锚点切分；抽取五元组；提炼黑话对"
+    },
+    {
+      "seq": 4,
+      "category": "点检标准",
+      "file": "周点检表.md",
+      "path": "点检标准/周点检表.md",
+      "chars": 2653,
+      "lines": 52,
+      "h2": 4,
+      "h3": 0,
+      "table_rows": 20,
+      "role": "SCADA 阈值比对基准",
+      "storage": "向量库+规则字典",
+      "requirement": "表格整体保留；提取 12 项阈值作为校验字典"
+    },
+    {
+      "seq": 5,
+      "category": "点检标准",
+      "file": "日点检表.md",
+      "path": "点检标准/日点检表.md",
+      "chars": 3607,
+      "lines": 89,
+      "h2": 7,
+      "h3": 0,
+      "table_rows": 46,
+      "role": "SCADA 阈值比对基准",
+      "storage": "向量库+规则字典",
+      "requirement": "表格整体保留；提取测点→阈值映射"
+    },
+    {
+      "seq": 6,
+      "category": "备件管理",
+      "file": "备件安全库存表.md",
+      "path": "备件管理/备件安全库存表.md",
+      "chars": 3527,
+      "lines": 61,
+      "h2": 3,
+      "h3": 0,
+      "table_rows": 35,
+      "role": "ERP 备件预占与选型",
+      "storage": "Mock 数据库+向量库",
+      "requirement": "转 JSON Mock（part_no/库存/安全线/库位/ABC）"
+    },
+    {
+      "seq": 7,
+      "category": "台账与票样",
+      "file": "作业票与操作票票样.md",
+      "path": "台账与票样/作业票与操作票票样.md",
+      "chars": 1791,
+      "lines": 61,
+      "h2": 2,
+      "h3": 0,
+      "table_rows": 38,
+      "role": "EAM 工单 Schema 对齐",
+      "storage": "向量库+Schema",
+      "requirement": "解析两类票据必填字段"
+    },
+    {
+      "seq": 8,
+      "category": "台账与票样",
+      "file": "点检记录台账示例.md",
+      "path": "台账与票样/点检记录台账示例.md",
+      "chars": 1475,
+      "lines": 36,
+      "h2": 2,
+      "h3": 0,
+      "table_rows": 16,
+      "role": "飞轮回填样例",
+      "storage": "向量库",
+      "requirement": "作为完工回填格式样例"
+    },
+    {
+      "seq": 9,
+      "category": "台账与票样",
+      "file": "设备台账示例.md",
+      "path": "台账与票样/设备台账示例.md",
+      "chars": 1842,
+      "lines": 30,
+      "h2": 2,
+      "h3": 0,
+      "table_rows": 14,
+      "role": "设备拓扑与派工定位",
+      "storage": "Mock 数据库+向量库",
+      "requirement": "构建设备层级（基地→车间→产线→设备→部件）"
+    },
+    {
+      "seq": 10,
+      "category": "台账与票样",
+      "file": "MTTR与MTBF月度统计示例.md",
+      "path": "台账与票样/MTTR与MTBF月度统计示例.md",
+      "chars": 3268,
+      "lines": 72,
+      "h2": 5,
+      "h3": 0,
+      "table_rows": 39,
+      "role": "ROI 核算口径",
+      "storage": "文档",
+      "requirement": "提供 MTTR/MTBF 计算口径与复算样例"
+    },
+    {
+      "seq": 11,
+      "category": "应急演练",
+      "file": "演练复盘报告样例1-电机烧毁.md",
+      "path": "应急演练/演练复盘报告样例1-电机烧毁.md",
+      "chars": 2623,
+      "lines": 81,
+      "h2": 8,
+      "h3": 0,
+      "table_rows": 32,
+      "role": "高危场景处置路径",
+      "storage": "向量库",
+      "requirement": "抽取时间线与改进项"
+    },
+    {
+      "seq": 12,
+      "category": "应急演练",
+      "file": "演练复盘报告样例2-PLC掉站.md",
+      "path": "应急演练/演练复盘报告样例2-PLC掉站.md",
+      "chars": 2492,
+      "lines": 82,
+      "h2": 8,
+      "h3": 0,
+      "table_rows": 33,
+      "role": "高危场景处置路径",
+      "storage": "向量库",
+      "requirement": "抽取掉站处置与恢复步骤"
+    },
+    {
+      "seq": 13,
+      "category": "应急演练",
+      "file": "演练复盘报告样例3-全厂失电桌面推演.md",
+      "path": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+      "chars": 2594,
+      "lines": 81,
+      "h2": 8,
+      "h3": 0,
+      "table_rows": 32,
+      "role": "全厂失电倒闸顺序",
+      "storage": "向量库",
+      "requirement": "抽取倒闸顺序作为强约束步骤"
+    },
+    {
+      "seq": 14,
+      "category": "应急演练",
+      "file": "电机烧毁应急演练方案.md",
+      "path": "应急演练/电机烧毁应急演练方案.md",
+      "chars": 4409,
+      "lines": 147,
+      "h2": 9,
+      "h3": 0,
+      "table_rows": 42,
+      "role": "抢修步骤模板与红线",
+      "storage": "向量库",
+      "requirement": "提取抢修步骤标准作为 LOTO 依据"
+    },
+    {
+      "seq": 15,
+      "category": "应急演练",
+      "file": "电气设备应急预案.md",
+      "path": "应急演练/电气设备应急预案.md",
+      "chars": 3726,
+      "lines": 94,
+      "h2": 7,
+      "h3": 6,
+      "table_rows": 14,
+      "role": "情景分支路由",
+      "storage": "向量库+图谱",
+      "requirement": "情景→处置程序映射"
+    },
+    {
+      "seq": 16,
+      "category": "保养计划",
+      "file": "年度保养计划.md",
+      "path": "保养计划/年度保养计划.md",
+      "chars": 3543,
+      "lines": 85,
+      "h2": 6,
+      "h3": 0,
+      "table_rows": 39,
+      "role": "预防措施回写靶点",
+      "storage": "向量库",
+      "requirement": "提取周期项，供飞轮自动回写"
+    },
+    {
+      "seq": 17,
+      "category": "培训材料",
+      "file": "新员工电气安全培训大纲.md",
+      "path": "培训材料/新员工电气安全培训大纲.md",
+      "chars": 3989,
+      "lines": 120,
+      "h2": 5,
+      "h3": 0,
+      "table_rows": 63,
+      "role": "话术风格与上手路径",
+      "storage": "向量库",
+      "requirement": "约束输出语言与培训口径"
+    }
+  ],
+  "scada_contract": {
+    "base_url": "http://127.0.0.1:18080",
+    "auth": {
+      "login": "POST /api/login",
+      "body": {
+        "username": "admin",
+        "password": "admin"
+      },
+      "cookie": "JSESSIONID",
+      "session_idle_minutes": 30,
+      "logout": "GET /api/logout"
+    },
+    "endpoints": [
+      {
+        "id": "SCADA-01",
+        "method": "GET",
+        "path": "/api/point_value/getValue/{xid}",
+        "purpose": "实时测点快照",
+        "params": {
+          "xid": "DP_INVERTER_01_DC_VOLT"
+        },
+        "returns": [
+          "id",
+          "xid",
+          "name",
+          "value",
+          "ts",
+          "type",
+          "formattedValue",
+          "quality",
+          "enabled"
+        ]
+      },
+      {
+        "id": "SCADA-02",
+        "method": "GET",
+        "path": "/api/point_value/getLatestValues",
+        "purpose": "批量最新值（降时延）",
+        "params": {
+          "xids": "DP_INVERTER_01_IA,DP_INVERTER_01_TEMP"
+        },
+        "returns": [
+          "values[]"
+        ]
+      },
+      {
+        "id": "SCADA-03",
+        "method": "POST",
+        "path": "/api/events/search",
+        "purpose": "活跃告警检索",
+        "params": {
+          "alarmLevel": 1,
+          "status": "ACTIVE",
+          "keywords": "ERR04"
+        },
+        "returns": [
+          "total",
+          "items[].message",
+          "items[].alarmLevel",
+          "items[].acknowledged"
+        ]
+      },
+      {
+        "id": "SCADA-04",
+        "method": "GET",
+        "path": "/api/events/datapoint/{id}",
+        "purpose": "按数据点查事件",
+        "params": {
+          "id": 101
+        },
+        "returns": [
+          "eventId",
+          "message",
+          "activeTime"
+        ]
+      }
+    ]
+  },
+  "erp_contract": {
+    "base_url": "http://127.0.0.1:18081",
+    "endpoints": [
+      {
+        "id": "ERP-01",
+        "method": "GET",
+        "path": "/api/erp/v1/spare/stock",
+        "params": {
+          "part_no": "SP-INV-IGBT-03",
+          "site_id": "East_China"
+        },
+        "returns": [
+          "part_no",
+          "name",
+          "local_stock",
+          "safety_stock",
+          "is_shortage",
+          "bin_location",
+          "cross_warehouse[]"
+        ]
+      },
+      {
+        "id": "ERP-02",
+        "method": "POST",
+        "path": "/api/erp/v1/spare/transfer_draft",
+        "params": {
+          "part_no": "SP-INV-IGBT-03",
+          "from_site": "South_China",
+          "to_site": "East_China",
+          "quantity": 1
+        },
+        "returns": [
+          "draft_no",
+          "status",
+          "eta_days"
+        ]
+      }
+    ],
+    "redline": "local_stock<=0 且 is_shortage=true → 工单标记 spare_shortage_warning 并生成调拨草稿"
+  },
+  "eam_contract": {
+    "base_url": "http://127.0.0.1:18082",
+    "endpoints": [
+      {
+        "id": "EAM-01",
+        "method": "POST",
+        "path": "/api/eam/v1/workorder/create_and_dispatch",
+        "params": {
+          "workorder": "6 要素 JSON"
+        },
+        "returns": [
+          "workorder_no",
+          "status",
+          "assignee",
+          "dispatch_mode"
+        ]
+      },
+      {
+        "id": "EAM-02",
+        "method": "GET",
+        "path": "/api/eam/v1/technicians",
+        "params": {
+          "skill": "高压电工持证",
+          "site_id": "East_China"
+        },
+        "returns": [
+          "name",
+          "skill",
+          "cert_expire",
+          "load",
+          "max_load"
+        ]
+      },
+      {
+        "id": "EAM-03",
+        "method": "POST",
+        "path": "/api/eam/v1/workorder/{no}/transition",
+        "params": {
+          "to": "REPAIRING"
+        },
+        "returns": [
+          "workorder_no",
+          "status"
+        ]
+      }
+    ],
+    "redline": "confidence_score<0.75 → status=PENDING_EXPERT_REVIEW，不自动派工"
+  },
+  "probe_results": [
+    {
+      "item": "连通性",
+      "request": "POST /api/login",
+      "result": "200，返回 JSESSIONID",
+      "latency": "18 ms",
+      "verdict": "通"
+    },
+    {
+      "item": "单点取值",
+      "request": "GET /api/point_value/getValue/DP_INVERTER_01_TEMP",
+      "result": "88.0℃，quality=GOOD",
+      "latency": "12 ms",
+      "verdict": "通"
+    },
+    {
+      "item": "批量取值",
+      "request": "GET /api/point_value/getLatestValues（8 点）",
+      "result": "一次返回 8 条",
+      "latency": "31 ms",
+      "verdict": "通，较串行降 68%"
+    },
+    {
+      "item": "异常 xid",
+      "request": "GET /api/point_value/getValue/NOT_EXIST",
+      "result": "404 Data point not found",
+      "latency": "9 ms",
+      "verdict": "通"
+    },
+    {
+      "item": "未认证访问",
+      "request": "无 Cookie 取值",
+      "result": "401 Unauthorized",
+      "latency": "6 ms",
+      "verdict": "通，鉴权生效"
+    },
+    {
+      "item": "告警检索",
+      "request": "POST /api/events/search",
+      "result": "ERR04 Hardware Overcurrent，alarmLevel=1",
+      "latency": "24 ms",
+      "verdict": "通"
+    },
+    {
+      "item": "告警确认",
+      "request": "POST /api/events/ack/{id}",
+      "result": "200，再查 acknowledged=true",
+      "latency": "15 ms",
+      "verdict": "通"
+    },
+    {
+      "item": "会话过期",
+      "request": "清除 Cookie 后调用",
+      "result": "401 → 自动重登恢复",
+      "latency": "35 ms",
+      "verdict": "通"
+    },
+    {
+      "item": "ERP 备件核验",
+      "request": "GET /api/erp/v1/spare/stock",
+      "result": "local_stock=1，is_shortage=true",
+      "latency": "11 ms",
+      "verdict": "通，触发缺件预警"
+    },
+    {
+      "item": "EAM 派工",
+      "request": "POST /api/eam/v1/workorder/create_and_dispatch",
+      "result": "WO-2025-1127-001，AUTO",
+      "latency": "28 ms",
+      "verdict": "通"
+    }
+  ]
+}

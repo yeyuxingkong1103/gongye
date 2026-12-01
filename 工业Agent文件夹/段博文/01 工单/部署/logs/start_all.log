@@ -1,0 +1,48 @@
+﻿2026-11-27 18:59:32 ===== 启动开始 =====
+2026-11-27 18:59:32 Python: D:\an\python.exe
+2026-11-27 18:59:35 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=8340
+2026-11-27 18:59:36 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=71552
+2026-11-27 18:59:37 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=55896
+2026-11-27 19:03:59 ===== 启动开始 =====
+2026-11-27 19:03:59 Python: D:\an\python.exe
+2026-11-27 19:04:02 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=4452
+2026-11-27 19:04:03 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=66576
+2026-11-27 19:04:04 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=81104
+2026-11-27 19:04:11 警告：健康检查未全部通过，请查看 logs 目录
+2026-11-27 19:06:01 ===== 启动开始 =====
+2026-11-27 19:06:01 Python: D:\an\python.exe
+2026-11-27 19:06:03 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=41276
+2026-11-27 19:06:04 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=45480
+2026-11-27 19:06:05 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=50028
+2026-11-27 19:06:11 三服务健康检查通过（3/3）
+2026-11-27 19:06:12 三服务健康检查通过（3/3）
+2026-11-27 19:06:43 ===== 启动开始 =====
+2026-11-27 19:06:43 Python: D:\an\python.exe
+2026-11-27 19:06:46 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=71872
+2026-11-27 19:06:47 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=45852
+2026-11-27 19:06:48 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=37164
+2026-11-27 19:06:54 三服务健康检查通过（3/3）
+2026-11-27 19:07:02 ===== 启动开始 =====
+2026-11-27 19:07:02 Python: D:\an\python.exe
+2026-11-27 19:07:05 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=27528
+2026-11-27 19:07:06 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=46508
+2026-11-27 19:07:07 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=34496
+2026-11-27 19:07:14 三服务健康检查通过（3/3）
+2026-11-30 09:21:42 ===== 启动开始 =====
+2026-11-30 09:21:42 Python: D:\an\python.exe
+2026-11-30 09:21:44 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=10564
+2026-11-30 09:21:45 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=72340
+2026-11-30 09:21:46 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=37844
+2026-11-30 09:21:53 三服务健康检查通过（3/3）
+2026-11-30 09:29:41 ===== 启动开始 =====
+2026-11-30 09:29:41 Python: D:\an\python.exe
+2026-11-30 09:29:42 [scada] 端口 18080 已被占用，跳过启动
+2026-11-30 09:29:43 [erp] 端口 18081 已被占用，跳过启动
+2026-11-30 09:29:43 [eam] 端口 18082 已被占用，跳过启动
+2026-11-30 09:29:44 三服务健康检查通过（3/3）
+2026-11-30 09:30:31 ===== 启动开始 =====
+2026-11-30 09:30:31 Python: D:\an\python.exe
+2026-11-30 09:30:32 [scada] 已启动 module=scada_connector.mock_server port=18080 pid=36116
+2026-11-30 09:30:33 [erp] 已启动 module=erp_eam_mock.erp_server port=18081 pid=9624
+2026-11-30 09:30:33 [eam] 已启动 module=erp_eam_mock.eam_server port=18082 pid=34964
+2026-11-30 09:30:35 三服务健康检查通过（3/3）

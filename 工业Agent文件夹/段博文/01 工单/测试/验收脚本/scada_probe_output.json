@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "tool": "scada_probe.py",
+    "base_url": "http://127.0.0.1:18080",
+    "generated_at": "2026-11-28 09:17:28",
+    "total": 8,
+    "passed": 8,
+    "pass_rate": "8/8"
+  },
+  "items": [
+    {
+      "item": "连通性",
+      "request": "POST /api/login",
+      "result": "200，userId=1，Cookie=有",
+      "latency": "35.11 ms",
+      "verdict": "通",
+      "passed": true
+    },
+    {
+      "item": "单点取值",
+      "request": "GET /api/point_value/getValue/DP_INVERTER_01_TEMP",
+      "result": "87.6 ℃，quality=GOOD，ts=1795828647937",
+      "latency": "9.48 ms",
+      "verdict": "通，字段齐全",
+      "passed": true
+    },
+    {
+      "item": "批量取值",
+      "request": "GET /api/point_value/getLatestValues（8 点）",
+      "result": "一次返回 8 条；串行 8 次共 39.81 ms",
+      "latency": "8.51 ms",
+      "verdict": "通，较串行降 79%",
+      "passed": true
+    },
+    {
+      "item": "异常 xid",
+      "request": "GET /api/point_value/getValue/NOT_EXIST",
+      "result": "404 Data point not found",
+      "latency": "-",
+      "verdict": "通，错误码明确",
+      "passed": true
+    },
+    {
+      "item": "未认证访问",
+      "request": "无 Cookie 取值",
+      "result": "401 Unauthorized",
+      "latency": "4.76 ms",
+      "verdict": "通，鉴权生效",
+      "passed": true
+    },
+    {
+      "item": "告警检索",
+      "request": "POST /api/events/search（alarmLevel=1, keywords=ERR04）",
+      "result": "total=1，ERR04: Hardware Overcurrent，acknowledged=False",
+      "latency": "6.12 ms",
+      "verdict": "通",
+      "passed": true
+    },
+    {
+      "item": "告警确认",
+      "request": "POST /api/events/ack/8801",
+      "result": "200，再查 acknowledged=True",
+      "latency": "6.14 ms",
+      "verdict": "通，状态机正确",
+      "passed": true
+    },
+    {
+      "item": "会话过期",
+      "request": "清除 Cookie 后取值",
+      "result": "401 → 自动重登恢复",
+      "latency": "5.26 ms",
+      "verdict": "通，自动重登生效",
+      "passed": true
+    }
+  ]
+}

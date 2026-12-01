@@ -1,0 +1,36 @@
+{
+  "workorder": {
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "fault_type": "变频器直流母线欠压保护",
+      "fault_code": "ERR02",
+      "root_cause": "进线电源瞬时跌落或母线电容容量衰减"
+    },
+    "confidence_score": 0.72,
+    "dispatch_mode": "MANUAL_REVIEW",
+    "evidence_sources": [
+      {"source": "50个故障案例库.md", "section": "案例 23｜伺服报欠压", "match_rate": 0.88}
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "warning_source": "电气安全红线十条.md 第3条",
+        "action": "【强制高压 LOTO】断开上一级电源刀闸完成停电（断电）→ 验电确认无压 → 挂接地线（接地）→ 母线电容放电 ≥15 分钟，实测残压 <36V 方可开柜 → 挂牌上锁并专人监护"
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "测量进线三相电压与相序，记录 24h 电压跌落事件"
+      }
+    ],
+    "required_spares": [],
+    "estimated_hours_and_level": {
+      "estimated_hours": 1.5,
+      "urgency_level": "P2",
+      "assignee_skill_required": "高压电工持证"
+    },
+    "spare_shortage_warning": false,
+    "site_id": "East_China"
+  }
+}

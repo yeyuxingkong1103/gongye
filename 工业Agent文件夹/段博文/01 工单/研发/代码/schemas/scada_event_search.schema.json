@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.local/schemas/scada_event_search.schema.json",
+  "title": "Scada-LTS 告警检索请求与响应",
+  "description": "请求体对应 JsonEventSearch；响应为 {total, items[]}。",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "alarmLevel": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4,
+      "description": "0=信息 1=严重 2=警告 3=一般，遵循 Scada-LTS 告警等级"
+    },
+    "status": {"type": "string", "enum": ["ACTIVE", "INACTIVE", "ALL"]},
+    "keywords": {"type": "string", "maxLength": 128, "description": "消息关键字，如 ERR04"},
+    "limit": {"type": "integer", "minimum": 1, "maximum": 500, "default": 20},
+    "offset": {"type": "integer", "minimum": 0, "default": 0},
+    "startDate": {"type": "string", "format": "date"},
+    "endDate": {"type": "string", "format": "date"}
+  },
+  "definitions": {
+    "event_item": {
+      "type": "object",
+      "required": ["id", "eventType", "alarmLevel", "message", "acknowledged"],
+      "additionalProperties": true,
+      "properties": {
+        "id": {"type": "integer"},
+        "eventType": {"type": "string", "enum": ["ALARM", "EVENT"]},
+        "alarmLevel": {"type": "integer", "minimum": 0, "maximum": 4},
+        "message": {"type": "string", "minLength": 3},
+        "activeTime": {"type": "integer"},
+        "acknowledged": {"type": "boolean"},
+        "dataPointXid": {"type": "string"},
+        "dataPointName": {"type": "string"}
+      }
+    },
+    "search_response": {
+      "type": "object",
+      "required": ["total", "items"],
+      "properties": {
+        "total": {"type": "integer", "minimum": 0},
+        "items": {"type": "array", "items": {"$ref": "#/definitions/event_item"}}
+      }
+    }
+  }
+}

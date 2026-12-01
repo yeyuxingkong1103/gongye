@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.local/schemas/eam_dispatch_request.schema.json",
+  "title": "EAM 建单派工请求体",
+  "description": "POST /api/eam/v1/workorder/create_and_dispatch 的请求体；workorder 复用 6 要素 Schema。",
+  "type": "object",
+  "required": ["workorder"],
+  "additionalProperties": false,
+  "properties": {
+    "workorder": {
+      "$ref": "workorder_6elements.schema.json"
+    },
+    "operator": {
+      "type": "string",
+      "description": "发起建单的调度员/Agent 标识"
+    },
+    "dry_run": {
+      "type": "boolean",
+      "description": "仅校验不落库，用于回归测试"
+    }
+  }
+}
