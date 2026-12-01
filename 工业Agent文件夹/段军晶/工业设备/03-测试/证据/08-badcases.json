@@ -1,0 +1,193 @@
+{
+  "total": 7,
+  "badcases": [
+    {
+      "badcase_id": "BC-18925332-LOW_",
+      "category": "LOW_CONFIDENCE",
+      "severity": "P2",
+      "stage": "决策层-置信度门禁",
+      "title": "低置信度诊断未及时转人工",
+      "trace_id": "tr-b72834adde094548",
+      "workorder_id": "",
+      "evidence": {
+        "alert": {
+          "type": "LOW_CONFIDENCE",
+          "severity": "P1",
+          "message": "置信度 0.70 < 0.75，转人工",
+          "trace_id": "tr-b72834adde094548",
+          "timestamp": "2026-11-30 14:08:45"
+        }
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:45",
+      "updated_at": "2026-11-30 14:08:45",
+      "fix_commit": ""
+    },
+    {
+      "badcase_id": "BC-18925332-SAFE",
+      "category": "SAFETY_VIOLATION",
+      "severity": "P0",
+      "stage": "安全层-红线校验",
+      "title": "维修步骤缺失 LOTO，被安全门禁拦截重构",
+      "trace_id": "tr-b72834adde094548",
+      "workorder_id": "",
+      "evidence": {
+        "alert": {
+          "type": "SAFETY_REBUILT",
+          "severity": "P1",
+          "message": "维修步骤缺失 LOTO，已强制重构",
+          "trace_id": "tr-b72834adde094548",
+          "timestamp": "2026-11-30 14:08:45"
+        }
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:45",
+      "updated_at": "2026-11-30 14:08:45",
+      "fix_commit": ""
+    },
+    {
+      "badcase_id": "BC-18899425-NO_A",
+      "category": "NO_ACTION",
+      "severity": "P2",
+      "stage": "推理层-缺少可执行步骤",
+      "title": "检索未命中：电机冒烟/烧毁/跳闸处置过程中，如何防止二次伤害和盲目强送电",
+      "trace_id": "eval",
+      "workorder_id": "",
+      "evidence": {
+        "query": "电机冒烟/烧毁/跳闸处置过程中，如何防止二次伤害和盲目强送电？",
+        "expected": "4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《电机烧毁应急演练方案》）",
+        "retrieved": [
+          "电机烧毁应急演练方案.md#三、报警流程（发现→确认→上报→启动）",
+          "演练复盘报告样例1-电机烧毁.md#一、演练概况",
+          "电气设备应急预案.md#4.5 全厂失电/变压器故障（秋检第二次演练情景，见复盘样例 3）"
+        ],
+        "reason": "Top-3 未命中标准章节"
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:19",
+      "updated_at": "2026-11-30 14:08:19",
+      "fix_commit": ""
+    },
+    {
+      "badcase_id": "BC-18899416-NO_A",
+      "category": "NO_ACTION",
+      "severity": "P2",
+      "stage": "推理层-缺少可执行步骤",
+      "title": "检索未命中：抢修步骤标准处置过程中，如何防止二次伤害和盲目强送电？",
+      "trace_id": "eval",
+      "workorder_id": "",
+      "evidence": {
+        "query": "抢修步骤标准处置过程中，如何防止二次伤害和盲目强送电？",
+        "expected": "五、抢修步骤标准（作业要点）",
+        "retrieved": [
+          "演练复盘报告样例1-电机烧毁.md#四、问题与不足（对照评估表逐条）",
+          "演练复盘报告样例2-PLC掉站.md#四、问题与不足（对照评估表逐条）",
+          "电机烧毁应急演练方案.md#八、演练评估标准（100 分）"
+        ],
+        "reason": "Top-3 未命中标准章节"
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:19",
+      "updated_at": "2026-11-30 14:08:19",
+      "fix_commit": ""
+    },
+    {
+      "badcase_id": "BC-18899407-NO_A",
+      "category": "NO_ACTION",
+      "severity": "P2",
+      "stage": "推理层-缺少可执行步骤",
+      "title": "检索未命中：演练脚本处置过程中，如何防止二次伤害和盲目强送电？",
+      "trace_id": "eval",
+      "workorder_id": "",
+      "evidence": {
+        "query": "演练脚本处置过程中，如何防止二次伤害和盲目强送电？",
+        "expected": "四、演练脚本（时间轴）",
+        "retrieved": [
+          "电气设备应急预案.md#4.5 全厂失电/变压器故障（秋检第二次演练情景，见复盘样例 3）",
+          "演练复盘报告样例3-全厂失电桌面推演.md#三、亮点（做得好的 3 条）",
+          "演练复盘报告样例2-PLC掉站.md#一、演练概况"
+        ],
+        "reason": "Top-3 未命中标准章节"
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:19",
+      "updated_at": "2026-11-30 14:08:19",
+      "fix_commit": ""
+    },
+    {
+      "badcase_id": "BC-18899374-NO_A",
+      "category": "NO_ACTION",
+      "severity": "P2",
+      "stage": "推理层-缺少可执行步骤",
+      "title": "检索未命中：遇到应急保障，应该先报警还是先停电？请给出标准处置步骤。",
+      "trace_id": "eval",
+      "workorder_id": "",
+      "evidence": {
+        "query": "遇到应急保障，应该先报警还是先停电？请给出标准处置步骤。",
+        "expected": "六、应急保障",
+        "retrieved": [
+          "演练复盘报告样例2-PLC掉站.md#附：评估得分表（对照《电机烧毁应急演练方案》第八节框架）",
+          "演练复盘报告样例3-全厂失电桌面推演.md#附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）",
+          "电机烧毁应急演练方案.md#二、组织机构与职责"
+        ],
+        "reason": "Top-3 未命中标准章节"
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:19",
+      "updated_at": "2026-11-30 14:08:19",
+      "fix_commit": ""
+    },
+    {
+      "badcase_id": "BC-18899312-NO_A",
+      "category": "NO_ACTION",
+      "severity": "P2",
+      "stage": "推理层-缺少可执行步骤",
+      "title": "检索未命中：遇到人身触电，应该先报警还是先停电？请给出标准处置步骤。",
+      "trace_id": "eval",
+      "workorder_id": "",
+      "evidence": {
+        "query": "遇到人身触电，应该先报警还是先停电？请给出标准处置步骤。",
+        "expected": "4.2 人身触电",
+        "retrieved": [
+          "电气设备应急预案.md#二、响应分级",
+          "电机烧毁应急演练方案.md#二、组织机构与职责",
+          "演练复盘报告样例2-PLC掉站.md#四、问题与不足（对照评估表逐条）"
+        ],
+        "reason": "Top-3 未命中标准章节"
+      },
+      "status": "OPEN",
+      "owner": "quality-agent",
+      "created_at": "2026-11-30 14:08:19",
+      "updated_at": "2026-11-30 14:08:19",
+      "fix_commit": ""
+    }
+  ],
+  "analytics": {
+    "total": 7,
+    "by_category": {
+      "NO_ACTION": 5,
+      "SAFETY_VIOLATION": 1,
+      "LOW_CONFIDENCE": 1
+    },
+    "by_severity": {
+      "P2": 6,
+      "P0": 1
+    },
+    "by_status": {
+      "OPEN": 7
+    },
+    "by_stage": {
+      "推理层-缺少可执行步骤": 5,
+      "安全层-红线校验": 1,
+      "决策层-置信度门禁": 1
+    },
+    "p0_open": 1,
+    "closure_rate": 0.0
+  }
+}

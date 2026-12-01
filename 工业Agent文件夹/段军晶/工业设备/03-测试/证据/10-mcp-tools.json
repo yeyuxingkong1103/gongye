@@ -1,0 +1,128 @@
+{
+  "server": "industrial-maintenance-mcp",
+  "version": "1.0.0",
+  "tool_count": 5,
+  "tools": [
+    {
+      "name": "scada.get_point_values",
+      "description": "查询 SCADA 实时测点数值（只读）。参数 xids 为测点 XID 列表，例如 DP_INVERTER_01_TEMP。返回数值、时间戳、质量位与 data_status(REAL/MOCK)。仅在需要核对现场电压/温度/电流时调用，不得编造测点数据。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "xids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "测点 XID 列表"
+          }
+        },
+        "required": [
+          "xids"
+        ]
+      },
+      "annotations": {
+        "requiresApproval": false,
+        "permission": "read"
+      }
+    },
+    {
+      "name": "scada.get_active_alarms",
+      "description": "查询 SCADA 当前未确认告警（只读），用于获取 ERR04 等现场报警码。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "annotations": {
+        "requiresApproval": false,
+        "permission": "read"
+      }
+    },
+    {
+      "name": "erp.query_spare_inventory",
+      "description": "查询指定基地备件库存与跨仓可用量（只读）。参数 part_no 为物料编码，site_id 取值 East_China/South_China/Southwest_China。库存未知时禁止假定充足。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "part_no": {
+            "type": "string",
+            "description": "物料编码，如 SP-INV-IGBT-03"
+          },
+          "site_id": {
+            "type": "string",
+            "enum": [
+              "East_China",
+              "South_China",
+              "Southwest_China"
+            ]
+          }
+        },
+        "required": [
+          "part_no",
+          "site_id"
+        ]
+      },
+      "annotations": {
+        "requiresApproval": false,
+        "permission": "read"
+      }
+    },
+    {
+      "name": "eam.match_technicians",
+      "description": "按基地、资质与技能匹配维修技师（只读）。先做资质硬过滤，再按技能/经验/负荷/位置加权评分，返回推荐名单与排除原因。不得替代主管做最终派工决定。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "site_id": {
+            "type": "string"
+          },
+          "required_certificate": {
+            "type": "string"
+          },
+          "required_skill": {
+            "type": "string"
+          },
+          "urgency": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "site_id",
+          "required_certificate",
+          "required_skill"
+        ]
+      },
+      "annotations": {
+        "requiresApproval": false,
+        "permission": "read"
+      }
+    },
+    {
+      "name": "eam.create_and_dispatch",
+      "description": "创建并派发 EAM 工单（写操作）。仅在获得维修主管明确授权后方可调用，必须携带 approval_token。未授权调用将被拒绝并记录审计。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workorder": {
+            "type": "object"
+          },
+          "operator": {
+            "type": "string"
+          },
+          "approval_token": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "workorder",
+          "operator"
+        ]
+      },
+      "annotations": {
+        "requiresApproval": true,
+        "permission": "write"
+      }
+    }
+  ]
+}

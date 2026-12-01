@@ -1,0 +1,69 @@
+mindmap
+  root((工业设备故障智能诊断<br/>与工单管理 Agent))
+    知识工程
+      多模态解析
+        21 份文档 / 9 类资产
+        8 张电气原理图登记
+        204 个章节
+      三种分块
+        固定 500/50
+        语义锚点 1200
+        Parent-Child 240/40
+      知识抽取
+        52 个故障案例
+        27 条备件主数据
+        10 条安全红线
+        12 项点检标准
+      图谱
+        174 节点 / 193 边
+        故障码→根因→措施→备件
+        Cypher 可导入 Neo4j
+    检索增强
+      工业黑话改写
+        04 → ERR04
+        BF → PROFINET 掉站
+        哼哼不转 → 缺相
+      双路召回
+        Dense 1024 维
+        BM25 短码加权
+      RRF 融合
+      可解释精排
+      图谱加权
+      Parent 回填去重
+      TTL 缓存
+    诊断Agent
+      10 节点状态机
+      多源证据融合
+      置信度 0.75 门禁
+      LOTO 安全红线
+      注入防护
+      三层记忆
+      Trace / Checkpoint
+    Multi-Agent
+      Supervisor
+      诊断 Agent
+      备件 Agent
+      派工 Agent
+      2 次结构化 Handoff
+    工单闭环
+      六要素 JSON
+      幂等生成
+      状态机流转
+      ERP 库存 / 调拨
+      EAM 派工 / Webhook
+      专家审核
+      知识沉淀 / 回滚
+    质量保障
+      120 条黄金集
+      Hit@3 / Recall / MRR
+      RAG 三指标
+      Agent / 安全 / 成本
+      质量门禁
+      Badcase 六类治理
+    部署运维
+      Linux shell 一键启停
+      conda + CUDA
+      Docker Compose
+      Nginx 网关
+      备份 / 恢复
+      监控告警

@@ -1,0 +1,14 @@
+{
+  "01-health.json": 200,
+  "02-dashboard.json": 200,
+  "03-knowledge-stats.json": 200,
+  "04-knowledge-graph-ERR04.json": 200,
+  "05-workorders.json": 200,
+  "06-metrics.json": 200,
+  "07-traces.json": 200,
+  "08-badcases.json": 200,
+  "09-eval-latest.json": 200,
+  "10-mcp-tools.json": 200,
+  "11-inventory.json": 200,
+  "12-technicians.json": 200
+}

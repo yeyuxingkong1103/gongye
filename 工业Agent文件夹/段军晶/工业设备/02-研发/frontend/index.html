@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>工业设备故障智能诊断与工单管理 Agent</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <!-- 左侧导航 -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+          <path d="M20 2 36 11v18L20 38 4 29V11z" fill="none" stroke="#2ad4ff" stroke-width="1.6"/>
+          <path d="M20 8 30 14v12l-10 6-10-6V14z" fill="rgba(42,212,255,.08)" stroke="#2ad4ff" stroke-width="1"/>
+          <path d="M14 25V15h5.5a4 4 0 0 1 0 8H14m5.5 0L24 25" fill="none" stroke="#7ff0ff" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <strong>INDUSTRIAL&nbsp;AGENT</strong>
+        <span>设备故障智能诊断 · 工单闭环</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-group">运营中心</div>
+      <button class="nav-item active" data-view="dashboard"><span class="ico">◈</span>智能驾驶舱</button>
+      <button class="nav-item" data-view="diagnosis"><span class="ico">⌁</span>故障智能诊断</button>
+      <button class="nav-item" data-view="retrieval"><span class="ico">⌕</span>知识增强检索</button>
+      <button class="nav-item" data-view="workorders"><span class="ico">▤</span>工单闭环中心</button>
+      <div class="nav-group">数据资产</div>
+      <button class="nav-item" data-view="knowledge"><span class="ico">▦</span>工业知识资产</button>
+      <button class="nav-item" data-view="graph"><span class="ico">◎</span>故障知识图谱</button>
+      <div class="nav-group">运维保障</div>
+      <button class="nav-item" data-view="monitor"><span class="ico">⚡</span>全链路监控</button>
+      <button class="nav-item" data-view="badcase"><span class="ico">✖</span>Badcase 治理</button>
+      <button class="nav-item" data-view="eval"><span class="ico">✓</span>评测与质量门禁</button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="status-dot" id="side-health-dot"></div>
+      <div>
+        <strong id="side-health-text">服务检测中</strong>
+        <span>离线 Mock · 私有化就绪</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main">
+    <header class="topbar">
+      <div class="page-title">
+        <h1 id="page-title">智能驾驶舱</h1>
+        <p id="page-subtitle">港口门机 / 工业电气设备 · 诊断运营总览</p>
+      </div>
+      <div class="topbar-right">
+        <div class="pill"><i class="dot ok"></i><span id="pill-llm">LLM 离线规则</span></div>
+        <div class="pill"><i class="dot warn"></i><span id="pill-scada">SCADA MOCK</span></div>
+        <select id="site-select" class="site-select" title="基地切换">
+          <option value="East_China">华东基地</option>
+          <option value="South_China">华南基地</option>
+          <option value="Southwest_China">西南基地</option>
+        </select>
+        <div class="user-chip"><span class="avatar">王</span><div><strong>王主管</strong><span>维修主管</span></div></div>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- 驾驶舱 -->
+      <section class="view active" id="view-dashboard">
+        <div class="hero-strip">
+          <div class="hero-copy">
+            <span class="eyebrow">AGENT OPERATIONS</span>
+            <h2>设备故障智能诊断与工单闭环</h2>
+            <p>知识解析 · 混合检索 · 图谱推理 · SCADA 校验 · 安全门禁 · 数据飞轮</p>
+            <div class="hero-actions">
+              <button class="btn primary" data-go="diagnosis">发起智能诊断</button>
+              <button class="btn ghost" data-go="eval">查看质量门禁</button>
+            </div>
+          </div>
+          <div class="hero-visual" id="hero-visual"></div>
+        </div>
+
+        <div class="kpi-grid" id="kpi-grid"></div>
+
+        <div class="grid two-col">
+          <div class="card">
+            <div class="card-head"><h3>近 24 小时诊断链路</h3><span class="tag">Trace</span></div>
+            <div id="dash-trace"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>知识资产构成</h3><span class="tag">8 类 / 17+ 文档</span></div>
+            <div id="dash-assets"></div>
+          </div>
+        </div>
+
+        <div class="grid two-col">
+          <div class="card">
+            <div class="card-head"><h3>最近工单</h3><button class="link" data-go="workorders">全部工单 →</button></div>
+            <div id="dash-workorders"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>质量门禁 & Badcase</h3><button class="link" data-go="badcase">治理台 →</button></div>
+            <div id="dash-quality"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 智能诊断 -->
+      <section class="view" id="view-diagnosis">
+        <div class="grid diag-layout">
+          <div class="card diag-input">
+            <div class="card-head">
+              <h3>故障现象描述</h3>
+              <label class="switch"><input type="checkbox" id="multi-agent-toggle" /><span></span>多 Agent</label>
+            </div>
+            <div class="device-row">
+              <label>设备编号<input id="device-id" value="EQ-PORT-CRANE-03" /></label>
+              <label>基地
+                <select id="diag-site">
+                  <option value="East_China">华东基地</option>
+                  <option value="South_China">华南基地</option>
+                  <option value="Southwest_China">西南基地</option>
+                </select>
+              </label>
+            </div>
+            <textarea id="diag-query" rows="6">主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员。</textarea>
+            <div class="preset-row" id="diag-presets"></div>
+            <div class="diag-submit">
+              <button class="btn primary" id="btn-diagnose">开始诊断</button>
+              <button class="btn ghost" id="btn-clear">清空</button>
+              <span class="hint">输入越具体，证据链越完整；历史案例仅作候选依据</span>
+            </div>
+            <div class="pipeline" id="agent-pipeline"></div>
+          </div>
+          <div class="card diag-result" id="diag-result">
+            <div class="empty-state">
+              <div class="empty-icon">⌁</div>
+              <h3>等待诊断任务</h3>
+              <p>系统将执行黑话改写 → 混合检索 → 图谱增强 → SCADA 校验 → 安全门禁，并输出可追溯的维修建议。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 检索 -->
+      <section class="view" id="view-retrieval">
+        <div class="card">
+          <div class="card-head"><h3>工业增强检索调试台</h3><span class="tag">Dense + BM25 + RRF + Rerank + Graph</span></div>
+          <div class="search-row">
+            <input id="retrieval-query" value="主起升汇川变频器跳红灯报04，应该怎么排查？" />
+            <select id="retrieval-strategy">
+              <option value="parent_child">Parent-Child</option>
+              <option value="anchor">语义锚点</option>
+              <option value="fixed">固定切块</option>
+            </select>
+            <button class="btn primary" id="btn-retrieval">检索</button>
+          </div>
+          <div class="query-chips" id="retrieval-chips"></div>
+        </div>
+        <div class="grid two-col">
+          <div class="card"><div class="card-head"><h3>Query 改写结果</h3><span class="tag" id="rewrite-status">待检索</span></div><div id="rewrite-panel"></div></div>
+          <div class="card"><div class="card-head"><h3>图谱增强</h3><span class="tag">Neo4j / Local</span></div><div id="graph-panel"></div></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Top-K 证据与分数拆解</h3><span class="tag" id="retrieval-latency">-</span></div>
+          <div id="retrieval-results"></div>
+        </div>
+      </section>
+
+      <!-- 工单 -->
+      <section class="view" id="view-workorders">
+        <div class="grid wo-layout">
+          <div class="card">
+            <div class="card-head"><h3>工单列表</h3><button class="btn small ghost" id="btn-refresh-wo">刷新</button></div>
+            <div id="wo-table"></div>
+          </div>
+          <div class="card" id="wo-detail">
+            <div class="empty-state"><div class="empty-icon">▤</div><h3>选择一张工单</h3><p>查看证据链、LOTO 安全步骤、备件库存与状态流转。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 知识资产 -->
+      <section class="view" id="view-knowledge">
+        <div class="tabs" id="kb-tabs">
+          <button class="tab active" data-kb="docs">文档台账</button>
+          <button class="tab" data-kb="cases">故障案例</button>
+          <button class="tab" data-kb="spares">备件主数据</button>
+          <button class="tab" data-kb="safety">安全与点检</button>
+        </div>
+        <div class="card"><div id="kb-content"></div></div>
+      </section>
+
+      <!-- 图谱 -->
+      <section class="view" id="view-graph">
+        <div class="grid graph-layout">
+          <div class="card">
+            <div class="card-head"><h3>故障知识图谱</h3><span class="tag" id="graph-stats">-</span></div>
+            <div class="search-row compact">
+              <input id="graph-query" value="ERR04" placeholder="输入故障码，如 ERR04 / BF" />
+              <button class="btn small primary" id="btn-graph">查询</button>
+            </div>
+            <div id="graph-canvas" class="graph-canvas"></div>
+          </div>
+          <div class="card"><div class="card-head"><h3>推理路径与实体</h3></div><div id="graph-detail"></div></div>
+        </div>
+      </section>
+
+      <!-- 监控 -->
+      <section class="view" id="view-monitor">
+        <div id="monitor-kpis" class="kpi-grid compact"></div>
+        <div class="grid two-col">
+          <div class="card"><div class="card-head"><h3>Trace 列表</h3><span class="tag" id="trace-count">-</span></div><div id="trace-list"></div></div>
+          <div class="card"><div class="card-head"><h3>节点耗时瀑布</h3></div><div id="trace-waterfall"><div class="empty-state small">选择左侧 Trace 查看</div></div></div>
+        </div>
+        <div class="card"><div class="card-head"><h3>Slowest Span / 告警</h3></div><div id="trace-alerts"></div></div>
+      </section>
+
+      <!-- Badcase -->
+      <section class="view" id="view-badcase">
+        <div class="kpi-grid compact" id="badcase-kpis"></div>
+        <div class="grid two-col">
+          <div class="card"><div class="card-head"><h3>Badcase 队列</h3><span class="tag" id="badcase-count">-</span></div><div id="badcase-table"></div></div>
+          <div class="card"><div class="card-head"><h3>阶段分布与定位</h3></div><div id="badcase-analysis"></div></div>
+        </div>
+      </section>
+
+      <!-- 评测 -->
+      <section class="view" id="view-eval">
+        <div class="eval-head">
+          <div><h2>自动化评测与发布门禁</h2><p id="eval-meta">加载最近一次评测报告…</p></div>
+          <div class="eval-actions">
+            <button class="btn ghost" id="btn-eval-refresh">刷新报告</button>
+            <button class="btn primary" id="btn-eval-run">运行全量评测</button>
+          </div>
+        </div>
+        <div class="gate-banner" id="gate-banner"></div>
+        <div class="grid eval-grid" id="eval-metrics"></div>
+        <div class="grid two-col">
+          <div class="card"><div class="card-head"><h3>分块策略对比 Hit@3</h3></div><div id="eval-chunk"></div></div>
+          <div class="card"><div class="card-head"><h3>RAG 指标</h3></div><div id="eval-rag"></div></div>
+        </div>
+        <div class="grid two-col">
+          <div class="card"><div class="card-head"><h3>安全专项</h3><span class="tag">一票否决</span></div><div id="eval-security"></div></div>
+          <div class="card"><div class="card-head"><h3>成本与性能</h3><span class="tag">Token / 时延</span></div><div id="eval-cost"></div></div>
+        </div>
+        <div class="card"><div class="card-head"><h3>门禁检查明细</h3></div><div id="eval-gate-checks"></div></div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<div id="toast" class="toast"></div>
+<div id="modal" class="modal-mask hidden"><div class="modal" id="modal-body"></div></div>
+<script src="/app.js"></script>
+</body>
+</html>

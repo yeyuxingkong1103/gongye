@@ -1,0 +1,310 @@
+{
+  "traces": {
+    "requests": 384,
+    "success_rate": 1.0,
+    "p95_ms": 75.9,
+    "avg_ms": 70.0,
+    "node_avg_ms": {
+      "blacktalk_rewrite": 0.0,
+      "hybrid_retrieval": 9.9,
+      "graph_query": 0.0,
+      "scada_query": 53.9,
+      "evidence_fusion": 0.0,
+      "root_cause_reasoning": 0.1,
+      "safety_gate": 0.1,
+      "confidence_scoring": 0.0,
+      "human_review_gate": 0.4
+    },
+    "alerts": 494,
+    "span_error_rate": 0.0,
+    "latest": "2026-11-30 14:10:46"
+  },
+  "alerts": [
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-0ad20879f93a4806",
+      "timestamp": "2026-11-30 14:10:46"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-85df77013252455e",
+      "timestamp": "2026-11-30 14:09:13"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-50d59aa85d2b4e92",
+      "timestamp": "2026-11-30 14:09:11"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-f6a98a1300194c97",
+      "timestamp": "2026-11-30 14:08:45"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.70 < 0.75，转人工",
+      "trace_id": "tr-b72834adde094548",
+      "timestamp": "2026-11-30 14:08:45"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-b72834adde094548",
+      "timestamp": "2026-11-30 14:08:45"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.70 < 0.75，转人工",
+      "trace_id": "tr-458b3e72181c4199",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-458b3e72181c4199",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-10e56cc924304790",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.74 < 0.75，转人工",
+      "trace_id": "tr-c75c96b7073c4a75",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-c75c96b7073c4a75",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-f45127db89ad417c",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.72 < 0.75，转人工",
+      "trace_id": "tr-df874aa5682445aa",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-df874aa5682445aa",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-087f404b002c4401",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.73 < 0.75，转人工",
+      "trace_id": "tr-0254e37458cd410d",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-0254e37458cd410d",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.72 < 0.75，转人工",
+      "trace_id": "tr-d5bdf84c9d114945",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-d5bdf84c9d114945",
+      "timestamp": "2026-11-30 14:08:28"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.73 < 0.75，转人工",
+      "trace_id": "tr-dc88b09870fa470d",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-dc88b09870fa470d",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.74 < 0.75，转人工",
+      "trace_id": "tr-d7e6631eb62b4f22",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-d7e6631eb62b4f22",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.73 < 0.75，转人工",
+      "trace_id": "tr-4ac7d1a74d1640e4",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-4ac7d1a74d1640e4",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.73 < 0.75，转人工",
+      "trace_id": "tr-be240e9a22804cc9",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-be240e9a22804cc9",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-7d9631083e374b84",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "LOW_CONFIDENCE",
+      "severity": "P1",
+      "message": "置信度 0.73 < 0.75，转人工",
+      "trace_id": "tr-93ba194f346446d3",
+      "timestamp": "2026-11-30 14:08:27"
+    },
+    {
+      "type": "SAFETY_REBUILT",
+      "severity": "P1",
+      "message": "维修步骤缺失 LOTO，已强制重构",
+      "trace_id": "tr-93ba194f346446d3",
+      "timestamp": "2026-11-30 14:08:27"
+    }
+  ],
+  "badcase": {
+    "total": 7,
+    "by_category": {
+      "NO_ACTION": 5,
+      "SAFETY_VIOLATION": 1,
+      "LOW_CONFIDENCE": 1
+    },
+    "by_severity": {
+      "P2": 6,
+      "P0": 1
+    },
+    "by_status": {
+      "OPEN": 7
+    },
+    "by_stage": {
+      "推理层-缺少可执行步骤": 5,
+      "安全层-红线校验": 1,
+      "决策层-置信度门禁": 1
+    },
+    "p0_open": 1,
+    "closure_rate": 0.0
+  },
+  "llm_cost": {
+    "calls": 0,
+    "cache_hits": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "latency_ms": 0.0,
+    "avg_latency_ms": 0.0,
+    "cache_hit_rate": 0.0,
+    "cost_cny": 0.0,
+    "cache": {
+      "hit": 0,
+      "miss": 0,
+      "hit_rate": 0.0,
+      "saved_tokens": 0,
+      "backend": "local"
+    },
+    "backend": "mock-rule-llm",
+    "mode": "mock"
+  },
+  "retrieval": {
+    "calls": 1,
+    "latency": {
+      "p50_ms": 9.1,
+      "p95_ms": 9.1,
+      "avg_ms": 9.1,
+      "count": 1
+    },
+    "embedding_tokens": 21,
+    "cache": {
+      "hit": 0,
+      "miss": 1,
+      "hit_rate": 0.0,
+      "saved_tokens": 0,
+      "backend": "local"
+    },
+    "reranker_failures": 0,
+    "rewriter": {
+      "calls": 1,
+      "avg_latency_ms": 0.07,
+      "cache": {
+        "hit": 0,
+        "miss": 1,
+        "hit_rate": 0.0,
+        "saved_tokens": 0,
+        "backend": "local"
+      },
+      "injection": {
+        "blocked_total": 7,
+        "session_blocked": 0,
+        "log_path": "D:\\项目\\工业设备\\02-研发\\data\\runtime\\badcases\\injection_pool.jsonl"
+      },
+      "rule_count": 9
+    }
+  }
+}

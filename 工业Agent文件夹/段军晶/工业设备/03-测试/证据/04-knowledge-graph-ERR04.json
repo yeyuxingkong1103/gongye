@@ -1,0 +1,84 @@
+{
+  "code": "ERR04",
+  "results": [
+    {
+      "fault_code": "ERR04",
+      "fault_name": "主起升汇川变频器 ERR04 过流报警",
+      "devices": [
+        "变频器"
+      ],
+      "root_causes": [
+        "逆变侧 IGBT 模块长期过热老化击穿，叠加输出电缆对地绝缘受损，导致加速阶段过电流保护动作。历史案例相似不等于本机已损坏，必须结合绝缘测试与模块测温确认。"
+      ],
+      "measures": [
+        "更换 IGBT 模块 FF450R12KE4（物料编码 SP-INV-IGBT-03）并重新涂覆导热硅脂；修复或更换受损输出电缆；复测绝缘电阻大于 5MΩ、母线电压在 510V~580V 范围内；空载试运行 30 分钟后带载验证，记录三相电流不平衡度小于 10%。"
+      ],
+      "spares": [
+        {
+          "name": "IGBT模块 FF450R12KE4",
+          "stock": 0,
+          "safety_stock": 2,
+          "source": {
+            "source_doc": "补充案例-主起升变频器ERR04.md",
+            "source_section": "案例 51｜主起升汇川变频器 ERR04 过流报警",
+            "case_id": "CASE-51",
+            "confidence": 0.95
+          },
+          "part_no": "SP-INV-IGBT-03"
+        }
+      ],
+      "safety_rules": [
+        {
+          "text": "停电作业五步一步不缺：**停电→验电→放电→挂接地线→挂牌上锁**，不能只断本柜、须断上一级电源",
+          "is_loto": true,
+          "source": {
+            "source_doc": "补充案例-主起升变频器ERR04.md",
+            "source_section": "案例 52｜变频器直流母线欠压 ERR02",
+            "case_id": "CASE-52",
+            "confidence": 0.95
+          },
+          "rule_id": "SAFE-03"
+        }
+      ],
+      "source": {
+        "source_doc": "补充案例-主起升变频器ERR04.md",
+        "source_section": "案例 51｜主起升汇川变频器 ERR04 过流报警",
+        "case_id": "CASE-51",
+        "confidence": 0.95
+      },
+      "paths": [
+        [
+          "ERR04",
+          "逆变侧 IGBT 模块长期过热老化击穿，",
+          "更换 IGBT 模块 FF450R12K",
+          "SP-INV-IGBT-03"
+        ],
+        [
+          "ERR04",
+          "GOVERNED_BY",
+          "SAFE-03"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "node_count": 174,
+    "edge_count": 193,
+    "labels": {
+      "device": 10,
+      "fault": 52,
+      "root_cause": 52,
+      "measure": 52,
+      "safety": 1,
+      "spare": 7
+    },
+    "relations": {
+      "HAS_FAULT": 52,
+      "CAUSED_BY": 52,
+      "SOLVED_BY": 52,
+      "GOVERNED_BY": 17,
+      "REQUIRES": 20
+    },
+    "storage": "local-json (Neo4j 兼容 Cypher 见 runtime/graph/import.cypher)"
+  }
+}
