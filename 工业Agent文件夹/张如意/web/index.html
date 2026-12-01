@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工业设备故障智能诊断与工单管理平台</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#1b2430;--sub:#5b6b7f;--line:#e3e9f2;--brand:#1d4ed8;--brand2:#0e7490;--ok:#0f9d58;--okbg:#e7f7ef;--warn:#d97706;--warnbg:#fdf1e2;--err:#dc2626;--errbg:#fdeaea;--muted:#8a97a8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--brand);text-decoration:none}
+header{background:linear-gradient(120deg,#1d4ed8,#0e7490);color:#fff;padding:22px 32px}
+header h1{font-size:21px;font-weight:700;display:flex;align-items:center;gap:10px}
+header p{font-size:13px;opacity:.92;margin-top:6px}
+.wrap{max-width:1320px;margin:0 auto;padding:20px}
+/* 全局状态条 */
+.statusbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:16px}
+.pill{display:inline-flex;align-items:center;gap:5px;border-radius:18px;padding:3px 11px;font-size:12px;font-weight:600;background:#eef3fb;color:var(--brand)}
+.pill.ok{background:var(--okbg);color:var(--ok)}
+.pill.warn{background:var(--warnbg);color:var(--warn)}
+.pill.err{background:var(--errbg);color:var(--err)}
+.pill.muted{background:#f0f2f6;color:var(--muted)}
+/* 对话区 */
+.chatbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(20,40,90,.05)}
+.chatbox .head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chatbox h2{font-size:17px}
+.route-tag{font-size:12px;color:var(--sub);background:#f0f4fb;border-radius:8px;padding:4px 10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{background:#eef2f7;border:1px solid var(--line);border-radius:16px;padding:5px 12px;font-size:12.5px;cursor:pointer;color:#47566b}
+.chip:hover{background:#e3ecfd;color:var(--brand);border-color:var(--brand)}
+.row{display:flex;gap:10px}
+textarea{flex:1;min-height:78px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:12px;font-family:inherit;font-size:14px;outline:none;background:#fbfcfe}
+textarea:focus{border-color:var(--brand)}
+button{background:var(--brand);color:#fff;border:none;border-radius:10px;padding:0 26px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+button:hover{background:#1741b0}
+button:disabled{background:#a9c1f2;cursor:not-allowed}
+.answer{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;min-height:64px}
+.answer .lbl{color:var(--sub);font-weight:700;font-size:12px;display:block;margin-bottom:6px}
+details{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+summary{cursor:pointer;font-size:13px;color:var(--brand);font-weight:600}
+pre{background:#111827;color:#cbd5e1;border-radius:8px;padding:12px;font-size:11.5px;overflow:auto;max-height:300px;margin-top:8px}
+/* tab */
+.tabs{display:flex;gap:6px;margin:18px 0 0;flex-wrap:wrap}
+.tab{padding:9px 18px;border-radius:10px 10px 0 0;font-size:14px;font-weight:600;cursor:pointer;color:var(--sub);background:#e7edf6;border:1px solid var(--line);border-bottom:none}
+.tab:hover{color:var(--brand)}
+.tab.active{background:var(--card);color:var(--brand);border-bottom:2px solid var(--brand)}
+.panels{background:var(--card);border:1px solid var(--line);border-radius:0 12px 12px 12px;padding:22px;margin-bottom:16px}
+.panel{display:none}
+.panel.active{display:block}
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:#fbfcfe;border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{font-size:14.5px;margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.card .num{font-size:26px;font-weight:800;color:var(--brand)}
+.card .num.ok{color:var(--ok)}
+.card .num.err{color:var(--err)}
+.card .num.warn{color:var(--warn)}
+.card .desc{font-size:12.5px;color:var(--sub);margin-top:6px}
+.kv{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;border-bottom:1px solid #eef2f7}
+.kv:last-child{border-bottom:none}
+.kv b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #eef2f7}
+th{background:#f4f7fb;color:var(--sub);font-weight:600;font-size:12px}
+td .up{color:var(--ok);font-weight:700}
+td .down{color:var(--err);font-weight:700}
+.section{margin-bottom:26px}
+.section>.title{font-size:15px;font-weight:700;margin-bottom:12px;padding-left:10px;border-left:4px solid var(--brand)}
+.tag{display:inline-block;font-size:11px;font-weight:600;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle}
+.tag.g{background:var(--okbg);color:var(--ok)}
+.tag.o{background:var(--warnbg);color:var(--warn)}
+.tag.r{background:var(--errbg);color:var(--err)}
+.tag.m{background:#f0f2f6;color:var(--muted)}
+.bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}
+.bar .track{flex:1;height:8px;background:#eef2f7;border-radius:4px;overflow:hidden}
+.bar .fill{height:100%;background:var(--brand);border-radius:4px}
+.bar .fill.ok{background:var(--ok)}
+.bar .fill.warn{background:var(--warn)}
+.bar .fill.err{background:var(--err)}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0}
+.flow .node{background:#eef3fb;color:var(--brand);border-radius:8px;padding:5px 12px;font-size:12.5px;font-weight:600}
+.flow .arrow{color:var(--muted)}
+.legend{font-size:11.5px;color:var(--muted);margin-top:8px}
+footer{text-align:center;color:var(--muted);font-size:11.5px;padding:18px;line-height:1.7}
+.empty{color:var(--sub);text-align:center;padding:36px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🏭 工业设备故障智能诊断与工单管理平台</h1>
+  <p>故障诊断 · 工单派发 · 备件协同 · 知识图谱 · 全链路监控 · 私有化部署 —— 一体化交付</p>
+</header>
+
+<div class="wrap">
+  <div class="statusbar" id="statusbar"><span class="pill">加载中…</span></div>
+
+  <!-- 智能诊断：统一对话入口，自动路由 -->
+  <div class="chatbox">
+    <div class="head">
+      <h2>💬 智能诊断</h2>
+      <span class="route-tag" id="routeTag">自动路由中…</span>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="row">
+      <textarea id="q" placeholder="描述故障现象或提问，例如：主起升汇川变频器跳红灯报04，设备启动不了，怎么处理？"></textarea>
+      <button id="send">发送</button>
+    </div>
+    <div class="answer" id="out"><span class="lbl">诊断结果</span>等待提问…</div>
+    <details><summary>查看 Trace / 结构化数据</summary><pre id="trace">{}</pre></details>
+  </div>
+
+  <!-- 能力域导航 -->
+  <div class="tabs" id="tabs">
+    <div class="tab active" data-tab="overview">📊 总览</div>
+    <div class="tab" data-tab="workorder">📋 工单中心</div>
+    <div class="tab" data-tab="knowledge">🕸 知识图谱</div>
+    <div class="tab" data-tab="monitor">📈 监控评测</div>
+    <div class="tab" data-tab="deploy">🚀 部署验收</div>
+  </div>
+
+  <div class="panels">
+    <div class="panel active" id="panel-overview"><div class="empty">加载中…</div></div>
+    <div class="panel" id="panel-workorder"><div class="empty">加载中…</div></div>
+    <div class="panel" id="panel-knowledge"><div class="empty">加载中…</div></div>
+    <div class="panel" id="panel-monitor"><div class="empty">加载中…</div></div>
+    <div class="panel" id="panel-deploy"><div class="empty">加载中…</div></div>
+  </div>
+</div>
+
+<footer id="footer">数据口径加载中…</footer>
+
+<script>
+const API='';
+const CACHE={};
+const MOD_NAME={wo01:'产业认知',wo02:'检索基线',wo03_0:'综合验收',wo03_1:'知识工程',wo03_2:'混合检索',wo03_3:'智能诊断',wo03_4:'工单中心',wo04:'部署',wo05:'监控评测'};
+const MOD_ID={wo01:'wo01',wo02:'wo02','wo03-0':'wo03-0','wo03-1':'wo03-1','wo03-2':'wo03-2','wo03-3':'wo03-3','wo03-4':'wo03-4',wo04:'wo04',wo05:'wo05'};
+async function getJSON(p){
+  if(CACHE[p]!==undefined)return CACHE[p];
+  const r=await fetch(API+p);
+  if(!r.ok)throw new Error(p+' → '+r.status);
+  const d=await r.json();
+  CACHE[p]=d;return d;
+}
+const pct=x=>x==null?'—':(x*100).toFixed(1)+'%';
+const t=(v,map)=>{const k=map[v]||{c:'m',t:v};return `<span class="tag ${k.c}">${k.t}</span>`;};
+const DS={REAL_KB:{c:'g',t:'真实库'},MOCK:{c:'o',t:'Mock'},HISTORICAL_CASE:{c:'g',t:'历史案例'},DESIGN_ONLY_NOT_MEASURED:{c:'r',t:'未实测'}};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// ===== 智能路由 =====
+const ROUTES=[
+  {id:'wo04',name:'部署',keys:['部署','选型','量化','docker','压测','灰度','ci','cd','网络','多端','72b','glm','fp8','fp16','int4','compose','vllm']},
+  {id:'wo03-4',name:'工单中心',keys:['工单','派工','备件','erp','eam','库存','缺件','调拨','审批','六态','状态机','幂等','mcp工具']},
+  {id:'wo05',name:'监控评测',keys:['门禁','badcase','trace','监控','评测','rag','告警','黄金集','链路','faithfulness','召回率','faith']},
+  {id:'wo03-1',name:'知识工程',keys:['图谱','实体','关系','cypher','五元组','切块','锚点','parent','hit@3对比','盘点','needs_review','loto完整性']},
+  {id:'wo03-0',name:'综合验收',keys:['验收','否决','15动作','降级清单','综合','通过率','矩阵']},
+  {id:'wo02',name:'检索基线',keys:['基线','hit@3','mvp','黄金集','召回','rerank','bm25','rrf']},
+  {id:'wo01',name:'产业认知',keys:['产业','接口契约','scada契约','roi','四大模块','母胎','黑话']},
+  {id:'wo03-3',name:'智能诊断',keys:['诊断','故障','维修','怎么修','报错','报警','跳闸','停机','变频器','plc','伺服','传感器','置信度','红灯']},
+  {id:'wo03-2',name:'混合检索',keys:['检索','rerank','召回','黑话改写','混合']},
+];
+function routeModule(q){
+  const s=q.toLowerCase();let best=null,bestScore=0;
+  for(const r of ROUTES){
+    let sc=0;for(const k of r.keys){if(s.includes(k))sc+=k.length>3?2:1;}
+    if(sc>bestScore){bestScore=sc;best=r;}
+  }
+  return best||{id:'wo03-2',name:'混合检索'};
+}
+
+// ===== 对话 =====
+const CHIPS=[
+  '主起升汇川变频器跳红灯报04，设备启动不了，怎么处理？',
+  '按周点检表，直流母线电压正常值是多少？',
+  '挂牌上锁的原则是什么？',
+  '盘点知识库有多少文档和故障案例？',
+  '三种切块的Hit@3分别是多少？',
+  '综合验收通过率是多少？哪些项降级？',
+  '72B/DeepSeek/GLM怎么选？为什么不上外部API？',
+  '跑一次全量质量门禁，结果是什么？',
+];
+function renderChips(){
+  document.getElementById('chips').innerHTML=CHIPS.map(c=>`<span class="chip">${esc(c)}</span>`).join('');
+  document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.getElementById('q').value=c.textContent;});
+}
+async function send(){
+  const q=document.getElementById('q').value.trim();if(!q)return;
+  const btn=document.getElementById('send');btn.disabled=true;btn.textContent='处理中…';
+  const out=document.getElementById('out');out.innerHTML='<span class="lbl">诊断结果</span>⏳ 正在诊断，请稍候…';
+  const route=routeModule(q);
+  document.getElementById('routeTag').textContent='已路由 → '+route.name;
+  try{
+    const r=await fetch(API+'/api/'+route.id+'/chat',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({query:q,session_id:'web-'+Date.now()})});
+    const d=await r.json();
+    if(!r.ok)throw new Error(d.detail||JSON.stringify(d));
+    out.innerHTML='<span class="lbl">诊断结果 · '+esc(route.name)+'</span>'+esc(d.answer||JSON.stringify(d));
+    document.getElementById('trace').textContent=JSON.stringify({module:route.id,trace:d.trace,data:d.data},null,2);
+  }catch(e){out.innerHTML='<span class="lbl">诊断结果</span>❌ 错误：'+esc(e.message);}
+  finally{btn.disabled=false;btn.textContent='发送';}
+}
+
+// ===== 状态栏 =====
+async function loadStatus(){
+  const h=await getJSON('/api/health');
+  document.getElementById('statusbar').innerHTML=
+    `<span class="pill ok">🟢 服务在线</span>`+
+    `<span class="pill">🧩 ${h.work_orders} 项能力集成</span>`+
+    `<span class="pill">⚙️ 自动路由 · 无需选择模块</span>`+
+    `<span class="pill muted">口径：真实知识库 / Mock 外系统已标注</span>`+
+    (h.load_errors&&h.load_errors.length?`<span class="pill err">⚠️ 加载异常 ${h.load_errors.length}</span>`:'');
+  document.getElementById('footer').innerHTML=
+    '数据口径：教学知识库 19 份 MD / 50 案例 · ERR04 等母胎故障码为 MOCK 扩展 · SCADA/ERP/EAM 为 MOCK · DeepSeek 真实调用 · 未实测项均已标注';
+}
+
+// ===== 总览 =====
+async function renderOverview(){
+  const el=document.getElementById('panel-overview');
+  try{
+    const [k,c,g,acc,dep,mcp,st,w1] = await Promise.all([
+      getJSON('/api/wo03-1/analysis'),getJSON('/api/wo03-1/compare'),getJSON('/api/wo05/gate'),
+      getJSON('/api/wo03-0/analysis'),getJSON('/api/wo04/analysis'),getJSON('/api/wo03-4/mcp'),getJSON('/api/wo03-4/analysis'),getJSON('/api/wo01/analysis')]);
+    const gg=g.gate, gr=k.graph, ent=k.entity_stats;
+    const lt=dep.loadtest.results[0];
+    const gt3 = c.compare_table.find(x=>x.strategy==='anchor')||c.compare_table[0];
+    el.innerHTML=`
+      <div class="section"><div class="title">全局能力总览</div>
+      <div class="grid">
+        <div class="card"><h3>📚 知识资产</h3>
+          <div class="num">${k.inventory_total}<span style="font-size:14px"> 份文档</span></div>
+          <div class="kv"><span>业务目录</span><b>${w1.asset_inventory.total_categories} 类</b></div>
+          <div class="kv"><span>故障案例</span><b>${w1.fault_case_stats.total_cases} 个</b></div>
+          <div class="desc">真实教学知识库，可溯源（REAL_KB）</div>
+        </div>
+        <div class="card"><h3>🕸 知识图谱</h3>
+          <div class="num">${gr.nodes}<span style="font-size:14px"> 实体</span></div>
+          <div class="kv"><span>关系</span><b>${gr.edges} 条</b></div>
+          <div class="kv"><span>五元组</span><b>设备-故障-根因-措施-备件</b></div>
+          <div class="desc">全部来自案例原文，无凭空实体</div>
+        </div>
+        <div class="card"><h3>🎯 检索命中率</h3>
+          <div class="num">${pct(gt3.hit3)}</div>
+          <div class="kv"><span>锚点切块（最优）</span><b>${gt3.hits}/${c.dataset_size}</b></div>
+          <div class="kv"><span>固定切块（基线）</span><b>${pct(c.compare_table.find(x=>x.strategy==='fixed').hit3)}</b></div>
+          <div class="desc">同组真实问题 Hit@3 对比</div>
+        </div>
+        <div class="card"><h3>✅ 质量门禁</h3>
+          <div class="num ${gg.state==='PASS'?'ok':'err'}">${gg.label}</div>
+          <div class="kv"><span>上下文召回</span><b>${pct(gg.metrics.context_recall)}</b></div>
+          <div class="kv"><span>忠实度</span><b>${pct(gg.metrics.faithfulness)}</b></div>
+          <div class="kv"><span>Agent 成功率</span><b>${pct(gg.metrics.agent_task_success_rate)}</b></div>
+        </div>
+        <div class="card"><h3>🧾 综合验收</h3>
+          <div class="num">${acc.acceptance.passed}/${acc.acceptance.total}</div>
+          <div class="kv"><span>通过率</span><b>${pct(acc.acceptance.pass_rate)}</b></div>
+          <div class="kv"><span>一票否决</span><b>${acc.veto.passed}/${acc.veto.total}</b></div>
+          <div class="desc">15 动作端到端 ${acc.actions.completed_actions}/${acc.actions.total_actions}</div>
+        </div>
+        <div class="card"><h3>🔧 MCP 工具路由</h3>
+          <div class="num">${pct(mcp.comparison.mcp.tool_selection_accuracy)}</div>
+          <div class="kv"><span>硬编码 → MCP</span><b class="${''}">${pct(mcp.comparison.hardcoded.tool_selection_accuracy)} → ${pct(mcp.comparison.mcp.tool_selection_accuracy)}</b></div>
+          <div class="kv"><span>写工具需审批</span><b>${mcp.comparison.write_tools_requiring_approval} 个</b></div>
+          <div class="desc">工具选择准确率提升 ${pct(mcp.comparison.delta_selection_accuracy)}</div>
+        </div>
+        <div class="card"><h3>⚡ 服务性能</h3>
+          <div class="num">${lt.avg_latency_ms.toFixed(1)}<span style="font-size:14px"> ms</span></div>
+          <div class="kv"><span>吞吐</span><b>${Math.round(lt.throughput_rps)} req/s</b></div>
+          <div class="kv"><span>p95 延迟</span><b>${lt.p95_latency_ms.toFixed(1)} ms</b></div>
+          <div class="desc">本地小样本实测（${lt.requests} 请求 / 并发 ${lt.concurrency}）</div>
+        </div>
+        <div class="card"><h3>🚢 部署就绪</h3>
+          <div class="num">8<span style="font-size:14px"> 服务</span></div>
+          <div class="kv"><span>中心模型</span><b>Qwen2.5-72B</b></div>
+          <div class="kv"><span>边缘模型</span><b>GLM-4-9B</b></div>
+          <div class="desc">Compose 已生成，daemon 未启动（未实测起容器）</div>
+        </div>
+      </div></div>
+      <div class="section"><div class="title">端到端诊断链路（15 动作）</div>
+        <div class="flow" id="flow"></div>
+        <div class="legend">数据分级：REAL_KB 真实知识库 · MOCK 仿真外系统 —— 每步已标注，禁止以单模块成功代替整链交付</div>
+      </div>`;
+    // 15 动作流程
+    const pl=await getJSON('/api/wo03-0/pipeline');
+    const names=(pl.actions||[]).map(a=>a.name||a);
+    document.getElementById('flow').innerHTML=names.map((n,i)=>`<span class="node">${esc(n)}</span>${i<names.length-1?'<span class="arrow">→</span>':''}`).join('');
+  }catch(e){el.innerHTML='<div class="empty">❌ 加载失败：'+esc(e.message)+'</div>';}
+}
+
+// ===== 工单中心 =====
+async function renderWorkorder(){
+  const el=document.getElementById('panel-workorder');
+  try{
+    const [st,an,mcp]=await Promise.all([getJSON('/api/wo03-4/state'),getJSON('/api/wo03-4/analysis'),getJSON('/api/wo03-4/mcp')]);
+    const inv=an.inventory, disp=an.dispatch, perm=an.permission;
+    const rows=(mcp.comparison.rows||[]).map(r=>`<tr><td>${esc(r.query)}</td><td>${esc(r.expected)}</td><td>${r.hard_ok?'✅':'❌'}</td><td>${r.mcp_ok?'✅':'❌'}</td></tr>`).join('');
+    const logs=(st.recent_logs||[]).slice(0,12).map(l=>`<tr><td>${esc(l.workorder_id||'')}</td><td>${esc(l.from_status||'—')}</td><td>${esc(l.to_status||l.event||'')}</td><td>${esc(l.changed_at||'')}</td></tr>`).join('');
+    const alerts=(st.alerts||[]).map(a=>`<tr><td>${esc(a.kind)}</td><td>${esc(a.user)}</td><td>${esc(a.action)}</td><td>${esc(a.severity)}</td></tr>`).join('');
+    el.innerHTML=`
+      <div class="section"><div class="title">工单状态机（六态）</div>
+        <div class="flow">${st.states.map((s,i)=>`<span class="node">${esc(s)}</span>${i<st.states.length-1?'<span class="arrow">→</span>':''}`).join('')}</div>
+        <div class="legend">事件驱动状态流转，全程留痕（transition_event_count=${disp.transition_event_count}）</div>
+      </div>
+      <div class="section"><div class="title">工单关键指标</div>
+        <div class="grid">
+          <div class="card"><h3>📦 工单创建</h3>
+            <div class="num">${an.created_count}<span style="font-size:14px"> 单</span></div>
+            <div class="kv"><span>六要素合规率</span><b>${pct(an.six_element_compliance_rate)}</b></div>
+            <div class="kv"><span>唯一键幂等</span><b>${an.idempotency.same_workorder_id?'✅ 命中':'❌'}</b></div>
+            <div class="desc">WO-YYYYMMDD-NNN 重试不重复建单</div>
+          </div>
+          <div class="card"><h3>🗄 ERP 备件协同</h3>
+            <div class="num ${inv.blocked?'warn':'ok'}">${inv.shortage_count}<span style="font-size:14px"> 缺件</span></div>
+            <div class="kv"><span>并发查询</span><b>${inv.concurrency} 路</b></div>
+            <div class="kv"><span>p95</span><b>${inv.p95_ms} ms</b></div>
+            <div class="desc">${inv.blocked?'缺件已阻断派工，待调拨':'备件充足'}</div>
+          </div>
+          <div class="card"><h3>🔐 权限控制</h3>
+            <div class="num ${perm.viewer_deduct_ok?'err':'ok'}">${perm.viewer_deduct_ok?'越权':'已拦截'}</div>
+            <div class="kv"><span>viewer 扣库存</span><b>${perm.viewer_deduct_ok?'✅':'❌ '+(perm.viewer_deduct_reason||'')}</b></div>
+            <div class="kv"><span>viewer 建工单</span><b>${perm.viewer_create_ok?'✅':'❌'}</b></div>
+            <div class="kv"><span>越权告警</span><b>${perm.alert_count} 条</b></div>
+          </div>
+          <div class="card"><h3>🧭 MCP 统一路由</h3>
+            <div class="num">${mcp.comparison.tool_count}<span style="font-size:14px"> 工具</span></div>
+            <div class="kv"><span>硬编码选择准确率</span><b>${pct(mcp.comparison.hardcoded.tool_selection_accuracy)}</b></div>
+            <div class="kv"><span>MCP 选择准确率</span><b class="up">${pct(mcp.comparison.mcp.tool_selection_accuracy)}</b></div>
+            <div class="desc">动态发现覆盖全部写工具</div>
+          </div>
+        </div>
+      </div>
+      <div class="section"><div class="title">MCP 工具选择对照（黄金 7 例）</div>
+        <table><tr><th>请求</th><th>期望工具</th><th>硬编码</th><th>MCP</th></tr>${rows}</table>
+      </div>
+      <div class="section"><div class="title">最近工单流转日志</div>
+        <table><tr><th>工单</th><th>来源状态</th><th>目标状态/事件</th><th>时间</th></tr>${logs||'<tr><td colspan="4">暂无</td></tr>'}</table>
+      </div>
+      <div class="section"><div class="title">越权/异常告警</div>
+        <table><tr><th>类型</th><th>用户</th><th>动作</th><th>级别</th></tr>${alerts||'<tr><td colspan="4">暂无</td></tr>'}</table>
+      </div>`;
+  }catch(e){el.innerHTML='<div class="empty">❌ 加载失败：'+esc(e.message)+'</div>';}
+}
+
+// ===== 知识图谱 =====
+async function renderKnowledge(){
+  const el=document.getElementById('panel-knowledge');
+  try{
+    const [k,c,gr,w1]=await Promise.all([getJSON('/api/wo03-1/analysis'),getJSON('/api/wo03-1/compare'),getJSON('/api/wo03-1/graph'),getJSON('/api/wo01/analysis')]);
+    const ent=k.entity_stats, inv=w1.asset_inventory;
+    const catRows=Object.entries(inv.categories).map(([n,d])=>`<tr><td>${esc(n)}</td><td>${d.count}</td><td>${esc((d.files||[]).join('、'))}</td></tr>`).join('');
+    const cmpRows=c.compare_table.map(r=>`<tr><td>${esc(r.strategy)}</td><td>${r.chunk_count}</td><td>${r.hits}/${c.dataset_size}</td><td class="${r.hit3>=0.9?'up':''}">${pct(r.hit3)}</td><td>${r.delta_vs_fixed>=0?'+':''}${(r.delta_vs_fixed*100).toFixed(0)}%</td></tr>`).join('');
+    const loto=c.loto_integrity;
+    el.innerHTML=`
+      <div class="section"><div class="title">知识资产盘点</div>
+        <div class="grid">
+          <div class="card"><h3>📚 文档资产</h3>
+            <div class="num">${inv.total_docs}<span style="font-size:14px"> 份 MD</span></div>
+            <div class="kv"><span>业务目录</span><b>${inv.total_categories} 类</b></div>
+            <div class="desc">${esc(inv.note||'')}</div>
+          </div>
+          <div class="card"><h3>📋 目录分布</h3>
+            <table>${catRows}</table>
+          </div>
+          <div class="card"><h3>🧬 实体抽取</h3>
+            <div class="num">${ent.entity_total}<span style="font-size:14px"> 实体</span></div>
+            <div class="kv"><span>needs_review 队列</span><b>${ent.needs_review_count} 条</b></div>
+            <div class="desc">低置信度(&lt;0.75) 结论 = 待人工复核，不伪造签字</div>
+          </div>
+        </div>
+      </div>
+      <div class="section"><div class="title">三切块策略 Hit@3 对比（同组 ${c.dataset_size} 条真实问题）</div>
+        <table><tr><th>策略</th><th>块数</th><th>命中</th><th>Hit@3</th><th>vs 固定</th></tr>${cmpRows}</table>
+        <div class="legend">${esc(c.embedding_note||'')}</div>
+      </div>
+      <div class="section"><div class="title">LOTO 安全红线完整性</div>
+        <div class="card">
+          <div class="kv"><span>五步序列</span><b>${esc(loto.loto_sequence)}</b></div>
+          <div class="kv"><span>锚点切块</span><b>${loto.anchor_chunks} 块 ${loto.anchor_intact?'✅ 完整':'❌'}</b></div>
+          <div class="kv"><span>固定切块</span><b>${loto.fixed_chunks} 块 ${loto.fixed_intact?'✅ 完整':'❌'}</b></div>
+          <div class="desc">${esc(loto.note||'')} ｜ 来源：${esc(loto.source||'')}</div>
+        </div>
+      </div>
+      <div class="section"><div class="title">五元组知识图谱</div>
+        <div class="grid">
+          <div class="card"><h3>🕸 图谱规模</h3>
+            <div class="num">${gr.nodes}<span style="font-size:14px"> 节点</span></div>
+            <div class="kv"><span>关系</span><b>${gr.edges} 条</b></div>
+            <div class="desc">${esc(gr.dedup||'')}</div>
+          </div>
+          <div class="card"><h3>🏷 节点标签分布</h3>
+            <table><tr><th>标签</th><th>数量</th></tr>${Object.entries(gr.by_label).map(([k2,v2])=>`<tr><td>${esc(k2)}</td><td>${v2}</td></tr>`).join('')}</table>
+          </div>
+          <div class="card"><h3>🔗 关系类型分布</h3>
+            <table><tr><th>关系</th><th>数量</th></tr>${Object.entries(gr.by_relation).map(([k2,v2])=>`<tr><td>${esc(k2)}</td><td>${v2}</td></tr>`).join('')}</table>
+          </div>
+        </div>
+        ${gr.cypher_preview?`<details style="margin-top:12px"><summary>查看 Cypher 建图脚本（预览）</summary><pre>${esc(gr.cypher_preview.join('\n'))}</pre></details>`:''}
+      </div>`;
+  }catch(e){el.innerHTML='<div class="empty">❌ 加载失败：'+esc(e.message)+'</div>';}
+}
+
+// ===== 监控评测 =====
+async function renderMonitor(){
+  const el=document.getElementById('panel-monitor');
+  try{
+    const [g,ev,an,w2]=await Promise.all([getJSON('/api/wo05/gate'),getJSON('/api/wo05/eval'),getJSON('/api/wo05/analysis'),getJSON('/api/wo02/eval')]);
+    const gg=g.gate, rag=ev.rag, ag=ev.agent, tr=an.trace, bc=an.badcase;
+    const gateCls=gg.state==='PASS'?'ok':(gg.state==='SAFETY_VETO'?'err':'warn');
+    const metricBar=(name,val,th)=>{const p=Math.min(100,(val/th)*100);return `<div class="bar"><span style="width:130px">${name}</span><div class="track"><div class="fill ${val>=th?'ok':'err'}" style="width:${p}%"></div></div><b style="width:90px;text-align:right">${pct(val)} ≥ ${pct(th)}</b></div>`;};
+    const ragBars=[
+      ['上下文召回',rag.overall.context_recall,gg.thresholds.rag_context_recall],
+      ['忠实度',rag.overall.faithfulness,gg.thresholds.rag_faithfulness],
+      ['答案相关性',rag.overall.answer_relevance,gg.thresholds.rag_answer_relevance]].map(x=>metricBar(...x)).join('');
+    const bcType=Object.entries(bc.by_type).map(([k2,v2])=>`<tr><td>${esc(k2)}</td><td>${v2}</td></tr>`).join('');
+    const bcSev=Object.entries(bc.by_severity).map(([k2,v2])=>`<tr><td>${esc(k2)}</td><td>${v2}</td></tr>`).join('');
+    const alerts=Object.entries(tr.alerts).map(([k2,v2])=>`<tr><td>${esc(k2)}</td><td>${v2}</td></tr>`).join('');
+    el.innerHTML=`
+      <div class="section"><div class="title">质量门禁（上线闸门）</div>
+        <div class="grid">
+          <div class="card"><h3>🚦 门禁结果</h3>
+            <div class="num ${gateCls}">${gg.label}</div>
+            <div class="kv"><span>模型</span><b>${esc(g.versions.model||'')}</b></div>
+            <div class="kv"><span>Badcase 存量</span><b>${g.badcase_count} 条</b></div>
+            <div class="desc">${gg.state==='PASS'?'全项达标，允许发布':'未达标，阻断发布'}</div>
+          </div>
+          <div class="card" style="grid-column:span 2"><h3>📐 指标阈值对照</h3>
+            ${ragBars}
+            ${metricBar('Agent 任务成功率',gg.metrics.agent_task_success_rate,gg.thresholds.agent_task_success_rate)}
+            ${metricBar('Agent 工具成功率',gg.metrics.agent_tool_success_rate,gg.thresholds.agent_tool_success_rate)}
+            ${metricBar('结构化合规率',gg.metrics.agent_structured_compliance_rate,gg.thresholds.agent_structured_compliance_rate)}
+          </div>
+        </div>
+      </div>
+      <div class="section"><div class="title">RAG / Agent 评测指标</div>
+        <div class="grid">
+          <div class="card"><h3>🔎 RAG 三指标</h3>
+            <div class="kv"><span>数据集</span><b>${rag.dataset_size} 条</b></div>
+            <div class="kv"><span>上下文召回</span><b>${pct(rag.overall.context_recall)}</b></div>
+            <div class="kv"><span>忠实度</span><b>${pct(rag.overall.faithfulness)}</b></div>
+            <div class="kv"><span>答案相关性</span><b>${pct(rag.overall.answer_relevance)}</b></div>
+            <div class="desc">${esc(rag.degraded_note||ev.degraded_note||'')}</div>
+          </div>
+          <div class="card"><h3>🤖 Agent 评测</h3>
+            <div class="kv"><span>任务成功率</span><b>${pct(ag.task_success_rate)}</b></div>
+            <div class="kv"><span>工具成功率</span><b>${pct(ag.tool_success_rate)}</b></div>
+            <div class="kv"><span>结构化合规率</span><b>${pct(ag.structured_compliance_rate)}</b></div>
+            <div class="desc">六字段强制输出</div>
+          </div>
+          <div class="card"><h3>🏁 检索 MVP 基线</h3>
+            <div class="num ${w2.hit3>=w2.baseline_target?'ok':'warn'}">${pct(w2.hit3)}</div>
+            <div class="kv"><span>母胎目标</span><b>${pct(w2.baseline_target)}</b></div>
+            <div class="kv"><span>偏差</span><b>${w2.baseline_delta>=0?'+':''}${(w2.baseline_delta*100).toFixed(0)}%</b></div>
+            <div class="desc">${esc(w2.embedding_note||'')}</div>
+          </div>
+        </div>
+      </div>
+      <div class="section"><div class="title">全链路 Trace（8 节点）</div>
+        <div class="flow">${tr.nodes.map(n=>`<span class="node">${esc(n)}</span>`).join('<span class="arrow">→</span>')}</div>
+        <div class="grid">
+          <div class="card"><h3>📈 链路统计</h3>
+            <div class="kv"><span>累计 Trace</span><b>${tr.trace_count} 条</b></div>
+            <div class="kv"><span>总 Token</span><b>${tr.total_tokens}</b></div>
+            <div class="kv"><span>缓存命中率</span><b>${pct(tr.avg_cache_hit_rate)}</b></div>
+            <div class="desc">${esc(tr.degraded_note||'')}</div>
+          </div>
+          <div class="card"><h3>⚠️ 告警统计</h3><table><tr><th>规则</th><th>次数</th></tr>${alerts}</table></div>
+        </div>
+      </div>
+      <div class="section"><div class="title">Badcase 治理</div>
+        <div class="grid">
+          <div class="card"><h3>🏷 缺陷类型</h3><table><tr><th>类型</th><th>数量</th></tr>${bcType}</table></div>
+          <div class="card"><h3>📊 严重级别</h3><table><tr><th>级别</th><th>数量</th></tr>${bcSev}</table>
+            <div class="kv" style="margin-top:8px"><span>闭环率</span><b>${pct(bc.closure_rate)}</b></div></div>
+        </div>
+      </div>`;
+  }catch(e){el.innerHTML='<div class="empty">❌ 加载失败：'+esc(e.message)+'</div>';}
+}
+
+// ===== 部署验收 =====
+async function renderDeploy(){
+  const el=document.getElementById('panel-deploy');
+  try{
+    const [dep,acc,pl]=await Promise.all([getJSON('/api/wo04/analysis'),getJSON('/api/wo03-0/analysis'),getJSON('/api/wo03-0/pipeline')]);
+    const m=dep.model_selection, mm=m.model_selection_matrix;
+    const dk=dep.docker.docker_check, net=dep.network, lt=dep.loadtest, ci=dep.cicd;
+    const modelRows=mm.rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.role)}</td><td>${r.score_center_weighted.toFixed(2)}</td><td>${esc(r.weight_requirement||'')}</td><td>${t(r.data_status,DS)}</td></tr>`).join('');
+    const svc=dk.validation.services.map(s=>`<span class="node">${esc(s)}</span>`).join('');
+    const ltRows=lt.results.map(r=>`<tr><td>${r.concurrency}</td><td>${r.requests}</td><td>${r.avg_latency_ms.toFixed(2)}</td><td>${r.p95_latency_ms.toFixed(2)}</td><td>${Math.round(r.throughput_rps)}</td></tr>`).join('');
+    const acts=pl.actions||[];
+    const actRows=acts.map(a=>`<tr><td>${esc(a.name||a)}</td><td>${esc(a.data_status||'')}</td><td>${esc(a.status||'')}</td><td>${esc(a.summary||'')}</td></tr>`).join('');
+    const degRows=(acc.degradations||[]).map(d=>`<tr><td>${esc(typeof d==='string'?d:(d.item||JSON.stringify(d)))}</td></tr>`).join('');
+    const veto=await getJSON('/api/wo03-0/veto');
+    const vetoRows=(veto.checks||[]).map(v=>`<tr><td>${esc(v.name||v.id||'')}</td><td>${v.status==='通过'?'✅ 通过':'❌ 不通过'}</td><td>${esc(v.implementation||((v.evidence||{}).source_count!==undefined?'证据来源 '+(v.evidence.source_count)+' 条':''))}</td></tr>`).join('');
+    el.innerHTML=`
+      <div class="section"><div class="title">模型选型矩阵（中心-边缘路由）</div>
+        <div class="grid">
+          <div class="card" style="grid-column:span 2"><h3>📐 候选模型打分</h3>
+            <table><tr><th>模型</th><th>角色</th><th>中心加权分</th><th>显存要求</th><th>实测状态</th></tr>${modelRows}</table>
+          </div>
+          <div class="card"><h3>🧭 路由结论</h3>
+            <div class="kv"><span>中心模型</span><b>${esc(mm.center_model)}</b></div>
+            <div class="kv"><span>边缘模型</span><b>${esc(mm.edge_primary)}</b></div>
+            <div class="desc">${esc(mm.conclusion||'')}</div>
+          </div>
+        </div>
+        <div class="legend">红线：数据不出内网，未授权不调外部 API；量化后短代码识别/LOTO/关键参数须全量回归，未实测不得认定通过</div>
+      </div>
+      <div class="section"><div class="title">Docker 编排（${dk.validation.service_count} 服务）</div>
+        <div class="flow">${svc}</div>
+        <div class="card" style="margin-top:10px">
+          <div class="kv"><span>Compose 校验</span><b>${dk.validation.yaml_valid?'✅ YAML 有效':'❌'}</b></div>
+          <div class="kv"><span>网络</span><b>${(dk.validation.networks||[]).join(' / ')}</b></div>
+          <div class="kv"><span>状态</span><b class="${'warn'}">${esc(dk.status)}</b></div>
+        </div>
+      </div>
+      <div class="section"><div class="title">三区网络拓扑</div>
+        <div class="grid">${net.zones.map(z=>`<div class="card"><h3>🔒 ${esc(z.name)}</h3>
+          <div class="kv"><span>网段</span><b>${esc(z.cidr)}</b></div>
+          <div class="kv"><span>服务</span><b>${esc((z.services||[]).join('、'))}</b></div>
+          <div class="desc">${esc(z.ingress||'')}</div></div>`).join('')}</div>
+      </div>
+      <div class="section"><div class="title">本地压测实测（模拟生成口径）</div>
+        <table><tr><th>并发</th><th>请求数</th><th>平均延迟</th><th>p95</th><th>吞吐</th></tr>${ltRows}</table>
+        <div class="legend">${esc(lt.target_3_2x.status)}：${esc(lt.target_3_2x.reason)} ｜ ${esc(lt.measurement_scope||'')}</div>
+      </div>
+      <div class="section"><div class="title">CI/CD 灰度回滚</div>
+        <div class="card">
+          <div class="kv"><span>分支映射</span><b>${esc(Object.entries(ci.branch_env_mapping||{}).map(([k2,v2])=>k2+'→'+v2).join('；'))}</b></div>
+          <div class="kv"><span>镜像 Tag</span><b>${esc(ci.image_tagging.pattern||'')}</b></div>
+          <div class="kv"><span>红线</span><b>${esc(ci.red_line||'')}</b></div>
+          <div class="desc">${esc(ci.measurement_status||'')}</div>
+        </div></div>
+      </div>
+      <div class="section"><div class="title">综合验收矩阵（15 动作端到端）</div>
+        <div class="grid">
+          <div class="card"><h3>📋 验收结果</h3>
+            <div class="num">${acc.acceptance.passed}/${acc.acceptance.total}</div>
+            <div class="kv"><span>通过率</span><b>${pct(acc.acceptance.pass_rate)}</b></div>
+            <div class="kv"><span>降级项</span><b>${acc.acceptance.degraded} 项</b></div>
+            <div class="kv"><span>一票否决</span><b>${acc.veto.passed}/${acc.veto.total}</b></div>
+          </div>
+          <div class="card"><h3>🔗 动作数据分级</h3>
+            <div class="kv"><span>REAL_KB 真实库</span><b>${acc.actions.by_data_status.REAL_KB}</b></div>
+            <div class="kv"><span>MOCK 仿真</span><b>${acc.actions.by_data_status.MOCK}</b></div>
+            <div class="kv"><span>历史案例</span><b>${acc.actions.by_data_status.HISTORICAL_CASE||0}</b></div>
+            <div class="kv"><span>链路完整</span><b>${acc.actions.chain_complete?'✅':'❌'}</b></div>
+          </div>
+        </div>
+        <details style="margin-top:12px"><summary>15 动作逐步明细</summary><table><tr><th>动作</th><th>数据分级</th><th>状态</th><th>证据</th></tr>${actRows}</table></details>
+        <details style="margin-top:12px"><summary>9 条一票否决核验</summary><table><tr><th>否决项</th><th>结果</th><th>证据/位置</th></tr>${vetoRows}</table></details>
+        <details style="margin-top:12px"><summary>诚实降级清单（${acc.acceptance.degraded} 项）</summary><table><tr><th>降级项</th></tr>${degRows}</table></details>
+      </div>`;
+  }catch(e){el.innerHTML='<div class="empty">❌ 加载失败：'+esc(e.message)+'</div>';}
+}
+
+// ===== tab 切换（懒加载）=====
+const RENDER={overview:renderOverview,workorder:renderWorkorder,knowledge:renderKnowledge,monitor:renderMonitor,deploy:renderDeploy};
+const LOADED={};
+function switchTab(name){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.tab===name));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+name));
+  if(!LOADED[name]&&RENDER[name]){LOADED[name]=true;RENDER[name]();}
+}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>switchTab(t.dataset.tab));
+
+// ===== 初始化 =====
+document.getElementById('send').onclick=send;
+document.getElementById('q').addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='Enter')send();});
+(async function init(){
+  renderChips();
+  await loadStatus();
+  renderOverview();
+})();
+</script>
+</body>
+</html>

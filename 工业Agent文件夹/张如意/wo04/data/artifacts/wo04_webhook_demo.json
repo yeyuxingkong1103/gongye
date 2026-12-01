@@ -1,0 +1,55 @@
+{
+  "endpoint": "POST /api/wo04/webhook/eam",
+  "signature": "HMAC-SHA256(x-event-id + raw_body)",
+  "idempotency_key": "event_id",
+  "results": {
+    "first": {
+      "status": "ACCEPTED",
+      "code": 200,
+      "event_id": "EVT-EAM-20261201-0001",
+      "workorder_id": "WO-20261201-001",
+      "applied": true,
+      "record": {
+        "event_id": "EVT-EAM-20261201-0001",
+        "workorder_id": "WO-20261201-001",
+        "from_status": "已派工",
+        "to_status": "维修中",
+        "event_type": "WORKORDER_STATUS_CHANGED",
+        "occurred_at": "2026-12-01T10:00:00+08:00",
+        "received_at": "2026-12-01T09:12:58+08:00",
+        "signature_verified": true,
+        "source": "EAM(MOCK)",
+        "data_status": "MOCK"
+      }
+    },
+    "duplicate": {
+      "status": "DUPLICATE",
+      "code": 200,
+      "event_id": "EVT-EAM-20261201-0001",
+      "workorder_id": "WO-20261201-001",
+      "applied": false,
+      "first_received_at": "2026-12-01T09:12:58+08:00",
+      "note": "event_id 幂等去重，未重复应用状态变更"
+    },
+    "invalid_signature": {
+      "status": "REJECTED",
+      "code": 401,
+      "reason": "INVALID_SIGNATURE",
+      "event_id": "EVT-EAM-20261201-0001"
+    },
+    "missing_event_id": {
+      "status": "REJECTED",
+      "code": 400,
+      "reason": "MISSING_EVENT_ID"
+    }
+  },
+  "stored_event_count": 1,
+  "checks": {
+    "first_accepted": true,
+    "duplicate_deduped": true,
+    "invalid_signature_rejected": true,
+    "missing_event_id_rejected": true,
+    "applied_exactly_once": true
+  },
+  "data_status": "MOCK（EAM 事件为模拟；签名与幂等真实执行）"
+}

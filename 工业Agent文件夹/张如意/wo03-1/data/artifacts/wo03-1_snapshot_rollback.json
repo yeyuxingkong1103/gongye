@@ -1,0 +1,59 @@
+{
+  "experiment": "知识增量更新快照回滚演练",
+  "version_from": "v2",
+  "version_to": "v1",
+  "snapshot_v1": {
+    "label": "v1",
+    "commit": "59f0abcfdccdf34935be98e123079c9855d53fe8",
+    "manifest_sha256": "bf2d8a8b728ca9dd583dc636b75c2de32cc61d38ce90832bd9abd3d619138733"
+  },
+  "snapshot_v2": {
+    "label": "v2",
+    "commit": "59f0abcfdccdf34935be98e123079c9855d53fe8",
+    "manifest_sha256": "1e416755dea4faac56006c0421b7d10ae30941c799effeea5729b71a6c3c77d9"
+  },
+  "rollback": {
+    "label": "v1",
+    "ok": true,
+    "restored": [
+      {
+        "name": "wo03-1_inventory.json",
+        "before_sha256": "77796a0a3d58ce8827c14a730ca58228ca308c319d858139845c9a5360fe59ee",
+        "after_sha256": "77796a0a3d58ce8827c14a730ca58228ca308c319d858139845c9a5360fe59ee",
+        "match_snapshot": true
+      },
+      {
+        "name": "wo03-1_chunk_compare.json",
+        "before_sha256": "e8877acdb558f2d2e67314a98b0bb3a985bbd5e9c33a08d8265f0591e44d11a8",
+        "after_sha256": "217febc360db2135aa00c29a3af460eb1466728967ab27025b6ce4e31dd9def8",
+        "match_snapshot": true
+      },
+      {
+        "name": "wo03-1_entities.json",
+        "before_sha256": "7a8842f167e852bbd9b187904d4391265a726c132e370bc6a0b7ee5d75f4b5f8",
+        "after_sha256": "7a8842f167e852bbd9b187904d4391265a726c132e370bc6a0b7ee5d75f4b5f8",
+        "match_snapshot": true
+      },
+      {
+        "name": "wo03-1_graph_stats.json",
+        "before_sha256": "a1fed0141d12e81e0503c633a4b3b75774bb641dc1d0fbd86ef9845a7231dba7",
+        "after_sha256": "a1fed0141d12e81e0503c633a4b3b75774bb641dc1d0fbd86ef9845a7231dba7",
+        "match_snapshot": true
+      },
+      {
+        "name": "wo03-1_graph.cypher",
+        "before_sha256": "3a1c685c0be9aa16eecc9be6a07205ff500de0d3f12e12d6f45c9a189790832a",
+        "after_sha256": "3a1c685c0be9aa16eecc9be6a07205ff500de0d3f12e12d6f45c9a189790832a",
+        "match_snapshot": true
+      }
+    ],
+    "rolled_back_at": "2026-12-01T09:13:33+08:00"
+  },
+  "checks": {
+    "simulated_increment_present_before_rollback": true,
+    "simulated_increment_removed_after_rollback": true,
+    "chunk_compare_sha_matches_v1": true
+  },
+  "reproduce": "python wo03-1/src/snapshot.py",
+  "data_status": "REAL_LOCAL"
+}

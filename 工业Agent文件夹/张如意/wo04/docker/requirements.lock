@@ -1,0 +1,12 @@
+# 锁定版本（示例锁文件；生产须由 pip-compile 从 pyproject 生成）
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.4
+numpy==2.2.1
+requests==2.32.3
+langgraph==0.2.60
+langchain==0.3.14
+chromadb==0.5.23
+neo4j==5.28.1
+redis==5.2.1
+pymysql==1.1.1

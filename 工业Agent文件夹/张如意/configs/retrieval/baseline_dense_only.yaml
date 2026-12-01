@@ -1,0 +1,10 @@
+# 工单03-2 对照实验 A：复现工单02 的 Dense-only 基线（同一配置格式，便于逐项对比）
+config_version: "baseline-dense-v1-20261201"
+experiment_branch: "feature/03-2-baseline"
+embedding: {backend: "hash(降级)", dim: 256}
+dense: {top_k: 3}
+bm25: {enabled: false}
+fusion: {method: "none"}
+reranker: {enabled: false}
+graph: {enabled: false}
+cache: {backend: "dict(TTL)-Redis降级", ttl_s: 600, version_in_key: true}

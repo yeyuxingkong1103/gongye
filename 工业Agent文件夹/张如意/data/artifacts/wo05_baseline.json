@@ -1,0 +1,8 @@
+{
+  "context_recall": 0.6733,
+  "faithfulness": 1.0,
+  "answer_relevance": 0.4283,
+  "agent_task_success_rate": 1.0,
+  "agent_tool_success_rate": 1.0,
+  "agent_structured_compliance_rate": 1.0
+}

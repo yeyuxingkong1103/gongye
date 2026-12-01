@@ -1,0 +1,387 @@
+{
+  "query": "设备运行有点异常，帮忙诊断一下",
+  "session_id": "pytest-multi-low",
+  "supervisor": {
+    "max_handoff": 8,
+    "handoff_count": 1,
+    "conflict_count": 0
+  },
+  "diagnosis": {
+    "status": "interrupted",
+    "confidence_score": 0.7124,
+    "fault_code": "UNKNOWN",
+    "six_elements": [
+      "confidence_score",
+      "estimated_hours_and_level",
+      "evidence_sources",
+      "fault_classification",
+      "repair_steps_with_safety",
+      "required_spares"
+    ],
+    "requires_human_review": true
+  },
+  "spare_result": {
+    "agent": "SPARE_AGENT",
+    "parts": [],
+    "shortage_parts": [],
+    "erp_checked": true,
+    "data_status": "MOCK"
+  },
+  "dispatch": {
+    "agent": "DISPATCH_AGENT",
+    "skipped": true,
+    "reason": "LOW_CONFIDENCE_HUMAN_REVIEW",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "write_executed": false,
+    "data_status": "MOCK"
+  },
+  "conflicts": [],
+  "handoffs": [
+    {
+      "seq": 1,
+      "from": "SUPERVISOR",
+      "to": "SPARE_AGENT",
+      "reason": "诊断完成，委派备件核验（ERP 库存/安全线/跨仓）",
+      "context": {
+        "diagnosis_json": {
+          "fault_classification": {
+            "device_id": "EQ-PORT-CRANE-03",
+            "fault_type": "设备运行有点异常，帮忙诊断一下",
+            "fault_code": "UNKNOWN",
+            "root_cause": [
+              {
+                "candidate": "# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后",
+                "status": "待现场检测确认",
+                "data_status": "HISTORICAL_CASE",
+                "source": "点检标准/日点检表.md#电气设备日点检表"
+              },
+              {
+                "candidate": "## 异常记录与闭环\n\n| 序号 | 发现时间 | 设备编号 | 异常描述 | 处理方式 | 上报工单号 | 处理人 | 确认人 |\n|---|---|---|---|---|--",
+                "status": "待现场检测确认",
+                "data_status": "HISTORICAL_CASE",
+                "source": "点检标准/日点检表.md#异常记录与闭环"
+              },
+              {
+                "candidate": "## 一、应急组织机构与职责\n\n应急组织共 **13 人**（与《电机烧毁应急演练方案》分组完全一致），日常各司其职、应急时按组集结：\n\n| 组别 | 人数 | 组成 | 职责 |",
+                "status": "待现场检测确认",
+                "data_status": "HISTORICAL_CASE",
+                "source": "应急演练/电气设备应急预案.md#一、应急组织机构与职责"
+              }
+            ]
+          },
+          "confidence_score": 0.7124,
+          "evidence_sources": [
+            {
+              "source": "点检标准/日点检表.md#电气设备日点检表",
+              "section": "电气设备日点检表",
+              "data_status": "HISTORICAL_CASE",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "candidate"
+            },
+            {
+              "source": "点检标准/日点检表.md#异常记录与闭环",
+              "section": "异常记录与闭环",
+              "data_status": "HISTORICAL_CASE",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "candidate"
+            },
+            {
+              "source": "应急演练/电气设备应急预案.md#一、应急组织机构与职责",
+              "section": "一、应急组织机构与职责",
+              "data_status": "HISTORICAL_CASE",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "candidate"
+            },
+            {
+              "source": "故障库/50个故障案例库.md#案例 02",
+              "section": "案例02",
+              "data_status": "REAL_KB",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "candidate"
+            },
+            {
+              "source": "故障库/50个故障案例库.md#案例 20",
+              "section": "案例20",
+              "data_status": "REAL_KB",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "candidate"
+            },
+            {
+              "source": "故障库/50个故障案例库.md#案例 45",
+              "section": "案例45",
+              "data_status": "REAL_KB",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "candidate"
+            },
+            {
+              "source": "Scada-LTS(MOCK)",
+              "section": "510~580V",
+              "data_status": "MOCK",
+              "source_type": "KNOWLEDGE",
+              "metric": "DP_INVERTER_01_DC_VOLT",
+              "value": 742.0,
+              "unit": "V",
+              "quality": "GOOD",
+              "status": "confirmed"
+            },
+            {
+              "source": "Scada-LTS(MOCK)",
+              "section": "≤75℃",
+              "data_status": "MOCK",
+              "source_type": "KNOWLEDGE",
+              "metric": "DP_INVERTER_01_TEMP",
+              "value": 88.0,
+              "unit": "℃",
+              "quality": "GOOD",
+              "status": "confirmed"
+            },
+            {
+              "source": "Scada-LTS(MOCK)",
+              "section": "≤90℃",
+              "data_status": "MOCK",
+              "source_type": "KNOWLEDGE",
+              "metric": "DP_MOTOR_TEMP",
+              "value": 115.0,
+              "unit": "℃",
+              "quality": "GOOD",
+              "status": "confirmed"
+            },
+            {
+              "source": "Scada-LTS(MOCK)",
+              "section": "≤80A",
+              "data_status": "MOCK",
+              "source_type": "KNOWLEDGE",
+              "metric": "DP_MAIN_CURRENT_A",
+              "value": 96.0,
+              "unit": "A",
+              "quality": "GOOD",
+              "status": "confirmed"
+            },
+            {
+              "source": "Scada-LTS(MOCK)",
+              "section": "ERR04",
+              "data_status": "MOCK",
+              "source_type": "KNOWLEDGE",
+              "metric": "",
+              "value": null,
+              "unit": "",
+              "quality": "",
+              "status": "to_verify"
+            }
+          ],
+          "repair_steps_with_safety": [
+            {
+              "step_order": 1,
+              "is_safety_warning": true,
+              "action": "按《电气安全红线十条》第3条执行停电→验电→放电→挂接地线→挂牌上锁（断开上一级电源，验电器与电压等级相符且逐相验电，先接接地端，一人一锁一钥匙）",
+              "safety_basis": "《电气安全红线十条》第3条",
+              "need_supervisor_approval": true,
+              "data_status": "REAL_KB"
+            },
+            {
+              "step_order": 2,
+              "is_safety_warning": false,
+              "action": "核对设备台账与故障代码，对照案例排查：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后 30 分钟内完成），单台设备点检时间约 5～10 分钟。**覆盖口径**：在运设备按片区分组包干、每班全量点检；备用/封存设备每周轮检一次",
+              "data_status": "HISTORICAL_CASE"
+            },
+            {
+              "step_order": 3,
+              "is_safety_warning": false,
+              "action": "复测三相电流/直流母线电压/IGBT散热温度并与点检阈值交叉校验（测点数据为MOCK，须现场实测）",
+              "data_status": "MOCK"
+            },
+            {
+              "step_order": 4,
+              "is_safety_warning": false,
+              "action": "按资质要求更换 suspected 故障部件，备件库存未授权不扣减，先做 PENDING_CHECK",
+              "data_status": "MOCK",
+              "need_supervisor_approval": true
+            },
+            {
+              "step_order": 5,
+              "is_safety_warning": false,
+              "action": "谁挂牌谁摘牌，拆除接地线后送电试运行，记录复测数据；高风险作业须主管审批",
+              "data_status": "REAL_KB",
+              "need_supervisor_approval": true
+            }
+          ],
+          "required_spares": [],
+          "estimated_hours_and_level": {
+            "estimated_hours": 2.5,
+            "urgency_level": "P1",
+            "assignee_skill_required": "高压电工持证+变频器维修（EAM MOCK）",
+            "data_status": "MOCK"
+          }
+        },
+        "evidence_chain": [
+          {
+            "source": "点检标准/日点检表.md#电气设备日点检表",
+            "section": "电气设备日点检表",
+            "data_status": "HISTORICAL_CASE",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "candidate"
+          },
+          {
+            "source": "点检标准/日点检表.md#异常记录与闭环",
+            "section": "异常记录与闭环",
+            "data_status": "HISTORICAL_CASE",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "candidate"
+          },
+          {
+            "source": "应急演练/电气设备应急预案.md#一、应急组织机构与职责",
+            "section": "一、应急组织机构与职责",
+            "data_status": "HISTORICAL_CASE",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "candidate"
+          },
+          {
+            "source": "故障库/50个故障案例库.md#案例 02",
+            "section": "案例02",
+            "data_status": "REAL_KB",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "candidate"
+          },
+          {
+            "source": "故障库/50个故障案例库.md#案例 20",
+            "section": "案例20",
+            "data_status": "REAL_KB",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "candidate"
+          },
+          {
+            "source": "故障库/50个故障案例库.md#案例 45",
+            "section": "案例45",
+            "data_status": "REAL_KB",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "candidate"
+          },
+          {
+            "source": "Scada-LTS(MOCK)",
+            "section": "510~580V",
+            "data_status": "MOCK",
+            "source_type": "KNOWLEDGE",
+            "metric": "DP_INVERTER_01_DC_VOLT",
+            "value": 742.0,
+            "unit": "V",
+            "quality": "GOOD",
+            "status": "confirmed"
+          },
+          {
+            "source": "Scada-LTS(MOCK)",
+            "section": "≤75℃",
+            "data_status": "MOCK",
+            "source_type": "KNOWLEDGE",
+            "metric": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "quality": "GOOD",
+            "status": "confirmed"
+          },
+          {
+            "source": "Scada-LTS(MOCK)",
+            "section": "≤90℃",
+            "data_status": "MOCK",
+            "source_type": "KNOWLEDGE",
+            "metric": "DP_MOTOR_TEMP",
+            "value": 115.0,
+            "unit": "℃",
+            "quality": "GOOD",
+            "status": "confirmed"
+          },
+          {
+            "source": "Scada-LTS(MOCK)",
+            "section": "≤80A",
+            "data_status": "MOCK",
+            "source_type": "KNOWLEDGE",
+            "metric": "DP_MAIN_CURRENT_A",
+            "value": 96.0,
+            "unit": "A",
+            "quality": "GOOD",
+            "status": "confirmed"
+          },
+          {
+            "source": "Scada-LTS(MOCK)",
+            "section": "ERR04",
+            "data_status": "MOCK",
+            "source_type": "KNOWLEDGE",
+            "metric": "",
+            "value": null,
+            "unit": "",
+            "quality": "",
+            "status": "to_verify"
+          }
+        ],
+        "confidence_score": 0.7124,
+        "safety_first_step": {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "action": "按《电气安全红线十条》第3条执行停电→验电→放电→挂接地线→挂牌上锁（断开上一级电源，验电器与电压等级相符且逐相验电，先接接地端，一人一锁一钥匙）",
+          "safety_basis": "《电气安全红线十条》第3条",
+          "need_supervisor_approval": true,
+          "data_status": "REAL_KB"
+        },
+        "state_snapshot": {
+          "session_id": "pytest-multi-low",
+          "status": "interrupted",
+          "confidence": 0.7124,
+          "current_node": "human_review"
+        },
+        "query": "设备运行有点异常，帮忙诊断一下"
+      },
+      "context_complete": true,
+      "at": "2026-12-01T09:12:51+08:00",
+      "data_status": "MOCK"
+    }
+  ],
+  "final_status": "HUMAN_REVIEW_REQUIRED",
+  "data_status": "MOCK"
+}

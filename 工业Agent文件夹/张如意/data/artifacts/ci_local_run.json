@@ -1,0 +1,51 @@
+{
+  "mode": "local",
+  "passed": true,
+  "executed_at": "2026-12-01T09:08:12+08:00",
+  "python": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "steps": [
+    {
+      "step": "compileall",
+      "command": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m compileall -q common server scripts wo01 wo02 wo03-1 wo03-2 wo03-3 wo03-4 wo03-0 wo04 wo05",
+      "returncode": 0,
+      "ok": true,
+      "elapsed_s": 0.16,
+      "tail": []
+    },
+    {
+      "step": "regression",
+      "command": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe run_all_tests.py",
+      "returncode": 0,
+      "ok": true,
+      "elapsed_s": 67.35,
+      "tail": [
+        "[PASS] wo03-2     attempts=1 last_rc=0 (15.1s)",
+        "[PASS] wo03-3     attempts=1 last_rc=0 (4.9s)",
+        "[PASS] wo03-4     attempts=1 last_rc=0 (4.3s)",
+        "[PASS] wo03-0     attempts=1 last_rc=0 (2.7s)",
+        "[PASS] wo04       attempts=1 last_rc=0 (3.6s)",
+        "[PASS] wo05       attempts=1 last_rc=0 (7.5s)",
+        "",
+        "汇总 9/9 通过 -> D:\\实训一\\工单\\1\\data\\artifacts\\test_results.json"
+      ]
+    },
+    {
+      "step": "quality_gate",
+      "command": "C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe wo05/src/eval_gate.py --dataset data/artifacts/wo02_golden.jsonl --mode full",
+      "returncode": 0,
+      "ok": true,
+      "elapsed_s": 3.49,
+      "tail": [
+        "  agent_tool_success_rate          = 1.0000",
+        "  agent_structured_compliance_rate = 1.0000",
+        "��ȫר��: 6/6 ͨ��",
+        "�Զ� Badcase: 30  �ۼ� Badcase: 30",
+        "----------------------------------------------------------------",
+        "�����Ž�: PASS (ͨ��)",
+        "����: D:\\ʵѵһ\\����\\1\\data\\artifacts\\wo05_eval_report.json",
+        "================================================================"
+      ]
+    }
+  ],
+  "note": "等价于 .github/workflows/quality-gate.yml 的 quality-gate Job；GitHub Actions 未在云端真实执行，本记录为本地同步骤实测。"
+}

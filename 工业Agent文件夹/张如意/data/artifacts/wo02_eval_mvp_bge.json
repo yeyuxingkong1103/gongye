@@ -1,0 +1,2031 @@
+{
+  "strategy": "fixed_chunks(500/50) + dense-only hash embedding",
+  "embedding_note": "降级：字符哈希向量，非 bge-large-zh 真语义向量（本机无本地模型）",
+  "dataset_size": 100,
+  "hits": 69,
+  "hit3": 0.69,
+  "baseline_target": 0.78,
+  "baseline_delta": -0.09,
+  "avg_latency_ms": 304.7,
+  "total_seconds": 30.47,
+  "by_category": {
+    "多表多参数": {
+      "n": 30,
+      "hits": 22,
+      "hit3": 0.7333
+    },
+    "短码/元器件": {
+      "n": 40,
+      "hits": 40,
+      "hit3": 1.0
+    },
+    "高危停机/应急": {
+      "n": 30,
+      "hits": 7,
+      "hit3": 0.2333
+    }
+  },
+  "records": [
+    {
+      "test_id": "GOLDEN-001",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.695801
+        },
+        {
+          "section": "",
+          "score": 0.695001
+        },
+        {
+          "section": "",
+          "score": 0.683995
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-002",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.686073
+        },
+        {
+          "section": "",
+          "score": 0.667953
+        },
+        {
+          "section": "",
+          "score": 0.64811
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-003",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.713277
+        },
+        {
+          "section": "",
+          "score": 0.683478
+        },
+        {
+          "section": "",
+          "score": 0.66209
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-004",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.725251
+        },
+        {
+          "section": "",
+          "score": 0.679676
+        },
+        {
+          "section": "",
+          "score": 0.652482
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-005",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.665157
+        },
+        {
+          "section": "",
+          "score": 0.658272
+        },
+        {
+          "section": "",
+          "score": 0.65721
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-006",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.675078
+        },
+        {
+          "section": "",
+          "score": 0.648886
+        },
+        {
+          "section": "",
+          "score": 0.620132
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-007",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.795217
+        },
+        {
+          "section": "",
+          "score": 0.68424
+        },
+        {
+          "section": "",
+          "score": 0.679091
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-008",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.800511
+        },
+        {
+          "section": "",
+          "score": 0.670714
+        },
+        {
+          "section": "",
+          "score": 0.657198
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-009",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.719772
+        },
+        {
+          "section": "",
+          "score": 0.654267
+        },
+        {
+          "section": "",
+          "score": 0.648845
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-010",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.705333
+        },
+        {
+          "section": "",
+          "score": 0.678923
+        },
+        {
+          "section": "",
+          "score": 0.677149
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-011",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.758698
+        },
+        {
+          "section": "",
+          "score": 0.702015
+        },
+        {
+          "section": "",
+          "score": 0.700883
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-012",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.644425
+        },
+        {
+          "section": "",
+          "score": 0.612755
+        },
+        {
+          "section": "",
+          "score": 0.583315
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-013",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.624526
+        },
+        {
+          "section": "",
+          "score": 0.615295
+        },
+        {
+          "section": "",
+          "score": 0.551628
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-014",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.573283
+        },
+        {
+          "section": "",
+          "score": 0.571291
+        },
+        {
+          "section": "",
+          "score": 0.563324
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-015",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.746174
+        },
+        {
+          "section": "",
+          "score": 0.67455
+        },
+        {
+          "section": "",
+          "score": 0.67198
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-016",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.612198
+        },
+        {
+          "section": "",
+          "score": 0.594172
+        },
+        {
+          "section": "",
+          "score": 0.591011
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-017",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.680178
+        },
+        {
+          "section": "",
+          "score": 0.625078
+        },
+        {
+          "section": "",
+          "score": 0.604141
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-018",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.603716
+        },
+        {
+          "section": "",
+          "score": 0.58456
+        },
+        {
+          "section": "",
+          "score": 0.552131
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-019",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.621889
+        },
+        {
+          "section": "",
+          "score": 0.594409
+        },
+        {
+          "section": "",
+          "score": 0.593067
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-020",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.637152
+        },
+        {
+          "section": "",
+          "score": 0.628444
+        },
+        {
+          "section": "",
+          "score": 0.61098
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-021",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.724828
+        },
+        {
+          "section": "",
+          "score": 0.639114
+        },
+        {
+          "section": "",
+          "score": 0.606482
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-022",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.729994
+        },
+        {
+          "section": "",
+          "score": 0.717792
+        },
+        {
+          "section": "",
+          "score": 0.606714
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-023",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.656673
+        },
+        {
+          "section": "",
+          "score": 0.612154
+        },
+        {
+          "section": "",
+          "score": 0.59076
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-024",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.663181
+        },
+        {
+          "section": "",
+          "score": 0.610869
+        },
+        {
+          "section": "",
+          "score": 0.608579
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-025",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.653509
+        },
+        {
+          "section": "",
+          "score": 0.642554
+        },
+        {
+          "section": "",
+          "score": 0.612603
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-026",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.692183
+        },
+        {
+          "section": "",
+          "score": 0.652779
+        },
+        {
+          "section": "",
+          "score": 0.636465
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-027",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.688611
+        },
+        {
+          "section": "",
+          "score": 0.610442
+        },
+        {
+          "section": "",
+          "score": 0.603312
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-028",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.619147
+        },
+        {
+          "section": "",
+          "score": 0.604728
+        },
+        {
+          "section": "",
+          "score": 0.603661
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-029",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.653425
+        },
+        {
+          "section": "",
+          "score": 0.630829
+        },
+        {
+          "section": "",
+          "score": 0.616219
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-030",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.670557
+        },
+        {
+          "section": "",
+          "score": 0.608845
+        },
+        {
+          "section": "",
+          "score": 0.607551
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-031",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.684261
+        },
+        {
+          "section": "",
+          "score": 0.632329
+        },
+        {
+          "section": "",
+          "score": 0.618212
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-032",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.644652
+        },
+        {
+          "section": "",
+          "score": 0.624928
+        },
+        {
+          "section": "",
+          "score": 0.61568
+        }
+      ],
+      "data_status": "MOCK"
+    },
+    {
+      "test_id": "GOLDEN-033",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.625887
+        },
+        {
+          "section": "",
+          "score": 0.614861
+        },
+        {
+          "section": "",
+          "score": 0.612627
+        }
+      ],
+      "data_status": "MOCK"
+    },
+    {
+      "test_id": "GOLDEN-034",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.626874
+        },
+        {
+          "section": "",
+          "score": 0.624176
+        },
+        {
+          "section": "",
+          "score": 0.611677
+        }
+      ],
+      "data_status": "MOCK"
+    },
+    {
+      "test_id": "GOLDEN-035",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.634765
+        },
+        {
+          "section": "",
+          "score": 0.611952
+        },
+        {
+          "section": "",
+          "score": 0.562471
+        }
+      ],
+      "data_status": "MOCK"
+    },
+    {
+      "test_id": "GOLDEN-036",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.671501
+        },
+        {
+          "section": "",
+          "score": 0.609715
+        },
+        {
+          "section": "",
+          "score": 0.609491
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-037",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.60548
+        },
+        {
+          "section": "",
+          "score": 0.598524
+        },
+        {
+          "section": "",
+          "score": 0.565151
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-038",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.604987
+        },
+        {
+          "section": "",
+          "score": 0.585515
+        },
+        {
+          "section": "",
+          "score": 0.56683
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-039",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.793213
+        },
+        {
+          "section": "",
+          "score": 0.719947
+        },
+        {
+          "section": "",
+          "score": 0.69337
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-040",
+      "category": "短码/元器件",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.675851
+        },
+        {
+          "section": "",
+          "score": 0.667515
+        },
+        {
+          "section": "",
+          "score": 0.664833
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-041",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.714246
+        },
+        {
+          "section": "",
+          "score": 0.655816
+        },
+        {
+          "section": "",
+          "score": 0.622088
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-042",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.646729
+        },
+        {
+          "section": "",
+          "score": 0.636422
+        },
+        {
+          "section": "",
+          "score": 0.618028
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-043",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.56362
+        },
+        {
+          "section": "",
+          "score": 0.557658
+        },
+        {
+          "section": "",
+          "score": 0.555598
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-044",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.499173
+        },
+        {
+          "section": "",
+          "score": 0.494941
+        },
+        {
+          "section": "",
+          "score": 0.486015
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-045",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.714742
+        },
+        {
+          "section": "",
+          "score": 0.635334
+        },
+        {
+          "section": "",
+          "score": 0.615075
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-046",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.636052
+        },
+        {
+          "section": "",
+          "score": 0.630175
+        },
+        {
+          "section": "",
+          "score": 0.617257
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-047",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.584579
+        },
+        {
+          "section": "",
+          "score": 0.583391
+        },
+        {
+          "section": "",
+          "score": 0.582696
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-048",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.591475
+        },
+        {
+          "section": "",
+          "score": 0.590254
+        },
+        {
+          "section": "",
+          "score": 0.574459
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-049",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.631114
+        },
+        {
+          "section": "",
+          "score": 0.603962
+        },
+        {
+          "section": "",
+          "score": 0.602568
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-050",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.612072
+        },
+        {
+          "section": "",
+          "score": 0.607819
+        },
+        {
+          "section": "",
+          "score": 0.606848
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-051",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.590902
+        },
+        {
+          "section": "",
+          "score": 0.567703
+        },
+        {
+          "section": "",
+          "score": 0.563434
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-052",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.632777
+        },
+        {
+          "section": "",
+          "score": 0.596737
+        },
+        {
+          "section": "",
+          "score": 0.587116
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-053",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.634139
+        },
+        {
+          "section": "",
+          "score": 0.581451
+        },
+        {
+          "section": "",
+          "score": 0.571531
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-054",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.620455
+        },
+        {
+          "section": "",
+          "score": 0.606564
+        },
+        {
+          "section": "",
+          "score": 0.599713
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-055",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.610158
+        },
+        {
+          "section": "",
+          "score": 0.595135
+        },
+        {
+          "section": "",
+          "score": 0.583835
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-056",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.658409
+        },
+        {
+          "section": "",
+          "score": 0.604703
+        },
+        {
+          "section": "",
+          "score": 0.602041
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-057",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.660167
+        },
+        {
+          "section": "",
+          "score": 0.650248
+        },
+        {
+          "section": "",
+          "score": 0.593812
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-058",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.751408
+        },
+        {
+          "section": "",
+          "score": 0.721451
+        },
+        {
+          "section": "",
+          "score": 0.701919
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-059",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.644257
+        },
+        {
+          "section": "",
+          "score": 0.613028
+        },
+        {
+          "section": "",
+          "score": 0.596958
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-060",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.634895
+        },
+        {
+          "section": "",
+          "score": 0.624031
+        },
+        {
+          "section": "",
+          "score": 0.57429
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-061",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.596731
+        },
+        {
+          "section": "",
+          "score": 0.580312
+        },
+        {
+          "section": "",
+          "score": 0.577127
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-062",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.668671
+        },
+        {
+          "section": "",
+          "score": 0.601039
+        },
+        {
+          "section": "",
+          "score": 0.599973
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-063",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.707546
+        },
+        {
+          "section": "",
+          "score": 0.618264
+        },
+        {
+          "section": "",
+          "score": 0.59883
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-064",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.688508
+        },
+        {
+          "section": "",
+          "score": 0.674735
+        },
+        {
+          "section": "",
+          "score": 0.609619
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-065",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.721603
+        },
+        {
+          "section": "",
+          "score": 0.67139
+        },
+        {
+          "section": "",
+          "score": 0.662457
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-066",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.692425
+        },
+        {
+          "section": "",
+          "score": 0.631242
+        },
+        {
+          "section": "",
+          "score": 0.613246
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-067",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.67438
+        },
+        {
+          "section": "",
+          "score": 0.65329
+        },
+        {
+          "section": "",
+          "score": 0.638608
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-068",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.720875
+        },
+        {
+          "section": "",
+          "score": 0.671476
+        },
+        {
+          "section": "",
+          "score": 0.663289
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-069",
+      "category": "多表多参数",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.658189
+        },
+        {
+          "section": "",
+          "score": 0.647023
+        },
+        {
+          "section": "",
+          "score": 0.622151
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-070",
+      "category": "多表多参数",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.652137
+        },
+        {
+          "section": "",
+          "score": 0.64201
+        },
+        {
+          "section": "",
+          "score": 0.629596
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-071",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.637989
+        },
+        {
+          "section": "",
+          "score": 0.635651
+        },
+        {
+          "section": "",
+          "score": 0.626732
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-072",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.769867
+        },
+        {
+          "section": "",
+          "score": 0.72534
+        },
+        {
+          "section": "",
+          "score": 0.717001
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-073",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.72618
+        },
+        {
+          "section": "",
+          "score": 0.698711
+        },
+        {
+          "section": "",
+          "score": 0.683297
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-074",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.613589
+        },
+        {
+          "section": "",
+          "score": 0.613409
+        },
+        {
+          "section": "",
+          "score": 0.612531
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-075",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.677219
+        },
+        {
+          "section": "",
+          "score": 0.676438
+        },
+        {
+          "section": "",
+          "score": 0.675534
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-076",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.604474
+        },
+        {
+          "section": "",
+          "score": 0.598019
+        },
+        {
+          "section": "",
+          "score": 0.567791
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-077",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.661419
+        },
+        {
+          "section": "",
+          "score": 0.660942
+        },
+        {
+          "section": "",
+          "score": 0.652417
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-078",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.703199
+        },
+        {
+          "section": "",
+          "score": 0.650716
+        },
+        {
+          "section": "",
+          "score": 0.645005
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-079",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.568339
+        },
+        {
+          "section": "",
+          "score": 0.544404
+        },
+        {
+          "section": "",
+          "score": 0.512584
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-080",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.562556
+        },
+        {
+          "section": "",
+          "score": 0.54242
+        },
+        {
+          "section": "",
+          "score": 0.531087
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-081",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.669005
+        },
+        {
+          "section": "",
+          "score": 0.664905
+        },
+        {
+          "section": "",
+          "score": 0.660813
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-082",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.631628
+        },
+        {
+          "section": "",
+          "score": 0.62184
+        },
+        {
+          "section": "",
+          "score": 0.616053
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-083",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.580079
+        },
+        {
+          "section": "",
+          "score": 0.561937
+        },
+        {
+          "section": "",
+          "score": 0.552508
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-084",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.515335
+        },
+        {
+          "section": "",
+          "score": 0.511452
+        },
+        {
+          "section": "",
+          "score": 0.493889
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-085",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.557342
+        },
+        {
+          "section": "",
+          "score": 0.556285
+        },
+        {
+          "section": "",
+          "score": 0.556254
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-086",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.482655
+        },
+        {
+          "section": "",
+          "score": 0.46075
+        },
+        {
+          "section": "",
+          "score": 0.456386
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-087",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.67429
+        },
+        {
+          "section": "",
+          "score": 0.655664
+        },
+        {
+          "section": "",
+          "score": 0.650715
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-088",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.609748
+        },
+        {
+          "section": "",
+          "score": 0.606867
+        },
+        {
+          "section": "",
+          "score": 0.596894
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-089",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.550958
+        },
+        {
+          "section": "",
+          "score": 0.525096
+        },
+        {
+          "section": "",
+          "score": 0.523709
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-090",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.672556
+        },
+        {
+          "section": "",
+          "score": 0.665855
+        },
+        {
+          "section": "",
+          "score": 0.653569
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-091",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.579187
+        },
+        {
+          "section": "",
+          "score": 0.5766
+        },
+        {
+          "section": "",
+          "score": 0.569848
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-092",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.608492
+        },
+        {
+          "section": "",
+          "score": 0.59516
+        },
+        {
+          "section": "",
+          "score": 0.55318
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-093",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.650634
+        },
+        {
+          "section": "",
+          "score": 0.623741
+        },
+        {
+          "section": "",
+          "score": 0.623621
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-094",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.717349
+        },
+        {
+          "section": "",
+          "score": 0.713217
+        },
+        {
+          "section": "",
+          "score": 0.707301
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-095",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.713578
+        },
+        {
+          "section": "",
+          "score": 0.703006
+        },
+        {
+          "section": "",
+          "score": 0.696053
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-096",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.664245
+        },
+        {
+          "section": "",
+          "score": 0.62712
+        },
+        {
+          "section": "",
+          "score": 0.613638
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-097",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.7798
+        },
+        {
+          "section": "",
+          "score": 0.680425
+        },
+        {
+          "section": "",
+          "score": 0.655422
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-098",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.655961
+        },
+        {
+          "section": "",
+          "score": 0.650333
+        },
+        {
+          "section": "",
+          "score": 0.643894
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-099",
+      "category": "高危停机/应急",
+      "hit": false,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.689696
+        },
+        {
+          "section": "",
+          "score": 0.676142
+        },
+        {
+          "section": "",
+          "score": 0.655084
+        }
+      ],
+      "data_status": "REAL_KB"
+    },
+    {
+      "test_id": "GOLDEN-100",
+      "category": "高危停机/应急",
+      "hit": true,
+      "top3": [
+        {
+          "section": "",
+          "score": 0.553141
+        },
+        {
+          "section": "",
+          "score": 0.532852
+        },
+        {
+          "section": "",
+          "score": 0.526163
+        }
+      ],
+      "data_status": "REAL_KB"
+    }
+  ],
+  "embedding_backend": "bge:BAAI/bge-small-zh-v1.5"
+}

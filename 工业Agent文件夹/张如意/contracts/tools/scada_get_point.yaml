@@ -1,0 +1,36 @@
+# 工具契约：SCADA 实时测点（只读）
+contract_version: "1.0.0"
+mcp_server_version: "1.0.0"
+name: scada_get_point
+domain: SCADA
+description: >
+  查询 SCADA 测点实时数值、时间戳与质量位。参数 xid 为测点编码（如 DP_INVERTER_01_DC_VOLT），
+  site_id 为基地。只读工具，Agent 可自主调用；不得用于写入或绕过权限。
+permissions:
+  kind: read
+  requires_approval: false
+  allowed_roles: ["technician", "supervisor", "expert", "agent"]
+input_schema:
+  type: object
+  required: ["xid"]
+  properties:
+    xid: {type: string, description: "测点编码"}
+    site_id: {type: string, enum: ["East_China", "South_China", "West_China"]}
+output_schema:
+  type: object
+  required: ["xid", "value", "timestamp", "quality", "data_status"]
+  properties:
+    xid: {type: string}
+    value: {type: number}
+    unit: {type: string}
+    timestamp: {type: string, format: date-time}
+    quality: {type: string, enum: ["GOOD", "BAD", "UNCERTAIN"]}
+    threshold: {type: string}
+    data_status: {type: string, enum: ["MOCK"]}
+errors: ["UNKNOWN_XID", "TIMEOUT", "SCADA_UNAVAILABLE"]
+constraints:
+  - "超时 5s → 重试 ≤2 → 降级返回数据不可用并降低证据等级"
+  - "MOCK 数据必须显式标注，禁止伪装真实现场采集"
+call_example:
+  arguments: {xid: "DP_INVERTER_01_TEMP"}
+  mock_result: {value: 88.0, unit: "℃", quality: "GOOD", data_status: "MOCK"}

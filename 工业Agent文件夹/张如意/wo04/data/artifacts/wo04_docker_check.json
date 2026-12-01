@@ -1,0 +1,76 @@
+{
+  "module": "wo04",
+  "generated": {
+    "written": [
+      "D:\\实训一\\工单\\1\\wo04\\docker\\docker-compose.yml",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.fastapi",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.langgraph",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.vllm",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\Dockerfile.frontend",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\healthcheck.sh",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\start.sh",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\stop.sh",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\backup.sh",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\scripts\\restore.sh",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\nginx\\nginx.conf",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\.env.example",
+      "D:\\实训一\\工单\\1\\wo04\\docker\\requirements.lock"
+    ],
+    "count": 13
+  },
+  "validation": {
+    "file": "D:\\实训一\\工单\\1\\wo04\\docker\\docker-compose.yml",
+    "exists": true,
+    "parser": "PyYAML.safe_load",
+    "yaml_valid": true,
+    "services": [
+      "chromadb",
+      "fastapi",
+      "langgraph",
+      "mysql",
+      "neo4j",
+      "nginx",
+      "redis",
+      "vllm"
+    ],
+    "service_count": 8,
+    "networks": [
+      "agent-net",
+      "biz-net",
+      "db-net"
+    ],
+    "network_count": 3,
+    "volumes": [
+      "app_logs",
+      "chromadb_data",
+      "mysql_data",
+      "neo4j_data",
+      "nginx_logs",
+      "redis_data",
+      "vllm_cache"
+    ],
+    "volume_count": 7,
+    "all_healthcheck": true,
+    "db_net_internal": true,
+    "no_latest_tag": true,
+    "secrets_not_inline": true
+  },
+  "daemon_probe": {
+    "running": false,
+    "server_version": null,
+    "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified."
+  },
+  "containers_started": false,
+  "status": "配置已生成，daemon未启动，未实测起容器",
+  "honesty_note": "Dockerfile/Compose/脚本均为静态交付，不代表容器已运行；离线部署验证未实测。",
+  "expected_services": [
+    "fastapi",
+    "langgraph",
+    "chromadb",
+    "neo4j",
+    "redis",
+    "mysql",
+    "nginx",
+    "vllm"
+  ]
+}

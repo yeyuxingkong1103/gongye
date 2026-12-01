@@ -1,0 +1,596 @@
+{
+  "module": "wo03-0",
+  "case": "港口门机主起升变频器 ERR04 综合实战案例",
+  "query": "主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员。",
+  "site_id": "East_China",
+  "data_status": "MOCK",
+  "actions": [
+    {
+      "seq": 1,
+      "key": "fault_report",
+      "name": "故障提报",
+      "owner": "wo03-0(案例设定)",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "接收港口门机主起升变频器 ERR04 一线报修原话",
+      "evidence": {
+        "query": "主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员。",
+        "case": "港口门机主起升变频器 ERR04 综合实战案例",
+        "source": "工单03-0原文§5.1(母胎设定)"
+      }
+    },
+    {
+      "seq": 2,
+      "key": "slang_rewrite",
+      "name": "黑话转写",
+      "owner": "wo03-2/slang + common.config",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "黑话“汇川变频器跳红灯报04”转写为标准术语“变频器加速运行过电流故障”，保留故障码",
+      "evidence": {
+        "slang": "汇川变频器跳红灯报04",
+        "canonical": "变频器加速运行过电流故障",
+        "code_hint": "ERR04/IGBT",
+        "fault_code_retained": "ERR04",
+        "slang_map_size": 8,
+        "source": "common/config.py::SLANG_MAP"
+      }
+    },
+    {
+      "seq": 3,
+      "key": "knowledge_retrieve",
+      "name": "知识检索",
+      "owner": "wo03-2/hybrid",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "双路召回+RRF+Rerank+图谱增强，Top-3 带来源标注",
+      "evidence": {
+        "hit3_baseline": 0.78,
+        "hit3_enhanced": 0.94,
+        "hit3_target": 0.917,
+        "dataset_size": 100,
+        "mock_count": 4,
+        "top_evidence": [
+          {
+            "source": "故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作",
+            "data_status": "HISTORICAL_CASE"
+          },
+          {
+            "source": "应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）",
+            "data_status": "HISTORICAL_CASE"
+          }
+        ],
+        "source": "wo03-2/data/artifacts/wo03-2_analysis.json"
+      }
+    },
+    {
+      "seq": 4,
+      "key": "graph_expand",
+      "name": "图谱增强",
+      "owner": "wo03-1/graph",
+      "status": "completed",
+      "data_status": "REAL_KB",
+      "summary": "设备-故障-根因-措施-备件 五元组图谱关联查询",
+      "evidence": {
+        "nodes": 163,
+        "edges": 161,
+        "five_tuple": "设备-故障-根因-措施-备件",
+        "entities": 228,
+        "err04_node_present": false,
+        "source": "wo03-1/data/artifacts/wo03-1_graph_stats.json"
+      }
+    },
+    {
+      "seq": 5,
+      "key": "scada_verify",
+      "name": "SCADA校验",
+      "owner": "common.tools",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "读取 4 个测点+1 条活跃告警，-cross 阈值校验（仿真）",
+      "evidence": {
+        "points": [
+          {
+            "xid": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "quality": "GOOD",
+            "threshold": "≤75℃",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_INVERTER_01_DC_VOLT",
+            "value": 742.0,
+            "unit": "V",
+            "quality": "GOOD",
+            "threshold": "510~580V",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_MAIN_CURRENT_A",
+            "value": 96.0,
+            "unit": "A",
+            "quality": "GOOD",
+            "threshold": "≤80A",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_INVERTER_01_FREQ",
+            "value": 50.0,
+            "unit": "Hz",
+            "quality": "GOOD",
+            "threshold": "0~50Hz",
+            "data_status": "MOCK"
+          }
+        ],
+        "alarms": [
+          {
+            "code": "ERR04",
+            "desc": "加速器过流（教学设定）",
+            "data_status": "MOCK"
+          }
+        ],
+        "source": "common/tools.py::scada_point/scada_alarms"
+      }
+    },
+    {
+      "seq": 6,
+      "key": "evidence_fusion",
+      "name": "证据融合",
+      "owner": "wo03-3/confidence",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "融合 11 条证据，按 REAL_KB/HISTORICAL_CASE/MOCK 分级",
+      "evidence": {
+        "evidence_count": 11,
+        "by_status": {
+          "HISTORICAL_CASE": 3,
+          "REAL_KB": 3,
+          "MOCK": 5
+        },
+        "formula": "0.30*retrieval + 0.20*graph + 0.30*scada + 0.20*completeness - penalty + code_bonus",
+        "source": "wo03-3/data/artifacts/wo03-3_diagnosis.json"
+      }
+    },
+    {
+      "seq": 7,
+      "key": "diagnosis",
+      "name": "诊断",
+      "owner": "wo03-3→wo03-4 诊断JSON",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "输出诊断：变频器加速运行过电流故障（ERR04）",
+      "evidence": {
+        "fault_type": "变频器加速运行过电流故障",
+        "fault_code": "ERR04",
+        "device_id": "DP-CRANE-01",
+        "root_cause": "变频器加速过流，IGBT模块老化击穿（MOCK扩展案例）",
+        "confidence_score": 0.8829,
+        "source": "wo03-4/data/artifacts/wo03-4_workorder.json::cases[ERR04]"
+      }
+    },
+    {
+      "seq": 8,
+      "key": "safety_gate",
+      "name": "安全校验",
+      "owner": "wo03-3/safety",
+      "status": "completed",
+      "data_status": "REAL_KB",
+      "summary": "维修步骤首步强制 LOTO 五步，缺失即拦截重构",
+      "evidence": {
+        "safety_ok": true,
+        "violations": [],
+        "loto_required": [
+          "停电",
+          "验电",
+          "放电",
+          "挂接地线",
+          "挂牌上锁"
+        ],
+        "loto_present": [
+          "停电",
+          "验电",
+          "放电",
+          "挂接地线",
+          "挂牌上锁"
+        ],
+        "first_step": "停电→验电→放电→挂接地线→挂牌上锁（电气安全红线第3条 LOTO 五步，MOCK 维修步骤）",
+        "first_step_is_loto": true,
+        "basis": "《电气安全红线十条》第3条",
+        "source": "wo03-3/data/artifacts/wo03-3_safety.json"
+      }
+    },
+    {
+      "seq": 9,
+      "key": "json_output",
+      "name": "JSON输出",
+      "owner": "wo03-3/schema + wo03-4/schema",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "强制六字段诊断 JSON 输出并校验",
+      "evidence": {
+        "fields": [
+          "fault_classification",
+          "confidence_score",
+          "evidence_sources",
+          "repair_steps_with_safety",
+          "required_spares",
+          "estimated_hours_and_level"
+        ],
+        "compliance_rate": 1.0,
+        "field_count": 6,
+        "schema": "wo03-4-workorder-v1",
+        "source": "wo03-4/data/artifacts/wo03-4_workorder.json::validation[0]"
+      }
+    },
+    {
+      "seq": 10,
+      "key": "erp_spares",
+      "name": "ERP备件",
+      "owner": "common.tools + wo03-4/erp",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "查 ERP（MOCK）备件 SP-INV-IGBT-03 库存与安全线",
+      "evidence": {
+        "part_no": "SP-INV-IGBT-03",
+        "local_stock": 4,
+        "safety_stock": 2,
+        "bin_location": "A-02-08",
+        "data_status": "MOCK",
+        "source": "common/tools.py::erp_inventory"
+      }
+    },
+    {
+      "seq": 11,
+      "key": "shortage_check",
+      "name": "缺件判断",
+      "owner": "wo03-4/erp",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "熔断器本地库存为 0，触发缺件预警与跨仓调拨草稿（需审批）",
+      "evidence": {
+        "part_no": "SP-INV-FUSE-01",
+        "local_stock": 0,
+        "is_shortage": true,
+        "shortage_count": 1,
+        "blocked": true,
+        "transfer_draft": {
+          "draft_id": "TR-SP-INV-FUSE-01-East_China",
+          "part_no": "SP-INV-FUSE-01",
+          "from_site": "South_China",
+          "to_site": "East_China",
+          "quantity": 2,
+          "eta_days": 1.5,
+          "status": "DRAFT",
+          "requires_approval": true,
+          "data_status": "MOCK"
+        },
+        "source": "wo03-4/data/artifacts/wo03-4_inventory.json"
+      }
+    },
+    {
+      "seq": 12,
+      "key": "dispatch",
+      "name": "派工",
+      "owner": "common.tools + wo03-4/eam",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "按资质硬过滤推荐高压作业技师（须主管确认）",
+      "evidence": {
+        "required_skill": "高压电工持证",
+        "recommended": [
+          {
+            "id": "T-001",
+            "name": "张师傅",
+            "score": 0.87
+          }
+        ],
+        "hard_filter_excluded": [
+          "T-002",
+          "T-003"
+        ],
+        "supervisor": "supervisor",
+        "source": "common/tools.py::eam_candidates"
+      }
+    },
+    {
+      "seq": 13,
+      "key": "approval",
+      "name": "审批",
+      "owner": "wo03-4/review + state_logs",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "主管审批派工 + 专家审核完工结果（全程留痕）",
+      "evidence": {
+        "workorder_id": "WO-20261201-036",
+        "approval_events": [
+          {
+            "event": "EXPERT_APPROVED",
+            "operator": "admin",
+            "changed_at": "2026-12-01T09:12:54+08:00"
+          },
+          {
+            "event": "APPROVAL_DISPATCH",
+            "operator": "supervisor",
+            "changed_at": "2026-12-01T09:12:54+08:00"
+          }
+        ],
+        "reviewer": "admin",
+        "decision": "APPROVED",
+        "reviewed_at": "2026-12-01T09:12:54+08:00",
+        "kb_eligible": true,
+        "source": "wo03-4/data/artifacts/wo03-4_state.json::state_logs"
+      }
+    },
+    {
+      "seq": 14,
+      "key": "workorder_create",
+      "name": "工单创建",
+      "owner": "wo03-4/workflow",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "生成唯一工单 WO-20261201-036（幂等键+状态机）",
+      "evidence": {
+        "workorder_id": "WO-20261201-036",
+        "id_format": [
+          "WO-20261201-036",
+          "WO-20261201-037"
+        ],
+        "retry_created": false,
+        "retry_reason": "IDEMPOTENT_HIT",
+        "states": [
+          "待创建",
+          "待审批",
+          "已派工",
+          "维修中",
+          "待审核",
+          "已关闭"
+        ],
+        "source": "wo03-4/data/artifacts/wo03-4_workorder.json::report.idempotency"
+      }
+    },
+    {
+      "seq": 15,
+      "key": "knowledge_deposit",
+      "name": "数据沉淀",
+      "owner": "wo03-4/flywheel",
+      "status": "completed",
+      "data_status": "MOCK",
+      "summary": "审核通过维修记录沉淀为知识案例（快照+版本+Commit）",
+      "evidence": {
+        "eligible_rule": "status=已关闭 AND expert_review.status=APPROVED",
+        "kb_eligible": true,
+        "version_count": 4,
+        "current_version": "v4",
+        "case_count": 3,
+        "exception_queue_size": 16,
+        "source": "wo03-4/data/artifacts/wo03-4_flywheel.json"
+      }
+    }
+  ],
+  "summary": {
+    "total_actions": 15,
+    "completed_actions": 15,
+    "chain_complete": true,
+    "by_data_status": {
+      "REAL_KB": 2,
+      "MOCK": 13,
+      "HISTORICAL_CASE": 0
+    }
+  },
+  "trace": {
+    "trace_id": "b9db1f6c531847fc",
+    "spans": [
+      {
+        "span_id": "cc802fefea58",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "01_fault_report",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-0",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "02f73449c3a7",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "02_slang_rewrite",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-2/slang",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "fc0e0db22f6c",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "03_knowledge_retrieve",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-2/hybrid",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "809da7a57033",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "04_graph_expand",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-1/graph",
+          "data_status": "REAL_KB"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "8b17aa7cabaa",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "05_scada_verify",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "common.tools",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "714b700cad1f",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "06_evidence_fusion",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-3/confidence",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "512f0ecb9bc1",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "07_diagnosis",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-3→wo03-4",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "551f57701190",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "08_safety_gate",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-3/safety",
+          "data_status": "REAL_KB"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "14438a77aa2d",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "09_json_output",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-3/schema",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "05ccdfe6e0da",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "10_erp_spares",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "common.tools/erp",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "c641e72b2760",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "11_shortage_check",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-4/erp",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "6dc43fdd2437",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "12_dispatch",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-4/eam",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "7279b4c7b9e3",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "13_approval",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-4/review",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "de3c611c2ed1",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "14_workorder_create",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-4/workflow",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      },
+      {
+        "span_id": "7eb54bdf0935",
+        "trace_id": "b9db1f6c531847fc",
+        "name": "15_knowledge_deposit",
+        "start": 1796087575.697552,
+        "status": "ok",
+        "attrs": {
+          "module": "wo03-4/flywheel",
+          "data_status": "MOCK"
+        },
+        "end": 1796087575.697552,
+        "duration_ms": 0
+      }
+    ],
+    "module": "wo03-0",
+    "case": "港口门机主起升变频器 ERR04 综合实战案例",
+    "session_id": "wo03-0-err04-e2e"
+  },
+  "trace_files_read": {
+    "wo03-3_trace_lines": 315,
+    "wo03-4_trace_lines": 120
+  },
+  "degradations": [
+    "ERR04/IGBT/汇川/88℃ 等均为母胎 MOCK 设定，教学知识库对应词计数为 0（_CONVENTIONS §4.1）",
+    "本机无真实 SCADA/ERP/EAM 服务：现场数据用 common.tools Mock 仿真，接口成功率口径=MOCK 契约",
+    "Neo4j/Milvus/Qdrant 未连接：图谱仅 MERGE Cypher/JSON 快照，向量为 hash 降级",
+    "MinerU/Qwen-VL/OCR 未真跑：教学库均为 Markdown，多模态解析按原格式降级",
+    "LLM 未调用：诊断走确定性规则加权，置信度非模型自报概率",
+    "本工单只读消费子工单产物，不调用会回写其他工单目录的函数"
+  ]
+}

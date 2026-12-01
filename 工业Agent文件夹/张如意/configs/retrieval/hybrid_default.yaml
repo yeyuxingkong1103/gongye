@@ -1,0 +1,36 @@
+# 工单03-2 混合检索超参（实验可复现：配置 + 结果同 Commit）
+# config_version 参与 Redis 缓存键：变更配置自动让旧缓存失效
+config_version: "hybrid-v1.1-20261201"
+experiment_branch: "feature/03-2-hybrid"
+embedding:
+  backend: "hash(降级)"
+  dim: 256
+  note: "本机无 bge-large-zh 权重；接口契约 1024 维，可插拔 common/embed.py"
+dense:
+  top_k: 20
+bm25:
+  top_k: 20
+  k1: 1.5
+  b: 0.75
+  exact_boost: ["err04", "err02", "km1", "qf2", "igbt", "bf"]
+fusion:
+  method: "RRF"
+  rrf_k: 60
+reranker:
+  model: "deterministic-rerank-v1"
+  timeout_s: 3
+  retries: 2
+  fallback: "RRF"
+  fallback_status: "fallback"
+graph:
+  enabled: true
+  weight: 0.15
+  max_paths: 5
+  source: "wo03-1_graph_stats.json"
+cache:
+  backend: "dict(TTL)-Redis降级"
+  ttl_s: 600
+  version_in_key: true
+injection:
+  strip_before_retrieval: true
+  forward_to: "wo05-badcase-governance"

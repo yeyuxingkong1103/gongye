@@ -1,0 +1,574 @@
+{
+  "work_order": "工单01：产业认知型",
+  "asset_inventory": {
+    "total_docs": 17,
+    "total_categories": 8,
+    "categories": {
+      "保养计划": {
+        "count": 1,
+        "files": [
+          {
+            "name": "年度保养计划.md",
+            "format": "md",
+            "size_bytes": 8070,
+            "sha256_12": "e1ab08c927c8",
+            "source": "保养计划/年度保养计划.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "制度文件": {
+        "count": 2,
+        "files": [
+          {
+            "name": "电气安全红线十条.md",
+            "format": "md",
+            "size_bytes": 2341,
+            "sha256_12": "d9df2a468969",
+            "source": "制度文件/电气安全红线十条.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "电气设备管理制度汇编.md",
+            "format": "md",
+            "size_bytes": 9602,
+            "sha256_12": "b93d9b3fac65",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "台账与票样": {
+        "count": 4,
+        "files": [
+          {
+            "name": "MTTR与MTBF月度统计示例.md",
+            "format": "md",
+            "size_bytes": 6105,
+            "sha256_12": "742edbf4e346",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "作业票与操作票票样.md",
+            "format": "md",
+            "size_bytes": 4037,
+            "sha256_12": "cc5db0339cd5",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "点检记录台账示例.md",
+            "format": "md",
+            "size_bytes": 2873,
+            "sha256_12": "2fc7a1e3174b",
+            "source": "台账与票样/点检记录台账示例.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "设备台账示例.md",
+            "format": "md",
+            "size_bytes": 3243,
+            "sha256_12": "68eab50c8e77",
+            "source": "台账与票样/设备台账示例.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "培训材料": {
+        "count": 1,
+        "files": [
+          {
+            "name": "新员工电气安全培训大纲.md",
+            "format": "md",
+            "size_bytes": 9383,
+            "sha256_12": "ee9a812a182c",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "备件管理": {
+        "count": 1,
+        "files": [
+          {
+            "name": "备件安全库存表.md",
+            "format": "md",
+            "size_bytes": 6315,
+            "sha256_12": "2439e959fd03",
+            "source": "备件管理/备件安全库存表.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "应急演练": {
+        "count": 5,
+        "files": [
+          {
+            "name": "演练复盘报告样例1-电机烧毁.md",
+            "format": "md",
+            "size_bytes": 5435,
+            "sha256_12": "7a29eded8074",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "演练复盘报告样例2-PLC掉站.md",
+            "format": "md",
+            "size_bytes": 4925,
+            "sha256_12": "81b9608c9146",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "演练复盘报告样例3-全厂失电桌面推演.md",
+            "format": "md",
+            "size_bytes": 5494,
+            "sha256_12": "212de66e5c77",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "电机烧毁应急演练方案.md",
+            "format": "md",
+            "size_bytes": 9740,
+            "sha256_12": "c6352fe1b3e8",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "电气设备应急预案.md",
+            "format": "md",
+            "size_bytes": 9328,
+            "sha256_12": "50914b2ea257",
+            "source": "应急演练/电气设备应急预案.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "故障库": {
+        "count": 1,
+        "files": [
+          {
+            "name": "50个故障案例库.md",
+            "format": "md",
+            "size_bytes": 40072,
+            "sha256_12": "150d50c855ca",
+            "source": "故障库/50个故障案例库.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "点检标准": {
+        "count": 2,
+        "files": [
+          {
+            "name": "周点检表.md",
+            "format": "md",
+            "size_bytes": 5969,
+            "sha256_12": "50a13fdfac44",
+            "source": "点检标准/周点检表.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "日点检表.md",
+            "format": "md",
+            "size_bytes": 7846,
+            "sha256_12": "d820b5a5c05a",
+            "source": "点检标准/日点检表.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      }
+    },
+    "note": "统计覆盖 data/knowledge 下 8 大业务目录 17 份业务 MD；README/resume/tools 不计入。"
+  },
+  "fault_case_stats": {
+    "total_cases": 50,
+    "groups": {
+      "电机": [
+        [
+          "01",
+          "电机启动即跳闸"
+        ],
+        [
+          "02",
+          "电机缺相运行"
+        ],
+        [
+          "03",
+          "三相电流不平衡"
+        ],
+        [
+          "04",
+          "电机轴承温度过高"
+        ],
+        [
+          "05",
+          "电机振动超标"
+        ],
+        [
+          "06",
+          "绕组绝缘电阻偏低"
+        ],
+        [
+          "07",
+          "星三角启动切换瞬间跳闸"
+        ],
+        [
+          "08",
+          "变频电机轴承频繁损坏（电蚀）"
+        ],
+        [
+          "09",
+          "电机接线盒端子烧黑"
+        ],
+        [
+          "10",
+          "绕线式电机集电环冒火花"
+        ]
+      ],
+      "PLC": [
+        [
+          "11",
+          "CPU 报 SF/ERR 红灯停机"
+        ],
+        [
+          "12",
+          "PLC 数字量输出点不动作"
+        ],
+        [
+          "13",
+          "PLC 数字量输入信号丢失"
+        ],
+        [
+          "14",
+          "PLC 掉电后数据丢失"
+        ],
+        [
+          "15",
+          "模拟量输入漂移跳变"
+        ],
+        [
+          "16",
+          "PLC 扫描周期过长"
+        ],
+        [
+          "17",
+          "扩展模块无法识别"
+        ],
+        [
+          "18",
+          "输出公共端熔丝熔断整排失效"
+        ],
+        [
+          "19",
+          "PLC 柜高温频繁重启"
+        ],
+        [
+          "20",
+          "变频器运行时 PLC 输入误动作"
+        ]
+      ],
+      "伺服": [
+        [
+          "21",
+          "伺服使能即报过流"
+        ],
+        [
+          "22",
+          "减速时直流母线过压"
+        ],
+        [
+          "23",
+          "伺服报欠压"
+        ],
+        [
+          "24",
+          "伺服过载/过热"
+        ],
+        [
+          "25",
+          "编码器报警"
+        ],
+        [
+          "26",
+          "伺服飞车"
+        ],
+        [
+          "27",
+          "定位精度超差"
+        ],
+        [
+          "28",
+          "伺服低速抖动异响"
+        ],
+        [
+          "29",
+          "再生电阻过热烧毁"
+        ],
+        [
+          "30",
+          "使能即报过载且电机不转"
+        ]
+      ],
+      "通讯": [
+        [
+          "31",
+          "PROFIBUS 从站周期性掉站"
+        ],
+        [
+          "32",
+          "PROFINET 通讯中断"
+        ],
+        [
+          "33",
+          "Modbus RTU 通讯超时"
+        ],
+        [
+          "34",
+          "上位机与 PLC 以太网丢包"
+        ],
+        [
+          "35",
+          "总线传输模拟量偶发跳满量程"
+        ],
+        [
+          "36",
+          "核心交换机故障整网瘫痪"
+        ],
+        [
+          "37",
+          "光纤链路告警时通时断"
+        ],
+        [
+          "38",
+          "RS485 中继器损坏远端失联"
+        ],
+        [
+          "39",
+          "网络广播风暴致采集中断"
+        ],
+        [
+          "40",
+          "新增远程 IO 站无法组态"
+        ]
+      ],
+      "传感器": [
+        [
+          "41",
+          "接近开关误动作"
+        ],
+        [
+          "42",
+          "光电开关漏检"
+        ],
+        [
+          "43",
+          "增量编码器丢脉冲"
+        ],
+        [
+          "44",
+          "绝对值编码器数据跳变"
+        ],
+        [
+          "45",
+          "温度显示异常"
+        ],
+        [
+          "46",
+          "压力变送器零点漂移"
+        ],
+        [
+          "47",
+          "液位开关误报水泵频繁启停"
+        ],
+        [
+          "48",
+          "安全光幕误触发停机"
+        ],
+        [
+          "49",
+          "称重传感器读数漂移"
+        ],
+        [
+          "50",
+          "限位开关不复位"
+        ]
+      ]
+    },
+    "five_section_counts": {
+      "现象": 58,
+      "排查步骤": 51,
+      "根本原因": 51,
+      "处理方案": 51,
+      "预防措施": 53
+    },
+    "err_codes_present": {
+      "ERR04": 0,
+      "ERR02": 0,
+      "ERR05": 0,
+      "KM1": 0,
+      "QF2": 0,
+      "IGBT": 0,
+      "汇川": 0
+    },
+    "data_status": "REAL_KB",
+    "honesty_note": "教学知识库无 ERR04/汇川/IGBT 等母胎代码；母胎案例14为教学外的扩展设定，不得声称来源于此文件。"
+  },
+  "roi_baseline": {
+    "metrics": [
+      {
+        "name": "平均故障诊断时长",
+        "baseline": "人工15~30分钟(母胎设定)",
+        "target": "≤3分钟",
+        "status": "MOCK"
+      },
+      {
+        "name": "Top-3检索准确率",
+        "baseline": "78.0%±2.0%(工单02实测)",
+        "target": "≥91.7%(工单03-2)",
+        "status": "MEASURED"
+      },
+      {
+        "name": "单次停机成本",
+        "baseline": "15000~30000元/小时(母胎设定)",
+        "target": "下降30%",
+        "status": "MOCK"
+      },
+      {
+        "name": "一线自助解决率",
+        "baseline": "母胎未给",
+        "target": "≥60%",
+        "status": "MOCK"
+      },
+      {
+        "name": "备件一次到位率",
+        "baseline": "27项备件台账(真实)",
+        "target": "≥85%",
+        "status": "PARTIAL"
+      },
+      {
+        "name": "知识沉淀回流率",
+        "baseline": "0(当前无回流)",
+        "target": "≥70%审核通过工单回流",
+        "status": "MOCK"
+      }
+    ],
+    "data_scale": {
+      "teaching_docs": 17,
+      "teaching_cases": 50,
+      "mother_corpus": "约12000份(母胎设定，非教学数据)",
+      "mother_devices": "约3.2万台(母胎设定)",
+      "mother_techs": "约1400人(母胎设定)"
+    }
+  },
+  "role_pain_points": [
+    {
+      "role": "一线维修技师",
+      "pain": "故障码/黑话记不全，翻手册慢；带电误操作风险高",
+      "need": "短码精确检索 + 强制LOTO步骤 + 拍照/语音提报",
+      "kpi": "诊断时长、一次修好率"
+    },
+    {
+      "role": "设备主管",
+      "pain": "派工靠经验，备件库存不透明，跨仓调拨滞后",
+      "need": "技能资质匹配派工 + ERP库存联动 + 状态追踪",
+      "kpi": "MTTR、备件到位率"
+    },
+    {
+      "role": "电气专家",
+      "pain": "被重复电话咨询打断，经验难沉淀",
+      "need": "低置信度才转人工 + 审核回填 + 知识飞轮",
+      "kpi": "审核工单数、案例沉淀数"
+    },
+    {
+      "role": "运维管理员",
+      "pain": "系统上线后质量无监控，出错难定位",
+      "need": "全链路Trace + Badcase治理 + 质量门禁",
+      "kpi": "安全拦截率、P95时延"
+    }
+  ],
+  "interfaces": {
+    "SCADA": {
+      "auth": "HTTP Basic / Session Cookie，POST /api/login（本机因无Java未实测，标MOCK）",
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/api/point_value/getValue/{xid}",
+          "fields": [
+            "value",
+            "timestamp",
+            "quality"
+          ],
+          "use": "过欠压交叉校验→置信度拉升"
+        },
+        {
+          "method": "GET",
+          "path": "/api/events/search?acknowledged=false&alarmLevel={level}",
+          "fields": [
+            "code",
+            "desc",
+            "alarmLevel"
+          ],
+          "use": "活跃告警→黑话转写+图谱锚定"
+        }
+      ],
+      "status": "MOCK(契约定义，未真实部署)"
+    },
+    "ERP": {
+      "in": [
+        "part_no",
+        "site_id"
+      ],
+      "out": [
+        "local_stock",
+        "safety_stock",
+        "is_shortage",
+        "bin_location",
+        "cross_warehouse"
+      ],
+      "redline": "local_stock<=0 且 is_shortage=true → 工单标记备件缺失预警 + 生成跨仓调拨草稿",
+      "status": "MOCK"
+    },
+    "EAM": {
+      "endpoint": "POST /api/eam/v1/workorder/create_and_dispatch",
+      "six_elements": [
+        "fault_classification",
+        "confidence_score",
+        "evidence_sources",
+        "repair_steps_with_safety",
+        "required_spares",
+        "estimated_hours_and_level"
+      ],
+      "route_rule": "confidence<0.75 转人工专家审核；>=0.75 自动派工",
+      "status": "MOCK"
+    }
+  },
+  "blackhole_dict": [
+    {
+      "slang": "汇川变频器跳红灯报04",
+      "term": "变频器加速运行过电流故障",
+      "code": "ERR04/IGBT"
+    },
+    {
+      "slang": "接触器打火吸不上",
+      "term": "交流接触器主触头烧蚀/线圈欠压",
+      "code": "KM1/辅助触点"
+    },
+    {
+      "slang": "电机哼哼不转且发烫",
+      "term": "三相异步电动机缺相运行",
+      "code": "缺相/热继电器"
+    },
+    {
+      "slang": "PLC从站红灯闪烁掉线",
+      "term": "PROFINET现场总线通信中断",
+      "code": "BF红灯/屏蔽层接触"
+    }
+  ],
+  "diagrams": {
+    "business_swimlane": "```mermaid\nflowchart LR\n  subgraph 技师\n    A[故障提报<br/>文字/语音/拍照] --> B[黑话转写]\n  end\n  subgraph Agent\n    B --> C[增强RAG检索]\n    C --> D[SCADA实时校验]\n    D --> E[多源证据融合]\n    E --> F{置信度≥0.75?}\n    F -- 否 --> G[人工专家审核]\n    F -- 是 --> H[LOTO安全校验]\n    H --> I[结构化诊断JSON]\n  end\n  subgraph 业务系统\n    I --> J[ERP备件核验]\n    J --> K[EAM智能派工]\n    K --> L[技师完工回填]\n    L --> M[专家复核]\n    M --> N[脱敏沉淀知识库]\n    N -.数据飞轮.-> C\n  end\n```",
+    "agent_arch": "```mermaid\nflowchart TB\n  IN[多模态输入层<br/>文本/语音/图像] --> SL[黑话转写层]\n  SL --> KB[解析与混合检索层<br/>锚点分块+向量+BM25+图谱]\n  KB --> TL[工具调用层<br/>Scada-LTS / ERP / EAM]\n  TL --> RS[推理与安全层<br/>LangGraph+置信度+LOTO校验]\n  RS --> OUT[结构化JSON工单+数据飞轮]\n```"
+  }
+}

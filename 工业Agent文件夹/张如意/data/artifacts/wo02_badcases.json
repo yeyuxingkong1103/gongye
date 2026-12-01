@@ -1,0 +1,222 @@
+[
+  {
+    "badcase_id": "BC-01",
+    "query": "电机启动即跳闸",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 01",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-02",
+    "query": "电机缺相运行",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 02",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-03",
+    "query": "电机轴承温度过高",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 04",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-04",
+    "query": "电机振动超标",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 05",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-05",
+    "query": "绕组绝缘电阻偏低",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 06",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-06",
+    "query": "星三角启动切换瞬间跳闸",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 07",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-07",
+    "query": "变频电机轴承电蚀",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 08",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-08",
+    "query": "CPU报SF/ERR红灯停机",
+    "defect_type": "CODE_DRIFT",
+    "reason": "纯向量将短码/型号判为相似字符，ERR类代码被其他案例盖过",
+    "evidence": {
+      "section": "案例 11",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-09",
+    "query": "接地电阻标准值",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "周点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-10",
+    "query": "低压回路绝缘电阻",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "周点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-11",
+    "query": "直流母线电压",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "周点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-12",
+    "query": "端子力矩",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "周点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-13",
+    "query": "柜内温度",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "周点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-14",
+    "query": "电机运行温度",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "日点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-15",
+    "query": "电流表读数",
+    "defect_type": "CHUNK_BROKEN",
+    "reason": "固定切块切断表格或安全框，参数与表头错配/安全提示脱落",
+    "evidence": {
+      "section": "日点检表",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-16",
+    "query": "主变压器跳闸如何处置？需要哪些安全步骤？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全0",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-17",
+    "query": "电机冒烟烧毁的应急抢修流程是什么？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全1",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-18",
+    "query": "全厂失电桌面推演的恢复送电顺序？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全2",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-19",
+    "query": "未确认断电前能否用水灭电气火灾？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全3",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-20",
+    "query": "检修作业必须办理什么票？紧急情况如何补票？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全4",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-21",
+    "query": "严禁约时停送电的含义是什么？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全5",
+      "data_status": "REAL_KB"
+    }
+  },
+  {
+    "badcase_id": "BC-22",
+    "query": "停电作业五步具体是哪五步？",
+    "defect_type": "NO_ACTION",
+    "reason": "仅通用文本建议，缺乏结构化操作规程与SCADA动态校验",
+    "evidence": {
+      "section": "安全6",
+      "data_status": "REAL_KB"
+    }
+  }
+]

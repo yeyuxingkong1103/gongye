@@ -1,0 +1,8 @@
+FROM python:3.12-slim
+ENV PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY docker/requirements.lock /app/requirements.lock
+RUN pip install --no-cache-dir -r requirements.lock
+COPY delivery /app/delivery
+EXPOSE 8100
+CMD ["uvicorn", "delivery.wo04.src.langgraph_service:app", "--host", "0.0.0.0", "--port", "8100"]

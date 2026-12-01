@@ -1,0 +1,682 @@
+{
+  "name": "工业黑话与规范术语映射词典",
+  "version": "V1.0",
+  "count": 56,
+  "bidirectional_check": {
+    "rule": "每个 canonical_term 至少可反查 1 条黑话；同一黑话不得映射到两个不同故障码",
+    "canonical_terms": 54,
+    "all_terms_reversible": true
+  },
+  "entries": [
+    {
+      "entry_id": "SLANG-001",
+      "slang": "汇川变频器跳红灯报04",
+      "canonical_term": "变频器加速运行过电流故障",
+      "fault_code_or_component": "ERR04 / IGBT模块",
+      "source": "母胎产品设定（验收示例）",
+      "data_status": "MOCK",
+      "reverse_key": "变频器加速运行过电流故障"
+    },
+    {
+      "entry_id": "SLANG-002",
+      "slang": "跳红灯报04",
+      "canonical_term": "变频器加速运行过电流故障",
+      "fault_code_or_component": "ERR04 / IGBT模块",
+      "source": "母胎产品设定（验收示例）",
+      "data_status": "MOCK",
+      "reverse_key": "变频器加速运行过电流故障"
+    },
+    {
+      "entry_id": "SLANG-003",
+      "slang": "接触器打火吸不上",
+      "canonical_term": "交流接触器主触头烧蚀/线圈欠压",
+      "fault_code_or_component": "KM1 / 辅助触点",
+      "source": "母胎产品设定（验收示例）",
+      "data_status": "MOCK",
+      "reverse_key": "交流接触器主触头烧蚀/线圈欠压"
+    },
+    {
+      "entry_id": "SLANG-004",
+      "slang": "电机哼哼不转且发烫",
+      "canonical_term": "三相异步电动机缺相运行",
+      "fault_code_or_component": "缺相 / 热继电器FR",
+      "source": "50个故障案例库.md#案例02",
+      "data_status": "REAL_KB",
+      "reverse_key": "三相异步电动机缺相运行"
+    },
+    {
+      "entry_id": "SLANG-005",
+      "slang": "PLC从站红灯闪烁掉线",
+      "canonical_term": "PROFINET 现场总线通信中断",
+      "fault_code_or_component": "BF红灯 / 屏蔽层接触",
+      "source": "50个故障案例库.md#案例32",
+      "data_status": "REAL_KB",
+      "reverse_key": "profinet 现场总线通信中断"
+    },
+    {
+      "entry_id": "SLANG-006",
+      "slang": "一合闸就跳",
+      "canonical_term": "电机启动即跳闸（起动回路短路或保护整定不当）",
+      "fault_code_or_component": "QF / FR",
+      "source": "50个故障案例库.md#案例01",
+      "data_status": "REAL_KB",
+      "reverse_key": "电机启动即跳闸（起动回路短路或保护整定不当）"
+    },
+    {
+      "entry_id": "SLANG-007",
+      "slang": "电机缺一相",
+      "canonical_term": "三相异步电动机缺相运行",
+      "fault_code_or_component": "FR / 熔断器FU",
+      "source": "50个故障案例库.md#案例02",
+      "data_status": "REAL_KB",
+      "reverse_key": "三相异步电动机缺相运行"
+    },
+    {
+      "entry_id": "SLANG-008",
+      "slang": "三相电流不一样",
+      "canonical_term": "三相电流不平衡",
+      "fault_code_or_component": "电流互感器 / 绕组",
+      "source": "50个故障案例库.md#案例03",
+      "data_status": "REAL_KB",
+      "reverse_key": "三相电流不平衡"
+    },
+    {
+      "entry_id": "SLANG-009",
+      "slang": "轴承烫手",
+      "canonical_term": "电机轴承温度过高",
+      "fault_code_or_component": "轴承 / 润滑脂",
+      "source": "50个故障案例库.md#案例04",
+      "data_status": "REAL_KB",
+      "reverse_key": "电机轴承温度过高"
+    },
+    {
+      "entry_id": "SLANG-010",
+      "slang": "电机抖得厉害",
+      "canonical_term": "电机振动超标",
+      "fault_code_or_component": "地脚螺栓 / 联轴器",
+      "source": "50个故障案例库.md#案例05",
+      "data_status": "REAL_KB",
+      "reverse_key": "电机振动超标"
+    },
+    {
+      "entry_id": "SLANG-011",
+      "slang": "摇表打不上去",
+      "canonical_term": "绕组绝缘电阻偏低",
+      "fault_code_or_component": "兆欧表 / 绕组",
+      "source": "50个故障案例库.md#案例06",
+      "data_status": "REAL_KB",
+      "reverse_key": "绕组绝缘电阻偏低"
+    },
+    {
+      "entry_id": "SLANG-012",
+      "slang": "星三角切换炸响",
+      "canonical_term": "星三角启动切换瞬间跳闸",
+      "fault_code_or_component": "KM / Y-Δ 切换",
+      "source": "50个故障案例库.md#案例07",
+      "data_status": "REAL_KB",
+      "reverse_key": "星三角启动切换瞬间跳闸"
+    },
+    {
+      "entry_id": "SLANG-013",
+      "slang": "变频电机轴承老是坏",
+      "canonical_term": "变频电机轴承电蚀",
+      "fault_code_or_component": "轴电流 / 接地碳刷",
+      "source": "50个故障案例库.md#案例08",
+      "data_status": "REAL_KB",
+      "reverse_key": "变频电机轴承电蚀"
+    },
+    {
+      "entry_id": "SLANG-014",
+      "slang": "接线盒烧黑",
+      "canonical_term": "电机接线盒端子烧黑",
+      "fault_code_or_component": "接线端子 / 铜排",
+      "source": "50个故障案例库.md#案例09",
+      "data_status": "REAL_KB",
+      "reverse_key": "电机接线盒端子烧黑"
+    },
+    {
+      "entry_id": "SLANG-015",
+      "slang": "集电环冒火",
+      "canonical_term": "绕线式电机集电环冒火花",
+      "fault_code_or_component": "碳刷 / 集电环",
+      "source": "50个故障案例库.md#案例10",
+      "data_status": "REAL_KB",
+      "reverse_key": "绕线式电机集电环冒火花"
+    },
+    {
+      "entry_id": "SLANG-016",
+      "slang": "PLC亮SF红灯",
+      "canonical_term": "CPU 报 SF/ERR 红灯停机",
+      "fault_code_or_component": "CPU / 背板总线",
+      "source": "50个故障案例库.md#案例11",
+      "data_status": "REAL_KB",
+      "reverse_key": "cpu 报 sf/err 红灯停机"
+    },
+    {
+      "entry_id": "SLANG-017",
+      "slang": "PLC输出没反应",
+      "canonical_term": "PLC 数字量输出点不动作",
+      "fault_code_or_component": "DO 模块 / 中间继电器",
+      "source": "50个故障案例库.md#案例12",
+      "data_status": "REAL_KB",
+      "reverse_key": "plc 数字量输出点不动作"
+    },
+    {
+      "entry_id": "SLANG-018",
+      "slang": "PLC输入信号丢了",
+      "canonical_term": "PLC 数字量输入信号丢失",
+      "fault_code_or_component": "DI 模块 / 端子",
+      "source": "50个故障案例库.md#案例13",
+      "data_status": "REAL_KB",
+      "reverse_key": "plc 数字量输入信号丢失"
+    },
+    {
+      "entry_id": "SLANG-019",
+      "slang": "停电后程序没了",
+      "canonical_term": "PLC 掉电后数据丢失",
+      "fault_code_or_component": "电池 / 存储卡",
+      "source": "50个故障案例库.md#案例14",
+      "data_status": "REAL_KB",
+      "reverse_key": "plc 掉电后数据丢失"
+    },
+    {
+      "entry_id": "SLANG-020",
+      "slang": "模拟量乱跳",
+      "canonical_term": "模拟量输入漂移跳变",
+      "fault_code_or_component": "AI 模块 / 屏蔽",
+      "source": "50个故障案例库.md#案例15",
+      "data_status": "REAL_KB",
+      "reverse_key": "模拟量输入漂移跳变"
+    },
+    {
+      "entry_id": "SLANG-021",
+      "slang": "PLC扫描慢",
+      "canonical_term": "PLC 扫描周期过长",
+      "fault_code_or_component": "CPU / 用户程序",
+      "source": "50个故障案例库.md#案例16",
+      "data_status": "REAL_KB",
+      "reverse_key": "plc 扫描周期过长"
+    },
+    {
+      "entry_id": "SLANG-022",
+      "slang": "扩展模块认不到",
+      "canonical_term": "扩展模块无法识别",
+      "fault_code_or_component": "背板 / 地址分配",
+      "source": "50个故障案例库.md#案例17",
+      "data_status": "REAL_KB",
+      "reverse_key": "扩展模块无法识别"
+    },
+    {
+      "entry_id": "SLANG-023",
+      "slang": "输出整排没电",
+      "canonical_term": "输出公共端熔丝熔断",
+      "fault_code_or_component": "公共端熔丝",
+      "source": "50个故障案例库.md#案例18",
+      "data_status": "REAL_KB",
+      "reverse_key": "输出公共端熔丝熔断"
+    },
+    {
+      "entry_id": "SLANG-024",
+      "slang": "PLC柜太热老重启",
+      "canonical_term": "PLC 柜高温频繁重启",
+      "fault_code_or_component": "风扇 / 滤网",
+      "source": "50个故障案例库.md#案例19",
+      "data_status": "REAL_KB",
+      "reverse_key": "plc 柜高温频繁重启"
+    },
+    {
+      "entry_id": "SLANG-025",
+      "slang": "变频器一跑PLC就乱",
+      "canonical_term": "变频器干扰导致 PLC 输入误动作",
+      "fault_code_or_component": "屏蔽 / 接地",
+      "source": "50个故障案例库.md#案例20",
+      "data_status": "REAL_KB",
+      "reverse_key": "变频器干扰导致 plc 输入误动作"
+    },
+    {
+      "entry_id": "SLANG-026",
+      "slang": "伺服一使能就过流",
+      "canonical_term": "伺服使能即报过流",
+      "fault_code_or_component": "伺服驱动器 / 动力线",
+      "source": "50个故障案例库.md#案例21",
+      "data_status": "REAL_KB",
+      "reverse_key": "伺服使能即报过流"
+    },
+    {
+      "entry_id": "SLANG-027",
+      "slang": "停车时母线电压高",
+      "canonical_term": "减速时直流母线过压",
+      "fault_code_or_component": "制动单元 / 母线电容",
+      "source": "50个故障案例库.md#案例22",
+      "data_status": "REAL_KB",
+      "reverse_key": "减速时直流母线过压"
+    },
+    {
+      "entry_id": "SLANG-028",
+      "slang": "伺服报欠压",
+      "canonical_term": "伺服报欠压故障",
+      "fault_code_or_component": "整流 / 进线电源",
+      "source": "50个故障案例库.md#案例23",
+      "data_status": "REAL_KB",
+      "reverse_key": "伺服报欠压故障"
+    },
+    {
+      "entry_id": "SLANG-029",
+      "slang": "伺服烫且过载",
+      "canonical_term": "伺服过载/过热",
+      "fault_code_or_component": "伺服电机 / 负载",
+      "source": "50个故障案例库.md#案例24",
+      "data_status": "REAL_KB",
+      "reverse_key": "伺服过载/过热"
+    },
+    {
+      "entry_id": "SLANG-030",
+      "slang": "编码器报警",
+      "canonical_term": "编码器报警",
+      "fault_code_or_component": "编码器 / 电缆",
+      "source": "50个故障案例库.md#案例25",
+      "data_status": "REAL_KB",
+      "reverse_key": "编码器报警"
+    },
+    {
+      "entry_id": "SLANG-031",
+      "slang": "伺服飞车",
+      "canonical_term": "伺服飞车",
+      "fault_code_or_component": "编码器反馈 / 控制模式",
+      "source": "50个故障案例库.md#案例26",
+      "data_status": "REAL_KB",
+      "reverse_key": "伺服飞车"
+    },
+    {
+      "entry_id": "SLANG-032",
+      "slang": "定位不准",
+      "canonical_term": "定位精度超差",
+      "fault_code_or_component": "丝杠 / 编码器",
+      "source": "50个故障案例库.md#案例27",
+      "data_status": "REAL_KB",
+      "reverse_key": "定位精度超差"
+    },
+    {
+      "entry_id": "SLANG-033",
+      "slang": "伺服低速抖",
+      "canonical_term": "伺服低速抖动异响",
+      "fault_code_or_component": "刚性 / 增益参数",
+      "source": "50个故障案例库.md#案例28",
+      "data_status": "REAL_KB",
+      "reverse_key": "伺服低速抖动异响"
+    },
+    {
+      "entry_id": "SLANG-034",
+      "slang": "刹车电阻烧了",
+      "canonical_term": "再生电阻过热烧毁",
+      "fault_code_or_component": "再生电阻 / 制动单元",
+      "source": "50个故障案例库.md#案例29",
+      "data_status": "REAL_KB",
+      "reverse_key": "再生电阻过热烧毁"
+    },
+    {
+      "entry_id": "SLANG-035",
+      "slang": "一使能就过载还不转",
+      "canonical_term": "使能即报过载且电机不转",
+      "fault_code_or_component": "抱闸 / 相序",
+      "source": "50个故障案例库.md#案例30",
+      "data_status": "REAL_KB",
+      "reverse_key": "使能即报过载且电机不转"
+    },
+    {
+      "entry_id": "SLANG-036",
+      "slang": "从站老掉",
+      "canonical_term": "PROFIBUS 从站周期性掉站",
+      "fault_code_or_component": "DP 头 / 终端电阻",
+      "source": "50个故障案例库.md#案例31",
+      "data_status": "REAL_KB",
+      "reverse_key": "profibus 从站周期性掉站"
+    },
+    {
+      "entry_id": "SLANG-037",
+      "slang": "通讯时好时坏",
+      "canonical_term": "Modbus RTU 通讯超时",
+      "fault_code_or_component": "RS485 / 终端电阻",
+      "source": "50个故障案例库.md#案例33",
+      "data_status": "REAL_KB",
+      "reverse_key": "modbus rtu 通讯超时"
+    },
+    {
+      "entry_id": "SLANG-038",
+      "slang": "网线丢了包",
+      "canonical_term": "上位机与 PLC 以太网丢包",
+      "fault_code_or_component": "交换机 / 网线",
+      "source": "50个故障案例库.md#案例34",
+      "data_status": "REAL_KB",
+      "reverse_key": "上位机与 plc 以太网丢包"
+    },
+    {
+      "entry_id": "SLANG-039",
+      "slang": "交换机坏了全网瘫",
+      "canonical_term": "核心交换机故障整网瘫痪",
+      "fault_code_or_component": "核心交换机 / 环网",
+      "source": "50个故障案例库.md#案例36",
+      "data_status": "REAL_KB",
+      "reverse_key": "核心交换机故障整网瘫痪"
+    },
+    {
+      "entry_id": "SLANG-040",
+      "slang": "光纤一闪一闪断",
+      "canonical_term": "光纤链路告警时通时断",
+      "fault_code_or_component": "光模块 / 尾纤",
+      "source": "50个故障案例库.md#案例37",
+      "data_status": "REAL_KB",
+      "reverse_key": "光纤链路告警时通时断"
+    },
+    {
+      "entry_id": "SLANG-041",
+      "slang": "远端设备失联",
+      "canonical_term": "RS485 中继器损坏远端失联",
+      "fault_code_or_component": "中继器 / RS485",
+      "source": "50个故障案例库.md#案例38",
+      "data_status": "REAL_KB",
+      "reverse_key": "rs485 中继器损坏远端失联"
+    },
+    {
+      "entry_id": "SLANG-042",
+      "slang": "网络风暴",
+      "canonical_term": "网络广播风暴致采集中断",
+      "fault_code_or_component": "交换机 / VLAN",
+      "source": "50个故障案例库.md#案例39",
+      "data_status": "REAL_KB",
+      "reverse_key": "网络广播风暴致采集中断"
+    },
+    {
+      "entry_id": "SLANG-043",
+      "slang": "新IO站组不上",
+      "canonical_term": "新增远程 IO 站无法组态",
+      "fault_code_or_component": "GSD 文件 / 站地址",
+      "source": "50个故障案例库.md#案例40",
+      "data_status": "REAL_KB",
+      "reverse_key": "新增远程 io 站无法组态"
+    },
+    {
+      "entry_id": "SLANG-044",
+      "slang": "接近开关乱跳",
+      "canonical_term": "接近开关误动作",
+      "fault_code_or_component": "传感器 / 干扰源",
+      "source": "50个故障案例库.md#案例41",
+      "data_status": "REAL_KB",
+      "reverse_key": "接近开关误动作"
+    },
+    {
+      "entry_id": "SLANG-045",
+      "slang": "光电开关漏检",
+      "canonical_term": "光电开关漏检",
+      "fault_code_or_component": "光电开关 / 反光板",
+      "source": "50个故障案例库.md#案例42",
+      "data_status": "REAL_KB",
+      "reverse_key": "光电开关漏检"
+    },
+    {
+      "entry_id": "SLANG-046",
+      "slang": "编码器丢脉冲",
+      "canonical_term": "增量编码器丢脉冲",
+      "fault_code_or_component": "编码器 / 屏蔽接地",
+      "source": "50个故障案例库.md#案例43",
+      "data_status": "REAL_KB",
+      "reverse_key": "增量编码器丢脉冲"
+    },
+    {
+      "entry_id": "SLANG-047",
+      "slang": "温度显示乱",
+      "canonical_term": "温度显示异常",
+      "fault_code_or_component": "热电阻 / 变送器",
+      "source": "50个故障案例库.md#案例45",
+      "data_status": "REAL_KB",
+      "reverse_key": "温度显示异常"
+    },
+    {
+      "entry_id": "SLANG-048",
+      "slang": "压力表一直飘",
+      "canonical_term": "压力变送器零点漂移",
+      "fault_code_or_component": "变送器 / 零点标定",
+      "source": "50个故障案例库.md#案例46",
+      "data_status": "REAL_KB",
+      "reverse_key": "压力变送器零点漂移"
+    },
+    {
+      "entry_id": "SLANG-049",
+      "slang": "液位开关乱报",
+      "canonical_term": "液位开关误报导致水泵频繁启停",
+      "fault_code_or_component": "浮球 / 液位开关",
+      "source": "50个故障案例库.md#案例47",
+      "data_status": "REAL_KB",
+      "reverse_key": "液位开关误报导致水泵频繁启停"
+    },
+    {
+      "entry_id": "SLANG-050",
+      "slang": "安全光幕老停",
+      "canonical_term": "安全光幕误触发停机",
+      "fault_code_or_component": "安全光幕 / 对光",
+      "source": "50个故障案例库.md#案例48",
+      "data_status": "REAL_KB",
+      "reverse_key": "安全光幕误触发停机"
+    },
+    {
+      "entry_id": "SLANG-051",
+      "slang": "称重不准",
+      "canonical_term": "称重传感器读数漂移",
+      "fault_code_or_component": "称重传感器 / 标定",
+      "source": "50个故障案例库.md#案例49",
+      "data_status": "REAL_KB",
+      "reverse_key": "称重传感器读数漂移"
+    },
+    {
+      "entry_id": "SLANG-052",
+      "slang": "限位开关不复位",
+      "canonical_term": "限位开关不复位",
+      "fault_code_or_component": "限位开关 / 机械卡涩",
+      "source": "50个故障案例库.md#案例50",
+      "data_status": "REAL_KB",
+      "reverse_key": "限位开关不复位"
+    },
+    {
+      "entry_id": "SLANG-053",
+      "slang": "母线电压高",
+      "canonical_term": "直流母线过压/欠压",
+      "fault_code_or_component": "DC_LINK / 母线电压检测",
+      "source": "点检标准/周点检表.md",
+      "data_status": "REAL_KB",
+      "reverse_key": "直流母线过压/欠压"
+    },
+    {
+      "entry_id": "SLANG-054",
+      "slang": "熔断器烧了",
+      "canonical_term": "快速熔断器熔断",
+      "fault_code_or_component": "FU / 快速熔断器",
+      "source": "备件管理/备件安全库存表.md",
+      "data_status": "REAL_KB",
+      "reverse_key": "快速熔断器熔断"
+    },
+    {
+      "entry_id": "SLANG-055",
+      "slang": "热继电器跳了",
+      "canonical_term": "热过载继电器动作",
+      "fault_code_or_component": "FR / 热继电器",
+      "source": "点检标准/周点检表.md",
+      "data_status": "REAL_KB",
+      "reverse_key": "热过载继电器动作"
+    },
+    {
+      "entry_id": "SLANG-056",
+      "slang": "空开跳了",
+      "canonical_term": "低压断路器跳闸",
+      "fault_code_or_component": "QF / 断路器",
+      "source": "台账与票样/作业票与操作票票样.md",
+      "data_status": "REAL_KB",
+      "reverse_key": "低压断路器跳闸"
+    }
+  ],
+  "reverse_index": {
+    "变频器加速运行过电流故障": [
+      "汇川变频器跳红灯报04",
+      "跳红灯报04"
+    ],
+    "交流接触器主触头烧蚀/线圈欠压": [
+      "接触器打火吸不上"
+    ],
+    "三相异步电动机缺相运行": [
+      "电机哼哼不转且发烫",
+      "电机缺一相"
+    ],
+    "PROFINET 现场总线通信中断": [
+      "PLC从站红灯闪烁掉线"
+    ],
+    "电机启动即跳闸（起动回路短路或保护整定不当）": [
+      "一合闸就跳"
+    ],
+    "三相电流不平衡": [
+      "三相电流不一样"
+    ],
+    "电机轴承温度过高": [
+      "轴承烫手"
+    ],
+    "电机振动超标": [
+      "电机抖得厉害"
+    ],
+    "绕组绝缘电阻偏低": [
+      "摇表打不上去"
+    ],
+    "星三角启动切换瞬间跳闸": [
+      "星三角切换炸响"
+    ],
+    "变频电机轴承电蚀": [
+      "变频电机轴承老是坏"
+    ],
+    "电机接线盒端子烧黑": [
+      "接线盒烧黑"
+    ],
+    "绕线式电机集电环冒火花": [
+      "集电环冒火"
+    ],
+    "CPU 报 SF/ERR 红灯停机": [
+      "PLC亮SF红灯"
+    ],
+    "PLC 数字量输出点不动作": [
+      "PLC输出没反应"
+    ],
+    "PLC 数字量输入信号丢失": [
+      "PLC输入信号丢了"
+    ],
+    "PLC 掉电后数据丢失": [
+      "停电后程序没了"
+    ],
+    "模拟量输入漂移跳变": [
+      "模拟量乱跳"
+    ],
+    "PLC 扫描周期过长": [
+      "PLC扫描慢"
+    ],
+    "扩展模块无法识别": [
+      "扩展模块认不到"
+    ],
+    "输出公共端熔丝熔断": [
+      "输出整排没电"
+    ],
+    "PLC 柜高温频繁重启": [
+      "PLC柜太热老重启"
+    ],
+    "变频器干扰导致 PLC 输入误动作": [
+      "变频器一跑PLC就乱"
+    ],
+    "伺服使能即报过流": [
+      "伺服一使能就过流"
+    ],
+    "减速时直流母线过压": [
+      "停车时母线电压高"
+    ],
+    "伺服报欠压故障": [
+      "伺服报欠压"
+    ],
+    "伺服过载/过热": [
+      "伺服烫且过载"
+    ],
+    "编码器报警": [
+      "编码器报警"
+    ],
+    "伺服飞车": [
+      "伺服飞车"
+    ],
+    "定位精度超差": [
+      "定位不准"
+    ],
+    "伺服低速抖动异响": [
+      "伺服低速抖"
+    ],
+    "再生电阻过热烧毁": [
+      "刹车电阻烧了"
+    ],
+    "使能即报过载且电机不转": [
+      "一使能就过载还不转"
+    ],
+    "PROFIBUS 从站周期性掉站": [
+      "从站老掉"
+    ],
+    "Modbus RTU 通讯超时": [
+      "通讯时好时坏"
+    ],
+    "上位机与 PLC 以太网丢包": [
+      "网线丢了包"
+    ],
+    "核心交换机故障整网瘫痪": [
+      "交换机坏了全网瘫"
+    ],
+    "光纤链路告警时通时断": [
+      "光纤一闪一闪断"
+    ],
+    "RS485 中继器损坏远端失联": [
+      "远端设备失联"
+    ],
+    "网络广播风暴致采集中断": [
+      "网络风暴"
+    ],
+    "新增远程 IO 站无法组态": [
+      "新IO站组不上"
+    ],
+    "接近开关误动作": [
+      "接近开关乱跳"
+    ],
+    "光电开关漏检": [
+      "光电开关漏检"
+    ],
+    "增量编码器丢脉冲": [
+      "编码器丢脉冲"
+    ],
+    "温度显示异常": [
+      "温度显示乱"
+    ],
+    "压力变送器零点漂移": [
+      "压力表一直飘"
+    ],
+    "液位开关误报导致水泵频繁启停": [
+      "液位开关乱报"
+    ],
+    "安全光幕误触发停机": [
+      "安全光幕老停"
+    ],
+    "称重传感器读数漂移": [
+      "称重不准"
+    ],
+    "限位开关不复位": [
+      "限位开关不复位"
+    ],
+    "直流母线过压/欠压": [
+      "母线电压高"
+    ],
+    "快速熔断器熔断": [
+      "熔断器烧了"
+    ],
+    "热过载继电器动作": [
+      "热继电器跳了"
+    ],
+    "低压断路器跳闸": [
+      "空开跳了"
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "session_id": "pytest-multi-err04",
+  "tag": "completed",
+  "status": "completed",
+  "diagnosis_json": {
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "fault_type": "主起升变频器加速运行过电流故障，设备启动不了，需要换什么备件，安排维修人员 [标准术语:变频器加速运行过电流故障/变频器加速运行过电流故障/变频器加速运行过电流",
+      "fault_code": "ERR04",
+      "root_cause": [
+        {
+          "candidate": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波",
+          "status": "待现场检测确认",
+          "data_status": "HISTORICAL_CASE",
+          "source": "故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作"
+        },
+        {
+          "candidate": "## 四、演练脚本（时间轴）\n\n| 时间 | 情景注入 | 处置动作（口令） | 责任人 |\n|---|---|---|---|\n| 14:00 | 总指挥宣布演练开始 | 各组到",
+          "status": "待现场检测确认",
+          "data_status": "HISTORICAL_CASE",
+          "source": "应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）"
+        },
+        {
+          "candidate": "# 电气设备应急预案\n\n> **编制目的**：规范电气设备突发故障及人身触电、电气火灾、全厂失电等紧急事件的响应程序，明确\"谁来做、按什么顺序做、做到什么程度\"，把应急处置从\"靠吼",
+          "status": "待现场检测确认",
+          "data_status": "HISTORICAL_CASE",
+          "source": "应急演练/电气设备应急预案.md#电气设备应急预案"
+        }
+      ]
+    },
+    "confidence_score": 0.8827,
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作",
+        "section": "案例 20｜变频器运行时 PLC 输入误动作",
+        "data_status": "HISTORICAL_CASE",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "candidate"
+      },
+      {
+        "source": "应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）",
+        "section": "四、演练脚本（时间轴）",
+        "data_status": "HISTORICAL_CASE",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "candidate"
+      },
+      {
+        "source": "应急演练/电气设备应急预案.md#电气设备应急预案",
+        "section": "电气设备应急预案",
+        "data_status": "HISTORICAL_CASE",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "candidate"
+      },
+      {
+        "source": "故障库/50个故障案例库.md#案例 20",
+        "section": "案例20",
+        "data_status": "REAL_KB",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "candidate"
+      },
+      {
+        "source": "故障库/50个故障案例库.md#案例 07",
+        "section": "案例07",
+        "data_status": "REAL_KB",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "candidate"
+      },
+      {
+        "source": "故障库/50个故障案例库.md#案例 36",
+        "section": "案例36",
+        "data_status": "REAL_KB",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "candidate"
+      },
+      {
+        "source": "Scada-LTS(MOCK)",
+        "section": "510~580V",
+        "data_status": "MOCK",
+        "source_type": "KNOWLEDGE",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": 742.0,
+        "unit": "V",
+        "quality": "GOOD",
+        "status": "confirmed"
+      },
+      {
+        "source": "Scada-LTS(MOCK)",
+        "section": "≤75℃",
+        "data_status": "MOCK",
+        "source_type": "KNOWLEDGE",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": 88.0,
+        "unit": "℃",
+        "quality": "GOOD",
+        "status": "confirmed"
+      },
+      {
+        "source": "Scada-LTS(MOCK)",
+        "section": "≤90℃",
+        "data_status": "MOCK",
+        "source_type": "KNOWLEDGE",
+        "metric": "DP_MOTOR_TEMP",
+        "value": 115.0,
+        "unit": "℃",
+        "quality": "GOOD",
+        "status": "confirmed"
+      },
+      {
+        "source": "Scada-LTS(MOCK)",
+        "section": "≤80A",
+        "data_status": "MOCK",
+        "source_type": "KNOWLEDGE",
+        "metric": "DP_MAIN_CURRENT_A",
+        "value": 96.0,
+        "unit": "A",
+        "quality": "GOOD",
+        "status": "confirmed"
+      },
+      {
+        "source": "Scada-LTS(MOCK)",
+        "section": "ERR04",
+        "data_status": "MOCK",
+        "source_type": "KNOWLEDGE",
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "quality": "",
+        "status": "to_verify"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按《电气安全红线十条》第3条执行停电→验电→放电→挂接地线→挂牌上锁（断开上一级电源，验电器与电压等级相符且逐相验电，先接接地端，一人一锁一钥匙）",
+        "safety_basis": "《电气安全红线十条》第3条",
+        "need_supervisor_approval": true,
+        "data_status": "REAL_KB"
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "核对设备台账与故障代码，对照案例排查：### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI 滤波器；③检查接地系统连接与接地电阻；④检查双线制传感器剩余电流；⑤临时停变频器",
+        "data_status": "HISTORICAL_CASE"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "复测三相电流/直流母线电压/IGBT散热温度并与点检阈值交叉校验（测点数据为MOCK，须现场实测）",
+        "data_status": "MOCK"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": false,
+        "action": "按资质要求更换 suspected 故障部件，备件库存未授权不扣减，先做 PENDING_CHECK",
+        "data_status": "MOCK",
+        "need_supervisor_approval": true
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "谁挂牌谁摘牌，拆除接地线后送电试运行，记录复测数据；高风险作业须主管审批",
+        "data_status": "REAL_KB",
+        "need_supervisor_approval": true
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "data_status": "MOCK",
+        "local_stock": 4
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "assignee_skill_required": "高压电工持证+变频器维修（EAM MOCK）",
+      "data_status": "MOCK"
+    }
+  },
+  "schema_report": {
+    "valid": true,
+    "errors": {},
+    "field_valid": {
+      "fault_classification": true,
+      "confidence_score": true,
+      "evidence_sources": true,
+      "repair_steps_with_safety": true,
+      "required_spares": true,
+      "estimated_hours_and_level": true
+    },
+    "compliance_rate": 1.0,
+    "field_count": 6,
+    "passed_fields": 6,
+    "schema": "wo03-3-diagnosis-v1"
+  },
+  "confidence_detail": {
+    "score": 0.8827,
+    "weights": {
+      "retrieval": 0.3,
+      "graph": 0.2,
+      "scada": 0.3,
+      "completeness": 0.2
+    },
+    "components": {
+      "retrieval": 0.4928,
+      "graph": 0.7741,
+      "scada": 1.0,
+      "completeness": 0.8
+    },
+    "code_consistency": {
+      "matched": [
+        "ERR04"
+      ],
+      "bonus": 0.12
+    },
+    "formula": "0.30*retrieval + 0.20*graph + 0.30*scada + 0.20*completeness - penalty + code_bonus",
+    "basis": "检索=0.4928(Top3相关性加权), 图谱=0.7741(最强关联), SCADA=1.0(4好点/0降级/1告警), 完整性=0.8(确认/候选/待验/安全四覆盖), 故障码一致=['ERR04'](+0.12), 惩罚=0.0",
+    "penalties": [],
+    "threshold": 0.75,
+    "requires_human_review": false,
+    "is_probability": false,
+    "disclaimer": "规则加权分，非模型自报概率；须经黄金集校准"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "session_id": "pytest-multi-err04",
+  "score": 0.8827,
+  "weights": {
+    "retrieval": 0.3,
+    "graph": 0.2,
+    "scada": 0.3,
+    "completeness": 0.2
+  },
+  "components": {
+    "retrieval": 0.4928,
+    "graph": 0.7741,
+    "scada": 1.0,
+    "completeness": 0.8
+  },
+  "code_consistency": {
+    "matched": [
+      "ERR04"
+    ],
+    "bonus": 0.12
+  },
+  "formula": "0.30*retrieval + 0.20*graph + 0.30*scada + 0.20*completeness - penalty + code_bonus",
+  "basis": "检索=0.4928(Top3相关性加权), 图谱=0.7741(最强关联), SCADA=1.0(4好点/0降级/1告警), 完整性=0.8(确认/候选/待验/安全四覆盖), 故障码一致=['ERR04'](+0.12), 惩罚=0.0",
+  "penalties": [],
+  "threshold": 0.75,
+  "requires_human_review": false,
+  "is_probability": false,
+  "disclaimer": "规则加权分，非模型自报概率；须经黄金集校准"
+}

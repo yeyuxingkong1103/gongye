@@ -1,0 +1,143 @@
+{
+  "work_order": "03-1",
+  "version": "v0.1-03-1",
+  "commit_sha": "59f0abcfdccdf34935be98e123079c9855d53fe8",
+  "generated_at": "2026-12-01T09:13:33+08:00",
+  "knowledge_base": {
+    "root": "data/knowledge/Electrical-Equipment-Maintenance-System-main",
+    "doc_count": 17,
+    "docs": [
+      {
+        "path": "保养计划/年度保养计划.md",
+        "bytes": 8070,
+        "sha256": "e1ab08c927c8198038666f53d43a128fa5d4f0a37242e798b0fc3592265bf141",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "制度文件/电气安全红线十条.md",
+        "bytes": 2341,
+        "sha256": "d9df2a46896945ebb4c8b16b6083c8ceeb2faad6e26193752661c9b123f3e139",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "制度文件/电气设备管理制度汇编.md",
+        "bytes": 9602,
+        "sha256": "b93d9b3fac657d7f8e34fb57c1934626e58923ebcc3c57d984d17b522119e3fd",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "台账与票样/MTTR与MTBF月度统计示例.md",
+        "bytes": 6105,
+        "sha256": "742edbf4e346e0ca7c09bdf9be753ff4f3779c074dacee4fec9e1ad1bf402dcb",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "台账与票样/作业票与操作票票样.md",
+        "bytes": 4037,
+        "sha256": "cc5db0339cd56a619bdd8b8a49935bbff17545d5d62ad8a01591d0eb3faf4d81",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "台账与票样/点检记录台账示例.md",
+        "bytes": 2873,
+        "sha256": "2fc7a1e3174b0ba878ae6afd5bf9f3182d54bc26cace494f573f479a9166187c",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "台账与票样/设备台账示例.md",
+        "bytes": 3243,
+        "sha256": "68eab50c8e77ab97756b599f9df49ae32e0703bbf5fde5f8b777ac94b375af27",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "培训材料/新员工电气安全培训大纲.md",
+        "bytes": 9383,
+        "sha256": "ee9a812a182c846f2125210dbbf3d5e9371ffee5af697e44549ab760f98b96ee",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "备件管理/备件安全库存表.md",
+        "bytes": 6315,
+        "sha256": "2439e959fd0348a455401e0d55f359b2ba2435fd70191f491202fc6a867d7d35",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "应急演练/演练复盘报告样例1-电机烧毁.md",
+        "bytes": 5435,
+        "sha256": "7a29eded8074a8120670b33378d8adcbaeb3c52416cbd8a723d913c871c24c1b",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "应急演练/演练复盘报告样例2-PLC掉站.md",
+        "bytes": 4925,
+        "sha256": "81b9608c91468dc4e5c6da0a287dbc2e396c6c5761323e6fec86df6d795788d4",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+        "bytes": 5494,
+        "sha256": "212de66e5c7724c9255042113401f6343046e2d914cdf326cc775d6ce5411532",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "应急演练/电机烧毁应急演练方案.md",
+        "bytes": 9740,
+        "sha256": "c6352fe1b3e8c7e5bf840f9f720057e18791aae28d5f31da3f00432c67adddc1",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "应急演练/电气设备应急预案.md",
+        "bytes": 9328,
+        "sha256": "50914b2ea2576343fd639826019e7764eabeb8eec356e4e092bd68501969a909",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "故障库/50个故障案例库.md",
+        "bytes": 40072,
+        "sha256": "150d50c855ca02c089bd1f376de468eff031c5eb045115453dc28aa0cfe3fc90",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "点检标准/周点检表.md",
+        "bytes": 5969,
+        "sha256": "50a13fdfac44bd363a14e23760aed98b683a843c8767e4f2ddf0305931333aaa",
+        "data_status": "REAL_KB"
+      },
+      {
+        "path": "点检标准/日点检表.md",
+        "bytes": 7846,
+        "sha256": "d820b5a5c05a6c1fe5a700bd0202bf17ffa66ad4df56c1e0ffea14580f1b1f17",
+        "data_status": "REAL_KB"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "wo03-1_inventory.json",
+      "bytes": 9884,
+      "sha256": "77796a0a3d58ce8827c14a730ca58228ca308c319d858139845c9a5360fe59ee"
+    },
+    {
+      "name": "wo03-1_chunk_compare.json",
+      "bytes": 2071,
+      "sha256": "e8877acdb558f2d2e67314a98b0bb3a985bbd5e9c33a08d8265f0591e44d11a8"
+    },
+    {
+      "name": "wo03-1_entities.json",
+      "bytes": 129799,
+      "sha256": "7a8842f167e852bbd9b187904d4391265a726c132e370bc6a0b7ee5d75f4b5f8"
+    },
+    {
+      "name": "wo03-1_graph_stats.json",
+      "bytes": 598,
+      "sha256": "a1fed0141d12e81e0503c633a4b3b75774bb641dc1d0fbd86ef9845a7231dba7"
+    },
+    {
+      "name": "wo03-1_graph.cypher",
+      "bytes": 35479,
+      "sha256": "3a1c685c0be9aa16eecc9be6a07205ff500de0d3f12e12d6f45c9a189790832a"
+    }
+  ],
+  "raw_data_policy": "原始语料与中间产物不入 Git；以 manifest 哈希 + 来源路径追溯",
+  "snapshot_backend": "local-dir(DVC-compatible hash manifest)；未接真实 DVC/MLflow 服务"
+}

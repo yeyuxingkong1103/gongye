@@ -1,0 +1,23 @@
+# 工业设备故障智能诊断与工单管理 Agent · 锁定依赖（2026-12-01 实测环境）
+# 说明：本地 bge 语义 embedding 为可选增强；不装 sentence-transformers 时自动降级为 hash，
+#       所有指标口径会在报告中标注“hash 降级”。
+fastapi==0.159.1
+uvicorn==0.54.0
+pydantic==2.14.1
+httpx==0.28.1
+requests==2.34.2
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.1
+jieba==0.42.1
+rank-bm25==0.2.2
+PyYAML==6.0.3
+PyMuPDF==1.25.1
+openpyxl==3.1.5
+reportlab==5.1.2
+streamlit==1.67.0
+pytest==9.1.1
+
+# 可选（真语义 embedding 实验；未安装时 common/embed.py 自动回退 hash）
+# sentence-transformers==5.2.0
+# torch==2.9.1

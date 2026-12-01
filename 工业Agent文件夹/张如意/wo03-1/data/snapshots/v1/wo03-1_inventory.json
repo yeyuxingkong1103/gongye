@@ -1,0 +1,339 @@
+{
+  "total_docs": 17,
+  "total_categories": 8,
+  "categories": {
+    "保养计划": {
+      "count": 1,
+      "files": [
+        {
+          "name": "年度保养计划.md",
+          "format": "md",
+          "size_bytes": 8070,
+          "sha256_12": "e1ab08c927c8",
+          "source": "保养计划/年度保养计划.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "制度文件": {
+      "count": 2,
+      "files": [
+        {
+          "name": "电气安全红线十条.md",
+          "format": "md",
+          "size_bytes": 2341,
+          "sha256_12": "d9df2a468969",
+          "source": "制度文件/电气安全红线十条.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "电气设备管理制度汇编.md",
+          "format": "md",
+          "size_bytes": 9602,
+          "sha256_12": "b93d9b3fac65",
+          "source": "制度文件/电气设备管理制度汇编.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "台账与票样": {
+      "count": 4,
+      "files": [
+        {
+          "name": "MTTR与MTBF月度统计示例.md",
+          "format": "md",
+          "size_bytes": 6105,
+          "sha256_12": "742edbf4e346",
+          "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "作业票与操作票票样.md",
+          "format": "md",
+          "size_bytes": 4037,
+          "sha256_12": "cc5db0339cd5",
+          "source": "台账与票样/作业票与操作票票样.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "点检记录台账示例.md",
+          "format": "md",
+          "size_bytes": 2873,
+          "sha256_12": "2fc7a1e3174b",
+          "source": "台账与票样/点检记录台账示例.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "设备台账示例.md",
+          "format": "md",
+          "size_bytes": 3243,
+          "sha256_12": "68eab50c8e77",
+          "source": "台账与票样/设备台账示例.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "培训材料": {
+      "count": 1,
+      "files": [
+        {
+          "name": "新员工电气安全培训大纲.md",
+          "format": "md",
+          "size_bytes": 9383,
+          "sha256_12": "ee9a812a182c",
+          "source": "培训材料/新员工电气安全培训大纲.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "备件管理": {
+      "count": 1,
+      "files": [
+        {
+          "name": "备件安全库存表.md",
+          "format": "md",
+          "size_bytes": 6315,
+          "sha256_12": "2439e959fd03",
+          "source": "备件管理/备件安全库存表.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "应急演练": {
+      "count": 5,
+      "files": [
+        {
+          "name": "演练复盘报告样例1-电机烧毁.md",
+          "format": "md",
+          "size_bytes": 5435,
+          "sha256_12": "7a29eded8074",
+          "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "演练复盘报告样例2-PLC掉站.md",
+          "format": "md",
+          "size_bytes": 4925,
+          "sha256_12": "81b9608c9146",
+          "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "演练复盘报告样例3-全厂失电桌面推演.md",
+          "format": "md",
+          "size_bytes": 5494,
+          "sha256_12": "212de66e5c77",
+          "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "电机烧毁应急演练方案.md",
+          "format": "md",
+          "size_bytes": 9740,
+          "sha256_12": "c6352fe1b3e8",
+          "source": "应急演练/电机烧毁应急演练方案.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "电气设备应急预案.md",
+          "format": "md",
+          "size_bytes": 9328,
+          "sha256_12": "50914b2ea257",
+          "source": "应急演练/电气设备应急预案.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "故障库": {
+      "count": 1,
+      "files": [
+        {
+          "name": "50个故障案例库.md",
+          "format": "md",
+          "size_bytes": 40072,
+          "sha256_12": "150d50c855ca",
+          "source": "故障库/50个故障案例库.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    },
+    "点检标准": {
+      "count": 2,
+      "files": [
+        {
+          "name": "周点检表.md",
+          "format": "md",
+          "size_bytes": 5969,
+          "sha256_12": "50a13fdfac44",
+          "source": "点检标准/周点检表.md",
+          "data_status": "REAL_KB"
+        },
+        {
+          "name": "日点检表.md",
+          "format": "md",
+          "size_bytes": 7846,
+          "sha256_12": "d820b5a5c05a",
+          "source": "点检标准/日点检表.md",
+          "data_status": "REAL_KB"
+        }
+      ]
+    }
+  },
+  "format_scan": {
+    "by_format": {
+      "md": {
+        "count": 19,
+        "files": [
+          "README.md",
+          "resume/项目总结.md",
+          "保养计划/年度保养计划.md",
+          "制度文件/电气安全红线十条.md",
+          "制度文件/电气设备管理制度汇编.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md",
+          "台账与票样/作业票与操作票票样.md",
+          "台账与票样/点检记录台账示例.md",
+          "台账与票样/设备台账示例.md",
+          "培训材料/新员工电气安全培训大纲.md",
+          "备件管理/备件安全库存表.md",
+          "应急演练/演练复盘报告样例1-电机烧毁.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/电机烧毁应急演练方案.md",
+          "应急演练/电气设备应急预案.md",
+          "故障库/50个故障案例库.md",
+          "点检标准/周点检表.md",
+          "点检标准/日点检表.md"
+        ]
+      },
+      "noext": {
+        "count": 3,
+        "files": [
+          ".gitattributes",
+          ".gitignore",
+          "LICENSE"
+        ]
+      },
+      "png": {
+        "count": 1,
+        "files": [
+          "docs/img/维保业务闭环全景.png"
+        ]
+      },
+      "py": {
+        "count": 1,
+        "files": [
+          "tools/doc_check.py"
+        ]
+      },
+      "toml": {
+        "count": 1,
+        "files": [
+          "ruff.toml"
+        ]
+      },
+      "yml": {
+        "count": 1,
+        "files": [
+          ".github/workflows/ci.yml"
+        ]
+      }
+    },
+    "total_files": 26
+  },
+  "parse_log": [
+    {
+      "source": "保养计划/年度保养计划.md",
+      "status": "OK",
+      "elapsed_ms": 0.07
+    },
+    {
+      "source": "制度文件/电气安全红线十条.md",
+      "status": "OK",
+      "elapsed_ms": 0.05
+    },
+    {
+      "source": "制度文件/电气设备管理制度汇编.md",
+      "status": "OK",
+      "elapsed_ms": 0.05
+    },
+    {
+      "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+      "status": "OK",
+      "elapsed_ms": 0.047
+    },
+    {
+      "source": "台账与票样/作业票与操作票票样.md",
+      "status": "OK",
+      "elapsed_ms": 0.043
+    },
+    {
+      "source": "台账与票样/点检记录台账示例.md",
+      "status": "OK",
+      "elapsed_ms": 0.042
+    },
+    {
+      "source": "台账与票样/设备台账示例.md",
+      "status": "OK",
+      "elapsed_ms": 0.041
+    },
+    {
+      "source": "培训材料/新员工电气安全培训大纲.md",
+      "status": "OK",
+      "elapsed_ms": 0.045
+    },
+    {
+      "source": "备件管理/备件安全库存表.md",
+      "status": "OK",
+      "elapsed_ms": 0.044
+    },
+    {
+      "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+      "status": "OK",
+      "elapsed_ms": 0.043
+    },
+    {
+      "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+      "status": "OK",
+      "elapsed_ms": 0.044
+    },
+    {
+      "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+      "status": "OK",
+      "elapsed_ms": 0.042
+    },
+    {
+      "source": "应急演练/电机烧毁应急演练方案.md",
+      "status": "OK",
+      "elapsed_ms": 0.045
+    },
+    {
+      "source": "应急演练/电气设备应急预案.md",
+      "status": "OK",
+      "elapsed_ms": 0.043
+    },
+    {
+      "source": "故障库/50个故障案例库.md",
+      "status": "OK",
+      "elapsed_ms": 0.073
+    },
+    {
+      "source": "点检标准/周点检表.md",
+      "status": "OK",
+      "elapsed_ms": 0.045
+    },
+    {
+      "source": "点检标准/日点检表.md",
+      "status": "OK",
+      "elapsed_ms": 0.045
+    }
+  ],
+  "parse_errors": [],
+  "storage_mapping": {
+    "MySQL -> SQLite": "wo03-1_assets.sqlite3 : asset_ledger (17 rows)",
+    "MongoDB -> JSON": "data/artifacts/wo03-1_*.json",
+    "Redis -> JSON": "data/artifacts/wo03-1_inventory.json"
+  },
+  "note": "业务 MD 口径与 common.retrieval.load_docs 一致：8 大目录 17 份，README/resume/docs/tools/.github 不计入；format_scan 为全目录真实文件扫描。",
+  "data_status": "REAL_KB",
+  "ledger_written": 17
+}

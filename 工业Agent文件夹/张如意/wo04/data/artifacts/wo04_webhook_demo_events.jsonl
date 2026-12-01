@@ -1,0 +1,1 @@
+{"event_id": "EVT-EAM-20261201-0001", "workorder_id": "WO-20261201-001", "from_status": "已派工", "to_status": "维修中", "event_type": "WORKORDER_STATUS_CHANGED", "occurred_at": "2026-12-01T10:00:00+08:00", "received_at": "2026-12-01T09:12:58+08:00", "signature_verified": true, "source": "EAM(MOCK)", "data_status": "MOCK"}

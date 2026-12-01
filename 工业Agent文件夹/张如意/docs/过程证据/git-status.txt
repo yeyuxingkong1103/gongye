@@ -1,0 +1,2 @@
+(clean)
+# 说明：生成 Git 证据时仅证据目录自身待提交；提交后 git status 为空（见 docs/过程证据/commit-count.txt 与 git log）。

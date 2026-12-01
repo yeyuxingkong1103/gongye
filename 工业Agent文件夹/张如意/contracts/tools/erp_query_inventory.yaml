@@ -1,0 +1,46 @@
+# 工具契约：ERP 备件库存查询（只读）
+contract_version: "1.0.0"
+mcp_server_version: "1.0.0"
+name: erp_query_inventory
+domain: ERP
+description: >
+  查询指定基地的备件库存、安全库存、库位与跨仓调拨数据。参数 part_no 为物料编码，
+  site_id 为基地。只读；接口异常时返回“库存状态未知”，不得假定库存充足。
+permissions:
+  kind: read
+  requires_approval: false
+  allowed_roles: ["technician", "supervisor", "expert", "agent"]
+input_schema:
+  type: object
+  required: ["part_no"]
+  properties:
+    part_no: {type: string, description: "物料编码，如 SP-INV-IGBT-03"}
+    site_id: {type: string, enum: ["East_China", "South_China", "West_China"]}
+output_schema:
+  type: object
+  required: ["part_no", "local_stock", "safety_stock", "is_shortage", "bin_location", "data_status"]
+  properties:
+    part_no: {type: string}
+    name: {type: string}
+    local_stock: {type: integer}
+    safety_stock: {type: integer}
+    is_shortage: {type: boolean}
+    bin_location: {type: [string, "null"]}
+    cross_warehouse:
+      type: array
+      items:
+        type: object
+        properties:
+          site: {type: string}
+          stock: {type: integer}
+          eta_days: {type: number}
+    source: {type: string}
+    timestamp: {type: string}
+    data_status: {type: string, enum: ["MOCK"]}
+errors: ["UNKNOWN_PART", "TIMEOUT", "ERP_UNAVAILABLE"]
+constraints:
+  - "local_stock<=0 且 is_shortage=true → 缺件预警 + 调拨草稿（requires_approval=true）"
+  - "未经授权不得扣减库存或提交正式调拨"
+call_example:
+  arguments: {part_no: "SP-INV-IGBT-03", site_id: "East_China"}
+  mock_result: {local_stock: 4, safety_stock: 2, is_shortage: false, bin_location: "A-02-08", data_status: "MOCK"}

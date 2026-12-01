@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+pytest_tmp/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# 密钥与环境（禁止入库；生产通过密钥管理服务注入）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# 模型权重（体积大且受许可约束）
+*.safetensors
+*.bin
+*.gguf
+models/
+
+# 原始数据集与快照（用 manifest/哈希与来源路径追溯；本地文件保留但不入库）
+data/knowledge/
+data/snapshots/
+
+# 日志与临时文件
+*.log
+server.log
+Thumbs.db
+.DS_Store
+
+# Streamlit 本地配置
+.streamlit/
+
+# 本地数据库文件（运行时生成，不入库）
+*.db
+*.sqlite3

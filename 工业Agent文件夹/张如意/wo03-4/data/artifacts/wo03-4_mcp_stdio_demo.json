@@ -1,0 +1,421 @@
+{
+  "transport": "stdio JSON-RPC 2.0 (newline-delimited)",
+  "server": {
+    "name": "industrial-maintenance-tools",
+    "version": "1.0.0"
+  },
+  "protocol": "2024-11-05",
+  "discovered_tools": [
+    {
+      "name": "scada_get_point",
+      "requiresApproval": false
+    },
+    {
+      "name": "scada_list_alarms",
+      "requiresApproval": false
+    },
+    {
+      "name": "erp_query_inventory",
+      "requiresApproval": false
+    },
+    {
+      "name": "erp_deduct_inventory",
+      "requiresApproval": true
+    },
+    {
+      "name": "erp_create_transfer",
+      "requiresApproval": true
+    },
+    {
+      "name": "eam_create_and_dispatch",
+      "requiresApproval": true
+    },
+    {
+      "name": "flywheel_publish_case",
+      "requiresApproval": true
+    }
+  ],
+  "discovered_count": 7,
+  "calls": {
+    "scada_get_point": {
+      "ok": true,
+      "tool": "scada_get_point",
+      "result": {
+        "xid": "DP_INVERTER_01_TEMP",
+        "value": 88.0,
+        "unit": "℃",
+        "quality": "GOOD",
+        "threshold": "≤75℃",
+        "timestamp": "2026-11-27T18:00:00+08:00",
+        "data_status": "MOCK",
+        "source": "Scada-LTS(MOCK)"
+      },
+      "data_status": "MOCK",
+      "discovered_via": "MCP"
+    },
+    "erp_query_inventory": {
+      "ok": true,
+      "tool": "erp_query_inventory",
+      "result": {
+        "part_no": "SP-INV-IGBT-03",
+        "site_id": "East_China",
+        "status": "ok",
+        "name": "IGBT模块 FF450R12KE4",
+        "local_stock": 4,
+        "safety_stock": 2,
+        "bin_location": "A-02-08",
+        "cross_warehouse": [
+          {
+            "site": "South_China",
+            "stock": 12,
+            "eta_days": 1.5
+          }
+        ],
+        "eta_days": 1.5,
+        "is_shortage": false,
+        "stock_status": "AVAILABLE",
+        "blocks_dispatch": false,
+        "shortage_warning": false,
+        "transfer_draft": null,
+        "attempts": 1,
+        "data_status": "MOCK",
+        "source": "ERP(MOCK)",
+        "timestamp": "2026-12-01T08:20:18+08:00",
+        "latency_ms": 4.787,
+        "concurrency": 4
+      },
+      "data_status": "MOCK",
+      "discovered_via": "MCP"
+    },
+    "erp_deduct_without_approval": {
+      "ok": false,
+      "reason": "APPROVAL_REQUIRED",
+      "tool": "erp_deduct_inventory",
+      "data_status": "MOCK",
+      "note": "写操作必须经主管确认（Human-in-the-loop）"
+    },
+    "erp_deduct_with_approval": {
+      "ok": true,
+      "tool": "erp_deduct_inventory",
+      "result": {
+        "ok": true,
+        "record": {
+          "part_no": "SP-INV-IGBT-03",
+          "quantity": 1,
+          "user": "supervisor",
+          "workorder_id": null,
+          "approved_by": "supervisor",
+          "at": "2026-12-01T08:20:18+08:00",
+          "data_status": "MOCK",
+          "note": "MOCK 扣减留痕，未改动真实库存"
+        },
+        "data_status": "MOCK"
+      },
+      "data_status": "MOCK",
+      "discovered_via": "MCP"
+    }
+  },
+  "checks": {
+    "dynamic_discovery": true,
+    "read_tool_ok": true,
+    "write_tool_blocked_without_approval": true,
+    "write_tool_ok_with_approval": true
+  },
+  "trace": [
+    {
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2024-11-05",
+        "clientInfo": {
+          "name": "wo03-4-demo",
+          "version": "1.0"
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "protocolVersion": "2024-11-05",
+          "capabilities": {
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "serverInfo": {
+            "name": "industrial-maintenance-tools",
+            "version": "1.0.0"
+          }
+        }
+      },
+      "latency_ms": 181.42
+    },
+    {
+      "method": "tools/list",
+      "params": null,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "tools": [
+            {
+              "name": "scada_get_point",
+              "description": "查询SCADA测点实时数值与质量位，参数xid为测点编码、site_id为基地；只读工具，可自主调用；适用于温度、电流、电压等现场参数。",
+              "inputSchema": {
+                "type": "object",
+                "required": [
+                  "xid"
+                ],
+                "properties": {
+                  "xid": {
+                    "type": "string",
+                    "description": "测点编码"
+                  },
+                  "site_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": false,
+                "domain": "SCADA"
+              }
+            },
+            {
+              "name": "scada_list_alarms",
+              "description": "查询SCADA活跃告警列表与告警等级，参数acknowledged为确认状态、alarmLevel为告警等级；只读工具；适用于ERR04过流报警查询。",
+              "inputSchema": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "acknowledged": {
+                    "type": "boolean"
+                  },
+                  "alarmLevel": {
+                    "type": "string"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": false,
+                "domain": "SCADA"
+              }
+            },
+            {
+              "name": "erp_query_inventory",
+              "description": "查询ERP备件库存：本地库存、安全库存、跨仓库存、到货时间与库位；参数part_no为物料编码、site_id为基地；只读工具，可自主调用；适用于查询物料是否缺货。",
+              "inputSchema": {
+                "type": "object",
+                "required": [
+                  "part_no"
+                ],
+                "properties": {
+                  "part_no": {
+                    "type": "string"
+                  },
+                  "site_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": false,
+                "domain": "ERP"
+              }
+            },
+            {
+              "name": "erp_deduct_inventory",
+              "description": "扣减ERP备件库存数量；参数part_no物料编码、quantity数量、workorder_id工单号；写操作，仅在获得维修主管授权后方可调用，requiresApproval=true。",
+              "inputSchema": {
+                "type": "object",
+                "required": [
+                  "part_no",
+                  "quantity"
+                ],
+                "properties": {
+                  "part_no": {
+                    "type": "string"
+                  },
+                  "quantity": {
+                    "type": "integer"
+                  },
+                  "workorder_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": true,
+                "domain": "ERP"
+              }
+            },
+            {
+              "name": "erp_create_transfer",
+              "description": "生成并提交跨仓调拨申请，把备件从其它基地调到本基地；参数draft为调拨草稿；写操作，须维修主管审批，requiresApproval=true。",
+              "inputSchema": {
+                "type": "object",
+                "required": [
+                  "draft"
+                ],
+                "properties": {
+                  "draft": {
+                    "type": "object"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": true,
+                "domain": "ERP"
+              }
+            },
+            {
+              "name": "eam_create_and_dispatch",
+              "description": "创建EAM维修工单并把工单派给具备资质的技师；参数workorder_id工单号、supervisor主管、decision审批结论；写操作，仅在维修主管确认后派工，requiresApproval=true。",
+              "inputSchema": {
+                "type": "object",
+                "required": [
+                  "workorder_id",
+                  "supervisor"
+                ],
+                "properties": {
+                  "workorder_id": {
+                    "type": "string"
+                  },
+                  "supervisor": {
+                    "type": "string"
+                  },
+                  "decision": {
+                    "type": "string"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": true,
+                "domain": "EAM"
+              }
+            },
+            {
+              "name": "flywheel_publish_case",
+              "description": "将审核通过的维修工单沉淀为知识案例并发布版本；参数regression_pass回归是否通过、commit_sha关联提交；写操作需审批，requiresApproval=true。",
+              "inputSchema": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "regression_pass": {
+                    "type": "boolean"
+                  },
+                  "commit_sha": {
+                    "type": "string"
+                  }
+                }
+              },
+              "annotations": {
+                "requiresApproval": true,
+                "domain": "KNOWLEDGE"
+              }
+            }
+          ]
+        }
+      },
+      "latency_ms": 0.08
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "scada_get_point",
+        "arguments": {
+          "xid": "DP_INVERTER_01_TEMP"
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\": true, \"tool\": \"scada_get_point\", \"result\": {\"xid\": \"DP_INVERTER_01_TEMP\", \"value\": 88.0, \"unit\": \"℃\", \"quality\": \"GOOD\", \"threshold\": \"≤75℃\", \"timestamp\": \"2026-11-27T18:00:00+08:00\", \"data_status\": \"MOCK\", \"source\": \"Scada-LTS(MOCK)\"}, \"data_status\": \"MOCK\", \"discovered_via\": \"MCP\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "latency_ms": 0.09
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "erp_query_inventory",
+        "arguments": {
+          "part_no": "SP-INV-IGBT-03",
+          "site_id": "East_China"
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\": true, \"tool\": \"erp_query_inventory\", \"result\": {\"part_no\": \"SP-INV-IGBT-03\", \"site_id\": \"East_China\", \"status\": \"ok\", \"name\": \"IGBT模块 FF450R12KE4\", \"local_stock\": 4, \"safety_stock\": 2, \"bin_location\": \"A-02-08\", \"cross_warehouse\": [{\"site\": \"South_China\", \"stock\": 12, \"eta_days\": 1.5}], \"eta_days\": 1.5, \"is_shortage\": false, \"stock_status\": \"AVAILABLE\", \"blocks_dispatch\": false, \"shortage_warning\": false, \"transfer_draft\": null, \"attempts\": 1, \"data_status\": \"MOCK\", \"source\": \"ERP(MOCK)\", \"timestamp\": \"2026-12-01T08:20:18+08:00\", \"latency_ms\": 4.787, \"concurrency\": 4}, \"data_status\": \"MOCK\", \"discovered_via\": \"MCP\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "latency_ms": 5.96
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "erp_deduct_inventory",
+        "arguments": {
+          "part_no": "SP-INV-IGBT-03",
+          "quantity": 1,
+          "_user": "agent"
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\": false, \"reason\": \"APPROVAL_REQUIRED\", \"tool\": \"erp_deduct_inventory\", \"data_status\": \"MOCK\", \"note\": \"写操作必须经主管确认（Human-in-the-loop）\"}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "latency_ms": 0.08
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "erp_deduct_inventory",
+        "arguments": {
+          "part_no": "SP-INV-IGBT-03",
+          "quantity": 1,
+          "_user": "supervisor",
+          "_approval": true
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\": true, \"tool\": \"erp_deduct_inventory\", \"result\": {\"ok\": true, \"record\": {\"part_no\": \"SP-INV-IGBT-03\", \"quantity\": 1, \"user\": \"supervisor\", \"workorder_id\": null, \"approved_by\": \"supervisor\", \"at\": \"2026-12-01T08:20:18+08:00\", \"data_status\": \"MOCK\", \"note\": \"MOCK 扣减留痕，未改动真实库存\"}, \"data_status\": \"MOCK\"}, \"data_status\": \"MOCK\", \"discovered_via\": \"MCP\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "latency_ms": 0.08
+    }
+  ],
+  "data_status": "MOCK（ERP/SCADA 为 Mock；MCP 传输与审批门禁为真实执行）"
+}

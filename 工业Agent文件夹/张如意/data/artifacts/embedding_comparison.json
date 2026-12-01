@@ -1,0 +1,83 @@
+{
+  "experiment": "wo02 基线 embedding 后端对比（同一100条黄金集、同一固定切块）",
+  "conclusion": "换真语义 embedding 仅使 Hit@3 0.66→0.69；短码类0.975→1.00、多表0.60→0.80，但高危应急类0.30→0.17（固定切块切碎LOTO安全红线，语义模型也会匹配到错误碎片）。证明0.78缺口根因是切块质量而非embedding模型，印证工单03-1语义锚点切块（Hit@3=1.00）的必要性。不为凑数伪造78%。",
+  "rows": [
+    {
+      "backend": "hash(默认降级)",
+      "hit3": 0.66,
+      "hits": 66,
+      "dataset_size": 100,
+      "by_category": {
+        "多表多参数": {
+          "n": 30,
+          "hits": 18,
+          "hit3": 0.6
+        },
+        "短码/元器件": {
+          "n": 40,
+          "hits": 39,
+          "hit3": 0.975
+        },
+        "高危停机/应急": {
+          "n": 30,
+          "hits": 9,
+          "hit3": 0.3
+        }
+      },
+      "avg_latency_ms": 9.6
+    },
+    {
+      "backend": "bge:BAAI/bge-small-zh-v1.5",
+      "hit3": 0.69,
+      "hits": 69,
+      "dataset_size": 100,
+      "by_category": {
+        "多表多参数": {
+          "n": 30,
+          "hits": 22,
+          "hit3": 0.7333
+        },
+        "短码/元器件": {
+          "n": 40,
+          "hits": 40,
+          "hit3": 1.0
+        },
+        "高危停机/应急": {
+          "n": 30,
+          "hits": 7,
+          "hit3": 0.2333
+        }
+      },
+      "avg_latency_ms": 304.7
+    },
+    {
+      "backend": "bge:D:/zg6/bge-m3",
+      "hit3": 0.69,
+      "hits": 69,
+      "dataset_size": 100,
+      "by_category": {
+        "多表多参数": {
+          "n": 30,
+          "hits": 24,
+          "hit3": 0.8
+        },
+        "短码/元器件": {
+          "n": 40,
+          "hits": 40,
+          "hit3": 1.0
+        },
+        "高危停机/应急": {
+          "n": 30,
+          "hits": 5,
+          "hit3": 0.1667
+        }
+      },
+      "avg_latency_ms": 425.2
+    }
+  ],
+  "reproduce": [
+    "USE_BGE_EMBED=0 python wo02/src/eval_mvp.py",
+    "USE_BGE_EMBED=1 python wo02/src/eval_mvp.py",
+    "USE_BGE_EMBED=1 BGE_MODEL=D:/zg6/bge-m3 python wo02/src/eval_mvp.py"
+  ]
+}

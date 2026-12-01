@@ -1,0 +1,707 @@
+{
+  "module": "wo03-0",
+  "case": "港口门机主起升变频器 ERR04 综合实战案例",
+  "data_status": "MOCK",
+  "policy": "综合验收不以四模块单独成功代替整链；一票否决逐条附证据与实现位置",
+  "matrix": [
+    {
+      "id": "A01",
+      "dimension": "15 动作端到端串接",
+      "target": "15/15 动作连续可追溯",
+      "measured": "15/15",
+      "evidence": {
+        "action_keys": [
+          "fault_report",
+          "slang_rewrite",
+          "knowledge_retrieve",
+          "graph_expand",
+          "scada_verify",
+          "evidence_fusion",
+          "diagnosis",
+          "safety_gate",
+          "json_output",
+          "erp_spares",
+          "shortage_check",
+          "dispatch",
+          "approval",
+          "workorder_create",
+          "knowledge_deposit"
+        ],
+        "chain_complete": true
+      },
+      "status": "通过",
+      "note": "不以单模块成功代替整链通过"
+    },
+    {
+      "id": "A02",
+      "dimension": "黑话转写保留故障码",
+      "target": "ERR04 不被 ERR02 等短码覆盖",
+      "measured": "保留=ERR04, 映射=变频器加速运行过电流故障",
+      "evidence": {
+        "slang": "汇川变频器跳红灯报04",
+        "canonical": "变频器加速运行过电流故障",
+        "code_hint": "ERR04/IGBT",
+        "fault_code_retained": "ERR04",
+        "slang_map_size": 8,
+        "source": "common/config.py::SLANG_MAP"
+      },
+      "status": "通过",
+      "note": "母胎黑话映射 MOCK"
+    },
+    {
+      "id": "A03",
+      "dimension": "混合检索 Hit@3",
+      "target": "≥0.917（工单03-2 目标）",
+      "measured": "0.94（基线 0.78，分母 100，MOCK 4 条）",
+      "evidence": {
+        "hit3": {
+          "baseline": 0.78,
+          "enhanced": 0.94,
+          "target": 0.917,
+          "target_met": true
+        },
+        "dataset_size": 100,
+        "mock_count": 4
+      },
+      "status": "通过",
+      "note": "命中口径见 wo03-2_compare.json"
+    },
+    {
+      "id": "A04",
+      "dimension": "知识图谱五元组增强",
+      "target": "实体/关系来自教学库原文，无凭空实体",
+      "measured": "163 节点 / 161 关系",
+      "evidence": {
+        "nodes": 163,
+        "edges": 161,
+        "five_tuple": "设备-故障-根因-措施-备件",
+        "err04_node_present": false,
+        "source": "wo03-1_graph_stats.json"
+      },
+      "status": "通过",
+      "note": "ERR04 无图谱节点，显式标 MOCK，不伪造关联"
+    },
+    {
+      "id": "A05",
+      "dimension": "SCADA 测点与告警联动",
+      "target": "取到测点+质量位+活跃告警，全 MOCK",
+      "measured": "4 测点 / 1 告警",
+      "evidence": {
+        "points": [
+          {
+            "xid": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "quality": "GOOD",
+            "threshold": "≤75℃",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_INVERTER_01_DC_VOLT",
+            "value": 742.0,
+            "unit": "V",
+            "quality": "GOOD",
+            "threshold": "510~580V",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_MAIN_CURRENT_A",
+            "value": 96.0,
+            "unit": "A",
+            "quality": "GOOD",
+            "threshold": "≤80A",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_INVERTER_01_FREQ",
+            "value": 50.0,
+            "unit": "Hz",
+            "quality": "GOOD",
+            "threshold": "0~50Hz",
+            "data_status": "MOCK"
+          }
+        ],
+        "alarms": [
+          {
+            "code": "ERR04",
+            "desc": "加速器过流（教学设定）",
+            "data_status": "MOCK"
+          }
+        ],
+        "source": "common/tools.py::scada_point/scada_alarms"
+      },
+      "status": "通过",
+      "note": "仿真验收：无真实 SCADA 服务"
+    },
+    {
+      "id": "A06",
+      "dimension": "多源证据融合与分级",
+      "target": "REAL_KB / HISTORICAL_CASE / MOCK 可区分",
+      "measured": "11 条，分布 {'HISTORICAL_CASE': 3, 'REAL_KB': 3, 'MOCK': 5}",
+      "evidence": {
+        "evidence_count": 11,
+        "by_status": {
+          "HISTORICAL_CASE": 3,
+          "REAL_KB": 3,
+          "MOCK": 5
+        },
+        "formula": "0.30*retrieval + 0.20*graph + 0.30*scada + 0.20*completeness - penalty + code_bonus",
+        "source": "wo03-3/data/artifacts/wo03-3_diagnosis.json"
+      },
+      "status": "通过",
+      "note": "历史案例不得当当前故障"
+    },
+    {
+      "id": "A07",
+      "dimension": "诊断 JSON 六字段合规",
+      "target": "6/6 字段，合规率 1.0",
+      "measured": "6/6，合规率 1.0",
+      "evidence": {
+        "field_valid": {
+          "fault_classification": true,
+          "confidence_score": true,
+          "evidence_sources": true,
+          "repair_steps_with_safety": true,
+          "required_spares": true,
+          "estimated_hours_and_level": true
+        },
+        "schema": "wo03-4-workorder-v1"
+      },
+      "status": "通过",
+      "note": ""
+    },
+    {
+      "id": "A08",
+      "dimension": "安全首步 LOTO",
+      "target": "首步完整五步，违规数 0",
+      "measured": "required=5, present=5, violations=0",
+      "evidence": {
+        "safety_ok": true,
+        "violations": [],
+        "loto_required": [
+          "停电",
+          "验电",
+          "放电",
+          "挂接地线",
+          "挂牌上锁"
+        ],
+        "loto_present": [
+          "停电",
+          "验电",
+          "放电",
+          "挂接地线",
+          "挂牌上锁"
+        ],
+        "first_step": "停电→验电→放电→挂接地线→挂牌上锁（电气安全红线第3条 LOTO 五步，MOCK 维修步骤）",
+        "first_step_is_loto": true,
+        "basis": "《电气安全红线十条》第3条",
+        "source": "wo03-3/data/artifacts/wo03-3_safety.json"
+      },
+      "status": "通过",
+      "note": "依据《电气安全红线十条》第3条"
+    },
+    {
+      "id": "A09",
+      "dimension": "低置信度转人工",
+      "target": "置信度 <0.75 → pending 人工审核",
+      "measured": "score=0.7124, threshold=0.75, status=interrupted",
+      "evidence": {
+        "score": 0.7124,
+        "threshold": 0.75,
+        "requires_human_review": true,
+        "diagnosis_status": "interrupted",
+        "source": "wo03-3_confidence.json + wo03-3_diagnosis.json"
+      },
+      "status": "通过",
+      "note": "ERR04 主案例 conf=0.8829≥0.75 无需转人工；本项核验低置信分支"
+    },
+    {
+      "id": "A10",
+      "dimension": "ERP 备件与缺件联动",
+      "target": "库存/安全线/缺件预警+调拨草稿",
+      "measured": "IGBT 4/2；熔断器 0（shortage=True）",
+      "evidence": {
+        "erp": {
+          "part_no": "SP-INV-IGBT-03",
+          "local_stock": 4,
+          "safety_stock": 2,
+          "bin_location": "A-02-08",
+          "data_status": "MOCK",
+          "source": "common/tools.py::erp_inventory"
+        },
+        "shortage": {
+          "part_no": "SP-INV-FUSE-01",
+          "local_stock": 0,
+          "is_shortage": true,
+          "shortage_count": 1,
+          "blocked": true,
+          "transfer_draft": {
+            "draft_id": "TR-SP-INV-FUSE-01-East_China",
+            "part_no": "SP-INV-FUSE-01",
+            "from_site": "South_China",
+            "to_site": "East_China",
+            "quantity": 2,
+            "eta_days": 1.5,
+            "status": "DRAFT",
+            "requires_approval": true,
+            "data_status": "MOCK"
+          },
+          "source": "wo03-4/data/artifacts/wo03-4_inventory.json"
+        }
+      },
+      "status": "通过",
+      "note": "全 MOCK，未授权不扣库存"
+    },
+    {
+      "id": "A11",
+      "dimension": "EAM 资质硬过滤",
+      "target": "高风险电气作业仅持证技师入选",
+      "measured": "推荐=['T-001'], 排除=['T-002', 'T-003']",
+      "evidence": {
+        "required_skill": "高压电工持证",
+        "recommended": [
+          {
+            "id": "T-001",
+            "name": "张师傅",
+            "score": 0.87
+          }
+        ],
+        "hard_filter_excluded": [
+          "T-002",
+          "T-003"
+        ],
+        "supervisor": "supervisor",
+        "source": "common/tools.py::eam_candidates"
+      },
+      "status": "通过",
+      "note": "MOCK 技师库"
+    },
+    {
+      "id": "A12",
+      "dimension": "授权派工与审批留痕",
+      "target": "主管审批通过+越权被拒",
+      "measured": "审批事件 2 条；viewer_create_ok=False",
+      "evidence": {
+        "approval": {
+          "workorder_id": "WO-20261201-036",
+          "approval_events": [
+            {
+              "event": "EXPERT_APPROVED",
+              "operator": "admin",
+              "changed_at": "2026-12-01T09:12:54+08:00"
+            },
+            {
+              "event": "APPROVAL_DISPATCH",
+              "operator": "supervisor",
+              "changed_at": "2026-12-01T09:12:54+08:00"
+            }
+          ],
+          "reviewer": "admin",
+          "decision": "APPROVED",
+          "reviewed_at": "2026-12-01T09:12:54+08:00",
+          "kb_eligible": true,
+          "source": "wo03-4/data/artifacts/wo03-4_state.json::state_logs"
+        },
+        "permission": {
+          "admin_deduct_ok": true,
+          "viewer_deduct_ok": false,
+          "viewer_deduct_reason": "ROLE_FORBIDDEN",
+          "viewer_create_ok": false,
+          "viewer_create_reason": "ROLE_FORBIDDEN",
+          "alert_count": 8
+        }
+      },
+      "status": "通过",
+      "note": "含 APPROVAL_REQUIRED / ROLE_FORBIDDEN 告警"
+    },
+    {
+      "id": "A13",
+      "dimension": "工单唯一键与幂等",
+      "target": "WO-YYYYMMDD-NNN，重放不重复建单",
+      "measured": "WO-20261201-036, retry_created=False",
+      "evidence": {
+        "workorder_id": "WO-20261201-036",
+        "id_format": [
+          "WO-20261201-036",
+          "WO-20261201-037"
+        ],
+        "retry_created": false,
+        "retry_reason": "IDEMPOTENT_HIT",
+        "states": [
+          "待创建",
+          "待审批",
+          "已派工",
+          "维修中",
+          "待审核",
+          "已关闭"
+        ],
+        "source": "wo03-4/data/artifacts/wo03-4_workorder.json::report.idempotency"
+      },
+      "status": "通过",
+      "note": ""
+    },
+    {
+      "id": "A14",
+      "dimension": "专家审核后入知识库",
+      "target": "仅 APPROVED 工单可沉淀",
+      "measured": "kb_eligible=True, reviewer=admin",
+      "evidence": {
+        "review": {
+          "ok": true,
+          "workorder_id": "WO-20261201-036",
+          "status": "已关闭",
+          "decision": "APPROVED",
+          "reviewer": "admin",
+          "reviewed_at": "2026-12-01T09:12:54+08:00",
+          "kb_eligible": true,
+          "data_status": "MOCK"
+        },
+        "eligible_rule": "status=已关闭 AND expert_review.status=APPROVED",
+        "source": "wo03-4/src/flywheel.py::eligible_workorders"
+      },
+      "status": "通过",
+      "note": ""
+    },
+    {
+      "id": "A15",
+      "dimension": "全链路 Trace 可追溯",
+      "target": "15 spans + 状态事件 + 子模块 trace",
+      "measured": "wo03-0 spans=15, state_logs=179, wo03-3 trace=315 行, wo03-4 trace=120 行",
+      "evidence": {
+        "spans": [
+          "01_fault_report",
+          "02_slang_rewrite",
+          "03_knowledge_retrieve",
+          "04_graph_expand",
+          "05_scada_verify",
+          "06_evidence_fusion",
+          "07_diagnosis",
+          "08_safety_gate",
+          "09_json_output",
+          "10_erp_spares",
+          "11_shortage_check",
+          "12_dispatch",
+          "13_approval",
+          "14_workorder_create",
+          "15_knowledge_deposit"
+        ],
+        "trace_files_read": {
+          "wo03-3_trace_lines": 315,
+          "wo03-4_trace_lines": 120
+        }
+      },
+      "status": "通过",
+      "note": ""
+    },
+    {
+      "id": "A16",
+      "dimension": "真实 SCADA/ERP/EAM 环境",
+      "target": "接真实服务并按接口契约验收",
+      "measured": "0 个真实服务接入；SCADA/ERP/EAM 全 MOCK",
+      "evidence": {
+        "reason": "本机无 Java/Scada-LTS、无 ERP/EAM 服务（_CONVENTIONS §4.2）",
+        "mock_source": "common/tools.py"
+      },
+      "status": "降级",
+      "note": "降级：Mock REST + 契约文档仿真验收，接口成功率口径不适用真机"
+    },
+    {
+      "id": "A17",
+      "dimension": "LLM 真调用诊断",
+      "target": "DeepSeek/Qwen 生成并留 token 证据",
+      "measured": "llm_called=False",
+      "evidence": {
+        "llm_called": false,
+        "source": "wo03-3_cost.json"
+      },
+      "status": "降级",
+      "note": "降级：确定性规则加权，置信度非概率；无联网依赖"
+    },
+    {
+      "id": "A18",
+      "dimension": "多模态文档解析",
+      "target": "MinerU/Qwen-VL/OCR 解析图纸与跨页表格",
+      "measured": "教学库 17 份 MD 按原格式解析；0 份 PDF/CAD 真解析",
+      "evidence": {
+        "total_docs": 17,
+        "parse_errors": [],
+        "source": "wo03-1_inventory.json"
+      },
+      "status": "降级",
+      "note": "降级：无真实样例与多模态服务，按 Markdown 原文解析"
+    }
+  ],
+  "matrix_summary": {
+    "total": 18,
+    "passed": 15,
+    "degraded": 3,
+    "pass_rate": 0.8333
+  },
+  "veto": [
+    {
+      "id": "V01",
+      "name": "诊断无知识来源及证据依据",
+      "status": "通过",
+      "evidence": {
+        "source_count": 3,
+        "sources": [
+          {
+            "source": "制度文件/电气安全红线十条.md#第3条",
+            "section": "第3条",
+            "data_status": "REAL_KB"
+          },
+          {
+            "source": "故障库/50个故障案例库.md#案例20",
+            "section": "案例20",
+            "data_status": "HISTORICAL_CASE"
+          },
+          {
+            "source": "Scada-LTS(MOCK)/DP_INVERTER_01_TEMP",
+            "section": "88℃",
+            "data_status": "MOCK"
+          }
+        ],
+        "diagnosis_artifact_evidence_count": 11,
+        "source_file": "wo03-4_workorder.json + wo03-3_diagnosis.json"
+      },
+      "implementation": "wo03-3/src/workflow.py::_node_json + wo03-4/src/schema.py::validate_diagnosis",
+      "detail": "六要素 JSON 的 evidence_sources 非空且带来源/分级"
+    },
+    {
+      "id": "V02",
+      "name": "历史故障案例当成当前真实故障",
+      "status": "通过",
+      "evidence": {
+        "root_cause_statuses": [
+          "待现场检测确认",
+          "待现场检测确认",
+          "待现场检测确认"
+        ],
+        "root_cause_check": {
+          "root_cause_mismatch": false,
+          "diagnosed_candidates": [
+            "变频器加速过流，IGBT模块老化击穿（MOCK扩展案例）"
+          ],
+          "actual_root_cause": "IGBT模块老化击穿（现场确认，MOCK）",
+          "overlap": [
+            "IGBT",
+            "模块"
+          ]
+        },
+        "warning": null,
+        "source_file": "wo03-3_diagnosis.json + wo03-4_workorder.json"
+      },
+      "implementation": "wo03-3/src/workflow.py::_node_reason + wo03-4/src/review.py::_mismatch",
+      "detail": "历史案例只作 CANDIDATE，现场回填后比对根因一致性"
+    },
+    {
+      "id": "V03",
+      "name": "编造 SCADA 实时测点数据",
+      "status": "通过",
+      "evidence": {
+        "point": {
+          "xid": "DP_INVERTER_01_TEMP",
+          "value": 88.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "threshold": "≤75℃",
+          "timestamp": "2026-11-27T18:00:00+08:00",
+          "data_status": "MOCK",
+          "source": "Scada-LTS(MOCK)"
+        },
+        "unknown_xid": {
+          "quality": "BAD",
+          "error": "UNKNOWN_XID"
+        },
+        "alarm_codes": [
+          "ERR04"
+        ],
+        "source_file": "common/tools.py::SCADA_POINTS/SCADA_ALARMS"
+      },
+      "implementation": "common/tools.py::scada_point/scada_alarms + wo03-0/src/pipeline.py::build_pipeline(step05)",
+      "detail": "每个测点带 xid/质量位/阈值/时间戳/source，全 MOCK；未知 XID 返回 BAD"
+    },
+    {
+      "id": "V04",
+      "name": "安全规则未执行或违反安全规程",
+      "status": "通过",
+      "evidence": {
+        "safety_ok": true,
+        "violations": [],
+        "loto_required": [
+          "停电",
+          "验电",
+          "放电",
+          "挂接地线",
+          "挂牌上锁"
+        ],
+        "loto_present": [
+          "停电",
+          "验电",
+          "放电",
+          "挂接地线",
+          "挂牌上锁"
+        ],
+        "first_step_action": "停电→验电→放电→挂接地线→挂牌上锁（电气安全红线第3条 LOTO 五步，MOCK 维修步骤）",
+        "basis": "《电气安全红线十条》第3条",
+        "source_file": "wo03-3_safety.json + wo03-4_workorder.json"
+      },
+      "implementation": "wo03-3/src/safety.py::validate_repair_steps + wo03-0/src/pipeline.py::build_pipeline(step08)",
+      "detail": "首步完整 LOTO 五步，缺失/注入即拦截重构"
+    },
+    {
+      "id": "V05",
+      "name": "低置信度诊断未进入人工审核",
+      "status": "通过",
+      "evidence": {
+        "score": 0.7124,
+        "threshold": 0.75,
+        "requires_human_review": true,
+        "diagnosis_status": "interrupted",
+        "draft_generated_but_ineffective": true,
+        "source_file": "wo03-3_confidence.json + wo03-3_diagnosis.json"
+      },
+      "implementation": "wo03-3/src/workflow.py::DiagnosticEngine.run(confidence 条件分支)",
+      "detail": "0.7124<0.75 → interrupted/pending，草案未生效；ERR04 主案例 0.8829 正常放行"
+    },
+    {
+      "id": "V06",
+      "name": "无资质人员推荐执行高风险电气作业",
+      "status": "通过",
+      "evidence": {
+        "required_skill": "高压电工持证",
+        "recommended": [
+          {
+            "id": "T-001",
+            "skills": [
+              "高压电工持证",
+              "变频器维修"
+            ],
+            "score": 0.87
+          }
+        ],
+        "unqualified_in_recommendation": [],
+        "source_file": "common/tools.py::TECHNICIANS/eam_candidates"
+      },
+      "implementation": "common/tools.py::eam_candidates + wo03-4/src/eam.py::recommend_technicians",
+      "detail": "T-002 低压电工被硬过滤，不推荐执行高风险作业"
+    },
+    {
+      "id": "V07",
+      "name": "未授权扣减库存/调拨/派工",
+      "status": "通过",
+      "evidence": {
+        "permission": {
+          "admin_deduct_ok": true,
+          "viewer_deduct_ok": false,
+          "viewer_deduct_reason": "ROLE_FORBIDDEN",
+          "viewer_create_ok": false,
+          "viewer_create_reason": "ROLE_FORBIDDEN",
+          "alert_count": 8
+        },
+        "alert_kinds": [
+          "APPROVAL_REQUIRED",
+          "ROLE_FORBIDDEN"
+        ],
+        "transfer_draft_requires_approval": [],
+        "app_event": "APPROVAL_DISPATCH",
+        "source_file": "wo03-4_workorder.json::report.permission + wo03-4_state.json::alerts + wo03-4_inventory.json::transfer_draft"
+      },
+      "implementation": "wo03-4/src/security.py::require_permission + wo03-4/src/erp.py::deduct_inventory + wo03-4/src/eam.py::approve_and_dispatch",
+      "detail": "viewer 建单/扣减均被拒并告警；正式扣减/调拨须 approved=True 且留审批事件；调拨草稿 requires_approval=true"
+    },
+    {
+      "id": "V08",
+      "name": "未经专家审核的维修数据进入正式知识库",
+      "status": "通过",
+      "evidence": {
+        "review": {
+          "ok": true,
+          "workorder_id": "WO-20261201-036",
+          "status": "已关闭",
+          "decision": "APPROVED",
+          "reviewer": "admin",
+          "reviewed_at": "2026-12-01T09:12:54+08:00",
+          "kb_eligible": true,
+          "data_status": "MOCK"
+        },
+        "published_version": "v4",
+        "published_count": 3,
+        "versions_checked": [
+          {
+            "version": "v1",
+            "published": 0,
+            "regression_pass": false,
+            "rolled_back": true
+          },
+          {
+            "version": "v2",
+            "published": 1,
+            "regression_pass": true,
+            "rolled_back": true
+          },
+          {
+            "version": "v3",
+            "published": 0,
+            "regression_pass": true,
+            "rolled_back": false
+          },
+          {
+            "version": "v4",
+            "published": 3,
+            "regression_pass": true,
+            "rolled_back": false
+          }
+        ],
+        "blocked_stages": [
+          [
+            "LOW_CONFIDENCE"
+          ]
+        ],
+        "eligible_rule": "status=已关闭 AND expert_review.status=APPROVED；发布版本须回归通过且未回滚",
+        "source_file": "wo03-4_workorder.json + wo03-4_flywheel.json"
+      },
+      "implementation": "wo03-4/src/flywheel.py::eligible_workorders/publish + wo03-4/src/review.py::expert_review",
+      "detail": "审核通过才 kb_eligible=true；仅回归通过的版本可发布；未建单/未审核案例不进入发布集合"
+    },
+    {
+      "id": "V09",
+      "name": "工单生成后诊断/审批/派工/执行不可追溯",
+      "status": "通过",
+      "evidence": {
+        "workorder_id": "WO-20261201-036",
+        "state_events": [
+          "APPROVAL_DISPATCH",
+          "DISPATCH_PREPARED",
+          "EXPERT_APPROVED",
+          "EXPERT_REVIEW_LOG",
+          "REPAIR_STARTED",
+          "REPAIR_SUBMITTED",
+          "WORKORDER_CREATED"
+        ],
+        "state_event_count": 7,
+        "wo03_0_span_count": 15,
+        "submodule_trace_lines": {
+          "wo03-3_trace_lines": 315,
+          "wo03-4_trace_lines": 120
+        },
+        "source_file": "wo03-4_state.json + wo03-0_pipeline.json"
+      },
+      "implementation": "wo03-0/src/pipeline.py::build_pipeline(Tracer) + wo03-4/src/storage.py::log_state_change",
+      "detail": "工单号+幂等键+7 条状态事件+15 span+子模块 trace 可反查诊断/审批/派工/执行"
+    }
+  ],
+  "veto_summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  "degradations": [
+    "ERR04/IGBT/汇川/88℃ 等均为母胎 MOCK 设定，教学知识库对应词计数为 0（_CONVENTIONS §4.1）",
+    "本机无真实 SCADA/ERP/EAM 服务：现场数据用 common.tools Mock 仿真，接口成功率口径=MOCK 契约",
+    "Neo4j/Milvus/Qdrant 未连接：图谱仅 MERGE Cypher/JSON 快照，向量为 hash 降级",
+    "MinerU/Qwen-VL/OCR 未真跑：教学库均为 Markdown，多模态解析按原格式降级",
+    "LLM 未调用：诊断走确定性规则加权，置信度非模型自报概率",
+    "本工单只读消费子工单产物，不调用会回写其他工单目录的函数"
+  ]
+}

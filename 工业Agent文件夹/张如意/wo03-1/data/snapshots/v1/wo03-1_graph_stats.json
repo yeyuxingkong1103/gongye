@@ -1,0 +1,23 @@
+{
+  "source": "wo03-1_entities.json (REAL_KB)",
+  "data_status": "REAL_KB",
+  "five_tuple": "设备-故障-根因-措施-备件",
+  "nodes": 163,
+  "edges": 161,
+  "by_label": {
+    "Cause": 50,
+    "Device": 5,
+    "Fault": 50,
+    "Fix": 50,
+    "SparePart": 8
+  },
+  "by_relation": {
+    "CAUSED_BY": 50,
+    "FIXED_BY": 50,
+    "HAS_FAULT": 50,
+    "USES_SPARE": 11
+  },
+  "cypher_file": "data/artifacts/wo03-1_graph.cypher",
+  "cypher_statements": 372,
+  "dedup": "MERGE by id；去重后按 (起点id,关系,终点id) 统计，重复运行不产生重复节点/关系"
+}
