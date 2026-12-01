@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单03-2 · 混合检索与图谱增强</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">3</span>
+    <div><h1>工单03-2 · 混合检索与知识图谱增强引擎</h1><p class="sub">Dense + BM25 + RRF + Reranker</p></div></div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>指标对比（实测）</h2>
+    <div class="kv">
+      <div class="k">baseline Hit@3</div><div><span class="badge warn">77.78%</span></div>
+      <div class="k">hybrid Hit@3</div><div><span class="badge ok">94.02%</span></div>
+      <div class="k">MRR@3</div><div>0.9017</div>
+      <div class="k">Token 成本降幅</div><div>91.15%（结果缓存 + 精准证据）</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>双路检索在线对比</h2>
+    <div class="row">
+      <input id="q" value="主起升汇川变频器跳红灯报04">
+      <button class="ghost" onclick="run('baseline')">基线检索</button>
+      <button class="primary" onclick="run('hybrid')">混合检索</button>
+    </div>
+    <div id="result" class="result"></div>
+  </div>
+</main>
+<footer class="foot"><span>工单03-2 · 3-测试 retrieval_summary.json</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+async function run(config) {
+  const box = document.getElementById('result');
+  box.innerHTML = '<div class="card">检索中…</div>';
+  try {
+    const r = await fetch(location.origin + '/retrieve', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query: document.getElementById('q').value, config, top_k: 3 }),
+    });
+    const d = await r.json();
+    box.innerHTML = `<div class="card"><h2>${config === 'hybrid' ? '混合检索' : '基线检索'} Top-3</h2>
+      <div class="hint">改写后：${d.rewritten_query || '-'}｜Token 估算：${d.estimated_tokens || '-'}｜成本：${d.estimated_cost || '-'}</div>` +
+      (d.evidence || []).map((e, i) => `<div class="step"><b>#${i + 1} ${e.source_file}｜${e.section}</b>
+        <div class="hint">分数 ${e.score}｜故障码 ${(e.fault_codes || []).join('/')}</div></div>`).join('') + '</div>';
+  } catch (e) { box.innerHTML = '<div class="card">失败：' + e.message + '</div>'; }
+}
+</script>
+</body>
+</html>

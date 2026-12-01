@@ -1,0 +1,174 @@
+{
+  "golden_validation": {
+    "total": 117,
+    "duplicates": 0,
+    "error_count": 0,
+    "category_counts": {
+      "exact_code": 47,
+      "multi_param": 36,
+      "high_risk": 34
+    },
+    "category_distribution": {
+      "exact_code": 0.402,
+      "multi_param": 0.308,
+      "high_risk": 0.291
+    },
+    "meets_min_100": true,
+    "distribution_ok": true
+  },
+  "chunk_dense_only_comparison": {
+    "fixed": {
+      "strategy": "fixed",
+      "hit@3": 81,
+      "total": 117,
+      "rate": 0.6923,
+      "by_category": {
+        "exact_code": 0.5106,
+        "multi_param": 1.0,
+        "high_risk": 0.6176
+      }
+    },
+    "anchor": {
+      "strategy": "anchor",
+      "hit@3": 76,
+      "total": 117,
+      "rate": 0.6496,
+      "by_category": {
+        "exact_code": 0.3191,
+        "multi_param": 1.0,
+        "high_risk": 0.7353
+      }
+    },
+    "parent_child": {
+      "strategy": "parent_child",
+      "hit@3": 94,
+      "total": 117,
+      "rate": 0.8034,
+      "by_category": {
+        "exact_code": 0.6809,
+        "multi_param": 1.0,
+        "high_risk": 0.7647
+      }
+    }
+  },
+  "config_reports": {
+    "hybrid": {
+      "tag": "hybrid",
+      "total": 117,
+      "hit@3": 110,
+      "hit@3_rate": 0.9402,
+      "doc_level": false,
+      "section_hit@3": 110,
+      "section_hit@3_rate": 0.9402,
+      "by_category": {
+        "exact_code": {
+          "total": 47,
+          "hit": 47,
+          "rate": 1.0
+        },
+        "multi_param": {
+          "total": 36,
+          "hit": 35,
+          "rate": 0.9722
+        },
+        "high_risk": {
+          "total": 34,
+          "hit": 28,
+          "rate": 0.8235
+        }
+      },
+      "avg_evidence_tokens": 726.4,
+      "total_estimated_cost": 0.059486,
+      "cache_hits": 0,
+      "elapsed_s": 1758.65,
+      "badcase_count": 7,
+      "badcase_file": "D:\\Projects\\wang\\工业设备故障智能诊断与管理Agent\\data\\kb\\badcases_hybrid.jsonl",
+      "mrr": 0.9017,
+      "recall@3": 0.9402,
+      "per_query_file": "D:\\Projects\\wang\\工业设备故障智能诊断与管理Agent\\data\\kb\\per_query_hybrid.jsonl"
+    },
+    "baseline": {
+      "tag": "baseline",
+      "total": 117,
+      "hit@3": 91,
+      "hit@3_rate": 0.7778,
+      "doc_level": true,
+      "section_hit@3": 81,
+      "section_hit@3_rate": 0.6923,
+      "by_category": {
+        "exact_code": {
+          "total": 47,
+          "hit": 31,
+          "rate": 0.6596
+        },
+        "multi_param": {
+          "total": 36,
+          "hit": 36,
+          "rate": 1.0
+        },
+        "high_risk": {
+          "total": 34,
+          "hit": 24,
+          "rate": 0.7059
+        }
+      },
+      "avg_evidence_tokens": 438.7,
+      "total_estimated_cost": 0.035932,
+      "cache_hits": 0,
+      "elapsed_s": 35.62,
+      "badcase_count": 36,
+      "badcase_file": "D:\\Projects\\wang\\工业设备故障智能诊断与管理Agent\\data\\kb\\badcases_baseline.jsonl",
+      "mrr": 0.6909,
+      "recall@3": 0.7778,
+      "per_query_file": "D:\\Projects\\wang\\工业设备故障智能诊断与管理Agent\\data\\kb\\per_query_baseline.jsonl"
+    },
+    "hybrid_warm": {
+      "tag": "hybrid_warm",
+      "total": 117,
+      "hit@3": 110,
+      "hit@3_rate": 0.9402,
+      "doc_level": false,
+      "section_hit@3": 110,
+      "section_hit@3_rate": 0.9402,
+      "by_category": {
+        "exact_code": {
+          "total": 47,
+          "hit": 47,
+          "rate": 1.0
+        },
+        "multi_param": {
+          "total": 36,
+          "hit": 35,
+          "rate": 0.9722
+        },
+        "high_risk": {
+          "total": 34,
+          "hit": 28,
+          "rate": 0.8235
+        }
+      },
+      "avg_evidence_tokens": 64.0,
+      "total_estimated_cost": 0.005265,
+      "cache_hits": 117,
+      "elapsed_s": 28.12,
+      "badcase_count": 7
+    }
+  },
+  "token_cost_reduction_cache": 0.9115,
+  "cost_breakdown": {
+    "hybrid_cold_total_cost": 0.059486,
+    "hybrid_warm_total_cost": 0.005265,
+    "hybrid_warm_cache_hits": 117,
+    "method": "semantic cache: cold run vs warm (second) run on identical golden queries"
+  },
+  "targets": {
+    "baseline_hit_at_3": "0.78 ±0.02",
+    "hybrid_hit_at_3": ">=0.917",
+    "cost_reduction": ">=0.15"
+  },
+  "pass": {
+    "baseline": true,
+    "hybrid": true,
+    "cost_reduction": true
+  }
+}

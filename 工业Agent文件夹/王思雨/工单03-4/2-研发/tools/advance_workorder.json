@@ -1,0 +1,36 @@
+{
+  "name": "advance_workorder",
+  "description": "推进工单状态（已派工→已接单→处理中→已验收→已归档）",
+  "requires_approval": true,
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "workorder_id": {
+        "type": "string"
+      },
+      "to_status": {
+        "type": "string",
+        "enum": [
+          "dispatched",
+          "accepted",
+          "in_progress",
+          "completed",
+          "verified",
+          "archived"
+        ]
+      },
+      "by": {
+        "type": "string",
+        "default": "system"
+      },
+      "note": {
+        "type": "string",
+        "default": ""
+      }
+    },
+    "required": [
+      "workorder_id",
+      "to_status"
+    ]
+  }
+}

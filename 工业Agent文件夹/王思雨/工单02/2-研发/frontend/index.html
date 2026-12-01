@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单02 · MVP 白盒调试台</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">02</span>
+    <div><h1>工单02 · 通用 RAG MVP 白盒调试台</h1><p class="sub">最小闭环验证 · 基线 Hit@3 77.78%</p></div>
+  </div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>基线指标</h2>
+    <div class="kv">
+      <div class="k">检索策略</div><div>Dense-only（BGE-large-zh，Top-3）</div>
+      <div class="k">切块策略</div><div>RecursiveCharacterTextSplitter(500/50)，无语义感知</div>
+      <div class="k">Hit@3</div><div><span class="badge warn">77.78%</span>（目标 78.0% ± 2.0%）</div>
+      <div class="k">缺陷抓包</div><div>≥20 条（语义漂移 / 分块破碎 / 数据孤岛）</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>基线检索演示（故意保留通用方案缺陷）</h2>
+    <div class="row">
+      <input id="q" value="主起升汇川变频器报 ERR04 怎么修">
+      <button class="primary" onclick="run('主起升汇川变频器报 ERR04 怎么修')">基线检索</button>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="ghost" onclick="run('按周点检表，1号变频器直流母线电压正常值是多少')">缺陷二：表格被切碎</button>
+      <button class="ghost" onclick="run('主起升电机过热报警停机怎么办')">缺陷三：无动态数据</button>
+    </div>
+    <div id="result" class="result"></div>
+  </div>
+</main>
+<footer class="foot"><span>工单02 · 2-研发 app_mvp_debugger.py（Streamlit 版）</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+async function run(text) {
+  document.getElementById('q').value = text;
+  const box = document.getElementById('result');
+  box.innerHTML = '<div class="card">检索中…</div>';
+  try {
+    const r = await fetch(location.origin + '/retrieve', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query: text, config: 'baseline', top_k: 3 }),
+    });
+    const d = await r.json();
+    box.innerHTML = '<div class="card"><h2>Top-3 召回</h2>' + (d.evidence || []).map((e, i) =>
+      `<div class="step"><b>#${i + 1} ${e.source_file || '-'}｜${e.section || '-'}</b>
+       <div class="hint">相似度 ${e.score}｜长度 ${(e.text || '').length} 字</div>
+       <div>${(e.text || '').slice(0, 300)}</div></div>`).join('') +
+      `<p class="hint">耗时 ${d.elapsed_ms || '-'} ms｜Token ${d.estimated_tokens || '-'}｜来源 ${d.config}</p></div>`;
+  } catch (e) { box.innerHTML = '<div class="card">请求失败：' + e.message + '</div>'; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<title>工业设备故障智能诊断与工单管理 Agent</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">ID</span>
+    <div>
+      <h1>工业设备故障智能诊断 Agent</h1>
+      <p class="sub">私有化部署 · PC / PAD / 手机多端</p>
+    </div>
+  </div>
+  <div class="session">
+    <label>基地
+      <select id="site">
+        <option>华东基地</option><option>华南基地</option><option>西南基地</option>
+      </select>
+    </label>
+    <label>角色
+      <select id="role">
+        <option value="tech">维修技师</option>
+        <option value="expert">技术专家</option>
+        <option value="manager">设备主管</option>
+      </select>
+    </label>
+    <span id="net" class="net ok">在线</span>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button class="tab active" data-tab="diagnose">故障诊断</button>
+  <button class="tab" data-tab="workorder">工单追踪</button>
+  <button class="tab" data-tab="spare">备件查询</button>
+  <button class="tab" data-tab="review" data-roles="expert,manager">专家审核</button>
+</nav>
+
+<main>
+  <!-- 故障诊断 -->
+  <section id="tab-diagnose" class="panel active">
+    <div class="card">
+      <h2>故障提报</h2>
+      <label class="field">设备编号 / 二维码内容
+        <input id="device" placeholder="如 EQ-PORT-CRANE-03，可扫码填入">
+      </label>
+      <label class="field">故障描述（可语音输入，支持黑话与故障码）
+        <textarea id="query" rows="4" placeholder="例：主起升汇川变频器跳红灯报04，设备启动不了，需要换什么备件"></textarea>
+      </label>
+      <div class="row">
+        <button id="btn-voice" class="ghost">语音输入</button>
+        <label class="ghost file">拍照上传<input id="photo" type="file" accept="image/*" capture="environment" multiple hidden></label>
+        <button id="btn-qr" class="ghost">扫描设备码</button>
+        <button id="btn-diagnose" class="primary">开始诊断</button>
+      </div>
+      <div id="photos" class="photos"></div>
+      <p id="hint" class="hint"></p>
+    </div>
+    <div id="offline-banner" class="banner hidden"></div>
+    <div id="result" class="result"></div>
+  </section>
+
+  <!-- 工单追踪 -->
+  <section id="tab-workorder" class="panel">
+    <div class="card">
+      <h2>工单查询与状态追踪</h2>
+      <div class="row">
+        <input id="wo-id" placeholder="输入工单 ID，如 WO-20261127-0001">
+        <button id="btn-wo" class="primary">查询</button>
+      </div>
+      <p class="hint">状态机：待派工 → 已派工 → 已接单 → 维修中 → 已完工 → 已验收 → 已归档</p>
+    </div>
+    <div id="wo-detail" class="result"></div>
+  </section>
+
+  <!-- 备件查询 -->
+  <section id="tab-spare" class="panel">
+    <div class="card">
+      <h2>备件库存查询（ERP）</h2>
+      <div class="row">
+        <input id="part-no" placeholder="备件号，如 FF450R12KE4 / KM1">
+        <button id="btn-spare" class="primary">查询库存</button>
+      </div>
+    </div>
+    <div id="spare-detail" class="result"></div>
+  </section>
+
+  <!-- 专家审核 -->
+  <section id="tab-review" class="panel">
+    <div class="card">
+      <h2>专家远程审核</h2>
+      <p class="hint">置信度低于 0.75 或高风险作业的工单需专家复核，复核通过后方可派工/归档。</p>
+      <div class="row">
+        <input id="review-id" placeholder="输入待审核工单 ID">
+        <button id="btn-review" class="primary">调取工单</button>
+      </div>
+    </div>
+    <div id="review-detail" class="result"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>v1.0.0</span><span>API: <code id="api-base"></code></span>
+  <span>弱网/离线：最近一次诊断结果已本地缓存</span>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

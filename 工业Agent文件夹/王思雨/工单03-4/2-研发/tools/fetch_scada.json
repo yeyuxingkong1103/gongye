@@ -1,0 +1,16 @@
+{
+  "name": "fetch_scada",
+  "description": "拉取 SCADA 实时测点（mock/real）",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "故障描述，用于推断设备/报警码"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

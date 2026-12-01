@@ -1,0 +1,82 @@
+/* 工业设备故障智能诊断 Agent —— 多端自适应样式（PC / PAD / 手机） */
+:root{
+  --bg:#0b1220; --panel:#111c2f; --panel2:#16233a; --line:#22324d;
+  --text:#e6edf7; --muted:#8fa3bf; --accent:#2f81f7; --ok:#22c55e;
+  --warn:#f59e0b; --danger:#ef4444; --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+  font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{margin:0}
+.topbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  padding:14px 18px;background:linear-gradient(120deg,#0d1a2e,#132747);border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#2f81f7,#22c55e);
+  display:grid;place-items:center;font-weight:800;color:#06101f}
+.sub{margin:2px 0 0;color:var(--muted);font-size:12px}
+.session{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+select,input,textarea{background:var(--panel2);color:var(--text);border:1px solid var(--line);
+  border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;outline:none;width:100%}
+select{width:auto;padding:7px 10px}
+input:focus,textarea:focus{border-color:var(--accent)}
+.net{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.net.ok{background:rgba(34,197,94,.15);color:var(--ok)}
+.net.bad{background:rgba(239,68,68,.15);color:var(--danger)}
+.tabs{display:flex;gap:8px;padding:12px 18px 0;overflow-x:auto}
+.tab{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px 18px;
+  border-radius:999px;font-size:14px;cursor:pointer;white-space:nowrap}
+.tab.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+main{max-width:1080px;margin:0 auto;padding:16px 18px 40px}
+.panel{display:none}
+.panel.active{display:block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;margin-bottom:14px}
+.card h2{font-size:16px;margin-bottom:12px}
+.field{display:block;font-size:13px;color:var(--muted);margin-bottom:12px}
+.field input,.field textarea{margin-top:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row input{flex:1;min-width:200px}
+button{border-radius:10px;padding:10px 16px;font-size:14px;cursor:pointer;border:1px solid var(--line);
+  background:var(--panel2);color:var(--text);font-family:inherit}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+button.ghost{background:transparent;color:var(--muted)}
+button:disabled{opacity:.5;cursor:not-allowed}
+label.file{display:inline-block;border:1px dashed var(--line);padding:10px 16px;border-radius:10px;
+  font-size:14px;color:var(--muted);cursor:pointer}
+.photos{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.photos img{width:84px;height:84px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.hint{color:var(--muted);font-size:12.5px;line-height:1.6;margin:10px 0 0}
+.banner{margin:0 0 14px;padding:10px 14px;border-radius:10px;font-size:13px;
+  background:rgba(245,158,11,.12);color:#fbbf24;border:1px solid rgba(245,158,11,.35)}
+.hidden{display:none}
+.result:empty{display:none}
+.kv{display:grid;grid-template-columns:130px 1fr;gap:8px 12px;font-size:14px}
+.kv .k{color:var(--muted)}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.badge.p0,.badge.danger{background:rgba(239,68,68,.16);color:#fca5a5}
+.badge.p1,.badge.warn{background:rgba(245,158,11,.16);color:#fcd34d}
+.badge.p2,.badge.ok{background:rgba(34,197,94,.16);color:#86efac}
+.step{border-left:3px solid var(--line);padding:8px 0 8px 12px;margin:8px 0}
+.step.safety{border-left-color:var(--danger);background:rgba(239,68,68,.06);border-radius:0 10px 10px 0}
+.step .safety-tag{color:#fca5a5;font-size:12px;font-weight:700}
+.section-title{font-size:14px;font-weight:700;margin:16px 0 8px;color:#c9d8ee}
+pre{background:#0a1526;border:1px solid var(--line);border-radius:10px;padding:12px;
+  overflow:auto;font-size:12px;line-height:1.5;max-height:320px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#132747;
+  border:1px solid var(--line);padding:10px 18px;border-radius:999px;font-size:13px;z-index:99}
+.foot{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;padding:14px;color:var(--muted);
+  font-size:12px;border-top:1px solid var(--line)}
+code{color:#93c5fd}
+/* PAD */
+@media (max-width:1024px){ main{max-width:100%} }
+/* 手机 */
+@media (max-width:640px){
+  .topbar{padding:12px}
+  .brand h1{font-size:15px}
+  .sub{display:none}
+  main{padding:12px}
+  .card{padding:14px}
+  .row button,.row label.file{flex:1;text-align:center}
+  .kv{grid-template-columns:92px 1fr;font-size:13px}
+  .tab{padding:9px 14px;font-size:13px}
+}

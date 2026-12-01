@@ -1,0 +1,15 @@
+{
+  "name": "query_workorder",
+  "description": "查询工单详情",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "workorder_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "workorder_id"
+    ]
+  }
+}

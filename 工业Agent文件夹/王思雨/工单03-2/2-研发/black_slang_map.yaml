@@ -1,0 +1,79 @@
+# 工单01/03-2 工业黑话 ↔ 规范术语映射字典
+# 车间口语/黑话 → 规范电气工程术语 → 关联代码/元器件
+# 用于 Query 智能改写：在保留原始故障码/元器件编码的前提下，把口语标准化，避免 ERR04 被 ERR02 向量混淆
+entries:
+  - slang: "跳红灯报04"
+    slang_aliases: ["报04", "红灯报04", "ERR04", "err04", "变频报04"]
+    standard: "变频器加速运行过电流故障"
+    codes: ["ERR04"]
+    components: ["IGBT"]
+  - slang: "跳红灯报02"
+    slang_aliases: ["报02", "ERR02", "err02"]
+    standard: "变频器欠压故障"
+    codes: ["ERR02"]
+    components: []
+  - slang: "跳红灯报05"
+    slang_aliases: ["报05", "ERR05", "err05"]
+    standard: "变频器运行过电流故障"
+    codes: ["ERR05"]
+    components: []
+  - slang: "接触器打火花吸不上"
+    slang_aliases: ["接触器打火", "接触器不吸合", "KM打火花"]
+    standard: "交流接触器主触头烧蚀/线圈欠压"
+    codes: []
+    components: ["KM1", "辅助触点"]
+  - slang: "电机哼哼不转且发烫"
+    slang_aliases: ["电机嗡嗡响不转", "电机哼哼", "电机发烫不转"]
+    standard: "三相异步电动机缺相运行"
+    codes: ["缺相", "断相"]
+    components: ["热继电器"]
+  - slang: "PLC从站红灯闪烁掉线"
+    slang_aliases: ["PLC掉站", "从站掉线", "BF红灯", "总线掉站"]
+    standard: "PROFINET现场总线通信中断"
+    codes: ["BF"]
+    components: ["屏蔽层"]
+  - slang: "SF红灯"
+    slang_aliases: ["SF/ERR", "ERR红灯", "CPU报错"]
+    standard: "PLC 系统故障/错误报警"
+    codes: ["SF", "ERR"]
+    components: []
+  - slang: "KM1"
+    slang_aliases: ["主接触器", "接触器KM1"]
+    standard: "主回路交流接触器"
+    codes: []
+    components: ["KM1"]
+  - slang: "QF2"
+    slang_aliases: ["断路器QF2", "空开QF2"]
+    standard: "主回路断路器"
+    codes: []
+    components: ["QF2"]
+  - slang: "主起升"
+    slang_aliases: ["起升机构", "主钩"]
+    standard: "主起升机构"
+    codes: []
+    components: []
+  - slang: "门机"
+    slang_aliases: ["港口门机", "门式起重机"]
+    standard: "港口门式起重机"
+    codes: []
+    components: []
+  - slang: "汇川变频器"
+    slang_aliases: ["汇川变频", "汇川"]
+    standard: "汇川变频器"
+    codes: []
+    components: ["INVERTER"]
+
+# 精确短码保护：这些 token 在 BM25 中赋予高权重，且向量召回时强制保留
+protected_tokens:
+  - "ERR04"
+  - "ERR02"
+  - "ERR05"
+  - "KM1"
+  - "QF2"
+  - "BF"
+  - "SF"
+  - "IGBT"
+  - "FF450R12KE4"
+  - "LOTO"
+
+version: "1.0"

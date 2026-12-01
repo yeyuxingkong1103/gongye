@@ -1,0 +1,19 @@
+{
+  "name": "query_spare",
+  "description": "查询备件库存（ERP mock/real）",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "part_no": {
+        "type": "string"
+      },
+      "warehouse": {
+        "type": "string",
+        "description": "库区，如 华东/华南/华北，可选"
+      }
+    },
+    "required": [
+      "part_no"
+    ]
+  }
+}

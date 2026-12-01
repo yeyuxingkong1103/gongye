@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单03-1 · 多模态知识工程</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">3</span>
+    <div><h1>工单03-1 · 多模态知识工程与知识资产</h1><p class="sub">解析 → 锚点分块 → 元数据打标 → 双入库</p></div></div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>建库统计（实测产物）</h2>
+    <div class="kv">
+      <div class="k">解析文档</div><div>19 份 / 8 大目录，解析错误写入 parse_errors.jsonl</div>
+      <div class="k">入库向量</div><div>1262 Chunk / 1024 维 / HNSW + 余弦</div>
+      <div class="k">知识图谱</div><div>90 节点 / 86 关系</div>
+      <div class="k">元数据</div><div>设备类型、故障码、备件号、章节锚点</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>三种分块策略对比</h2>
+    <div class="kv">
+      <div class="k">固定切块</div><div>500/50 字符，表格与安全框被拦腰切断（工单02 缺陷来源）</div>
+      <div class="k">锚点分块</div><div>按章节/表格/安全框锚点切分，保留表头与 LOTO 行（当前采用）</div>
+      <div class="k">父子分块</div><div>子块检索、父块回填上下文，长案例完整还原</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>元数据打标在线验证</h2>
+    <div class="row">
+      <input id="q" value="汇川变频器 ERR04 过流 需要什么备件">
+      <button class="primary" onclick="verify()">检索并查看元数据</button>
+    </div>
+    <pre id="out">点击后显示检索片段的故障码/备件号等元数据</pre>
+  </div>
+</main>
+<footer class="foot"><span>工单03-1 · 3-测试 parse_stats.json / graph_stats.json</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+async function verify() {
+  const out = document.getElementById('out');
+  out.textContent = '检索中…';
+  try {
+    const r = await fetch(location.origin + '/retrieve', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query: document.getElementById('q').value, config: 'hybrid', top_k: 3 }),
+    });
+    const d = await r.json();
+    out.textContent = JSON.stringify((d.evidence || []).map(e => ({
+      来源: e.source_file, 章节: e.section, 故障码: e.fault_codes, 分数: e.score,
+    })), null, 2);
+  } catch (e) { out.textContent = '失败：' + e.message; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单03-4 · 智能工单与 ERP/EAM 闭环</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">3</span>
+    <div><h1>工单03-4 · 智能工单生成、ERP/EAM 业务闭环</h1><p class="sub">工单状态机 · 备件核验 · 自动派工</p></div></div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>工单状态机</h2>
+    <div class="kv">
+      <div class="k">流转</div><div>created → dispatched → accepted → in_progress → completed → verified → archived</div>
+      <div class="k">专家门</div><div>高风险或置信度 &lt; 0.85，verified → archived 前必须专家复核</div>
+      <div class="k">工具</div><div>SCADA 实时值 / ERP 备件 / EAM 派工，均带超时重试与 Mock 降级</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>工单查询与推进</h2>
+    <div class="row">
+      <input id="wo" placeholder="输入工单号，如 WO-1796084822-8187ff">
+      <button class="primary" onclick="load()">查询工单</button>
+    </div>
+    <div id="wo-out" class="result"></div>
+  </div>
+  <div class="card">
+    <h2>ERP 备件核验</h2>
+    <div class="row">
+      <input id="pn" value="FF450R12KE4">
+      <button class="primary" onclick="spare()">查询库存</button>
+    </div>
+    <pre id="spare-out">点击查询</pre>
+  </div>
+</main>
+<footer class="foot"><span>工单03-4 · 3-测试 工具选择准确率对比</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+async function load() {
+  const box = document.getElementById('wo-out');
+  box.innerHTML = '<div class="card">查询中…</div>';
+  try {
+    const r = await fetch(location.origin + '/workorder/' + encodeURIComponent(document.getElementById('wo').value.trim()));
+    const d = await r.json();
+    box.innerHTML = `<div class="card"><h2>${d.workorder_id} <span class="badge warn">${d.status}</span></h2>
+      <div class="kv"><div class="k">故障</div><div>${d.fault_description || '-'}</div>
+      <div class="k">置信度</div><div>${d.diagnosis_confidence ?? '-'}</div>
+      <div class="k">派工</div><div>${d.engineer || '待派工'}</div>
+      <div class="k">备件</div><div>${JSON.stringify(d.spare_parts || [])}</div></div></div>`;
+  } catch (e) { box.innerHTML = '<div class="card">失败：' + e.message + '</div>'; }
+}
+async function spare() {
+  const out = document.getElementById('spare-out');
+  out.textContent = '查询中…';
+  try {
+    const r = await fetch(location.origin + '/spare/' + encodeURIComponent(document.getElementById('pn').value.trim()));
+    out.textContent = JSON.stringify(await r.json(), null, 2);
+  } catch (e) { out.textContent = '失败：' + e.message; }
+}
+</script>
+</body>
+</html>

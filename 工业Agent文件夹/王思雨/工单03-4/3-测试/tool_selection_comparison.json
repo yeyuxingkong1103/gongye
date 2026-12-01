@@ -1,0 +1,194 @@
+{
+  "total_cases": 18,
+  "hardcoded": {
+    "selection_accuracy": 0.7222,
+    "param_correct_rate": 0.7222
+  },
+  "mcp_dynamic": {
+    "selection_accuracy": 0.9444,
+    "param_correct_rate": 0.9444
+  },
+  "delta_accuracy": 0.2222,
+  "per_case": [
+    {
+      "query": "主起升汇川变频器跳红灯报ERR04，设备启动不了，帮我看看什么原因，应该怎么修？",
+      "expected": "diagnose",
+      "hardcoded": "diagnose",
+      "hardcoded_ok": true,
+      "mcp": "diagnose",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:原因,怎么修,err,跳"
+    },
+    {
+      "query": "门机抓斗变频器报过流，诊断一下根因",
+      "expected": "diagnose",
+      "hardcoded": "diagnose",
+      "hardcoded_ok": true,
+      "mcp": "diagnose",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:诊断,根因"
+    },
+    {
+      "query": "检索一下变频器过流故障的历史案例",
+      "expected": "retrieve",
+      "hardcoded": "retrieve",
+      "hardcoded_ok": true,
+      "mcp": "retrieve",
+      "mcp_confidence": 0.756,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:检索,历史案例,案例"
+    },
+    {
+      "query": "查知识库中电机过热跳闸的处理方案",
+      "expected": "retrieve",
+      "hardcoded": "retrieve",
+      "hardcoded_ok": true,
+      "mcp": "retrieve",
+      "mcp_confidence": 0.687,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:知识,处理方案"
+    },
+    {
+      "query": "查一下 IGBT 模块 SP-INV-IGBT-03 在华东基地的库存",
+      "expected": "query_spare",
+      "hardcoded": "query_spare",
+      "hardcoded_ok": true,
+      "mcp": "retrieve",
+      "mcp_confidence": 0.511,
+      "mcp_ok": false,
+      "mcp_reason": "命中关键词:查一下"
+    },
+    {
+      "query": "备件 SP-BRK-01 还有多少库存，够不够修",
+      "expected": "query_spare",
+      "hardcoded": "query_spare",
+      "hardcoded_ok": true,
+      "mcp": "query_spare",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:备件,库存,还有多少"
+    },
+    {
+      "query": "把刚才的诊断结果创建成维修工单",
+      "expected": "create_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": true,
+      "mcp": "create_workorder",
+      "mcp_confidence": 0.551,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:创建成维修工单"
+    },
+    {
+      "query": "根据ERR04诊断生成EAM工单并派工",
+      "expected": "create_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": true,
+      "mcp": "create_workorder",
+      "mcp_confidence": 0.521,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:生成EAM工单,派工"
+    },
+    {
+      "query": "把工单 WO-20261113-001 推进到已完工状态",
+      "expected": "advance_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": false,
+      "mcp": "advance_workorder",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:推进,推进到,完工"
+    },
+    {
+      "query": "工单 WO-001 状态推进到已验收",
+      "expected": "advance_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": false,
+      "mcp": "advance_workorder",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:推进,推进到,验收,状态推进"
+    },
+    {
+      "query": "查一下工单 WO-20261113-001 的详情和当前状态",
+      "expected": "query_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": false,
+      "mcp": "query_workorder",
+      "mcp_confidence": 0.693,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:详情和当前状态,查一下工单"
+    },
+    {
+      "query": "WO-001 这个工单现在什么状态",
+      "expected": "query_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": false,
+      "mcp": "query_workorder",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:什么状态"
+    },
+    {
+      "query": "拉取一下主起升变频器的 SCADA 实时测点和报警",
+      "expected": "fetch_scada",
+      "hardcoded": "fetch_scada",
+      "hardcoded_ok": true,
+      "mcp": "fetch_scada",
+      "mcp_confidence": 0.805,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:scada,测点,实时,拉取"
+    },
+    {
+      "query": "看看设备实时电流电压和IGBT温度",
+      "expected": "fetch_scada",
+      "hardcoded": "fetch_scada",
+      "hardcoded_ok": true,
+      "mcp": "fetch_scada",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:实时,电流,电压,温度"
+    },
+    {
+      "query": "变频器温度88度是不是过高，检索一下规范",
+      "expected": "retrieve",
+      "hardcoded": "retrieve",
+      "hardcoded_ok": true,
+      "mcp": "retrieve",
+      "mcp_confidence": 0.667,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:检索,规范"
+    },
+    {
+      "query": "帮我诊断PLC通讯中断的故障",
+      "expected": "diagnose",
+      "hardcoded": "diagnose",
+      "hardcoded_ok": true,
+      "mcp": "diagnose",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:诊断,故障"
+    },
+    {
+      "query": "查备件 SP-MOTOR-02 库存并预警缺件",
+      "expected": "query_spare",
+      "hardcoded": "query_spare",
+      "hardcoded_ok": true,
+      "mcp": "query_spare",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:备件,库存,缺件"
+    },
+    {
+      "query": "推进工单到已接单",
+      "expected": "advance_workorder",
+      "hardcoded": "create_workorder",
+      "hardcoded_ok": false,
+      "mcp": "advance_workorder",
+      "mcp_confidence": 1.0,
+      "mcp_ok": true,
+      "mcp_reason": "命中关键词:推进,接单"
+    }
+  ]
+}

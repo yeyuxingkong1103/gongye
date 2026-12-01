@@ -1,0 +1,9 @@
+{
+  "diagnose": "对设备故障描述进行智能诊断，返回根因/置信度/维修方案/工单建议",
+  "retrieve": "检索工业故障知识库，返回 top-k 证据与图谱推理",
+  "query_spare": "查询备件库存（ERP mock/real）",
+  "create_workorder": "从诊断结果创建维修工单",
+  "advance_workorder": "推进工单状态（已派工→已接单→处理中→已验收→已归档）",
+  "query_workorder": "查询工单详情",
+  "fetch_scada": "拉取 SCADA 实时测点（mock/real）"
+}

@@ -1,0 +1,45 @@
+# 工单03-2 工业增强检索：黑话改写 + Dense/BM25 双路 + RRF + Reranker + 图谱增强
+chunking:
+  strategy: anchor           # 工业语义锚点分块（对冲 02 的固定切块破碎）
+  parent_child: true         # Parent-Child 分层：Child 精确召回，Parent 补全上下文
+  child_size: 300
+  parent_size: 1000
+retrieval:
+  query_rewrite:
+    enabled: true
+    black_slang_dict: configs/retrieval/black_slang_map.yaml
+    injection_strip: true
+    async_concurrency: 8
+    cache_ttl: 3600
+  dense:
+    enabled: true
+    top_k: 20
+    metric: cosine
+  bm25:
+    enabled: true
+    top_k: 20
+    exact_code_boost: 5.0    # 故障码/元器件/备件编码精确匹配加权（防止 ERR04 被 ERR02 盖过）
+  rrf:
+    enabled: true
+    k: 60                     # RRF 融合常数
+    top_k: 8                  # 送 reranker 的候选池（GPU 可放大到 40；CPU 缩小到 8 控时延：8 对 ~7.5s）
+  reranker:
+    enabled: true
+    model: BAAI/bge-reranker-large
+    top_k: 3
+    max_text_len: 512         # 候选文本截断，提速 CPU 推理
+    timeout: 25               # 超时（工单03-2 目标 3s 为 GPU 部署值；CPU 8 对 ~9-18s，内存紧张时放宽到 25s 保证重排生效）
+    max_retries: 1            # CPU 偶发抖动重试 1 次（GPU 部署可设回 2）
+    fallback_to_rrf: true     # 失败降级 RRF，标记 reranker_status=fallback
+  graph:
+    enabled: true
+    weight: 0.5
+    evidence_required: true
+cache:
+  enabled: true
+  ttl: 3600
+  include_config_version: true
+metrics:
+  target_hit_at_3: 0.917     # 硬指标：78% → ≥91.7%（一票否决）
+  token_cost_reduction: 0.15 # 硬指标：Token 成本 ↓≥15%
+version: "0.3-2-hybrid"

@@ -1,0 +1,27 @@
+{
+  "name": "retrieve",
+  "description": "检索工业故障知识库，返回 top-k 证据与图谱推理",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string"
+      },
+      "top_k": {
+        "type": "integer",
+        "default": 3
+      },
+      "config": {
+        "type": "string",
+        "default": "hybrid",
+        "enum": [
+          "baseline",
+          "hybrid"
+        ]
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

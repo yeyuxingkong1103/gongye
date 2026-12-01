@@ -1,0 +1,33 @@
+{
+  "name": "create_workorder",
+  "description": "从诊断结果创建维修工单",
+  "requires_approval": true,
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string"
+      },
+      "diagnosis": {
+        "type": "object"
+      },
+      "erp_stock": {
+        "type": "object"
+      },
+      "scada": {
+        "type": "object"
+      },
+      "needs_human": {
+        "type": "boolean",
+        "default": false
+      },
+      "high_risk": {
+        "type": "boolean",
+        "default": false
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

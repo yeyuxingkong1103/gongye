@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单03-3 · 故障诊断 Agent</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">3</span>
+    <div><h1>工单03-3 · 工业设备故障智能诊断 Agent</h1><p class="sub">6 要素 JSON · LOTO 强制 · 置信度门</p></div></div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>Agent 约束</h2>
+    <div class="kv">
+      <div class="k">输出结构</div><div>6 个顶层键：故障诊断 / 应急处置 / 根因分析 / 维修方案 / 备件清单 / 预防建议</div>
+      <div class="k">安全红线</div><div>维修步骤首步必须是 LOTO（断电→验电→放电→接地→挂牌），否则强制重写</div>
+      <div class="k">转人工</div><div>置信度 &lt; 0.75 或高风险作业 → 强制专家审核，不自动派工</div>
+      <div class="k">注入防护</div><div>剥离 Prompt 注入内容并记录到 safety_check.injection_blocked</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>诊断演示</h2>
+    <div class="row">
+      <input id="q" value="主起升汇川变频器跳红灯报04，设备启动不了">
+      <button class="primary" onclick="run()">执行诊断</button>
+    </div>
+    <div id="result" class="result"></div>
+  </div>
+</main>
+<footer class="foot"><span>工单03-3 · 3-测试 test_injection.py</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+async function run() {
+  const box = document.getElementById('result');
+  box.innerHTML = '<div class="card">诊断中，约 40-60 秒…</div>';
+  try {
+    const r = await fetch(location.origin + '/diagnose', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query: document.getElementById('q').value }),
+    });
+    const d = await r.json();
+    const keys = ['故障诊断', '应急处置', '根因分析', '维修方案', '备件清单', '预防建议'];
+    box.innerHTML = `<div class="card"><h2>诊断结果
+      <span class="badge ${d.confidence >= 0.75 ? 'ok' : 'danger'}">置信度 ${d.confidence}</span>
+      <span class="badge ${d.safety_check && d.safety_check.loto_ok ? 'ok' : 'danger'}">LOTO ${d.safety_check && d.safety_check.loto_ok ? '通过' : '失败'}</span></h2>` +
+      keys.map(k => `<div class="section-title">${k}</div><pre>${JSON.stringify((d.diagnosis || {})[k] || {}, null, 2)}</pre>`).join('') +
+      `<p class="hint">注入拦截：${JSON.stringify((d.safety_check || {}).injection_blocked || [])}｜重试次数：${(d.safety_check || {}).attempts || 0}</p></div>`;
+  } catch (e) { box.innerHTML = '<div class="card">失败：' + e.message + '</div>'; }
+}
+</script>
+</body>
+</html>

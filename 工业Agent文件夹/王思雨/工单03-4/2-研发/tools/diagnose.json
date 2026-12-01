@@ -1,0 +1,16 @@
+{
+  "name": "diagnose",
+  "description": "对设备故障描述进行智能诊断，返回根因/置信度/维修方案/工单建议",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "故障描述，含故障码/现象/设备"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

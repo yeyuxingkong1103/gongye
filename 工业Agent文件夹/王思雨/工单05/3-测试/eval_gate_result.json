@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "checks": {
+    "hybrid_hit_at_3": {
+      "value": 0.9402,
+      "target": "≥0.917",
+      "pass": true
+    },
+    "cost_reduction": {
+      "value": 0.9115,
+      "target": "≥0.15",
+      "pass": true
+    },
+    "badcase_count": {
+      "value": 7,
+      "target": "≤20",
+      "pass": true
+    },
+    "faithfulness": {
+      "pass": true,
+      "message": "检索忠实度达标（hybrid Hit@3=94.0%）"
+    }
+  },
+  "baseline_hit_at_3": 0.7778,
+  "hybrid_hit_at_3": 0.9402,
+  "token_cost_reduction": 0.9115
+}

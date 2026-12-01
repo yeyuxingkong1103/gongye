@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单05 · 监控、Badcase 治理与质量门禁</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">05</span>
+    <div><h1>工单05 · 全链路监控与质量门禁</h1><p class="sub">Trace · Badcase · 自动评测 · CI 阻断</p></div></div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>当前质量门禁</h2>
+    <div class="row">
+      <button class="primary" onclick="gate()">运行质量门禁</button>
+      <button class="ghost" onclick="badcases()">查看 Badcase 池</button>
+      <button class="ghost" onclick="traces()">最近 Trace</button>
+    </div>
+    <pre id="out">点击按钮查看实时结果</pre>
+  </div>
+  <div class="card">
+    <h2>门禁阈值</h2>
+    <div class="kv">
+      <div class="k">hybrid Hit@3</div><div>≥ 91.7%（当前 94.02%）</div>
+      <div class="k">成本降幅</div><div>≥ 15%（当前 91.15%）</div>
+      <div class="k">Badcase 数</div><div>≤ 20（当前 7）</div>
+      <div class="k">失败处理</div><div>CI 直接阻断，禁止带病发布</div>
+    </div>
+  </div>
+</main>
+<footer class="foot"><span>工单05 · 3-测试 eval_gate_result.json</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+const out = () => document.getElementById('out');
+async function show(path) {
+  out().textContent = '请求中…';
+  try { const r = await fetch(location.origin + path); out().textContent = JSON.stringify(await r.json(), null, 2); }
+  catch (e) { out().textContent = '失败：' + e.message; }
+}
+function gate() { show('/eval/gate'); }
+function badcases() { show('/badcases?config=hybrid&limit=10'); }
+function traces() { show('/traces?limit=10'); }
+</script>
+</body>
+</html>

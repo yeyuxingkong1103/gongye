@@ -1,0 +1,9 @@
+{
+  "total": 19,
+  "parsed": 19,
+  "failed": 0,
+  "concurrency": 4,
+  "elapsed_parallel_s": 0.03,
+  "serial_estimate_s": 0.03,
+  "speedup_vs_serial": 1.0
+}

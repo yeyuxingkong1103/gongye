@@ -1,0 +1,87 @@
+# 工单04 任务5 / 工单05：CI/CD 流水线
+# - 每次 push / PR：lint（ruff）+ 单元测试
+# - PR 合入 main / Tag 发布：质量门禁 eval_gate 一票否决（hybrid≥0.917 / cost≥0.15 / badcase≤20 / 忠实度）
+# - Tag：构建并推送 Docker 镜像
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+env:
+  PYTHON_VERSION: "3.11"
+  PYTHONPATH: src
+  MOCK_LLM: "true"      # CI 无 DeepSeek 密钥，走确定性 Mock LLM
+  HF_HUB_OFFLINE: "0"
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - run: pip install ruff
+      - run: ruff check src apps scripts tests
+
+  unit-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: data/models
+          key: models-${{ runner.os }}-${{ hashFiles('scripts/preload_bge.py') }}
+      - name: Preload BGE embedder
+        run: python scripts/preload_bge.py
+      - name: Run unit tests
+        run: pytest tests/ -v
+
+  # 质量门禁：工单05 —— 阻断 PR 合并与 Tag 发布
+  eval-gate:
+    needs: [lint, unit-test]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ env.PYTHON_VERSION }}" }
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Cache models (BGE + bge-reranker-large)
+        uses: actions/cache@v4
+        with:
+          path: data/models
+          key: models-${{ runner.os }}-${{ hashFiles('scripts/preload_bge.py','scripts/download_reranker.py') }}
+      - name: Preload models
+        run: |
+          python scripts/preload_bge.py
+          python scripts/download_reranker.py || true
+      - name: Build KB (production BGE)
+        run: |
+          python -c "from industrial_diag.kb.pipeline import build; build()"
+      - name: Run retrieval eval
+        run: python scripts/eval_retrieval.py
+      - name: Quality gate (block on failure)
+        run: python -m industrial_diag.eval.eval_gate
+
+  # Tag 发布：构建并推送镜像
+  docker-build:
+    needs: [eval-gate]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -f docker/Dockerfile -t industrial-fault-diag-agent:${{ github.ref_name }} .

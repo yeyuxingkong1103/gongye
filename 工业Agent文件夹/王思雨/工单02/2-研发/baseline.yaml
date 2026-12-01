@@ -1,0 +1,25 @@
+# 工单02 MVP 基线：通用 RAG（固定切块 + 单路 Dense Top-3）
+# 故意保留通用方案缺陷，用于对照 03-2 优化前后
+chunking:
+  strategy: fixed_recursive
+  chunk_size: 500
+  chunk_overlap: 50
+  separators: ["\n\n", "\n", " ", ""]
+retrieval:
+  dense:
+    enabled: true
+    top_k: 3
+    metric: cosine
+  bm25:
+    enabled: false
+  rrf:
+    enabled: false
+  reranker:
+    enabled: false
+  graph:
+    enabled: false
+  query_rewrite:
+    enabled: false
+cache:
+  enabled: false
+version: "0.2-mvp-baseline"

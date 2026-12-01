@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工单01 · 产业认知与架构规格</title>
+<link rel="stylesheet" href="/app/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">01</span>
+    <div><h1>工单01 · 母胎解构 / 数据盘点 / 架构规格书</h1><p class="sub">产业认知型工单 · 设计阶段交付</p></div>
+  </div>
+  <div class="session"><span class="net ok">在线</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>数据资产盘点</h2>
+    <div class="kv">
+      <div class="k">源文档</div><div>8 大目录 / 19 份 Markdown（制度、故障库、点检、备件、台账、应急、保养、培训）</div>
+      <div class="k">向量规模</div><div>1262 个 Chunk / 1024 维 / BGE-large-zh-v1.5</div>
+      <div class="k">知识图谱</div><div>90 个节点 / 86 条关系（ERR04 → IGBT → 备件五元组）</div>
+      <div class="k">黄金测试集</div><div>117 条（短码 47 / 多参数 36 / 高危 34）</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>外部系统接口契约</h2>
+    <div class="kv">
+      <div class="k">SCADA-LTS</div><div>GET /api/point_value/getValue/{xid} · GET /api/events/search</div>
+      <div class="k">ERP</div><div>GET /api/erp/spare/stock?part_no=&amp;warehouse=</div>
+      <div class="k">EAM</div><div>POST /api/eam/v1/workorder/create_and_dispatch</div>
+      <div class="k">认证</div><div>SCADA Basic/Session · ERP/EAM Bearer Token</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>在线验证</h2>
+    <div class="row">
+      <button class="primary" onclick="call('/health')">服务健康检查</button>
+      <button class="ghost" onclick="call('/spare/FF450R12KE4')">ERP 备件接口（Mock）</button>
+      <a class="ghost" style="padding:10px 16px" href="/docs" target="_blank">查看接口文档</a>
+    </div>
+    <pre id="out">点击按钮后在此显示真实接口返回</pre>
+  </div>
+</main>
+<footer class="foot"><span>工单01 · 1-设计 接口契约文档</span><span>后端 http://127.0.0.1:8010</span></footer>
+<script>
+async function call(path, opt) {
+  const out = document.getElementById('out');
+  out.textContent = '请求中…';
+  try {
+    const r = await fetch(location.origin + path, opt);
+    out.textContent = JSON.stringify(await r.json(), null, 2);
+  } catch (e) { out.textContent = '请求失败：' + e.message; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+{"test_id": "GT-0001", "category": "exact_code", "query": "ERR", "rank": 1, "hit": true}
+{"test_id": "GT-0002", "category": "exact_code", "query": "SF/ERR", "rank": 1, "hit": true}
+{"test_id": "GT-0003", "category": "exact_code", "query": "SF", "rank": 1, "hit": true}
+{"test_id": "GT-0004", "category": "exact_code", "query": "BF", "rank": null, "hit": false}
+{"test_id": "GT-0005", "category": "exact_code", "query": "OB86", "rank": 1, "hit": true}
+{"test_id": "GT-0006", "category": "exact_code", "query": "F30001", "rank": null, "hit": false}
+{"test_id": "GT-0007", "category": "exact_code", "query": "A.400", "rank": 1, "hit": true}
+{"test_id": "GT-0008", "category": "exact_code", "query": "A.320", "rank": 1, "hit": true}
+{"test_id": "GT-0009", "category": "exact_code", "query": "A.410", "rank": 1, "hit": true}
+{"test_id": "GT-0010", "category": "exact_code", "query": "A.910", "rank": 1, "hit": true}
+{"test_id": "GT-0011", "category": "exact_code", "query": "A.810", "rank": 2, "hit": true}
+{"test_id": "GT-0012", "category": "exact_code", "query": "OC", "rank": 1, "hit": true}
+{"test_id": "GT-0013", "category": "exact_code", "query": "OV", "rank": null, "hit": false}
+{"test_id": "GT-0014", "category": "exact_code", "query": "UV", "rank": 2, "hit": true}
+{"test_id": "GT-0015", "category": "exact_code", "query": "OL", "rank": 3, "hit": true}
+{"test_id": "GT-0016", "category": "exact_code", "query": "ET200", "rank": 1, "hit": true}
+{"test_id": "GT-0017", "category": "exact_code", "query": "PT100", "rank": 2, "hit": true}
+{"test_id": "GT-0018", "category": "exact_code", "query": "NSX100F TMD100", "rank": null, "hit": false}
+{"test_id": "GT-0019", "category": "exact_code", "query": "iC65N C16 3P", "rank": 3, "hit": true}
+{"test_id": "GT-0020", "category": "exact_code", "query": "LC1D18M7", "rank": null, "hit": false}
+{"test_id": "GT-0021", "category": "exact_code", "query": "LRD16", "rank": null, "hit": false}
+{"test_id": "GT-0022", "category": "exact_code", "query": "SINAMICS G120 PM240-2", "rank": null, "hit": false}
+{"test_id": "GT-0023", "category": "exact_code", "query": "MR-JE-40A", "rank": 2, "hit": true}
+{"test_id": "GT-0024", "category": "exact_code", "query": "HG-KN43J-S100", "rank": null, "hit": false}
+{"test_id": "GT-0025", "category": "exact_code", "query": "CPU1214C", "rank": null, "hit": false}
+{"test_id": "GT-0026", "category": "exact_code", "query": "SM1231 AI4×13bit", "rank": null, "hit": false}
+{"test_id": "GT-0027", "category": "exact_code", "query": "DR-120-24", "rank": null, "hit": false}
+{"test_id": "GT-0028", "category": "exact_code", "query": "MY2NJ", "rank": null, "hit": false}
+{"test_id": "GT-0029", "category": "exact_code", "query": "E2E-X5ME1", "rank": 3, "hit": true}
+{"test_id": "GT-0030", "category": "exact_code", "query": "E3Z-D62", "rank": 1, "hit": true}
+{"test_id": "GT-0031", "category": "exact_code", "query": "E6B2-CWZ6C", "rank": 3, "hit": true}
+{"test_id": "GT-0032", "category": "exact_code", "query": "AVM58N", "rank": null, "hit": false}
+{"test_id": "GT-0033", "category": "exact_code", "query": "MPM480", "rank": null, "hit": false}
+{"test_id": "GT-0034", "category": "exact_code", "query": "WZP-230", "rank": null, "hit": false}
+{"test_id": "GT-0035", "category": "exact_code", "query": "GL-06", "rank": null, "hit": false}
+{"test_id": "GT-0036", "category": "exact_code", "query": "6208-2Z", "rank": 2, "hit": true}
+{"test_id": "GT-0037", "category": "exact_code", "query": "YE3-132M-4", "rank": 3, "hit": true}
+{"test_id": "GT-0038", "category": "exact_code", "query": "SCALANCE XB008", "rank": 2, "hit": true}
+{"test_id": "GT-0039", "category": "exact_code", "query": "6ES7 972-0BB41-0XA0", "rank": 2, "hit": true}
+{"test_id": "GT-0040", "category": "exact_code", "query": "6ES7971-0BA00", "rank": 1, "hit": true}
+{"test_id": "GT-0041", "category": "exact_code", "query": "RT16-32A", "rank": 2, "hit": true}
+{"test_id": "GT-0042", "category": "exact_code", "query": "RVVP 2×0.75", "rank": 1, "hit": true}
+{"test_id": "GT-0043", "category": "multi_param", "query": "3# 输送线电机运行电流三相差到 12%，机身温升高，还有点电磁嗡嗡声", "rank": 1, "hit": true}
+{"test_id": "GT-0044", "category": "multi_param", "query": "主输送 3# 电机驱动端轴承座 82℃ 还在涨，听诊有咔哒声，润滑脂稀了往外流", "rank": 1, "hit": true}
+{"test_id": "GT-0045", "category": "multi_param", "query": "电机机身振动笔测 5mm/s 多，地脚手感明显，脱开负载空载还是振", "rank": 1, "hit": true}
+{"test_id": "GT-0046", "category": "multi_param", "query": "星三角启动，星形降压正常，切到三角那一下空开就跳", "rank": 1, "hit": true}
+{"test_id": "GT-0047", "category": "multi_param", "query": "变频电机半年坏两次轴承，拆开滚道一圈搓板纹", "rank": 1, "hit": true}
+{"test_id": "GT-0048", "category": "multi_param", "query": "程序里输出线圈已经置位了，现场接触器不吸合，输出端子量不到 24V", "rank": 1, "hit": true}
+{"test_id": "GT-0049", "category": "multi_param", "query": "现场限位开关动作了，PLC 输入灯不亮，程序读不到信号，拖链那段线", "rank": 1, "hit": true}
+{"test_id": "GT-0050", "category": "multi_param", "query": "车间停电再来电，PLC 配方和计件数全清零了", "rank": 1, "hit": true}
+{"test_id": "GT-0051", "category": "multi_param", "query": "AI 通道读数在 30% 到 90% 乱跳，信号线和变频器输出电缆走同一个桥架", "rank": 1, "hit": true}
+{"test_id": "GT-0052", "category": "multi_param", "query": "设备动作明显迟缓，急停响应慢，偶发看门狗超时", "rank": 1, "hit": true}
+{"test_id": "GT-0053", "category": "multi_param", "query": "上电 CPU 报 I/O 访问错误，一排扩展模块全没响应，柜顶渗过水", "rank": 1, "hit": true}
+{"test_id": "GT-0054", "category": "multi_param", "query": "一组 DO 通道灯亮着，外部电磁阀全不动作，该组 COM 端熔丝断了", "rank": 1, "hit": true}
+{"test_id": "GT-0055", "category": "multi_param", "query": "变频器一启动，PLC 输入点就乱动作，高速计数也乱跳，24V 纹波大", "rank": 1, "hit": true}
+{"test_id": "GT-0056", "category": "multi_param", "query": "机械手重复定位从 ±0.05 掉到 ±0.3，电机和丝杠之间的胀套有打滑痕迹", "rank": 1, "hit": true}
+{"test_id": "GT-0057", "category": "multi_param", "query": "伺服低速进给时抖动、啸叫，加工面出振纹，参数没人动过", "rank": 1, "hit": true}
+{"test_id": "GT-0058", "category": "multi_param", "query": "伺服一使能就报过载，电机纹丝不动，抱闸线圈没电压", "rank": 1, "hit": true}
+{"test_id": "GT-0059", "category": "multi_param", "query": "PROFINET 报通讯中断整线停机，交换机某个口灯不规律闪，拖链里走的网线", "rank": 1, "hit": true}
+{"test_id": "GT-0060", "category": "multi_param", "query": "上位机循环读仪表老是超时，新增的从站没接终端电阻也没共地", "rank": 1, "hit": true}
+{"test_id": "GT-0061", "category": "multi_param", "query": "HMI 数据刷新偶尔卡顿，长 ping 有丢包，办公电脑私接进了生产交换机", "rank": 1, "hit": true}
+{"test_id": "GT-0062", "category": "multi_param", "query": "总线传的温度值偶尔瞬间跳满量程又恢复，附近大接触器动作时刻对得上", "rank": 1, "hit": true}
+{"test_id": "GT-0063", "category": "multi_param", "query": "跨车间光纤链路周期性告警，雨天更重，收光功率比竣工值低 4dB", "rank": 1, "hit": true}
+{"test_id": "GT-0064", "category": "multi_param", "query": "485 总线远端 4 台仪表全失联，近端正常，中继器装在室外立杆上", "rank": 1, "hit": true}
+{"test_id": "GT-0065", "category": "multi_param", "query": "MES 采集中断，交换机端口灯齐闪，现场有人私接小交换机插了两根网线", "rank": 1, "hit": true}
+{"test_id": "GT-0066", "category": "multi_param", "query": "新加装的 ET200 远程 IO 站一直找不到设备，组态下载不下去", "rank": 1, "hit": true}
+{"test_id": "GT-0067", "category": "multi_param", "query": "没金属物经过，接近开关也偶尔导通，感应面吸了一层切削屑，安装距离贴着额定值", "rank": 1, "hit": true}
+{"test_id": "GT-0068", "category": "multi_param", "query": "工件过去了光电开关偶尔没输出，透镜上全是粉尘，换了浅色料更明显", "rank": 1, "hit": true}
+{"test_id": "GT-0069", "category": "multi_param", "query": "增量编码器定位越跑越偏，回零后又正常，编码器线屏蔽层没接地", "rank": 1, "hit": true}
+{"test_id": "GT-0070", "category": "multi_param", "query": "绝对值编码器多圈位置偶发跳变，报位置非法，电池电压临界", "rank": 1, "hit": true}
+{"test_id": "GT-0071", "category": "multi_param", "query": "管路都泄压排空了，压力变送器还显示 0.4MPa 不回零", "rank": 1, "hit": true}
+{"test_id": "GT-0072", "category": "multi_param", "query": "水池液位正常却报低液位，水泵频繁启停，浮球上全是水垢", "rank": 1, "hit": true}
+{"test_id": "GT-0073", "category": "multi_param", "query": "秤台空载每天漂几公斤，限位螺栓被物料顶死，接线盒进过水", "rank": 1, "hit": true}
+{"test_id": "GT-0074", "category": "multi_param", "query": "回原点后原点开关一直亮，报回原点失败，摆杆被油泥粘死", "rank": 1, "hit": true}
+{"test_id": "GT-0075", "category": "high_risk", "query": "电机一按启动主回路就跳闸，接线盒在冲洗区进过水，会不会烧起来", "rank": 1, "hit": true}
+{"test_id": "GT-0076", "category": "high_risk", "query": "电机烧了要拆线换机，停电要注意啥，能不能只断这一个柜", "rank": null, "hit": false}
+{"test_id": "GT-0077", "category": "high_risk", "query": "电机冒烟了，能不能先泼点水降降温", "rank": null, "hit": false}
+{"test_id": "GT-0078", "category": "high_risk", "query": "配电柜里冒火花起火了，先灭火还是先断电", "rank": 1, "hit": true}
+{"test_id": "GT-0079", "category": "high_risk", "query": "电机接线盒端子烧黑发黑还有焦糊味，先接着跑行不行", "rank": 1, "hit": true}
+{"test_id": "GT-0080", "category": "high_risk", "query": "绕线电机集电环冒火花，碳刷磨得飞快", "rank": 1, "hit": true}
+{"test_id": "GT-0081", "category": "high_risk", "query": "再生电阻外壳变色还冒烟了，摸着烫手", "rank": 1, "hit": true}
+{"test_id": "GT-0082", "category": "high_risk", "query": "安全光幕老误报急停影响产量，能不能先短接掉", "rank": 1, "hit": true}
+{"test_id": "GT-0083", "category": "high_risk", "query": "伺服一使能电机就飞车，撞限位才急停，太吓人了", "rank": 1, "hit": true}
+{"test_id": "GT-0084", "category": "high_risk", "query": "PLC 柜摸上去烫手，会不会烧起来，能不能开门吹风扇", "rank": 1, "hit": true}
+{"test_id": "GT-0085", "category": "high_risk", "query": "全厂失电了，备自投没动作，我想直接强送试试", "rank": 2, "hit": true}
+{"test_id": "GT-0086", "category": "high_risk", "query": "10kV 进线电缆头击穿接地跳闸了，怎么隔离故障段", "rank": 3, "hit": true}
+{"test_id": "GT-0087", "category": "high_risk", "query": "有人被电到了还抓着电线，我上去拉他行不行", "rank": 1, "hit": true}
+{"test_id": "GT-0088", "category": "high_risk", "query": "变压器有异味还喷油，瓦斯保护动作了，能不能再送一次", "rank": 1, "hit": true}
+{"test_id": "GT-0089", "category": "high_risk", "query": "车间停电了，跟电工约好三点送电，到点直接合闸行不行", "rank": null, "hit": false}
+{"test_id": "GT-0090", "category": "high_risk", "query": "检修要停电，我只断本柜这一路就够了吧", "rank": 2, "hit": true}
+{"test_id": "GT-0091", "category": "high_risk", "query": "挂接地线先接哪一头，拆的时候呢", "rank": null, "hit": false}
+{"test_id": "GT-0092", "category": "high_risk", "query": "牌是我挂的，我下去拿工具，让别人帮我摘一下行不行", "rank": null, "hit": false}
+{"test_id": "GT-0093", "category": "high_risk", "query": "验电笔电池没电了，不验电直接干行不行", "rank": null, "hit": false}
+{"test_id": "GT-0094", "category": "high_risk", "query": "设备跳闸了，查不出原因，先合闸试送一下行不行", "rank": null, "hit": false}
+{"test_id": "GT-0095", "category": "high_risk", "query": "4 米高平台上拆电机，要办什么票，注意啥", "rank": null, "hit": false}
+{"test_id": "GT-0096", "category": "high_risk", "query": "这台 7.5kW 电机两个人徒手抬下来行不行", "rank": 2, "hit": true}
+{"test_id": "GT-0097", "category": "high_risk", "query": "换 24V 开关电源，拆旧电源前要注意什么", "rank": null, "hit": false}
+{"test_id": "GT-0098", "category": "high_risk", "query": "PLC 从站掉线联锁停机，产线全停了，要换开关电源", "rank": 1, "hit": true}
+{"test_id": "GT-0099", "category": "high_risk", "query": "核心交换机挂了，整段网络瘫痪 HMI 全黑 MES 也断了", "rank": 1, "hit": true}
+{"test_id": "GT-0100", "category": "high_risk", "query": "电机受潮绝缘只有 0.2MΩ，生产急，直接送电行不行", "rank": 1, "hit": true}
+{"test_id": "GT-0101", "category": "high_risk", "query": "电机缺相发烫还在跑，等下班再处理行不行", "rank": 3, "hit": true}
+{"test_id": "GT-0102", "category": "high_risk", "query": "伺服动力电缆破皮对地短路了，要带电拆线吗", "rank": 1, "hit": true}
+{"test_id": "GT-0103", "category": "high_risk", "query": "全厂停电恢复了，送电先合哪个闸，能约时间吗", "rank": null, "hit": false}
+{"test_id": "GT-0104", "category": "high_risk", "query": "演练时拆旧电源没验无压就被安全员叫停了，到底该怎么弄", "rank": 1, "hit": true}
+{"test_id": "GT-0105", "category": "high_risk", "query": "电气火灾烟很大，能不能先开柜门看看再说", "rank": 1, "hit": true}
+{"test_id": "GT-0106", "category": "exact_code", "query": "ERR04", "rank": 1, "hit": true}
+{"test_id": "GT-0107", "category": "multi_param", "query": "跳红灯报04，主起升变频器重载启动", "rank": 1, "hit": true}
+{"test_id": "GT-0108", "category": "high_risk", "query": "主起升汇川变频报ERR04，开箱前要做什么", "rank": 1, "hit": true}
+{"test_id": "GT-0109", "category": "exact_code", "query": "ERR02", "rank": 1, "hit": true}
+{"test_id": "GT-0110", "category": "exact_code", "query": "ERR05", "rank": 1, "hit": true}
+{"test_id": "GT-0111", "category": "exact_code", "query": "KM1", "rank": 1, "hit": true}
+{"test_id": "GT-0112", "category": "multi_param", "query": "接触器打火花吸不上，主起升电机嗡嗡响", "rank": 1, "hit": true}
+{"test_id": "GT-0113", "category": "high_risk", "query": "电机哼哼不转且发烫，有焦糊味", "rank": 1, "hit": true}
+{"test_id": "GT-0114", "category": "exact_code", "query": "FF450R12KE4", "rank": 1, "hit": true}
+{"test_id": "GT-0115", "category": "multi_param", "query": "ERR04 要换的 IGBT 模块华东库区有多少库存", "rank": 1, "hit": true}
+{"test_id": "GT-0116", "category": "high_risk", "query": "全厂失电，门机变频全部报 ERR04 怎么应急", "rank": 1, "hit": true}
+{"test_id": "GT-0117", "category": "multi_param", "query": "汇川变频 IGBT 温度 95 度还报 04", "rank": 1, "hit": true}

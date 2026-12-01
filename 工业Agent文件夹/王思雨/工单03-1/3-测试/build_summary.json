@@ -1,0 +1,21 @@
+{
+  "assets": 19,
+  "parsed_files": 19,
+  "parse_stats": {
+    "total": 19,
+    "parsed": 19,
+    "failed": 0,
+    "concurrency": 4,
+    "elapsed_parallel_s": 0.03,
+    "serial_estimate_s": 0.03,
+    "speedup_vs_serial": 1.0
+  },
+  "chunk_counts": {
+    "fixed": 538,
+    "anchor": 215,
+    "parent_child": 541
+  },
+  "vector_total": 1262,
+  "elapsed_s": 698.54,
+  "embedder": "BGEEmbedder"
+}
