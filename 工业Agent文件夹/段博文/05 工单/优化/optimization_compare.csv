@@ -1,0 +1,7 @@
+﻿指标,baseline,optimized,变化
+Context Recall,0.88,0.9106,0.0306
+Faithfulness,0.8714,0.9068,0.0354
+Answer Relevance,0.7513,0.7537,0.0024
+MODEL_MISMATCH 次数,0,0,0
+EVIDENCE_MISSING 次数,15,11,-4
+UNSUPPORTED_CLAIM 次数,0,0,0

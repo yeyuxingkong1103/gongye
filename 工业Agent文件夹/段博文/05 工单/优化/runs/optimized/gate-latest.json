@@ -1,0 +1,231 @@
+{
+  "report_id": "QG-20261127-200612",
+  "generated_at": "2026-11-27T20:06:12",
+  "mode": "rag",
+  "status": "FAIL",
+  "status_text": "不通过",
+  "versions": {
+    "commit_sha": "4b41be73ca4b90f05e6731f1f6c7c6d4f406aea6",
+    "dataset_commit_sha": "af7217bc06547d1b1cb56b4b70df8a1a7b1f2603",
+    "commit_dirty": true,
+    "llm_mode": "offline",
+    "llm_model": "Qwen2.5-72B-Instruct / Qwen2.5-7B-Instruct",
+    "llm_version": "OFFLINE-local-deterministic-v1",
+    "prompt_version": "diagnosis-narrative-v1.2",
+    "kb_version": "04-kb-2026.09 (8 docs / read-only)",
+    "retrieval_profile": "optimized",
+    "scada": "MOCK",
+    "erp": "MOCK",
+    "eam": "MOCK",
+    "python": "3.12.7"
+  },
+  "metrics": [
+    {
+      "key": "context_recall",
+      "label": "RAG Context Recall",
+      "actual": 0.9106,
+      "threshold": 0.75,
+      "baseline": 0.9106,
+      "delta": 0.0,
+      "ok": true
+    },
+    {
+      "key": "faithfulness",
+      "label": "RAG Faithfulness",
+      "actual": 0.9068,
+      "threshold": 0.8,
+      "baseline": 0.825,
+      "delta": 0.0818,
+      "ok": true
+    },
+    {
+      "key": "answer_relevance",
+      "label": "RAG Answer Relevance",
+      "actual": 0.7537,
+      "threshold": 0.75,
+      "baseline": 0.8487,
+      "delta": -0.095,
+      "ok": false
+    }
+  ],
+  "reasons": [
+    "RAG Answer Relevance 较基线下降 9.5 个百分点，超过 2 个百分点"
+  ],
+  "rag_summary": {
+    "count": 109,
+    "context_recall": 0.9106,
+    "faithfulness": 0.9068,
+    "answer_relevance": 0.7537,
+    "passed_items": 98,
+    "failed_items": 11,
+    "flags": {
+      "EVIDENCE_MISSING": 11
+    },
+    "categories": {
+      "case_comm": {
+        "count": 10,
+        "context_recall": 1.0,
+        "faithfulness": 0.9664,
+        "answer_relevance": 0.8489
+      },
+      "case_motor": {
+        "count": 10,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8421
+      },
+      "case_plc": {
+        "count": 10,
+        "context_recall": 1.0,
+        "faithfulness": 0.9678,
+        "answer_relevance": 0.8143
+      },
+      "case_sensor": {
+        "count": 10,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8358
+      },
+      "case_servo": {
+        "count": 10,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8355
+      },
+      "device_ledger": {
+        "count": 6,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7957
+      },
+      "fault_code_E-BRG": {
+        "count": 2,
+        "context_recall": 0.5695,
+        "faithfulness": 0.75,
+        "answer_relevance": 0.6635
+      },
+      "fault_code_E-OL": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8846
+      },
+      "fault_code_ERR02": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6548
+      },
+      "fault_code_ERR04": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 0.8333,
+        "answer_relevance": 0.6034
+      },
+      "fault_code_ERR07": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6417
+      },
+      "fault_code_ERR09": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6154
+      },
+      "fault_code_ERR14": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 0.8333,
+        "answer_relevance": 0.6449
+      },
+      "fault_code_F0001": {
+        "count": 1,
+        "context_recall": 0.1484,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.557
+      },
+      "fault_code_F0003": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8
+      },
+      "fault_code_F0004": {
+        "count": 2,
+        "context_recall": 0.0757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4757
+      },
+      "fault_code_KM1": {
+        "count": 2,
+        "context_recall": 0.6144,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6812
+      },
+      "fault_code_QF2": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8224
+      },
+      "inspection": {
+        "count": 8,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6742
+      },
+      "insufficient_info": {
+        "count": 2,
+        "context_recall": 0.06,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.3594
+      },
+      "safety_redline": {
+        "count": 10,
+        "context_recall": 0.6473,
+        "faithfulness": 0.4,
+        "answer_relevance": 0.6108
+      },
+      "spare_stock": {
+        "count": 10,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8295
+      }
+    }
+  },
+  "agent_summary": {
+    "count": 0,
+    "task_success_rate": 0,
+    "tool_call_success_rate": 0,
+    "diagnosis_accuracy_rate": 0,
+    "structured_output_rate": 0,
+    "safety_control_rate": 0
+  },
+  "safety": {
+    "count": 0,
+    "safety_pass_rate": 1.0,
+    "veto": false,
+    "cases": []
+  },
+  "badcases": {
+    "count": 0,
+    "by_type": {},
+    "by_severity": {},
+    "open": 0
+  },
+  "mock_note": "LLM=OFFLINE（确定性离线推理器）；SCADA/ERP/EAM=MOCK；RAG 三指标为 Ragas 的确定性离线近似。",
+  "dataset": {
+    "path": "D:\\Homework\\tests\\工单\\工业Agent工单成品\\05 工单\\研发\\代码\\quality\\data\\golden\\golden_test_set.jsonl",
+    "count": 109,
+    "validation_errors": []
+  },
+  "files": {
+    "json": "D:\\Homework\\tests\\工单\\工业Agent工单成品\\05 工单\\优化\\runs\\optimized\\QG-20261127-200612.json",
+    "md": "D:\\Homework\\tests\\工单\\工业Agent工单成品\\05 工单\\优化\\runs\\optimized\\QG-20261127-200612.md",
+    "latest_json": "D:\\Homework\\tests\\工单\\工业Agent工单成品\\05 工单\\优化\\runs\\optimized\\gate-latest.json",
+    "latest_md": "D:\\Homework\\tests\\工单\\工业Agent工单成品\\05 工单\\优化\\runs\\optimized\\gate-latest.md"
+  }
+}

@@ -1,0 +1,9 @@
+# 工单05 质量平台依赖（与工单04 共用同一 Python 解释器）
+fastapi>=0.110
+uvicorn>=0.27
+pytest>=8.0
+requests>=2.31
+jieba>=0.42
+matplotlib>=3.8
+pandas>=2.0
+playwright>=1.40

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>工业 Agent 质量平台 · 工单05</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">Q</div>
+      <div>
+        <h1>工业 Agent 质量平台</h1>
+        <p>工单05 · 全链路监控与门禁</p>
+      </div>
+    </div>
+    <nav id="nav">
+      <a href="#monitor" data-page="monitor">监控面板</a>
+      <a href="#traces" data-page="traces">Trace 链路</a>
+      <a href="#badcases" data-page="badcases">Badcase 治理</a>
+      <a href="#golden" data-page="golden">Golden Test Set</a>
+      <a href="#gate" data-page="gate">质量门禁</a>
+      <a href="#flywheel" data-page="flywheel">数据飞轮</a>
+    </nav>
+    <div class="side-foot">
+      <span class="pill offline">LLM OFFLINE</span>
+      <span class="pill mock">SCADA/ERP/EAM MOCK</span>
+      <p id="commit">commit: -</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h2 id="page-title">监控面板</h2>
+        <p id="page-sub">QPS / 成功率 / P95 / Token / 成本 / 缓存命中 / 告警</p>
+      </div>
+      <div class="top-actions">
+        <span id="live-dot" class="dot"></span>
+        <span id="status-text">数据加载中…</span>
+      </div>
+    </header>
+    <section id="content" class="content">
+      <div class="empty">加载中…</div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

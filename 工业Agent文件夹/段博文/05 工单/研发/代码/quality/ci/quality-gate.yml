@@ -1,0 +1,75 @@
+# 工单05 质量门禁 CI（GitHub Actions 语法）
+# 说明：本机无远程仓库，未实跑；可用 act 或复制到 GitHub 仓库后启用。
+# 阻断策略：eval_gate.py 退出码 0=通过，1=不通过，3=安全一票否决；非 0 即阻断 PR / Tag。
+name: quality-gate
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: "05 工单/研发/代码/quality"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Unit tests
+        run: |
+          mkdir -p reports
+          pytest tests -q --junitxml=reports/pytest.xml
+
+      - name: Quality gate (RAG + Agent + Safety)
+        id: gate
+        env:
+          LLM_MODE: offline
+          SCADA_MODE: mock
+          ERP_MODE: mock
+          EAM_MODE: mock
+          VECTOR_BACKEND: tfidf
+          AGENT_DB_PATH: ${{ github.workspace }}/ci-data/agent.db
+          AGENT_TRACE_DIR: ${{ github.workspace }}/ci-data/traces
+        run: |
+          set +e
+          mkdir -p reports
+          python eval_gate.py --dataset data/golden/golden_test_set.jsonl \
+            --mode full --baseline data/baseline.json \
+            --out reports --print-json | tee reports/gate-stdout.json
+          echo "gate_status=$(python -c "import json;print(json.load(open('reports/gate-latest.json'))['status'])")" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-gate-evidence-${{ github.sha }}
+          path: |
+            05 工单/研发/代码/quality/reports
+            05 工单/研发/代码/quality/data/golden
+          retention-days: 30
+
+      - name: Block on failure
+        if: steps.gate.outputs.gate_status != 'PASS'
+        run: |
+          echo "质量门禁未通过：${{ steps.gate.outputs.gate_status }}"
+          echo "PR / Tag 已阻断，请查看 reports/gate-latest.md 的阻断原因。"
+          exit 1

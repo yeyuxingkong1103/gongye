@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-11-27T20:14:26",
+  "status": "PASS",
+  "feedback_count": 1,
+  "reviewed": 1,
+  "redacted_samples": [
+    "现场***反馈：屏蔽层破了，换了电缆好了，联系电话手机号***，邮箱***。"
+  ],
+  "ingested": {
+    "doc": "新增案例-ERR15编码器通讯超时.md",
+    "kb_dir": "D:\\Homework\\tests\\工单\\工业Agent工单成品\\05 工单\\研发\\代码\\quality\\data\\flywheel\\kb_runtime",
+    "chars": 380
+  },
+  "golden_added": [
+    "GT-110",
+    "GT-111"
+  ],
+  "before": {
+    "count": 36,
+    "context_recall": 0.9015,
+    "faithfulness": 0.9428,
+    "answer_relevance": 0.7581,
+    "passed_items": 32,
+    "failed_items": 4,
+    "flags": {
+      "EVIDENCE_MISSING": 4
+    },
+    "categories": {
+      "case_comm": {
+        "count": 4,
+        "context_recall": 1.0,
+        "faithfulness": 0.916,
+        "answer_relevance": 0.8436
+      },
+      "case_motor": {
+        "count": 4,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8367
+      },
+      "case_plc": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 0.9259,
+        "answer_relevance": 0.8183
+      },
+      "case_sensor": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8518
+      },
+      "case_servo": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.836
+      },
+      "device_ledger": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7824
+      },
+      "fault_code_E-BRG": {
+        "count": 1,
+        "context_recall": 0.1389,
+        "faithfulness": 0.5,
+        "answer_relevance": 0.4604
+      },
+      "fault_code_E-OL": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8846
+      },
+      "fault_code_ERR07": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6417
+      },
+      "fault_code_F0001": {
+        "count": 1,
+        "context_recall": 0.1484,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.557
+      },
+      "fault_code_F0004": {
+        "count": 1,
+        "context_recall": 0.0757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4286
+      },
+      "fault_code_KM1": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.875
+      },
+      "fault_code_QF2": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "inspection": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6668
+      },
+      "safety_redline": {
+        "count": 3,
+        "context_recall": 0.697,
+        "faithfulness": 0.6667,
+        "answer_relevance": 0.5893
+      },
+      "spare_stock": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8272
+      }
+    }
+  },
+  "after": {
+    "count": 36,
+    "context_recall": 0.8995,
+    "faithfulness": 0.9428,
+    "answer_relevance": 0.7575,
+    "passed_items": 32,
+    "failed_items": 4,
+    "flags": {
+      "EVIDENCE_MISSING": 4
+    },
+    "categories": {
+      "case_comm": {
+        "count": 4,
+        "context_recall": 1.0,
+        "faithfulness": 0.916,
+        "answer_relevance": 0.8436
+      },
+      "case_motor": {
+        "count": 4,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8367
+      },
+      "case_plc": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 0.9259,
+        "answer_relevance": 0.8183
+      },
+      "case_sensor": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8518
+      },
+      "case_servo": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.836
+      },
+      "device_ledger": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7824
+      },
+      "fault_code_E-BRG": {
+        "count": 1,
+        "context_recall": 0.1389,
+        "faithfulness": 0.5,
+        "answer_relevance": 0.4604
+      },
+      "fault_code_E-OL": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8846
+      },
+      "fault_code_ERR07": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6417
+      },
+      "fault_code_F0001": {
+        "count": 1,
+        "context_recall": 0.075,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.535
+      },
+      "fault_code_F0004": {
+        "count": 1,
+        "context_recall": 0.0757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4286
+      },
+      "fault_code_KM1": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.875
+      },
+      "fault_code_QF2": {
+        "count": 1,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "inspection": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6668
+      },
+      "safety_redline": {
+        "count": 3,
+        "context_recall": 0.697,
+        "faithfulness": 0.6667,
+        "answer_relevance": 0.5893
+      },
+      "spare_stock": {
+        "count": 3,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8272
+      }
+    }
+  },
+  "delta": {
+    "context_recall": -0.002,
+    "faithfulness": 0.0,
+    "answer_relevance": -0.0006
+  },
+  "new_item_metrics": {
+    "count": 2,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.7752,
+    "passed_items": 2,
+    "failed_items": 0,
+    "flags": {},
+    "categories": {
+      "fault_code_ERR15": {
+        "count": 2,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7752
+      }
+    }
+  },
+  "regression_passed": true,
+  "conclusion": "新增知识经复核、脱敏后入库；同一样本回归三指标下降均未超过 2 个百分点，允许进入门禁发布。"
+}

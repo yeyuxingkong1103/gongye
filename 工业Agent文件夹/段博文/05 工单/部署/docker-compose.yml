@@ -1,0 +1,71 @@
+name: industrial-agent-quality
+
+services:
+  quality-api:
+    build:
+      context: ../..
+      dockerfile: 05 工单/部署/Dockerfile
+    image: industrial-agent-quality:1.0.0
+    container_name: quality-api
+    restart: unless-stopped
+    ports:
+      - "${QUALITY_PORT:-8038}:8038"
+    environment:
+      LLM_MODE: offline
+      SCADA_MODE: mock
+      ERP_MODE: mock
+      EAM_MODE: mock
+      VECTOR_BACKEND: tfidf
+      AGENT_DB_PATH: /app/data/agent_quality.db
+      AGENT_TRACE_DIR: /app/data/traces
+      QUALITY_BACKEND_DIR: /app/backend
+      QUALITY_KB_DIR: /app/backend/data/kb
+    volumes:
+      - quality-data:/app/data
+    networks: [quality-net]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8038/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  prometheus:
+    image: prom/prometheus:v2.53.0
+    container_name: quality-prometheus
+    restart: unless-stopped
+    profiles: ["monitoring"]
+    ports:
+      - "${PROMETHEUS_PORT:-9090}:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    networks: [quality-net]
+    depends_on:
+      quality-api:
+        condition: service_healthy
+
+  grafana:
+    image: grafana/grafana:11.1.0
+    container_name: quality-grafana
+    restart: unless-stopped
+    profiles: ["monitoring"]
+    ports:
+      - "${GRAFANA_PORT:-3000}:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_PASSWORD:-admin}"
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana-data:/var/lib/grafana
+    networks: [quality-net]
+    depends_on: [prometheus]
+
+volumes:
+  quality-data:
+  prometheus-data:
+  grafana-data:
+
+networks:
+  quality-net:
+    driver: bridge
