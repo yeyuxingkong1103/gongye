@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 环境与密钥
+.env
+.env.local
+*.pem
+
+# 运行时产物（可备份，不入库）
+02-研发/data/runtime/
+05-部署/run/
+05-部署/backups/
+*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Playwright
+playwright-report/
+test-results/

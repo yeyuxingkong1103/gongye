@@ -1,0 +1,28 @@
+{
+  "part_no": "SP-INV-IGBT-03",
+  "name": "IGBT模块 FF450R12KE4",
+  "model": "FF450R12KE4",
+  "site_id": "East_China",
+  "local_stock": 0,
+  "safety_stock": 2,
+  "is_shortage": true,
+  "bin_location": null,
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "site_name": "华南基地",
+      "stock": 12,
+      "eta_days": 1.5
+    },
+    {
+      "site": "Southwest_China",
+      "site_name": "西南基地",
+      "stock": 4,
+      "eta_days": 2.5
+    }
+  ],
+  "stock_data_status": "MOCK",
+  "queried_at": "2026-11-30 14:11:28",
+  "source": "ERP Mock API",
+  "cache_hit": false
+}

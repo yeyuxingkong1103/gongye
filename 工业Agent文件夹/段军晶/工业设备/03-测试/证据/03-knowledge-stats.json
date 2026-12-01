@@ -1,0 +1,89 @@
+{
+  "ready": true,
+  "documents": 21,
+  "cases": 53,
+  "spares": 27,
+  "safety_rules": 10,
+  "inspections": 12,
+  "chunk_stats": {
+    "fixed": {
+      "count": 270,
+      "avg_len": 292.5,
+      "max_len": 500,
+      "min_len": 3,
+      "safety_chunks": 137,
+      "table_chunks": 107,
+      "with_fault_code": 8
+    },
+    "anchor": {
+      "count": 208,
+      "avg_len": 349.1,
+      "max_len": 2095,
+      "min_len": 13,
+      "safety_chunks": 117,
+      "table_chunks": 60,
+      "with_fault_code": 6
+    },
+    "parent_child": {
+      "count": 676,
+      "avg_len": 295.7,
+      "max_len": 2095,
+      "min_len": 1,
+      "safety_chunks": 382,
+      "table_chunks": 261,
+      "with_fault_code": 13
+    },
+    "version": "ret-v1.0"
+  },
+  "graph": {
+    "node_count": 174,
+    "edge_count": 193,
+    "labels": {
+      "device": 10,
+      "fault": 52,
+      "root_cause": 52,
+      "measure": 52,
+      "safety": 1,
+      "spare": 7
+    },
+    "relations": {
+      "HAS_FAULT": 52,
+      "CAUSED_BY": 52,
+      "SOLVED_BY": 52,
+      "GOVERNED_BY": 17,
+      "REQUIRES": 20
+    },
+    "storage": "local-json (Neo4j 兼容 Cypher 见 runtime/graph/import.cypher)"
+  },
+  "index": {
+    "fixed": {
+      "name": "fixed",
+      "chunk_count": 266,
+      "doc_count": 20,
+      "dim": 1024,
+      "embedder": "local-hash-1024(offline)",
+      "index_type": "HNSW-simplified / cosine",
+      "vector_bytes": 1089536
+    },
+    "anchor": {
+      "name": "anchor",
+      "chunk_count": 206,
+      "doc_count": 22,
+      "dim": 1024,
+      "embedder": "local-hash-1024(offline)",
+      "index_type": "HNSW-simplified / cosine",
+      "vector_bytes": 843776
+    },
+    "parent_child": {
+      "name": "parent_child",
+      "chunk_count": 668,
+      "doc_count": 20,
+      "dim": 1024,
+      "embedder": "local-hash-1024(offline)",
+      "index_type": "HNSW-simplified / cosine",
+      "vector_bytes": 2736128
+    }
+  },
+  "build_elapsed_s": 1.1,
+  "built_at": "2026-11-30 13:46:48"
+}

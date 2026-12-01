@@ -1,0 +1,123 @@
+{
+  "site": "East_China",
+  "required_certificate": "高压电工持证",
+  "required_skill": "变频器",
+  "urgency": "P1",
+  "recommendations": [
+    {
+      "tech_id": "T-1001",
+      "name": "张建国",
+      "site": "East_China",
+      "skills": [
+        "变频器",
+        "高压电工"
+      ],
+      "certificates": [
+        "高压电工证",
+        "高处作业证"
+      ],
+      "experience_years": 12,
+      "shift": "DAY",
+      "active_orders": 1,
+      "rating": 4.8,
+      "phone": "138****1001",
+      "match_score": 0.9,
+      "dimensions": {
+        "skill": 1.0,
+        "experience": 0.8,
+        "workload": 0.75,
+        "location": 1.0
+      },
+      "reasons": [
+        "技能匹配：变频器",
+        "同基地，到场快",
+        "经验 12 年",
+        "当前负荷 1 单",
+        "持证：高压电工持证"
+      ],
+      "data_status": "MOCK"
+    },
+    {
+      "tech_id": "T-2001",
+      "name": "陈志强",
+      "site": "South_China",
+      "skills": [
+        "变频器",
+        "伺服",
+        "高压电工"
+      ],
+      "certificates": [
+        "高压电工证"
+      ],
+      "experience_years": 15,
+      "shift": "DAY",
+      "active_orders": 3,
+      "rating": 4.9,
+      "phone": "139****2001",
+      "match_score": 0.745,
+      "dimensions": {
+        "skill": 1.0,
+        "experience": 1.0,
+        "workload": 0.25,
+        "location": 0.3
+      },
+      "reasons": [
+        "技能匹配：变频器",
+        "经验 15 年",
+        "当前负荷 3 单",
+        "持证：高压电工持证"
+      ],
+      "data_status": "MOCK"
+    },
+    {
+      "tech_id": "T-3001",
+      "name": "刘峰",
+      "site": "Southwest_China",
+      "skills": [
+        "变频器",
+        "高压电工"
+      ],
+      "certificates": [
+        "高压电工证"
+      ],
+      "experience_years": 11,
+      "shift": "DAY",
+      "active_orders": 2,
+      "rating": 4.6,
+      "phone": "137****3001",
+      "match_score": 0.7283,
+      "dimensions": {
+        "skill": 1.0,
+        "experience": 0.73,
+        "workload": 0.5,
+        "location": 0.3
+      },
+      "reasons": [
+        "技能匹配：变频器",
+        "经验 11 年",
+        "当前负荷 2 单",
+        "持证：高压电工持证"
+      ],
+      "data_status": "MOCK"
+    }
+  ],
+  "excluded": [
+    {
+      "tech_id": "T-1002",
+      "name": "李明",
+      "reason": "缺少资质：高压电工持证"
+    },
+    {
+      "tech_id": "T-1003",
+      "name": "王海涛",
+      "reason": "缺少资质：高压电工持证"
+    },
+    {
+      "tech_id": "T-2002",
+      "name": "赵磊",
+      "reason": "缺少资质：高压电工持证"
+    }
+  ],
+  "hard_filter_applied": true,
+  "note": "仅生成推荐名单，需维修主管确认后方可派工"
+}

@@ -1,0 +1,219 @@
+{
+  "fault_classification": {
+    "device_id": "EQ-PORT-CRANE-03",
+    "fault_type": "主起升汇川变频器 ERR04 过流报警",
+    "fault_code": "ERR04",
+    "root_cause": [
+      {
+        "candidate": "逆变侧 IGBT 模块长期过热老化击穿，叠加输出电缆对地绝缘受损，导致加速阶段过电流保护动作。历史案例相似不等于本机已损坏，必须结合绝缘测试与模块测温确认。",
+        "status": "待检测确认"
+      }
+    ]
+  },
+  "confidence_score": 0.927,
+  "evidence_sources": [
+    {
+      "source": "补充案例-主起升变频器ERR04.md",
+      "section": "案例 51｜主起升汇川变频器 ERR04 过流报警",
+      "match_rate": 2.8535,
+      "evidence_type": "HISTORICAL_CASE",
+      "chunk_id": "CHD-3dbdf0692803cff1",
+      "safety": true
+    },
+    {
+      "source": "补充案例-主起升变频器ERR04.md",
+      "section": "案例 51｜主起升汇川变频器 ERR04 过流报警",
+      "match_rate": 2.5566,
+      "evidence_type": "HISTORICAL_CASE",
+      "chunk_id": "CHD-877b02124c7b2de7",
+      "safety": true
+    },
+    {
+      "source": "补充案例-主起升变频器ERR04.md",
+      "section": "补充案例：主起升变频器 ERR04 过流报警",
+      "match_rate": 2.3,
+      "evidence_type": "HISTORICAL_CASE",
+      "chunk_id": "PAR-1e7d1384b19bd332",
+      "safety": false
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_DC_VOLT",
+      "value": 538.0,
+      "unit": "V",
+      "quality": "GOOD",
+      "data_status": "MOCK",
+      "evidence_type": "REALTIME"
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_TEMP",
+      "value": 88.7,
+      "unit": "℃",
+      "quality": "GOOD",
+      "data_status": "MOCK",
+      "evidence_type": "REALTIME"
+    },
+    {
+      "source": "Neo4j/LocalGraph",
+      "section": "ERR04",
+      "match_rate": 1.0,
+      "evidence_type": "KNOWLEDGE_GRAPH",
+      "paths": [
+        [
+          "ERR04",
+          "逆变侧 IGBT 模块长期过热老化击穿，",
+          "更换 IGBT 模块 FF450R12K",
+          "SP-INV-IGBT-03"
+        ],
+        [
+          "ERR04",
+          "GOVERNED_BY",
+          "SAFE-03"
+        ]
+      ]
+    }
+  ],
+  "repair_steps_with_safety": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "warning_source": "电气安全红线十条.md 第3/4/5/6条",
+      "action": "【强制 LOTO】执行停电→验电→放电→挂接地线→挂牌上锁五步，一步不缺；必须断开上一级电源，验电器与电压等级相符且在校验有效期内，逐相验电；谁挂牌、谁摘牌，一人一锁一钥匙。 高压/变频器作业须等待母线电容放电 15 分钟，实测母线电压低于 36V 后方可开盖触碰；接地线先接接地端、后接导体端。"
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "warning_source": null,
+      "action": "执行高压 LOTO：切断进线电源刀闸，悬挂\"有人工作，严禁合闸\"牌，验电并挂接地线，等待母线电容放电 15 分钟，实测母线电压低于 36V 方可开盖；"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "warning_source": null,
+      "action": "使用万用表 DC 档测量直流母线电压，对照周点检表标准 510V~580V，判断是否存在过压或欠压；"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "warning_source": null,
+      "action": "用摇表测量变频器输出 U/V/W 对地及相间绝缘，绝缘电阻低于 5MΩ 时检查电机电缆与接线端子；"
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "warning_source": null,
+      "action": "检查 IGBT 模块 FF450R12KE4 外观、散热硅脂与紧固力矩，红外测温对比三相模块温差；"
+    },
+    {
+      "step_order": 6,
+      "is_safety_warning": false,
+      "warning_source": null,
+      "action": "读取变频器故障记录与 SCADA 历史曲线，核对加速时间、载波频率与负载电流；"
+    }
+  ],
+  "required_spares": [
+    {
+      "part_no": "SP-INV-IGBT-03",
+      "part_name": "IGBT模块 FF450R12KE4",
+      "quantity": 1,
+      "bin_location": null,
+      "stock_status": "PENDING_CHECK",
+      "data_status": "MOCK"
+    }
+  ],
+  "estimated_hours_and_level": {
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "assignee_skill_required": "高压电工持证"
+  },
+  "evidence_chain": {
+    "confirmed_facts": [
+      "dc_voltage 实测 538.0V 在标准范围内",
+      "igbt_temp 实测 88.7℃，超出标准 ≤85.0（补充案例-主起升变频器ERR04.md#预防措施）",
+      "motor_temp 实测 117.2℃，超出标准 ≤110.0（日点检表.md#电机温度）",
+      "phase_current_imbalance 实测 13.1%，超出标准 ≤10.0（50个故障案例库.md#案例03）"
+    ],
+    "candidate_causes": [
+      {
+        "source": "GRAPH",
+        "candidate": "逆变侧 IGBT 模块长期过热老化击穿，叠加输出电缆对地绝缘受损，导致加速阶段过电流保护动作。历史案例相似不等于本机已损坏，必须结合绝缘测试与模块测温确认。"
+      },
+      {
+        "source": "KNOWLEDGE",
+        "candidate": "案例 51｜主起升汇川变频器 ERR04 过流报警"
+      },
+      {
+        "source": "KNOWLEDGE",
+        "candidate": "案例 51｜主起升汇川变频器 ERR04 过流报警"
+      },
+      {
+        "source": "KNOWLEDGE",
+        "candidate": "补充案例：主起升变频器 ERR04 过流报警"
+      }
+    ],
+    "pending_verification": [
+      "SCADA 为模拟/降级数据，需现场仪表复核确认",
+      "需摇测输出电缆绝缘并复测 IGBT 模块温度"
+    ]
+  },
+  "notes": [
+    "历史案例仅作为候选依据，不能据此认定本机已发生相同故障",
+    "SCADA 模拟数据已标注 MOCK，现场处置前须复核实测值"
+  ],
+  "session_id": "SES-331cea5810",
+  "trace_id": "tr-575021d5b7514cd5",
+  "review_status": "NOT_REQUIRED",
+  "confidence_breakdown": {
+    "retrieval_relevance": 0.815,
+    "graph_match": 1.0,
+    "scada_quality": 0.7,
+    "parameter_alignment": 1.0,
+    "evidence_completeness": 1.0,
+    "safety_valid": 1.0,
+    "calibrated_score": 0.927,
+    "formula": "0.48 + 0.5*(0.28*检索+0.24*图谱+0.18*SCADA质量+0.14*参数一致+0.10*证据完整+0.06*安全)"
+  },
+  "evidence_quality": "HIGH",
+  "data_status": "MOCK",
+  "safety_check": {
+    "passed": true,
+    "violations": [],
+    "warnings": [],
+    "loto_complete": true,
+    "required_approval": true,
+    "applied_rules": [
+      "SAFE-03",
+      "SAFE-04",
+      "SAFE-05",
+      "SAFE-06"
+    ],
+    "checked_steps": 6
+  },
+  "meta": {
+    "agent_mode": "single",
+    "steps": 10,
+    "tool_calls": 1,
+    "max_steps": 20,
+    "retrieval_config": "ret-v1.0",
+    "commit_sha": "local-dev",
+    "max_step_reached": false
+  },
+  "trace_summary": {
+    "trace_id": "tr-575021d5b7514cd5",
+    "total_ms": 64.2,
+    "span_count": 9,
+    "alerts": [
+      {
+        "type": "SAFETY_REBUILT",
+        "severity": "P1",
+        "message": "维修步骤缺失 LOTO，已强制重构",
+        "trace_id": "tr-575021d5b7514cd5",
+        "timestamp": "2026-11-30 13:58:08"
+      }
+    ]
+  },
+  "badcases_created": [
+    "BC-18288645-SAFE"
+  ]
+}

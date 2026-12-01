@@ -1,0 +1,52 @@
+flowchart TB
+  subgraph 接入层
+    UI["单页前端（9 大视图）<br/>PC / PAD / 手机响应式"]
+    API["FastAPI /api<br/>36 个 REST 接口"]
+    MCP["MCP 工具路由<br/>5 个工具 · 写操作审批"]
+  end
+  subgraph Agent编排层
+    SUP["Supervisor Agent<br/>委派 · 整合 · 仲裁"]
+    DIAG["诊断 Agent<br/>根因推理 · 置信度"]
+    SPARE["备件 Agent<br/>ERP 库存 · 调拨草稿"]
+    DISP["派工 Agent<br/>EAM 工单 · 技师匹配"]
+  end
+  subgraph 能力层
+    RAG["工业混合检索<br/>改写 · Dense+BM25 · RRF · 精排"]
+    KG["知识图谱增强<br/>故障码多跳推理"]
+    SAFE["安全红线门禁<br/>LOTO 五步 · 注入防护"]
+    WOS["工单状态机<br/>六要素 · 幂等 · 沉淀"]
+  end
+  subgraph 知识层
+    KP["多模态解析与分块<br/>固定 / 锚点 / Parent-Child"]
+    KB[("向量索引 1024 维<br/>BM25 倒排")]
+    GDB[("本地图谱 174 节点<br/>Cypher 可导出")]
+  end
+  subgraph 外部系统
+    SCADA["SCADA-LTS<br/>7 个测点 · 活跃告警"]
+    ERP["ERP<br/>备件主数据 · 跨仓库存"]
+    EAM["EAM<br/>工单 · 技师 · Webhook"]
+  end
+  subgraph 存储与可观测
+    SQL[("SQLite<br/>工单主数据 / 评测")]
+    J[("JSONL<br/>文档 / Trace / Badcase")]
+    CACHE[("HybridCache<br/>Redis / 本地 TTL")]
+    OBS["Trace · 指标 · Badcase<br/>质量门禁"]
+  end
+  UI --> API
+  API --> SUP
+  API --> MCP
+  SUP --> DIAG
+  SUP --> SPARE
+  SUP --> DISP
+  DIAG --> RAG --> KB
+  DIAG --> KG --> GDB
+  DIAG --> SCADA
+  DIAG --> SAFE
+  DIAG --> WOS --> SQL
+  SPARE --> ERP
+  DISP --> EAM
+  WOS --> J
+  API --> OBS
+  RAG --> CACHE
+  KP --> KB
+  KP --> GDB

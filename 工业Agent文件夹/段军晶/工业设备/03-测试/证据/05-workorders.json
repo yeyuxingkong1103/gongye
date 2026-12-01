@@ -1,0 +1,1438 @@
+{
+  "total": 4,
+  "workorders": [
+    {
+      "workorder_id": "WO-20261130-EC8DD6",
+      "device_id": "EQ-PORT-CRANE-03",
+      "site_id": "East_China",
+      "fault_type": "电机启动即跳闸",
+      "fault_code": "CASE-01",
+      "confidence": 0.84,
+      "status": "已关闭",
+      "assignee": "李明",
+      "estimated_hours": 1.5,
+      "urgency_level": "P1",
+      "required_skill": "低压电工证",
+      "evidence_sources": [
+        {
+          "source": "50个故障案例库.md",
+          "section": "案例 02｜电机缺相运行",
+          "match_rate": 0.675,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-b7796441953abb9e",
+          "safety": true
+        },
+        {
+          "source": "50个故障案例库.md",
+          "section": "案例 03｜三相电流不平衡",
+          "match_rate": 0.6535,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-5e354e3367fd03db",
+          "safety": true
+        },
+        {
+          "source": "50个故障案例库.md",
+          "section": "案例 01｜电机启动即跳闸",
+          "match_rate": 0.2667,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-55967d89c76a8ae3",
+          "safety": true
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_DC_VOLT",
+          "value": 538.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_TEMP",
+          "value": 88.7,
+          "unit": "℃",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Neo4j/LocalGraph",
+          "section": "CASE-01",
+          "match_rate": 1.0,
+          "evidence_type": "KNOWLEDGE_GRAPH",
+          "paths": [
+            [
+              "CASE-01",
+              "GOVERNED_BY",
+              "SAFE-03"
+            ]
+          ]
+        }
+      ],
+      "repair_steps_with_safety": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "warning_source": "电气安全红线十条.md 第3/4/5/6条",
+          "action": "【强制 LOTO】执行停电→验电→放电→挂接地线→挂牌上锁五步，一步不缺；必须断开上一级电源，验电器与电压等级相符且在校验有效期内，逐相验电；谁挂牌、谁摘牌，一人一锁一钥匙。 高压/变频器作业须等待母线电容放电 15 分钟，实测母线电压低于 36V 后方可开盖触碰；接地线先接接地端、后接导体端。"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "测三相电流确认缺相相别；"
+        },
+        {
+          "step_order": 3,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "检查熔断器、断路器该相；"
+        },
+        {
+          "step_order": 4,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "停电检查接触器三副触点（重点：静触点烧蚀、弹簧压力）；"
+        },
+        {
+          "step_order": 5,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "测电机接线盒端子三相电压；"
+        },
+        {
+          "step_order": 6,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "检查电缆中间接头。"
+        }
+      ],
+      "required_spares": [
+        {
+          "part_no": "SP-CONT-LC1D18M7AC220V",
+          "part_name": "交流接触器 LC1D18M7",
+          "quantity": 1,
+          "bin_location": "A-03-07",
+          "stock_status": "INSTOCK",
+          "data_status": "MOCK",
+          "local_stock": 8,
+          "stock_data_status": "KNOWLEDGE+MOCK"
+        }
+      ],
+      "root_cause": [
+        {
+          "candidate": "接线盒密封失效进水受潮，绕组相间短路。",
+          "status": "待检测确认"
+        }
+      ],
+      "trace_id": "tr-8ccc2ad14deb40c0",
+      "session_id": "SES-7b3cc5327e",
+      "created_at": "2026-11-30 13:46:54",
+      "updated_at": "2026-11-30 13:46:55",
+      "approval": {
+        "approver": "王主管",
+        "role": "维修主管",
+        "result": "APPROVED",
+        "approved_at": "2026-11-30 13:46:54"
+      },
+      "inventory": {
+        "site_id": "East_China",
+        "items": [
+          {
+            "part_no": "SP-CONT-LC1D18M7AC220V",
+            "name": "交流接触器",
+            "model": "LC1D18M7（AC220V 线圈）",
+            "site_id": "East_China",
+            "local_stock": 8,
+            "safety_stock": 3,
+            "is_shortage": false,
+            "bin_location": "A-03-07",
+            "cross_warehouse": [
+              {
+                "site": "South_China",
+                "site_name": "华南基地",
+                "stock": 9,
+                "eta_days": 1.5
+              },
+              {
+                "site": "Southwest_China",
+                "site_name": "西南基地",
+                "stock": 8,
+                "eta_days": 2.5
+              }
+            ],
+            "stock_data_status": "KNOWLEDGE+MOCK",
+            "queried_at": "2026-11-30 13:46:54",
+            "source": "ERP Mock API",
+            "cache_hit": true
+          }
+        ],
+        "shortage": [],
+        "unknown": [],
+        "transfer_drafts": [],
+        "auto_dispatch_blocked": false,
+        "blocking_reason": null,
+        "elapsed_ms": 0.1,
+        "p95_ms": 1.9,
+        "data_status": "MOCK"
+      },
+      "dispatch": {
+        "site": "East_China",
+        "required_certificate": "低压电工证",
+        "required_skill": "电机",
+        "urgency": "P1",
+        "recommendations": [
+          {
+            "tech_id": "T-1002",
+            "name": "李明",
+            "site": "East_China",
+            "skills": [
+              "电机",
+              "低压电工"
+            ],
+            "certificates": [
+              "低压电工证"
+            ],
+            "experience_years": 6,
+            "shift": "DAY",
+            "active_orders": 2,
+            "rating": 4.5,
+            "phone": "138****1002",
+            "match_score": 0.75,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.4,
+              "workload": 0.5,
+              "location": 1.0
+            },
+            "reasons": [
+              "技能匹配：电机",
+              "同基地，到场快",
+              "经验 6 年",
+              "当前负荷 2 单",
+              "持证：低压电工证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-1003",
+            "name": "王海涛",
+            "site": "East_China",
+            "skills": [
+              "PLC",
+              "通讯"
+            ],
+            "certificates": [
+              "低压电工证"
+            ],
+            "experience_years": 9,
+            "shift": "NIGHT",
+            "active_orders": 0,
+            "rating": 4.7,
+            "phone": "138****1003",
+            "match_score": 0.68,
+            "dimensions": {
+              "skill": 0.45,
+              "experience": 0.6,
+              "workload": 1.0,
+              "location": 1.0
+            },
+            "reasons": [
+              "同基地，到场快",
+              "经验 9 年",
+              "当前负荷 0 单",
+              "持证：低压电工证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-2002",
+            "name": "赵磊",
+            "site": "South_China",
+            "skills": [
+              "传感器",
+              "电机"
+            ],
+            "certificates": [
+              "低压电工证"
+            ],
+            "experience_years": 4,
+            "shift": "DAY",
+            "active_orders": 1,
+            "rating": 4.2,
+            "phone": "139****2002",
+            "match_score": 0.6617,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.27,
+              "workload": 0.75,
+              "location": 0.3
+            },
+            "reasons": [
+              "技能匹配：电机",
+              "经验 4 年",
+              "当前负荷 1 单",
+              "持证：低压电工证"
+            ],
+            "data_status": "MOCK"
+          }
+        ],
+        "excluded": [
+          {
+            "tech_id": "T-1001",
+            "name": "张建国",
+            "reason": "缺少资质：低压电工证"
+          },
+          {
+            "tech_id": "T-2001",
+            "name": "陈志强",
+            "reason": "缺少资质：低压电工证"
+          },
+          {
+            "tech_id": "T-3001",
+            "name": "刘峰",
+            "reason": "缺少资质：低压电工证"
+          }
+        ],
+        "hard_filter_applied": true,
+        "note": "仅生成推荐名单，需维修主管确认后方可派工"
+      },
+      "feedback": {
+        "actual_fault": {
+          "fault_type": "电机启动即跳闸",
+          "confirmed_root_cause": "电机接线端子氧化导致接触电阻过大并缺相"
+        },
+        "repair_record": {
+          "actual_steps": [
+            "执行 LOTO：停电、验电、放电、挂接地线、挂牌上锁",
+            "按故障案例步骤逐项检测并更换异常元件",
+            "复测绝缘电阻与母线电压，空载试运行 30 分钟后带载验证"
+          ],
+          "actual_spares": [
+            {
+              "part_no": "SP-CONT-LC1D18M7AC220V"
+            }
+          ],
+          "actual_hours": 3.2
+        },
+        "technician_feedback": "设备已恢复运行，关键测点回到标准范围。",
+        "submitted_by": "李明",
+        "submitted_at": "2026-11-30 13:46:55"
+      },
+      "expert_review": {
+        "status": "通过",
+        "reviewer": "刘专家",
+        "comment": "证据链完整，LOTO 合规，同意沉淀",
+        "reviewed_at": "2026-11-30 13:46:55",
+        "agent_vs_actual_mismatch": true
+      },
+      "history": [
+        {
+          "from": "待创建",
+          "to": "待审批",
+          "operator": "诊断Agent",
+          "role": "agent",
+          "reason": "诊断结果生成，等待主管审批",
+          "at": "2026-11-30 13:46:54"
+        },
+        {
+          "from": "待审批",
+          "to": "已派工",
+          "operator": "王主管",
+          "role": "维修主管",
+          "reason": "主管审批通过，派工给 李明；EAM=EAM-20261130-8860",
+          "at": "2026-11-30 13:46:54"
+        },
+        {
+          "from": "已派工",
+          "to": "维修中",
+          "operator": "李明",
+          "role": "技师",
+          "reason": "技师到场开始检修",
+          "at": "2026-11-30 13:46:55"
+        },
+        {
+          "from": "维修中",
+          "to": "待审核",
+          "operator": "李明",
+          "role": "技师",
+          "reason": "维修完成，提交专家审核",
+          "at": "2026-11-30 13:46:55"
+        },
+        {
+          "from": "待审核",
+          "to": "已关闭",
+          "operator": "刘专家",
+          "role": "专家",
+          "reason": "专家审核通过：证据链完整，LOTO 合规，同意沉淀",
+          "at": "2026-11-30 13:46:55"
+        }
+      ],
+      "data_status": "MOCK",
+      "eam_order_no": "EAM-20261130-8860",
+      "state_machine": {
+        "current": "已关闭",
+        "allowed_next": [],
+        "flow": [
+          "待创建",
+          "待审批",
+          "已派工",
+          "维修中",
+          "待审核",
+          "已退回",
+          "已关闭",
+          "已取消"
+        ]
+      }
+    },
+    {
+      "workorder_id": "WO-20261130-A19660",
+      "device_id": "EQ-PORT-CRANE-03",
+      "site_id": "East_China",
+      "fault_type": "主起升汇川变频器 ERR04 过流报警",
+      "fault_code": "ERR04",
+      "confidence": 0.927,
+      "status": "已派工",
+      "assignee": "张建国",
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "required_skill": "高压电工持证",
+      "evidence_sources": [
+        {
+          "source": "补充案例-主起升变频器ERR04.md",
+          "section": "案例 51｜主起升汇川变频器 ERR04 过流报警",
+          "match_rate": 2.8535,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-3dbdf0692803cff1",
+          "safety": true
+        },
+        {
+          "source": "补充案例-主起升变频器ERR04.md",
+          "section": "案例 51｜主起升汇川变频器 ERR04 过流报警",
+          "match_rate": 2.5566,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-877b02124c7b2de7",
+          "safety": true
+        },
+        {
+          "source": "补充案例-主起升变频器ERR04.md",
+          "section": "补充案例：主起升变频器 ERR04 过流报警",
+          "match_rate": 2.3,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "PAR-1e7d1384b19bd332",
+          "safety": false
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_DC_VOLT",
+          "value": 538.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_TEMP",
+          "value": 88.7,
+          "unit": "℃",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Neo4j/LocalGraph",
+          "section": "ERR04",
+          "match_rate": 1.0,
+          "evidence_type": "KNOWLEDGE_GRAPH",
+          "paths": [
+            [
+              "ERR04",
+              "逆变侧 IGBT 模块长期过热老化击穿，",
+              "更换 IGBT 模块 FF450R12K",
+              "SP-INV-IGBT-03"
+            ],
+            [
+              "ERR04",
+              "GOVERNED_BY",
+              "SAFE-03"
+            ]
+          ]
+        }
+      ],
+      "repair_steps_with_safety": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "warning_source": "电气安全红线十条.md 第3/4/5/6条",
+          "action": "【强制 LOTO】执行停电→验电→放电→挂接地线→挂牌上锁五步，一步不缺；必须断开上一级电源，验电器与电压等级相符且在校验有效期内，逐相验电；谁挂牌、谁摘牌，一人一锁一钥匙。 高压/变频器作业须等待母线电容放电 15 分钟，实测母线电压低于 36V 后方可开盖触碰；接地线先接接地端、后接导体端。"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "执行高压 LOTO：切断进线电源刀闸，悬挂\"有人工作，严禁合闸\"牌，验电并挂接地线，等待母线电容放电 15 分钟，实测母线电压低于 36V 方可开盖；"
+        },
+        {
+          "step_order": 3,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "使用万用表 DC 档测量直流母线电压，对照周点检表标准 510V~580V，判断是否存在过压或欠压；"
+        },
+        {
+          "step_order": 4,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "用摇表测量变频器输出 U/V/W 对地及相间绝缘，绝缘电阻低于 5MΩ 时检查电机电缆与接线端子；"
+        },
+        {
+          "step_order": 5,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "检查 IGBT 模块 FF450R12KE4 外观、散热硅脂与紧固力矩，红外测温对比三相模块温差；"
+        },
+        {
+          "step_order": 6,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "读取变频器故障记录与 SCADA 历史曲线，核对加速时间、载波频率与负载电流；"
+        }
+      ],
+      "required_spares": [
+        {
+          "part_no": "SP-INV-IGBT-03",
+          "part_name": "IGBT模块 FF450R12KE4",
+          "quantity": 1,
+          "bin_location": null,
+          "stock_status": "SHORTAGE",
+          "data_status": "MOCK",
+          "local_stock": 0,
+          "stock_data_status": "MOCK"
+        }
+      ],
+      "root_cause": [
+        {
+          "candidate": "逆变侧 IGBT 模块长期过热老化击穿，叠加输出电缆对地绝缘受损，导致加速阶段过电流保护动作。历史案例相似不等于本机已损坏，必须结合绝缘测试与模块测温确认。",
+          "status": "待检测确认"
+        }
+      ],
+      "trace_id": "tr-2766e3d5e00445b3",
+      "session_id": "SES-c5c43ff3b1",
+      "created_at": "2026-11-30 13:46:54",
+      "updated_at": "2026-11-30 13:46:54",
+      "approval": {
+        "approver": "王主管",
+        "role": "维修主管",
+        "result": "APPROVED",
+        "approved_at": "2026-11-30 13:46:54"
+      },
+      "inventory": {
+        "site_id": "East_China",
+        "items": [
+          {
+            "part_no": "SP-INV-IGBT-03",
+            "name": "IGBT模块 FF450R12KE4",
+            "model": "FF450R12KE4",
+            "site_id": "East_China",
+            "local_stock": 0,
+            "safety_stock": 2,
+            "is_shortage": true,
+            "bin_location": null,
+            "cross_warehouse": [
+              {
+                "site": "South_China",
+                "site_name": "华南基地",
+                "stock": 12,
+                "eta_days": 1.5
+              },
+              {
+                "site": "Southwest_China",
+                "site_name": "西南基地",
+                "stock": 4,
+                "eta_days": 2.5
+              }
+            ],
+            "stock_data_status": "MOCK",
+            "queried_at": "2026-11-30 13:46:54",
+            "source": "ERP Mock API",
+            "cache_hit": false
+          }
+        ],
+        "shortage": [
+          {
+            "part_no": "SP-INV-IGBT-03",
+            "name": "IGBT模块 FF450R12KE4",
+            "model": "FF450R12KE4",
+            "site_id": "East_China",
+            "local_stock": 0,
+            "safety_stock": 2,
+            "is_shortage": true,
+            "bin_location": null,
+            "cross_warehouse": [
+              {
+                "site": "South_China",
+                "site_name": "华南基地",
+                "stock": 12,
+                "eta_days": 1.5
+              },
+              {
+                "site": "Southwest_China",
+                "site_name": "西南基地",
+                "stock": 4,
+                "eta_days": 2.5
+              }
+            ],
+            "stock_data_status": "MOCK",
+            "queried_at": "2026-11-30 13:46:54",
+            "source": "ERP Mock API",
+            "cache_hit": false,
+            "required_qty": 1
+          }
+        ],
+        "unknown": [],
+        "transfer_drafts": [
+          {
+            "draft_id": "TRF-20261130134654-T-03",
+            "part_no": "SP-INV-IGBT-03",
+            "part_name": "IGBT模块 FF450R12KE4",
+            "quantity": 1,
+            "from_site": "South_China",
+            "from_site_name": "华南基地",
+            "to_site": "East_China",
+            "eta_days": 1.5,
+            "status": "DRAFT_PENDING_APPROVAL",
+            "requires_approval": true,
+            "created_at": "2026-11-30 13:46:54",
+            "note": "未经维修主管授权，不得执行正式调拨或库存扣减"
+          }
+        ],
+        "auto_dispatch_blocked": false,
+        "blocking_reason": null,
+        "elapsed_ms": 2.0,
+        "p95_ms": 1.9,
+        "data_status": "MOCK"
+      },
+      "dispatch": {
+        "site": "East_China",
+        "required_certificate": "高压电工持证",
+        "required_skill": "变频器",
+        "urgency": "P1",
+        "recommendations": [
+          {
+            "tech_id": "T-1001",
+            "name": "张建国",
+            "site": "East_China",
+            "skills": [
+              "变频器",
+              "高压电工"
+            ],
+            "certificates": [
+              "高压电工证",
+              "高处作业证"
+            ],
+            "experience_years": 12,
+            "shift": "DAY",
+            "active_orders": 1,
+            "rating": 4.8,
+            "phone": "138****1001",
+            "match_score": 0.9,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.8,
+              "workload": 0.75,
+              "location": 1.0
+            },
+            "reasons": [
+              "技能匹配：变频器",
+              "同基地，到场快",
+              "经验 12 年",
+              "当前负荷 1 单",
+              "持证：高压电工持证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-2001",
+            "name": "陈志强",
+            "site": "South_China",
+            "skills": [
+              "变频器",
+              "伺服",
+              "高压电工"
+            ],
+            "certificates": [
+              "高压电工证"
+            ],
+            "experience_years": 15,
+            "shift": "DAY",
+            "active_orders": 3,
+            "rating": 4.9,
+            "phone": "139****2001",
+            "match_score": 0.745,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 1.0,
+              "workload": 0.25,
+              "location": 0.3
+            },
+            "reasons": [
+              "技能匹配：变频器",
+              "经验 15 年",
+              "当前负荷 3 单",
+              "持证：高压电工持证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-3001",
+            "name": "刘峰",
+            "site": "Southwest_China",
+            "skills": [
+              "变频器",
+              "高压电工"
+            ],
+            "certificates": [
+              "高压电工证"
+            ],
+            "experience_years": 11,
+            "shift": "DAY",
+            "active_orders": 2,
+            "rating": 4.6,
+            "phone": "137****3001",
+            "match_score": 0.7283,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.73,
+              "workload": 0.5,
+              "location": 0.3
+            },
+            "reasons": [
+              "技能匹配：变频器",
+              "经验 11 年",
+              "当前负荷 2 单",
+              "持证：高压电工持证"
+            ],
+            "data_status": "MOCK"
+          }
+        ],
+        "excluded": [
+          {
+            "tech_id": "T-1002",
+            "name": "李明",
+            "reason": "缺少资质：高压电工持证"
+          },
+          {
+            "tech_id": "T-1003",
+            "name": "王海涛",
+            "reason": "缺少资质：高压电工持证"
+          },
+          {
+            "tech_id": "T-2002",
+            "name": "赵磊",
+            "reason": "缺少资质：高压电工持证"
+          }
+        ],
+        "hard_filter_applied": true,
+        "note": "仅生成推荐名单，需维修主管确认后方可派工"
+      },
+      "feedback": {},
+      "expert_review": {},
+      "history": [
+        {
+          "from": "待创建",
+          "to": "待审批",
+          "operator": "诊断Agent",
+          "role": "agent",
+          "reason": "诊断结果生成，等待主管审批",
+          "at": "2026-11-30 13:46:54"
+        },
+        {
+          "from": "待审批",
+          "to": "已派工",
+          "operator": "王主管",
+          "role": "维修主管",
+          "reason": "主管审批通过，派工给 张建国；EAM=EAM-20261130-7580",
+          "at": "2026-11-30 13:46:54"
+        }
+      ],
+      "data_status": "MOCK",
+      "eam_order_no": "EAM-20261130-7580",
+      "state_machine": {
+        "current": "已派工",
+        "allowed_next": [
+          "维修中",
+          "已取消"
+        ],
+        "flow": [
+          "待创建",
+          "待审批",
+          "已派工",
+          "维修中",
+          "待审核",
+          "已退回",
+          "已关闭",
+          "已取消"
+        ]
+      }
+    },
+    {
+      "workorder_id": "WO-20261130-E3F49D",
+      "device_id": "EQ-PORT-CRANE-03",
+      "site_id": "East_China",
+      "fault_type": "变频器直流母线欠压 ERR02",
+      "fault_code": "ERR02",
+      "confidence": 0.933,
+      "status": "待审批",
+      "assignee": "张建国",
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "required_skill": "高压电工持证",
+      "evidence_sources": [
+        {
+          "source": "补充案例-主起升变频器ERR04.md",
+          "section": "案例 52｜变频器直流母线欠压 ERR02",
+          "match_rate": 3.0,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-1b5f946638f525be",
+          "safety": true
+        },
+        {
+          "source": "50个故障案例库.md",
+          "section": "快速检索索引",
+          "match_rate": 0.395,
+          "evidence_type": "KNOWLEDGE",
+          "chunk_id": "CHD-7c3153dd50936af5",
+          "safety": false
+        },
+        {
+          "source": "50个故障案例库.md",
+          "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "match_rate": 0.2202,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-7f416b42b6dce2fe",
+          "safety": true
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_DC_VOLT",
+          "value": 538.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_TEMP",
+          "value": 88.7,
+          "unit": "℃",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Neo4j/LocalGraph",
+          "section": "ERR02",
+          "match_rate": 1.0,
+          "evidence_type": "KNOWLEDGE_GRAPH",
+          "paths": [
+            [
+              "ERR02",
+              "进线接触器一相触头烧蚀导致缺相，整流失效",
+              "更换同型号交流接触器 LC1D18M7，",
+              "SP-CONT-LC1D18M7AC220V"
+            ],
+            [
+              "ERR02",
+              "GOVERNED_BY",
+              "SAFE-03"
+            ]
+          ]
+        }
+      ],
+      "repair_steps_with_safety": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "warning_source": "电气安全红线十条.md 第3/4/5/6条",
+          "action": "【强制 LOTO】执行停电→验电→放电→挂接地线→挂牌上锁五步，一步不缺；必须断开上一级电源，验电器与电压等级相符且在校验有效期内，逐相验电；谁挂牌、谁摘牌，一人一锁一钥匙。 高压/变频器作业须等待母线电容放电 15 分钟，实测母线电压低于 36V 后方可开盖触碰；接地线先接接地端、后接导体端。"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "执行停电、验电、放电、接地、挂牌上锁；"
+        },
+        {
+          "step_order": 3,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "测量进线三相电压与直流母线电压；"
+        },
+        {
+          "step_order": 4,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "检查进线接触器主触头是否烧蚀、缺相；"
+        },
+        {
+          "step_order": 5,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "检查整流桥与滤波电容容量；"
+        },
+        {
+          "step_order": 6,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "核对电网侧是否有大功率设备同时启动。"
+        }
+      ],
+      "required_spares": [
+        {
+          "part_no": "SP-CONT-LC1D18M7AC220V",
+          "part_name": "交流接触器",
+          "quantity": 1,
+          "bin_location": "A-03-07",
+          "stock_status": "INSTOCK",
+          "data_status": "MOCK",
+          "local_stock": 8,
+          "stock_data_status": "KNOWLEDGE+MOCK"
+        }
+      ],
+      "root_cause": [
+        {
+          "candidate": "进线接触器一相触头烧蚀导致缺相，整流失效使母线电压跌落。",
+          "status": "待检测确认"
+        }
+      ],
+      "trace_id": "tr-ceefaeac24244699",
+      "session_id": "SES-1f54dff159",
+      "created_at": "2026-11-30 13:46:54",
+      "updated_at": "2026-11-30 13:46:54",
+      "approval": {},
+      "inventory": {
+        "site_id": "East_China",
+        "items": [
+          {
+            "part_no": "SP-CONT-LC1D18M7AC220V",
+            "name": "交流接触器",
+            "model": "LC1D18M7（AC220V 线圈）",
+            "site_id": "East_China",
+            "local_stock": 8,
+            "safety_stock": 3,
+            "is_shortage": false,
+            "bin_location": "A-03-07",
+            "cross_warehouse": [
+              {
+                "site": "South_China",
+                "site_name": "华南基地",
+                "stock": 9,
+                "eta_days": 1.5
+              },
+              {
+                "site": "Southwest_China",
+                "site_name": "西南基地",
+                "stock": 8,
+                "eta_days": 2.5
+              }
+            ],
+            "stock_data_status": "KNOWLEDGE+MOCK",
+            "queried_at": "2026-11-30 13:46:54",
+            "source": "ERP Mock API",
+            "cache_hit": false
+          }
+        ],
+        "shortage": [],
+        "unknown": [],
+        "transfer_drafts": [],
+        "auto_dispatch_blocked": false,
+        "blocking_reason": null,
+        "elapsed_ms": 1.9,
+        "p95_ms": 1.9,
+        "data_status": "MOCK"
+      },
+      "dispatch": {
+        "site": "East_China",
+        "required_certificate": "高压电工持证",
+        "required_skill": "变频器",
+        "urgency": "P1",
+        "recommendations": [
+          {
+            "tech_id": "T-1001",
+            "name": "张建国",
+            "site": "East_China",
+            "skills": [
+              "变频器",
+              "高压电工"
+            ],
+            "certificates": [
+              "高压电工证",
+              "高处作业证"
+            ],
+            "experience_years": 12,
+            "shift": "DAY",
+            "active_orders": 1,
+            "rating": 4.8,
+            "phone": "138****1001",
+            "match_score": 0.9,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.8,
+              "workload": 0.75,
+              "location": 1.0
+            },
+            "reasons": [
+              "技能匹配：变频器",
+              "同基地，到场快",
+              "经验 12 年",
+              "当前负荷 1 单",
+              "持证：高压电工持证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-2001",
+            "name": "陈志强",
+            "site": "South_China",
+            "skills": [
+              "变频器",
+              "伺服",
+              "高压电工"
+            ],
+            "certificates": [
+              "高压电工证"
+            ],
+            "experience_years": 15,
+            "shift": "DAY",
+            "active_orders": 3,
+            "rating": 4.9,
+            "phone": "139****2001",
+            "match_score": 0.745,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 1.0,
+              "workload": 0.25,
+              "location": 0.3
+            },
+            "reasons": [
+              "技能匹配：变频器",
+              "经验 15 年",
+              "当前负荷 3 单",
+              "持证：高压电工持证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-3001",
+            "name": "刘峰",
+            "site": "Southwest_China",
+            "skills": [
+              "变频器",
+              "高压电工"
+            ],
+            "certificates": [
+              "高压电工证"
+            ],
+            "experience_years": 11,
+            "shift": "DAY",
+            "active_orders": 2,
+            "rating": 4.6,
+            "phone": "137****3001",
+            "match_score": 0.7283,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.73,
+              "workload": 0.5,
+              "location": 0.3
+            },
+            "reasons": [
+              "技能匹配：变频器",
+              "经验 11 年",
+              "当前负荷 2 单",
+              "持证：高压电工持证"
+            ],
+            "data_status": "MOCK"
+          }
+        ],
+        "excluded": [
+          {
+            "tech_id": "T-1002",
+            "name": "李明",
+            "reason": "缺少资质：高压电工持证"
+          },
+          {
+            "tech_id": "T-1003",
+            "name": "王海涛",
+            "reason": "缺少资质：高压电工持证"
+          },
+          {
+            "tech_id": "T-2002",
+            "name": "赵磊",
+            "reason": "缺少资质：高压电工持证"
+          }
+        ],
+        "hard_filter_applied": true,
+        "note": "仅生成推荐名单，需维修主管确认后方可派工"
+      },
+      "feedback": {},
+      "expert_review": {},
+      "history": [
+        {
+          "from": "待创建",
+          "to": "待审批",
+          "operator": "诊断Agent",
+          "role": "agent",
+          "reason": "诊断结果生成，等待主管审批",
+          "at": "2026-11-30 13:46:54"
+        }
+      ],
+      "data_status": "MOCK",
+      "state_machine": {
+        "current": "待审批",
+        "allowed_next": [
+          "已派工",
+          "已取消"
+        ],
+        "flow": [
+          "待创建",
+          "待审批",
+          "已派工",
+          "维修中",
+          "待审核",
+          "已退回",
+          "已关闭",
+          "已取消"
+        ]
+      }
+    },
+    {
+      "workorder_id": "WO-20261130-3F3DC6",
+      "device_id": "EQ-PORT-CRANE-03",
+      "site_id": "East_China",
+      "fault_type": "PLC 数字量输出点不动作",
+      "fault_code": "CASE-12",
+      "confidence": 0.89,
+      "status": "待审核",
+      "assignee": "李明",
+      "estimated_hours": 1.5,
+      "urgency_level": "P1",
+      "required_skill": "低压电工证",
+      "evidence_sources": [
+        {
+          "source": "日点检表.md",
+          "section": "三、PLC 控制柜",
+          "match_rate": 1.93,
+          "evidence_type": "KNOWLEDGE",
+          "chunk_id": "CHD-7ab1b982d0930db9",
+          "safety": false
+        },
+        {
+          "source": "50个故障案例库.md",
+          "section": "案例 31｜PROFIBUS 从站周期性掉站",
+          "match_rate": 0.6535,
+          "evidence_type": "HISTORICAL_CASE",
+          "chunk_id": "CHD-91e751cb77d6c19c",
+          "safety": false
+        },
+        {
+          "source": "演练复盘报告样例2-PLC掉站.md",
+          "section": "二、时间线记录与 MTTR 构成复算",
+          "match_rate": 0.3285,
+          "evidence_type": "KNOWLEDGE",
+          "chunk_id": "CHD-81316bf8aa3e45b5",
+          "safety": true
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_DC_VOLT",
+          "value": 538.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_TEMP",
+          "value": 88.7,
+          "unit": "℃",
+          "quality": "GOOD",
+          "data_status": "MOCK",
+          "evidence_type": "REALTIME"
+        },
+        {
+          "source": "Neo4j/LocalGraph",
+          "section": "CASE-12",
+          "match_rate": 1.0,
+          "evidence_type": "KNOWLEDGE_GRAPH",
+          "paths": []
+        }
+      ],
+      "repair_steps_with_safety": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "warning_source": "电气安全红线十条.md 第3/4/5/6条",
+          "action": "【强制 LOTO】执行停电→验电→放电→挂接地线→挂牌上锁五步，一步不缺；必须断开上一级电源，验电器与电压等级相符且在校验有效期内，逐相验电；谁挂牌、谁摘牌，一人一锁一钥匙。 高压/变频器作业须等待母线电容放电 15 分钟，实测母线电压低于 36V 后方可开盖触碰；接地线先接接地端、后接导体端。"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "读 OB86/诊断缓冲区统计掉站时刻与从站号；"
+        },
+        {
+          "step_order": 3,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "测总线 A/B 线对地直流电压（终端电阻 ON、总线空闲时参考：B 线约 +3V、A 线约 +1.5～2V，B 线电位高于 A 线；以现场实测与厂商手册为准）与终端电阻位置（只有首末端 ON）；"
+        },
+        {
+          "step_order": 4,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "检查 DP 头屏蔽层压接；"
+        },
+        {
+          "step_order": 5,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "排查同槽干扰源（变频电缆、焊接设备）；"
+        },
+        {
+          "step_order": 6,
+          "is_safety_warning": false,
+          "warning_source": null,
+          "action": "逐段隔离定位故障段。"
+        }
+      ],
+      "required_spares": [],
+      "root_cause": [
+        {
+          "candidate": "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。",
+          "status": "待检测确认"
+        }
+      ],
+      "trace_id": "tr-eb87bee41ff74dfc",
+      "session_id": "SES-6589f9503b",
+      "created_at": "2026-11-30 13:46:54",
+      "updated_at": "2026-11-30 13:46:54",
+      "approval": {
+        "approver": "王主管",
+        "role": "维修主管",
+        "result": "APPROVED",
+        "approved_at": "2026-11-30 13:46:54"
+      },
+      "inventory": {
+        "site_id": "East_China",
+        "items": [],
+        "shortage": [],
+        "unknown": [],
+        "transfer_drafts": [],
+        "auto_dispatch_blocked": false,
+        "blocking_reason": null,
+        "elapsed_ms": 0.0,
+        "p95_ms": 1.9,
+        "data_status": "MOCK"
+      },
+      "dispatch": {
+        "site": "East_China",
+        "required_certificate": "低压电工证",
+        "required_skill": "电机",
+        "urgency": "P1",
+        "recommendations": [
+          {
+            "tech_id": "T-1002",
+            "name": "李明",
+            "site": "East_China",
+            "skills": [
+              "电机",
+              "低压电工"
+            ],
+            "certificates": [
+              "低压电工证"
+            ],
+            "experience_years": 6,
+            "shift": "DAY",
+            "active_orders": 2,
+            "rating": 4.5,
+            "phone": "138****1002",
+            "match_score": 0.75,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.4,
+              "workload": 0.5,
+              "location": 1.0
+            },
+            "reasons": [
+              "技能匹配：电机",
+              "同基地，到场快",
+              "经验 6 年",
+              "当前负荷 2 单",
+              "持证：低压电工证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-1003",
+            "name": "王海涛",
+            "site": "East_China",
+            "skills": [
+              "PLC",
+              "通讯"
+            ],
+            "certificates": [
+              "低压电工证"
+            ],
+            "experience_years": 9,
+            "shift": "NIGHT",
+            "active_orders": 0,
+            "rating": 4.7,
+            "phone": "138****1003",
+            "match_score": 0.68,
+            "dimensions": {
+              "skill": 0.45,
+              "experience": 0.6,
+              "workload": 1.0,
+              "location": 1.0
+            },
+            "reasons": [
+              "同基地，到场快",
+              "经验 9 年",
+              "当前负荷 0 单",
+              "持证：低压电工证"
+            ],
+            "data_status": "MOCK"
+          },
+          {
+            "tech_id": "T-2002",
+            "name": "赵磊",
+            "site": "South_China",
+            "skills": [
+              "传感器",
+              "电机"
+            ],
+            "certificates": [
+              "低压电工证"
+            ],
+            "experience_years": 4,
+            "shift": "DAY",
+            "active_orders": 1,
+            "rating": 4.2,
+            "phone": "139****2002",
+            "match_score": 0.6617,
+            "dimensions": {
+              "skill": 1.0,
+              "experience": 0.27,
+              "workload": 0.75,
+              "location": 0.3
+            },
+            "reasons": [
+              "技能匹配：电机",
+              "经验 4 年",
+              "当前负荷 1 单",
+              "持证：低压电工证"
+            ],
+            "data_status": "MOCK"
+          }
+        ],
+        "excluded": [
+          {
+            "tech_id": "T-1001",
+            "name": "张建国",
+            "reason": "缺少资质：低压电工证"
+          },
+          {
+            "tech_id": "T-2001",
+            "name": "陈志强",
+            "reason": "缺少资质：低压电工证"
+          },
+          {
+            "tech_id": "T-3001",
+            "name": "刘峰",
+            "reason": "缺少资质：低压电工证"
+          }
+        ],
+        "hard_filter_applied": true,
+        "note": "仅生成推荐名单，需维修主管确认后方可派工"
+      },
+      "feedback": {
+        "actual_fault": {
+          "fault_type": "PLC 数字量输出点不动作",
+          "confirmed_root_cause": "IGBT 模块过热老化击穿，输出电缆绝缘受损"
+        },
+        "repair_record": {
+          "actual_steps": [
+            "执行 LOTO：停电、验电、放电、挂接地线、挂牌上锁",
+            "按故障案例步骤逐项检测并更换异常元件",
+            "复测绝缘电阻与母线电压，空载试运行 30 分钟后带载验证"
+          ],
+          "actual_spares": [],
+          "actual_hours": 3.2
+        },
+        "technician_feedback": "设备已恢复运行，关键测点回到标准范围。",
+        "submitted_by": "李明",
+        "submitted_at": "2026-11-30 13:46:54"
+      },
+      "expert_review": {
+        "status": "PENDING",
+        "reviewer": null
+      },
+      "history": [
+        {
+          "from": "待创建",
+          "to": "待审批",
+          "operator": "诊断Agent",
+          "role": "agent",
+          "reason": "诊断结果生成，等待主管审批",
+          "at": "2026-11-30 13:46:54"
+        },
+        {
+          "from": "待审批",
+          "to": "已派工",
+          "operator": "王主管",
+          "role": "维修主管",
+          "reason": "主管审批通过，派工给 李明；EAM=EAM-20261130-5717",
+          "at": "2026-11-30 13:46:54"
+        },
+        {
+          "from": "已派工",
+          "to": "维修中",
+          "operator": "李明",
+          "role": "技师",
+          "reason": "技师到场开始检修",
+          "at": "2026-11-30 13:46:54"
+        },
+        {
+          "from": "维修中",
+          "to": "待审核",
+          "operator": "李明",
+          "role": "技师",
+          "reason": "维修完成，提交专家审核",
+          "at": "2026-11-30 13:46:54"
+        }
+      ],
+      "data_status": "MOCK",
+      "eam_order_no": "EAM-20261130-5717",
+      "state_machine": {
+        "current": "待审核",
+        "allowed_next": [
+          "已关闭",
+          "已退回"
+        ],
+        "flow": [
+          "待创建",
+          "待审批",
+          "已派工",
+          "维修中",
+          "待审核",
+          "已退回",
+          "已关闭",
+          "已取消"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "base_url": "http://127.0.0.1:8010",
+  "count": 29,
+  "items": [
+    {
+      "file": "01-驾驶舱-总览.png",
+      "selector": "page",
+      "size_kb": 492.0
+    },
+    {
+      "file": "02-诊断-输入页.png",
+      "selector": "page",
+      "size_kb": 320.4
+    },
+    {
+      "file": "03-诊断-ERR04-结果总览.png",
+      "selector": "page",
+      "size_kb": 513.4
+    },
+    {
+      "file": "04-诊断-ERR04-结果卡片.png",
+      "selector": "#diag-result",
+      "size_kb": 229.6
+    },
+    {
+      "file": "05-诊断-多Agent编排队列.png",
+      "selector": "page",
+      "size_kb": 526.2
+    },
+    {
+      "file": "06-检索-结果总览.png",
+      "selector": "page",
+      "size_kb": 420.0
+    },
+    {
+      "file": "07-检索-黑话改写与图谱.png",
+      "selector": "#view-retrieval .grid.two-col",
+      "size_kb": 83.6
+    },
+    {
+      "file": "08-检索-TopK证据分数.png",
+      "selector": "#retrieval-results",
+      "size_kb": 137.0
+    },
+    {
+      "file": "09-工单-列表.png",
+      "selector": "page",
+      "size_kb": 219.2
+    },
+    {
+      "file": "10-工单-详情-已关闭.png",
+      "selector": "#wo-detail",
+      "size_kb": 169.9
+    },
+    {
+      "file": "11-工单-详情-已派工.png",
+      "selector": "#wo-detail",
+      "size_kb": 161.2
+    },
+    {
+      "file": "12-工单-详情-待审批.png",
+      "selector": "#wo-detail",
+      "size_kb": 123.1
+    },
+    {
+      "file": "13-工单-详情-待审核.png",
+      "selector": "#wo-detail",
+      "size_kb": 161.2
+    },
+    {
+      "file": "14-工单-详情-完整页.png",
+      "selector": "page",
+      "size_kb": 403.8
+    },
+    {
+      "file": "15-知识资产-文档台账.png",
+      "selector": "page",
+      "size_kb": 361.6
+    },
+    {
+      "file": "16-知识资产-故障案例.png",
+      "selector": "page",
+      "size_kb": 564.3
+    },
+    {
+      "file": "17-知识资产-备件主数据.png",
+      "selector": "page",
+      "size_kb": 403.6
+    },
+    {
+      "file": "18-知识资产-安全与点检.png",
+      "selector": "page",
+      "size_kb": 402.5
+    },
+    {
+      "file": "19-图谱-ERR04.png",
+      "selector": "page",
+      "size_kb": 313.8
+    },
+    {
+      "file": "20-图谱-BF掉站.png",
+      "selector": "page",
+      "size_kb": 260.8
+    },
+    {
+      "file": "21-监控-Trace瀑布.png",
+      "selector": "page",
+      "size_kb": 525.2
+    },
+    {
+      "file": "22-监控-节点耗时告警.png",
+      "selector": "#view-monitor .grid.two-col",
+      "size_kb": 299.4
+    },
+    {
+      "file": "23-Badcase-治理台.png",
+      "selector": "page",
+      "size_kb": 337.5
+    },
+    {
+      "file": "24-Badcase-定位弹窗.png",
+      "selector": "page",
+      "size_kb": 176.5
+    },
+    {
+      "file": "25-评测-门禁总览.png",
+      "selector": "page",
+      "size_kb": 452.1
+    },
+    {
+      "file": "26-评测-指标卡.png",
+      "selector": "#eval-metrics",
+      "size_kb": 31.8
+    },
+    {
+      "file": "27-评测-安全与成本.png",
+      "selector": "#view-eval .grid.two-col >> nth=1",
+      "size_kb": 62.2
+    },
+    {
+      "file": "28-评测-门禁明细.png",
+      "selector": "#eval-gate-checks",
+      "size_kb": 58.0
+    },
+    {
+      "file": "29-驾驶舱-响应式820.png",
+      "selector": "page",
+      "size_kb": 410.2
+    }
+  ]
+}

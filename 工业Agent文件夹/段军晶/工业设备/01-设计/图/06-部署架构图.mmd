@@ -1,0 +1,36 @@
+flowchart LR
+  subgraph 用户终端
+    PC["PC 浏览器"]
+    PAD["PAD / 手机"]
+  end
+  subgraph DMZ接入区
+    NG["Nginx<br/>HTTPS · 静态资源 · 反向代理"]
+  end
+  subgraph Agent服务区
+    APP["FastAPI + Agent<br/>uvicorn :8010"]
+    LLM["vLLM / 离线规则<br/>OpenAI 兼容 :8000"]
+  end
+  subgraph 数据服务区
+    REDIS[("Redis<br/>缓存 / 队列")]
+    SQL[("SQLite / MySQL<br/>工单主数据")]
+    MONGODB[("JSONL / MongoDB<br/>文档 / Trace")]
+    NEO4J[("Neo4j<br/>图谱")]
+    MILVUS[("本地向量 / Milvus<br/>1024 维")]
+  end
+  subgraph 业务系统接入区
+    SCADA["SCADA-LTS"]
+    ERP["ERP"]
+    EAM["EAM"]
+  end
+  PC --> NG
+  PAD --> NG
+  NG --> APP
+  APP --> LLM
+  APP --> REDIS
+  APP --> SQL
+  APP --> MONGODB
+  APP --> NEO4J
+  APP --> MILVUS
+  APP --> SCADA
+  APP --> ERP
+  APP --> EAM

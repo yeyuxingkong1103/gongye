@@ -1,0 +1,47 @@
+{
+  "status": "ok",
+  "app": "工业设备故障智能诊断与工单管理 Agent",
+  "version": "v1.0.0",
+  "commit_sha": "local-dev",
+  "llm": {
+    "mode": "mock",
+    "model": "mock-rule-llm",
+    "reachable": true,
+    "cache_backend": "local"
+  },
+  "scada": {
+    "mode": "mock",
+    "timeout_s": 5.0,
+    "retries": 2,
+    "point_count": 7,
+    "calls": 0,
+    "data_status": "MOCK"
+  },
+  "erp": {
+    "mode": "mock",
+    "catalog_size": 29,
+    "p95_ms": 0.0,
+    "cache": {
+      "hit": 0,
+      "miss": 0,
+      "hit_rate": 0.0,
+      "saved_tokens": 0,
+      "backend": "local"
+    },
+    "data_status": "MOCK",
+    "sites": [
+      "East_China",
+      "South_China",
+      "Southwest_China"
+    ]
+  },
+  "eam": {
+    "mode": "mock",
+    "technician_count": 6,
+    "created_orders": 0,
+    "webhook_events": 0,
+    "data_status": "MOCK"
+  },
+  "knowledge_ready": true,
+  "timestamp": "2026-11-30 14:11:28"
+}
