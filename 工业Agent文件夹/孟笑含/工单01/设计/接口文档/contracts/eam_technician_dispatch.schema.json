@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EAM 技师匹配与负荷查询（支撑秒级自动派工）",
+  "description": "母胎要求：EAM 须提供技师技能标签、当前工单负荷度查询接口。契约：GET /api/eam/v1/technician/match?site_id=&skill=&device_id= → 返回候选技师与负荷",
+  "type": "object",
+  "required": [
+    "site_id",
+    "candidates"
+  ],
+  "properties": {
+    "site_id": {
+      "type": "string",
+      "enum": [
+        "East_China",
+        "South_China",
+        "Southwest"
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tech_id",
+          "name",
+          "skills",
+          "on_shift",
+          "open_workorders",
+          "capacity"
+        ],
+        "properties": {
+          "tech_id": {
+            "type": "string",
+            "examples": [
+              "T-EC-0142"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "on_shift": {
+            "type": "boolean"
+          },
+          "open_workorders": {
+            "type": "integer",
+            "description": "排班中未完工工单数（负荷度）"
+          },
+          "capacity": {
+            "type": "integer",
+            "description": "同时在手工单上限"
+          },
+          "distance_km": {
+            "type": "number"
+          },
+          "score": {
+            "type": "number",
+            "description": "综合派工评分 = 技能匹配*0.5 + 负荷余量*0.3 + 距离*0.2"
+          }
+        }
+      }
+    }
+  }
+}

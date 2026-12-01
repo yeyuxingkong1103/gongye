@@ -1,0 +1,602 @@
+{
+  "_comment": "ERP 备件库存 Mock：对齐《备件管理/备件安全库存表.md》27 项；local_stock/safety_stock/lead_time/abc_class 为原始值，part_no 与 bin_location 为本项目自定义（原表无编码与库位）",
+  "site_id": "East_China",
+  "site_alias": "华东基地",
+  "updated_at": "2026-11-27T08:00:00+08:00",
+  "items": [
+    {
+      "part_no": "SP-LV-MCCB-01",
+      "seq": 1,
+      "name": "塑壳断路器",
+      "model": "NSX100F TMD100 3P3D",
+      "brand": "施耐德",
+      "unit": "台",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-02-01",
+      "lead_time_days": 14,
+      "supplier": "施耐德授权分销（蓝格赛）",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例01",
+        "50个故障案例库.md#案例04"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 5,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest",
+          "stock": 3,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-MCB-02",
+      "seq": 2,
+      "name": "小型断路器",
+      "model": "iC65N C16 3P",
+      "brand": "施耐德",
+      "unit": "个",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "is_shortage": false,
+      "bin_location": "A-03-02",
+      "lead_time_days": 7,
+      "supplier": "蓝格赛/众业达",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例12",
+        "50个故障案例库.md#案例18"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-LV-CONT-03",
+      "seq": 3,
+      "name": "交流接触器",
+      "model": "LC1D18M7（AC220V 线圈）",
+      "brand": "施耐德",
+      "unit": "台",
+      "local_stock": 8,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-04-03",
+      "lead_time_days": 10,
+      "supplier": "施耐德授权分销",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例02",
+        "50个故障案例库.md#案例03",
+        "50个故障案例库.md#案例07"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.0
+        },
+        {
+          "site": "Southwest",
+          "stock": 6,
+          "eta_days": 2.5
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-THOL-04",
+      "seq": 4,
+      "name": "热继电器",
+      "model": "LRD16（10~13A）",
+      "brand": "施耐德",
+      "unit": "个",
+      "local_stock": 6,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-05-04",
+      "lead_time_days": 10,
+      "supplier": "施耐德授权分销",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例02",
+        "50个故障案例库.md#案例03",
+        "50个故障案例库.md#案例10"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-DRV-VFD-05",
+      "seq": 5,
+      "name": "变频器",
+      "model": "SINAMICS G120 PM240-2 5.5kW",
+      "brand": "西门子",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-06-05",
+      "lead_time_days": 30,
+      "supplier": "西门子授权代理",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例21",
+        "50个故障案例库.md#案例23",
+        "50个故障案例库.md#案例24"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-DRV-SRVD-06",
+      "seq": 6,
+      "name": "伺服驱动器",
+      "model": "MR-JE-40A",
+      "brand": "三菱",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-07-06",
+      "lead_time_days": 45,
+      "supplier": "三菱授权代理",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例26",
+        "50个故障案例库.md#案例27"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-DRV-SRVM-07",
+      "seq": 7,
+      "name": "伺服电机",
+      "model": "HG-KN43J-S100（含编码器）",
+      "brand": "三菱",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-08-07",
+      "lead_time_days": 45,
+      "supplier": "三菱授权代理",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例26",
+        "50个故障案例库.md#案例27"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-PLC-CPU-08",
+      "seq": 8,
+      "name": "PLC CPU",
+      "model": "S7-1200 CPU1214C DC/DC/DC",
+      "brand": "西门子",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-09-08",
+      "lead_time_days": 21,
+      "supplier": "西门子授权代理",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例11",
+        "50个故障案例库.md#案例14",
+        "50个故障案例库.md#案例40"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "Southwest",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-PLC-IO-09",
+      "seq": 9,
+      "name": "PLC 扩展模块",
+      "model": "SM1231 AI4x13bit",
+      "brand": "西门子",
+      "unit": "块",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-10-09",
+      "lead_time_days": 21,
+      "supplier": "西门子授权代理",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例15",
+        "50个故障案例库.md#案例45",
+        "50个故障案例库.md#案例46"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-PWR-PSU-10",
+      "seq": 10,
+      "name": "开关电源",
+      "model": "DR-120-24（24V/5A）",
+      "brand": "明纬",
+      "unit": "台",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-01-10",
+      "lead_time_days": 5,
+      "supplier": "明纬分销商",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例12",
+        "50个故障案例库.md#案例13"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-LV-RELAY-11",
+      "seq": 11,
+      "name": "中间继电器",
+      "model": "MY2NJ DC24V + PYF08A 底座",
+      "brand": "欧姆龙",
+      "unit": "套",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "is_shortage": false,
+      "bin_location": "A-02-11",
+      "lead_time_days": 7,
+      "supplier": "欧姆龙代理",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例12",
+        "50个故障案例库.md#案例13"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-SEN-PRX-12",
+      "seq": 12,
+      "name": "接近开关",
+      "model": "E2E-X5ME1（M18 电感式）",
+      "brand": "欧姆龙",
+      "unit": "个",
+      "local_stock": 8,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-03-12",
+      "lead_time_days": 10,
+      "supplier": "欧姆龙代理",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例41"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-SEN-PHOTO-13",
+      "seq": 13,
+      "name": "光电开关",
+      "model": "E3Z-D62（漫反射）",
+      "brand": "欧姆龙",
+      "unit": "个",
+      "local_stock": 6,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-04-13",
+      "lead_time_days": 10,
+      "supplier": "欧姆龙代理",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例42"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-SEN-ENC-14",
+      "seq": 14,
+      "name": "增量编码器",
+      "model": "E6B2-CWZ6C 1024P/R NPN",
+      "brand": "欧姆龙",
+      "unit": "个",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-05-14",
+      "lead_time_days": 21,
+      "supplier": "欧姆龙代理",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例43"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-SEN-ENC-15",
+      "seq": 15,
+      "name": "多圈绝对值编码器",
+      "model": "AVM58N 系列（含电池组件）",
+      "brand": "倍加福 P+F",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-06-15",
+      "lead_time_days": 45,
+      "supplier": "P+F 代理",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例44",
+        "50个故障案例库.md#案例26"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 1,
+          "eta_days": 3.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-PRES-16",
+      "seq": 16,
+      "name": "压力变送器",
+      "model": "MPM480 0~1.6MPa 4~20mA",
+      "brand": "麦克传感",
+      "unit": "台",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-07-16",
+      "lead_time_days": 30,
+      "supplier": "厂家直购",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例46"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-SEN-TEMP-17",
+      "seq": 17,
+      "name": "PT100 温度传感器",
+      "model": "WZP-230 三线制 M12x1",
+      "brand": "国标",
+      "unit": "支",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-08-17",
+      "lead_time_days": 10,
+      "supplier": "仪表商行",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例45"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-SAFE-LC-18",
+      "seq": 18,
+      "name": "安全光幕",
+      "model": "GL-06 4 光轴 + 控制器",
+      "brand": "基恩士",
+      "unit": "套",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-09-18",
+      "lead_time_days": 30,
+      "supplier": "基恩士代理",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例48"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 1,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-MECH-BRG-19",
+      "seq": 19,
+      "name": "深沟球轴承",
+      "model": "6208-2Z（132 机座电机）",
+      "brand": "SKF",
+      "unit": "套",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-10-19",
+      "lead_time_days": 14,
+      "supplier": "SKF 授权轴承商",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例04",
+        "50个故障案例库.md#案例05",
+        "50个故障案例库.md#案例08"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-MOT-ASM-20",
+      "seq": 20,
+      "name": "三相异步电机",
+      "model": "YE3-132M-4 7.5kW B35",
+      "brand": "皖南电机",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-01-20",
+      "lead_time_days": 30,
+      "supplier": "电机厂直购",
+      "abc_class": "A",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例09",
+        "50个故障案例库.md#案例10",
+        "50个故障案例库.md#案例01"
+      ],
+      "cross_warehouse": [
+        {
+          "site": "Southwest",
+          "stock": 2,
+          "eta_days": 1.5
+        }
+      ]
+    },
+    {
+      "part_no": "SP-CAB-FAN-21",
+      "seq": 21,
+      "name": "柜顶轴流风扇",
+      "model": "380V Φ120 带滤网整套",
+      "brand": "通用",
+      "unit": "套",
+      "local_stock": 6,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-02-21",
+      "lead_time_days": 7,
+      "supplier": "柜体配套商",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例19"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-LV-FUSE-22",
+      "seq": 22,
+      "name": "熔断器+熔芯",
+      "model": "RT16-32A 底座 + 32A 熔芯",
+      "brand": "国标",
+      "unit": "套",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "is_shortage": false,
+      "bin_location": "A-03-22",
+      "lead_time_days": 7,
+      "supplier": "电气商行",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例12",
+        "50个故障案例库.md#案例18"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-COM-PB-23",
+      "seq": 23,
+      "name": "PROFIBUS 总线接头",
+      "model": "6ES7 972-0BB41-0XA0 带编程口",
+      "brand": "西门子",
+      "unit": "个",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-04-23",
+      "lead_time_days": 14,
+      "supplier": "西门子授权代理",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例31",
+        "50个故障案例库.md#案例32",
+        "50个故障案例库.md#案例33",
+        "50个故障案例库.md#案例34"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-COM-SW-24",
+      "seq": 24,
+      "name": "工业交换机",
+      "model": "SCALANCE XB008（8 口）",
+      "brand": "西门子",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-05-24",
+      "lead_time_days": 21,
+      "supplier": "西门子授权代理",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例37",
+        "50个故障案例库.md#案例38",
+        "50个故障案例库.md#案例39"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-CAB-CABLE-25",
+      "seq": 25,
+      "name": "拖链动力电缆",
+      "model": "4G2.5 PUR 高柔性",
+      "brand": "通用",
+      "unit": "米",
+      "local_stock": 100,
+      "safety_stock": 50,
+      "is_shortage": false,
+      "bin_location": "A-06-25",
+      "lead_time_days": 10,
+      "supplier": "电缆厂直购",
+      "abc_class": "B",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例25",
+        "50个故障案例库.md#案例43"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-CAB-CABLE-26",
+      "seq": 26,
+      "name": "屏蔽控制电缆",
+      "model": "RVVP 2x0.75",
+      "brand": "通用",
+      "unit": "米",
+      "local_stock": 200,
+      "safety_stock": 100,
+      "is_shortage": false,
+      "bin_location": "A-07-26",
+      "lead_time_days": 7,
+      "supplier": "电缆厂直购",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例43"
+      ],
+      "cross_warehouse": []
+    },
+    {
+      "part_no": "SP-PLC-BAT-27",
+      "seq": 27,
+      "name": "CPU 锂电池",
+      "model": "6ES7971-0BA00（S7-300）",
+      "brand": "西门子",
+      "unit": "只",
+      "local_stock": 3,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-08-27",
+      "lead_time_days": 14,
+      "supplier": "西门子授权代理",
+      "abc_class": "C",
+      "fit_fault_cases": [
+        "50个故障案例库.md#案例14"
+      ],
+      "cross_warehouse": []
+    }
+  ],
+  "shortage_items": []
+}

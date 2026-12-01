@@ -1,0 +1,23 @@
+{
+  "xid": "DP_INVERTER_01_DC_VOLT",
+  "point_name": "1# 主起升变频器直流母线电压",
+  "raw": {
+    "value": 651.2,
+    "time": 1764201600000,
+    "type": "Numeric"
+  },
+  "value": 651.2,
+  "unit": "V",
+  "timestamp": "2026-11-27T09:20:00+08:00",
+  "quality": "GOOD",
+  "threshold": {
+    "normal_min": 513.0,
+    "normal_max": 620.0,
+    "alarm_min": 480.0,
+    "alarm_max": 640.0,
+    "source": "点检标准/日点检表.md#一、配电柜 第1项（母线额定 540V，正常 ±10%，报警 ±15%）"
+  },
+  "verdict": "ALARM",
+  "confidence_boost": 0.12,
+  "agent_logic": "知识库初判“过欠压/母线过压 OU”时，Agent 调本接口；若 verdict=ALARM 且 quality=GOOD，confidence += 0.12 并写入 evidence_sources"
+}

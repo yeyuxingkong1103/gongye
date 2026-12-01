@@ -1,0 +1,80 @@
+PASS | 交付物1 xlsx 存在（设计/接口文档 或 研发/runtime）
+PASS | 交付物1 PDF 存在（.pdf + .xlsx 双格式）
+PASS | 存在 ROI 核算工作表
+PASS | ROI 第3行 基线=47（红线 47）
+PASS | ROI 第3行 目标=3.2（红线 3.2）
+PASS | ROI 第3行 红线校准值=3.2
+INFO | 第3行 重算提升幅度 = 93.19%
+PASS | ROI 第4行 基线=6.8（红线 6.8）
+PASS | ROI 第4行 目标=2.6（红线 2.6）
+PASS | ROI 第4行 红线校准值=2.6
+INFO | 第4行 重算提升幅度 = 61.76%
+PASS | ROI 第5行 基线=34（红线 34）
+PASS | ROI 第5行 目标=81（红线 81）
+PASS | ROI 第5行 红线校准值=81
+INFO | 第5行 重算提升幅度 = 138.24%
+PASS | ROI 第6行 基线=4.1（红线 4.1）
+PASS | ROI 第6行 目标=1.3（红线 1.3）
+PASS | ROI 第6行 红线校准值=1.3
+INFO | 第6行 重算提升幅度 = 68.29%
+PASS | ROI 第7行 基线=28（红线 28）
+PASS | ROI 第7行 目标=9（红线 9）
+PASS | ROI 第7行 红线校准值=9
+INFO | 第7行 重算提升幅度 = 67.86%
+PASS | ROI 第8行 基线=9（红线 9）
+PASS | ROI 第8行 目标=1.4（红线 1.4）
+PASS | ROI 第8行 红线校准值=1.4
+INFO | 第8行 重算提升幅度 = 84.44%
+PASS | 提升幅度列为公式而非硬编码
+PASS | 红线一致性校验使用 SUMPRODUCT 公式
+PASS | 存在核心角色画像工作表
+PASS | 角色画像为 R1/R2/R3 共 3 类
+PASS | 存在痛点矩阵工作表
+PASS | 痛点矩阵为 P1~P4 共 4 条
+PASS | 交付物2 xlsx 存在
+PASS | 存在数据源盘点清册工作表
+PASS | 盘点清册覆盖 17 个核心文件（实际 17）
+PASS | 契约 JSON 存在: scada_point_value.schema.json
+INFO | JSON 解析通过: scada_point_value.schema.json
+PASS | 契约 JSON 存在: scada_events_search.schema.json
+INFO | JSON 解析通过: scada_events_search.schema.json
+PASS | 契约 JSON 存在: erp_spare_inventory.schema.json
+INFO | JSON 解析通过: erp_spare_inventory.schema.json
+PASS | 契约 JSON 存在: erp_spare_inventory.json
+INFO | JSON 解析通过: erp_spare_inventory.json
+PASS | 契约 JSON 存在: erp_spare_shortage_scenario.json
+INFO | JSON 解析通过: erp_spare_shortage_scenario.json
+PASS | 契约 JSON 存在: eam_schema_6elements.json
+INFO | JSON 解析通过: eam_schema_6elements.json
+PASS | 契约 JSON 存在: eam_workorder.example.json
+INFO | JSON 解析通过: eam_workorder.example.json
+PASS | 契约 JSON 存在: eam_technician_dispatch.schema.json
+INFO | JSON 解析通过: eam_technician_dispatch.schema.json
+PASS | 契约 JSON 存在: eam_technician_dispatch.json
+INFO | JSON 解析通过: eam_technician_dispatch.json
+PASS | 契约 JSON 存在: scada_points_mock.json
+INFO | JSON 解析通过: scada_points_mock.json
+PASS | 交付物3 JSON 存在
+PASS | 黑话词典条目 >= 30（实际 41）
+PASS | 每条均含 黑话/规范术语/故障码/元器件/案例引用 字段
+PASS | 黑话无重复
+INFO | 含明确故障码条目 17 / 41
+PASS | 交付物4 PRD md 存在
+PASS | 代码块围栏成对（30 个 ```）
+PASS | 含 Mermaid 泳道图与架构图
+PASS | PRD 覆盖关键词: LOTO
+PASS | PRD 覆盖关键词: 0.75
+PASS | PRD 覆盖关键词: JSON Schema
+PASS | PRD 覆盖关键词: LangGraph
+PASS | PRD 覆盖关键词: MinerU
+PASS | PRD 覆盖关键词: Neo4j
+PASS | PRD 覆盖关键词: Scada-LTS
+PASS | PRD 覆盖关键词: 数据飞轮
+PASS | 交付物4 PDF 已生成（.md + .pdf）
+PASS | Mermaid 图数量 >= 5（实际 7）
+PASS | 接口验证脚本存在: 研发/接口验证/verify_interfaces.py
+PASS | 接口契约离线验证 verify_interfaces.py --mode local 返回 0
+INFO | [PASS] scada_point_value.schema.json <- scada_point_value.example.json
+INFO | [PASS] scada_events_search.schema.json <- scada_events_search.example.json
+INFO | [PASS] eam_schema_6elements.json <- eam_workorder.example.json
+INFO | [PASS] eam_technician_dispatch.schema.json <- eam_technician_dispatch.json

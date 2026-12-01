@@ -1,0 +1,32 @@
+{
+  "_comment": "复刻工单原文 ERP 返回结构：local_stock=4、safety_stock=2 → 当前不缺件；把 local_stock 置 0 即可复现“备件缺失预警 + 跨仓调拨草稿”红线场景。编码 SP-INV-FUSE-01 对应本表第 22 项（熔断器+熔芯 RT16-32A），型号取工单原文“快速熔断器 690V 500A”口径的升级件，便于与运维现场核对。",
+  "part_no": "SP-INV-FUSE-01",
+  "name": "快速熔断器 690V 500A",
+  "model": "CR2L-500 690V 500A（对应第 22 项 熔断器+熔芯 的 690V 升级规格）",
+  "site_id": "East_China",
+  "local_stock": 0,
+  "safety_stock": 2,
+  "is_shortage": true,
+  "bin_location": "A-04-12",
+  "cross_warehouse": [
+    {
+      "site": "South_China",
+      "stock": 12,
+      "eta_days": 1.5
+    }
+  ],
+  "decision": {
+    "rule": "local_stock <= 0 且 is_shortage == true → 工单 JSON 标记“备件缺失预警”并生成跨仓调拨申请草稿",
+    "workorder_flag": "SPARE_SHORTAGE_WARNING",
+    "transfer_draft": {
+      "draft_id": "TR-DRAFT-20261127-001",
+      "part_no": "SP-INV-FUSE-01",
+      "from_site": "South_China",
+      "to_site": "East_China",
+      "qty": 1,
+      "eta_days": 1.5,
+      "approval": "运维调度主管（R3）在 EAM 中确认后提交 ERP"
+    },
+    "sla_impact": "若走跨仓 1.5 天，本单等级需由 P2 升为 P1 并同步告知生产计划"
+  }
+}

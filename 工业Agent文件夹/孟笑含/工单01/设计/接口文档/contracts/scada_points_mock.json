@@ -1,0 +1,190 @@
+{
+  "_comment": "Scada-LTS 点表 Mock：需在 Scada-LTS 后台按同名 xid 建点（Data Point，xid 全局唯一）；阈值来源见 threshold_source",
+  "gateway": {
+    "base_url": "http://localhost:8080/Scada-LTS",
+    "auth": "session-cookie",
+    "login": "POST /api/login"
+  },
+  "points": [
+    {
+      "xid": "DP_MOTOR_01_IA",
+      "name": "1# 主起升电机 A 相电流",
+      "unit": "A",
+      "normal": [
+        0,
+        180
+      ],
+      "warning": [
+        0,
+        200
+      ],
+      "alarm": [
+        0,
+        250
+      ],
+      "threshold_source": "点检标准/日点检表.md#二、电机 第1项"
+    },
+    {
+      "xid": "DP_MOTOR_01_IB",
+      "name": "1# 主起升电机 B 相电流",
+      "unit": "A",
+      "normal": [
+        0,
+        180
+      ],
+      "warning": [
+        0,
+        200
+      ],
+      "alarm": [
+        0,
+        250
+      ],
+      "threshold_source": "点检标准/日点检表.md#二、电机 第1项"
+    },
+    {
+      "xid": "DP_MOTOR_01_IC",
+      "name": "1# 主起升电机 C 相电流",
+      "unit": "A",
+      "normal": [
+        0,
+        180
+      ],
+      "warning": [
+        0,
+        200
+      ],
+      "alarm": [
+        0,
+        250
+      ],
+      "threshold_source": "点检标准/日点检表.md#二、电机 第1项"
+    },
+    {
+      "xid": "DP_MOTOR_01_UNBALANCE",
+      "name": "三相电流不平衡度",
+      "unit": "%",
+      "normal": [
+        0,
+        10
+      ],
+      "warning": [
+        10,
+        15
+      ],
+      "alarm": [
+        15,
+        100
+      ],
+      "threshold_source": "点检标准/日点检表.md#二、电机 第1项（≤10%）"
+    },
+    {
+      "xid": "DP_INVERTER_01_DC_VOLT",
+      "name": "1# 主起升变频器直流母线电压",
+      "unit": "V",
+      "normal": [
+        513,
+        620
+      ],
+      "warning": [
+        480,
+        640
+      ],
+      "alarm": [
+        0,
+        800
+      ],
+      "threshold_source": "点检标准/日点检表.md#一、配电柜 第1项"
+    },
+    {
+      "xid": "DP_INVERTER_01_FREQ",
+      "name": "1# 主起升变频器输出频率",
+      "unit": "Hz",
+      "normal": [
+        0,
+        50
+      ],
+      "warning": [
+        50,
+        55
+      ],
+      "alarm": [
+        0,
+        60
+      ],
+      "threshold_source": "点检标准/日点检表.md#四、伺服驱动器 第2项"
+    },
+    {
+      "xid": "DP_INVERTER_01_TEMP",
+      "name": "1# 主起升变频器 IGBT 散热温度",
+      "unit": "℃",
+      "normal": [
+        0,
+        65
+      ],
+      "warning": [
+        65,
+        85
+      ],
+      "alarm": [
+        85,
+        120
+      ],
+      "threshold_source": "点检标准/日点检表.md#四、伺服驱动器 第3项"
+    },
+    {
+      "xid": "DP_PLC_01_SF",
+      "name": "PLC CPU SF 故障位",
+      "unit": "-",
+      "normal": [
+        0,
+        0
+      ],
+      "warning": [
+        0,
+        0
+      ],
+      "alarm": [
+        1,
+        1
+      ],
+      "threshold_source": "点检标准/日点检表.md#三、PLC 第1项（SF/ERR/BF 熄灭）"
+    },
+    {
+      "xid": "DP_PLC_01_BATV",
+      "name": "PLC 后备电池电压",
+      "unit": "V",
+      "normal": [
+        3.0,
+        3.3
+      ],
+      "warning": [
+        2.9,
+        3.0
+      ],
+      "alarm": [
+        0,
+        2.9
+      ],
+      "threshold_source": "点检标准/周点检表.md 第8项（≥3.0V）"
+    },
+    {
+      "xid": "DP_CABINET_01_TEMP",
+      "name": "1# 配电柜柜内温度",
+      "unit": "℃",
+      "normal": [
+        0,
+        40
+      ],
+      "warning": [
+        40,
+        45
+      ],
+      "alarm": [
+        45,
+        70
+      ],
+      "threshold_source": "点检标准/日点检表.md#一、配电柜 第3项（≤40℃）"
+    }
+  ]
+}

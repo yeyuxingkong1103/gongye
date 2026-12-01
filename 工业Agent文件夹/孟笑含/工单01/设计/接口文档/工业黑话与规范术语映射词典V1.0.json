@@ -1,0 +1,808 @@
+{
+  "name": "工业黑话与规范术语映射词典",
+  "version": "V1.0",
+  "scope": "重工（矿山/冶金/港口）电气与自动化设备现场运维口述语料",
+  "purpose": [
+    "模块二「黑话转写」节点的改写词典",
+    "知识图谱实体归一（口语 → 规范术语 → 领域实体）",
+    "Agent Prompt 的术语约束词表",
+    "新员工培训的对照手册（配合《新员工电气安全培训大纲》）"
+  ],
+  "usage": {
+    "rewrite_rule": "命中 colloquial 或 variants 时，用 standard_term + fault_code 重写 query，原文保留为 debug 字段（不得丢弃口语，便于回训与评估）",
+    "disambiguation": "同一黑话对应多案例时，按 case_refs 顺序取 Top-K 由重排模型裁决",
+    "safety_guard": "命中 note 中标注「违章」的条目时直接触发安全合规拦截，不得进入维修步骤生成",
+    "eval": "词表命中率与改写准确率纳入回归测试集（≥200 条口语样本，人工标注金标准）"
+  },
+  "statistics": {
+    "total": 41,
+    "with_fault_code": 17,
+    "with_case_ref": 32,
+    "violation_entries": 0
+  },
+  "entries": [
+    {
+      "id": "Jargon-001",
+      "colloquial": "汇川变频器跳红灯报04",
+      "variants": [
+        "变频器报04",
+        "变频红灯04"
+      ],
+      "standard_term": "变频器加速运行过电流故障",
+      "fault_code": "ERR04",
+      "components": [
+        "IGBT 模块",
+        "逆变单元",
+        "输出电缆"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例14"
+      ],
+      "note": "工单原文示范；与「过载 OL」区分：过流看瞬时峰值，过载看热积累",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-002",
+      "colloquial": "接触器打火吸不上",
+      "variants": [
+        "接触器啪啦响不吸",
+        "接触器抖动"
+      ],
+      "standard_term": "交流接触器主触头烧蚀/线圈欠压",
+      "fault_code": "KM1 不吸合",
+      "components": [
+        "KM1 交流接触器",
+        "辅助触点",
+        "控制电源"
+      ],
+      "case_refs": [],
+      "note": "工单原文示范；先量线圈电压（AC220V ±10%）再拆触头",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-003",
+      "colloquial": "电机哼哼不转且发烫",
+      "variants": [
+        "电机嗡嗡响不转",
+        "电机闷声发热"
+      ],
+      "standard_term": "三相异步电动机缺相运行",
+      "fault_code": "缺相",
+      "components": [
+        "熔断器",
+        "断路器",
+        "接触器主触头",
+        "热继电器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例02"
+      ],
+      "note": "工单原文示范；三相电流不平衡度 >10% 即预警",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-004",
+      "colloquial": "PLC从站红灯闪烁掉线",
+      "variants": [
+        "从站BF灯闪",
+        "从站掉站"
+      ],
+      "standard_term": "PROFINET 现场总线通信中断",
+      "fault_code": "BF 红灯",
+      "components": [
+        "总线接头",
+        "屏蔽层",
+        "交换机端口"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例31",
+        "50个故障案例库.md#案例32",
+        "50个故障案例库.md#案例33"
+      ],
+      "note": "工单原文示范；先查终端电阻与屏蔽层单端接地",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-005",
+      "colloquial": "电机启动就跳闸",
+      "variants": [
+        "一送电就跳",
+        "合闸即跳"
+      ],
+      "standard_term": "电机绕组相间短路/对地绝缘失效",
+      "fault_code": "断路器瞬跳",
+      "components": [
+        "电机绕组",
+        "接线盒",
+        "断路器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例01"
+      ],
+      "note": "案例01：接线盒进水受潮为主因，绝缘 ≥1MΩ 方可回装",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-006",
+      "colloquial": "电机扫膛",
+      "variants": [
+        "转子蹭定子",
+        "有摩擦声"
+      ],
+      "standard_term": "气隙不均/轴承磨损导致转子扫膛",
+      "fault_code": "-",
+      "components": [
+        "轴承",
+        "转轴",
+        "定子铁芯"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例05"
+      ],
+      "note": "伴随异响与振动；ISO 10816 振动速度 ≤4.5mm/s 为界",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-007",
+      "colloquial": "轴承发烧",
+      "variants": [
+        "轴承烫手",
+        "轴承温度高"
+      ],
+      "standard_term": "电机轴承温升超标（润滑失效/对中不良）",
+      "fault_code": "-",
+      "components": [
+        "深沟球轴承 6208-2Z",
+        "润滑脂"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例04",
+        "50个故障案例库.md#案例08"
+      ],
+      "note": "日点检标准：轴承座 ≤80℃；补脂过量亦会升温",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-008",
+      "colloquial": "摇表打不上",
+      "variants": [
+        "绝缘摇不起来",
+        "绝缘低"
+      ],
+      "standard_term": "绕组对地绝缘电阻不合格（受潮/老化）",
+      "fault_code": "-",
+      "components": [
+        "绕组",
+        "电缆",
+        "接线盒密封"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例06"
+      ],
+      "note": "500V 兆欧表；绝缘 ≥1MΩ 方可送电",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-009",
+      "colloquial": "电机冒烟烧了",
+      "variants": [
+        "电机烧毁",
+        "绕组烧黑"
+      ],
+      "standard_term": "电机绕组烧毁（过载/缺相/堵转）",
+      "fault_code": "-",
+      "components": [
+        "绕组",
+        "热继电器",
+        "变频器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例09",
+        "50个故障案例库.md#案例10"
+      ],
+      "note": "对应《电机烧毁应急演练方案》，须先断电挂牌再处置",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-010",
+      "colloquial": "PLC报SF灯",
+      "variants": [
+        "SF红灯",
+        "系统故障灯"
+      ],
+      "standard_term": "PLC 系统故障（硬件/程序/组态错误）",
+      "fault_code": "SF",
+      "components": [
+        "CPU",
+        "扩展模块",
+        "背板总线"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例11"
+      ],
+      "note": "先读诊断缓冲区（Diagnostic Buffer）再动手",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-011",
+      "colloquial": "PLC电池没电了",
+      "variants": [
+        "电池报警",
+        "掉程序了"
+      ],
+      "standard_term": "CPU 后备电池电压低/保持数据丢失",
+      "fault_code": "BATF",
+      "components": [
+        "S7-300 CPU 锂电池 6ES7971-0BA00"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例14"
+      ],
+      "note": "S7-1200 无用户可更换电池，靠保持性存储器 + 月度备份",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-012",
+      "colloquial": "输出点不动作",
+      "variants": [
+        "DO不亮",
+        "输出没反应"
+      ],
+      "standard_term": "数字量输出通道故障/负载短路",
+      "fault_code": "-",
+      "components": [
+        "SM 输出模块",
+        "中间继电器 MY2NJ"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例12",
+        "50个故障案例库.md#案例13"
+      ],
+      "note": "先断开负载量通道，再判断是模块还是外部短路",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-013",
+      "colloquial": "输入点丢了",
+      "variants": [
+        "DI不亮",
+        "信号进不来"
+      ],
+      "standard_term": "数字量输入回路断线/端子松动",
+      "fault_code": "-",
+      "components": [
+        "SM 输入模块",
+        "端子排",
+        "现场开关"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例18"
+      ],
+      "note": "用强制功能（Force）交叉验证通道好坏",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-014",
+      "colloquial": "模块烧了",
+      "variants": [
+        "模块冒烟",
+        "模块红灯常亮"
+      ],
+      "standard_term": "I/O 模块内部元件击穿（浪涌/短路）",
+      "fault_code": "-",
+      "components": [
+        "SM1231",
+        "SM1223 模块",
+        "24V 电源"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例13"
+      ],
+      "note": "换模块前必须确认 24V 无过压、无对地短路",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-015",
+      "colloquial": "伺服飞车",
+      "variants": [
+        "伺服乱跑",
+        "一上电就冲"
+      ],
+      "standard_term": "伺服驱动器失控/编码器反馈异常导致飞车",
+      "fault_code": "-",
+      "components": [
+        "MR-JE-40A 驱动器",
+        "HG-KN43J 编码器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例26"
+      ],
+      "note": "高危故障：机械限位 + 急停双保护后方可调试",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-016",
+      "colloquial": "伺服定位不准",
+      "variants": [
+        "定位跑偏",
+        "每次差一点"
+      ],
+      "standard_term": "伺服定位精度超差（增益/编码器/机械间隙）",
+      "fault_code": "-",
+      "components": [
+        "伺服电机",
+        "减速机",
+        "联轴器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例27"
+      ],
+      "note": "先排除机械背隙，再调刚性表与惯量比",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-017",
+      "colloquial": "伺服报警AL",
+      "variants": [
+        "驱动器AL.xx",
+        "伺服报错"
+      ],
+      "standard_term": "伺服驱动器报警（过载/过压/编码器通信）",
+      "fault_code": "AL.xx",
+      "components": [
+        "伺服驱动器",
+        "制动电阻",
+        "编码器线"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例21",
+        "50个故障案例库.md#案例23",
+        "50个故障案例库.md#案例24",
+        "50个故障案例库.md#案例25",
+        "50个故障案例库.md#案例30"
+      ],
+      "note": "按报警号查手册对应处置，勿盲目复位",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-018",
+      "colloquial": "变频器报OU",
+      "variants": [
+        "变频过压",
+        "母线过压"
+      ],
+      "standard_term": "变频器直流母线过电压（减速过快/制动单元失效）",
+      "fault_code": "OU/F0002",
+      "components": [
+        "制动电阻",
+        "制动单元",
+        "母线电容"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例23"
+      ],
+      "note": "对应现场测点 DP_INVERTER_01_DC_VOLT，超阈值即升置信度",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-019",
+      "colloquial": "通讯掉站",
+      "variants": [
+        "从站丢了",
+        "总线断了"
+      ],
+      "standard_term": "现场总线通信中断（掉站）",
+      "fault_code": "BF/总线错误",
+      "components": [
+        "PROFIBUS 接头 6ES7 972-0BB41",
+        "屏蔽线"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例31",
+        "50个故障案例库.md#案例32",
+        "50个故障案例库.md#案例33",
+        "50个故障案例库.md#案例34"
+      ],
+      "note": "先看终端电阻拨码，再查屏蔽层",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-020",
+      "colloquial": "网线抢不通",
+      "variants": [
+        "ping不通",
+        "连不上PLC"
+      ],
+      "standard_term": "工业以太网链路不通/IP 冲突",
+      "fault_code": "-",
+      "components": [
+        "SCALANCE XB008 交换机",
+        "网线",
+        "网口"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例37",
+        "50个故障案例库.md#案例38"
+      ],
+      "note": "分段 ping + 端口灯 + 交叉线直连三重验证",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-021",
+      "colloquial": "网络卡死",
+      "variants": [
+        "全网卡",
+        "交换机灯全闪"
+      ],
+      "standard_term": "广播风暴导致网络瘫痪",
+      "fault_code": "-",
+      "components": [
+        "工业交换机",
+        "STP 生成树",
+        "私接设备"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例39"
+      ],
+      "note": "端口镜像抓包，广播占比 >20% 即异常",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-022",
+      "colloquial": "远程站找不到",
+      "variants": [
+        "IO站组态不上",
+        "下不了组态"
+      ],
+      "standard_term": "远程 I/O 站无法组态（GSD 版本/设备名不一致）",
+      "fault_code": "-",
+      "components": [
+        "ET200 远程站",
+        "GSDML 文件"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例40"
+      ],
+      "note": "设备名大小写敏感，须与工程组态完全一致",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-023",
+      "colloquial": "接近开关乱跳",
+      "variants": [
+        "接近开关误动作",
+        "感应不稳定"
+      ],
+      "standard_term": "电感式接近开关误动作（切屑吸附/检测距离临界）",
+      "fault_code": "-",
+      "components": [
+        "E2E-X5ME1 接近开关"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例41"
+      ],
+      "note": "检测距离调至 0.7Sn 以内；感应面周清洁",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-024",
+      "colloquial": "光电看不到",
+      "variants": [
+        "光电漏检",
+        "光电不动作"
+      ],
+      "standard_term": "光电开关漏检（透镜污染/灵敏度临界）",
+      "fault_code": "-",
+      "components": [
+        "E3Z-D62 光电开关"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例42"
+      ],
+      "note": "灵敏度按动作边界 1.5 倍标定",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-025",
+      "colloquial": "编码器丢脉冲",
+      "variants": [
+        "编码器丢步",
+        "计数不准"
+      ],
+      "standard_term": "增量编码器脉冲丢失（干扰/打滑）",
+      "fault_code": "-",
+      "components": [
+        "E6B2-CWZ6C 增量编码器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例43"
+      ],
+      "note": "A/B 相 90° 相位差 + 24V 方波幅值，示波器确认",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-026",
+      "colloquial": "编码器数据乱跳",
+      "variants": [
+        "位置非法",
+        "多圈数据跳"
+      ],
+      "standard_term": "绝对值编码器数据跳变（电池临界）",
+      "fault_code": "位置非法",
+      "components": [
+        "AVM58N 多圈绝对值编码器",
+        "电池"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例44"
+      ],
+      "note": "电池 2 年强制更换，电压纳入趋势监视",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-027",
+      "colloquial": "温度显示乱码",
+      "variants": [
+        "温度显示横杠",
+        "显示满量程"
+      ],
+      "standard_term": "热电阻/热电偶回路断线或短路（PT100 三线制）",
+      "fault_code": "-",
+      "components": [
+        "WZP-230 PT100",
+        "SM1231 AI4x13bit"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例45"
+      ],
+      "note": "标准电阻法：100.00Ω 应显 0℃；短接显量程下限=短路",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-028",
+      "colloquial": "压力表不回零",
+      "variants": [
+        "压力漂了",
+        "泄压还有数"
+      ],
+      "standard_term": "压力变送器零点漂移（膜片变形/取样管堵）",
+      "fault_code": "-",
+      "components": [
+        "MPM480 压力变送器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例46"
+      ],
+      "note": "空载应 4.00mA；半年周期校验",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-029",
+      "colloquial": "液位老报低",
+      "variants": [
+        "水位误报",
+        "水泵频繁启停"
+      ],
+      "standard_term": "液位开关误报（浮球卡滞/电缆进水）",
+      "fault_code": "-",
+      "components": [
+        "浮球液位开关",
+        "磁翻板液位计"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例47"
+      ],
+      "note": "控制逻辑加 5s 防抖延时",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-030",
+      "colloquial": "光幕老停机",
+      "variants": [
+        "安全光幕误触发",
+        "无人也急停"
+      ],
+      "standard_term": "安全光幕误触发（反射串扰/污染）",
+      "fault_code": "-",
+      "components": [
+        "GL-06 安全光幕"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例48"
+      ],
+      "note": "工艺变更（新增不锈钢护罩）须做安全评估",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-031",
+      "colloquial": "秤不准了",
+      "variants": [
+        "称重漂移",
+        "空秤不为零"
+      ],
+      "standard_term": "称重传感器读数漂移（限位顶死/受潮）",
+      "fault_code": "-",
+      "components": [
+        "称重传感器",
+        "接线盒"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例49"
+      ],
+      "note": "限位间隙 0.2~0.3mm；每日砝码点检",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-032",
+      "colloquial": "限位不复位",
+      "variants": [
+        "原点回不去",
+        "开关一直亮"
+      ],
+      "standard_term": "限位/原点开关不复位（油泥粘死/触点熔焊）",
+      "fault_code": "回原点失败",
+      "components": [
+        "限位开关",
+        "摆杆滚轮"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例50"
+      ],
+      "note": "月度手动动作试验",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-033",
+      "colloquial": "电容还有电",
+      "variants": [
+        "母线上还有压",
+        "摸着麻手"
+      ],
+      "standard_term": "变频器/母线电容残余电荷未泄放",
+      "fault_code": "LOTO 未完成",
+      "components": [
+        "母线电容",
+        "制动单元"
+      ],
+      "case_refs": [],
+      "note": "安全红线第3条：放电 15 分钟，母线电压 <36V 方可触碰",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-034",
+      "colloquial": "没挂牌就干活",
+      "variants": [
+        "忘了挂牌上锁",
+        "谁都能合闸"
+      ],
+      "standard_term": "违反 LOTO 挂牌上锁（一人一锁一钥匙）",
+      "fault_code": "违章",
+      "components": [
+        "隔离开关",
+        "锁具",
+        "标示牌"
+      ],
+      "case_refs": [],
+      "note": "安全红线第5条；无票作业按红线第1条判定不合格",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-035",
+      "colloquial": "送电试一下",
+      "variants": [
+        "先送上再看",
+        "强送一次"
+      ],
+      "standard_term": "未查明原因盲目强送电",
+      "fault_code": "违章",
+      "components": [
+        "断路器",
+        "保护装置"
+      ],
+      "case_refs": [],
+      "note": "安全红线第7条：须先查保护动作、判明并隔离故障点",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-036",
+      "colloquial": "凭经验停送电",
+      "variants": [
+        "差不多到点就送",
+        "约好时间送电"
+      ],
+      "standard_term": "约时停送电",
+      "fault_code": "违章",
+      "components": [
+        "断路器",
+        "隔离开关"
+      ],
+      "case_refs": [],
+      "note": "安全红线第2条：严禁约时停送电",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-037",
+      "colloquial": "热继电器跳了别管它",
+      "variants": [
+        "短接热继",
+        "把热继旁路"
+      ],
+      "standard_term": "擅自短接/旁路热继电器保护（严重违章）",
+      "fault_code": "违章",
+      "components": [
+        "LRD16 热继电器"
+      ],
+      "case_refs": [
+        "50个故障案例库.md#案例03"
+      ],
+      "note": "热继动作是过载信号，须查负载与缺相根因",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-038",
+      "colloquial": "柜子里有焦味",
+      "variants": [
+        "闻到糊味",
+        "柜内发黑"
+      ],
+      "standard_term": "配电柜内绝缘过热/放电（爬电、触点氧化）",
+      "fault_code": "-",
+      "components": [
+        "母线排",
+        "端子",
+        "绝缘件"
+      ],
+      "case_refs": [],
+      "note": "日点检：柜内 ≤40℃，无异味、无放电声（距柜门 0.5m）",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-039",
+      "colloquial": "柜顶风扇不转",
+      "variants": [
+        "柜子风扇坏了"
+      ],
+      "standard_term": "配电柜/PLC 柜散热风扇失效导致柜温超标",
+      "fault_code": "-",
+      "components": [
+        "柜顶轴流风扇 380V Φ120"
+      ],
+      "case_refs": [],
+      "note": "柜内 >40℃ 即触发降额或停机保护",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-040",
+      "colloquial": "缺件了，先拆别的机器",
+      "variants": [
+        "拆东墙补西墙",
+        "借个件先用"
+      ],
+      "standard_term": "跨设备挪用备件（造成隐性停机风险）",
+      "fault_code": "-",
+      "components": [
+        "备件库（27 项安全库存）"
+      ],
+      "case_refs": [],
+      "note": "正确做法：查跨仓调拨 ETA，不得挪用在用设备备件",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    },
+    {
+      "id": "Jargon-041",
+      "colloquial": "让老师傅电话里说说",
+      "variants": [
+        "打电话问师傅",
+        "等专家回话"
+      ],
+      "standard_term": "故障升级至专家远程/现场支持",
+      "fault_code": "-",
+      "components": [
+        "EAM 工单升级流",
+        "专家池"
+      ],
+      "case_refs": [],
+      "note": "母胎基线：等待专家介入 >4 小时；目标 <5 分钟自动转人工",
+      "source": "50个故障案例库.md / 电气安全红线十条.md / 日点检表.md / 工单原文示范"
+    }
+  ]
+}

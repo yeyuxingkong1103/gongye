@@ -1,0 +1,47 @@
+# Scada-LTS 本地化部署编排（工单01 接口联调环境）
+# 用法：由 部署/安装脚本.ps1 调用
+#   docker compose -f scada/docker-compose.yml up -d
+# 说明：官方镜像为 linux/amd64 多阶段镜像，Windows 上需 Docker Desktop（WSL2 后端）。
+name: workorder01-scada
+
+services:
+  database:
+    image: mysql:8.0
+    platform: linux/amd64
+    container_name: scada-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: scadalts
+      MYSQL_USER: scada
+      MYSQL_PASSWORD: scada
+      TZ: Asia/Shanghai
+    volumes:
+      - ./db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  scadalts:
+    image: scadalts/scadalts:latest
+    platform: linux/amd64
+    container_name: scadalts
+    restart: unless-stopped
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      CATALINA_OPTS: "-Xmx2G"
+      JAVA_OPTS: "-Xmx2G"
+      SPRING_DATASOURCE_URL: "jdbc:mysql://database:3306/scadalts?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai"
+      SPRING_DATASOURCE_USERNAME: scada
+      SPRING_DATASOURCE_PASSWORD: scada
+      MYSQL_HOST: database
+      MYSQL_DATABASE: scadalts
+      MYSQL_USER: scada
+      MYSQL_PASSWORD: scada
+      TZ: Asia/Shanghai

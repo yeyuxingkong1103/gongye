@@ -1,0 +1,118 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Scada-LTS 实时测点快照 GET /api/point_value/getValue/{xid}",
+  "description": "契约依据：Scada-LTS PointValueAPI.java 的 @RequestMapping('/api/point_value/getValue/{xid}')，原始返回为 {value, time, type} 结构。xid 为 Scada-LTS 数据点的全局唯一标识（非数据库主键）。认证：先 POST /api/login 建立 JSESSIONID 会话，后续请求携带 Cookie。",
+  "type": "object",
+  "required": [
+    "xid",
+    "value",
+    "unit",
+    "timestamp",
+    "quality",
+    "threshold",
+    "verdict"
+  ],
+  "properties": {
+    "xid": {
+      "type": "string",
+      "maxLength": 50,
+      "description": "测点 xid，命名规则 <系统>_<设备>_<测点>，全大写，≤50 字符"
+    },
+    "point_name": {
+      "type": "string",
+      "description": "中文点表名"
+    },
+    "raw": {
+      "type": "object",
+      "description": "Scada-LTS 原始返回（网关透传）",
+      "properties": {
+        "value": {},
+        "time": {
+          "type": "integer",
+          "description": "毫秒时间戳"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "Numeric",
+            "Binary",
+            "Multistate",
+            "Alphanumeric"
+          ]
+        }
+      }
+    },
+    "value": {
+      "type": [
+        "number",
+        "boolean",
+        "string"
+      ]
+    },
+    "unit": {
+      "type": "string",
+      "examples": [
+        "A",
+        "V",
+        "Hz",
+        "℃"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "quality": {
+      "type": "string",
+      "enum": [
+        "GOOD",
+        "BAD",
+        "UNCERTAIN",
+        "NOT_CONNECTED"
+      ],
+      "description": "质量位：BAD 时 Agent 必须降置信度并提示人工核实"
+    },
+    "threshold": {
+      "type": "object",
+      "required": [
+        "normal_min",
+        "normal_max",
+        "alarm_min",
+        "alarm_max",
+        "source"
+      ],
+      "properties": {
+        "normal_min": {
+          "type": "number"
+        },
+        "normal_max": {
+          "type": "number"
+        },
+        "alarm_min": {
+          "type": "number"
+        },
+        "alarm_max": {
+          "type": "number"
+        },
+        "source": {
+          "type": "string",
+          "description": "阈值依据文件与小节，如 点检标准/日点检表.md#一、配电柜 第1项"
+        }
+      }
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "NORMAL",
+        "WARNING",
+        "ALARM"
+      ]
+    },
+    "confidence_boost": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.3,
+      "description": "交叉校验通过时的置信度增量（母胎口径：超阈值可将置信度拉升至 0.90+）"
+    }
+  }
+}
