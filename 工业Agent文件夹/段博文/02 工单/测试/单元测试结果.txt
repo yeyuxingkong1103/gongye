@@ -1,0 +1,31 @@
+单元测试结果（真实执行）
+执行命令：python -m pytest tests -v
+执行目录：研发\代码
+执行时间：2026-11-27 19:20:18
+Python：Python 3.12.7 / pytest 9.1.1
+==========================================================================================
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.7.0 -- D:\an\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Homework\tests\工单\工业Agent工单成品\02 工单\研发\代码
+plugins: anyio-4.15.1, langsmith-0.14.7, locust-2.46.7, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 11 items
+
+tests/test_mvp_rag.py::test_loader_reads_all_17_docs PASSED              [  9%]
+tests/test_mvp_rag.py::test_chunk_size_respected PASSED                  [ 18%]
+tests/test_mvp_rag.py::test_chunk_metadata_complete PASSED               [ 27%]
+tests/test_mvp_rag.py::test_splitter_handles_empty_and_short_text PASSED [ 36%]
+tests/test_mvp_rag.py::test_splitter_overlap_between_chunks PASSED       [ 45%]
+tests/test_mvp_rag.py::test_embedding_dim_and_normalization PASSED       [ 54%]
+tests/test_mvp_rag.py::test_hnsw_search_returns_topk PASSED              [ 63%]
+tests/test_mvp_rag.py::test_prompt_template_unchanged PASSED             [ 72%]
+tests/test_mvp_rag.py::test_token_estimate_bounds PASSED                 [ 81%]
+tests/test_mvp_rag.py::test_golden_set_distribution PASSED               [ 90%]
+tests/test_mvp_rag.py::test_badcase_pool_has_three_types PASSED          [100%]
+
+============================= 11 passed in 2.35s ==============================
+
+==========================================================================================
+结论：11 个用例全部通过，通过率 100%。
+

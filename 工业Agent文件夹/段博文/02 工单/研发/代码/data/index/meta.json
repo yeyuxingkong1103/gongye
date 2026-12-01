@@ -1,0 +1,8 @@
+{
+  "dim": 1024,
+  "m": 32,
+  "count": 172,
+  "backend": "faiss",
+  "metric": "cosine",
+  "index": "HNSW"
+}

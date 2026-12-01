@@ -1,0 +1,10 @@
+# 运行依赖（工单02 MVP）
+# 安装：pip install -r requirements.txt
+streamlit==1.41.0
+faiss-cpu==1.9.0
+numpy==2.1.3
+jieba==0.42.1
+pytest==8.3.4
+openai==1.57.0
+# 生产环境切 bge 嵌入时再安装（离线环境可不装）：
+# sentence-transformers==3.3.1

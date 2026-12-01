@@ -1,0 +1,9 @@
+﻿
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:18501
+  Network URL: http://10.227.13.53:18501
+  External URL: http://111.200.150.193:18501
+
+[embedder] 使用离线语义兜底：jieba + TF-IDF + SVD → 1024 维
+[pipeline] 建库完成：17 份文档 → 172 个切片（chunk_size=500, overlap=50）

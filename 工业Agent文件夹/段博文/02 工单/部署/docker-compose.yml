@@ -1,0 +1,47 @@
+# 工单02 MVP 白盒工作台容器编排
+# 使用：docker compose up -d --build
+services:
+  mvp-debugger:
+    build:
+      context: ../研发/代码
+      dockerfile: ../../部署/Dockerfile
+    image: industrial-agent/mvp-debugger:1.0
+    container_name: mvp-debugger
+    ports:
+      - "18501:18501"
+    environment:
+      # 嵌入后端：lsa（离线）/ bge（需挂载模型）/ hashing
+      MVP_EMBED_BACKEND: "lsa"
+      # 生成后端：offline（离线模板）/ api（OpenAI 兼容）
+      MVP_LLM_MODE: "offline"
+      # API 模式下取消注释并填入
+      # MVP_LLM_BASE_URL: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+      # MVP_LLM_API_KEY: "sk-xxxx"
+      # MVP_LLM_MODEL: "qwen-72b-chat"
+    volumes:
+      # 知识库与索引挂载到宿主机，便于热更新文档
+      - ../研发/代码/data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:18501/_stcore/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "3"
+
+  # 可选：本地大模型推理服务（有 GPU 时启用，并把 MVP_LLM_BASE_URL 指向它）
+  # ollama:
+  #   image: ollama/ollama:latest
+  #   ports: ["11434:11434"]
+  #   volumes: ["ollama_models:/root/.ollama"]
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+# volumes:
+#   ollama_models:

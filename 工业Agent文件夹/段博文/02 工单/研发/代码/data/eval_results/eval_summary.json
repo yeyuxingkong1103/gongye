@@ -1,0 +1,90 @@
+{
+  "run_at": "2026-11-27 19:08:36",
+  "total": 100,
+  "hit": 78,
+  "hit_rate": 78.0,
+  "fail": 22,
+  "fail_rate": 22.0,
+  "by_category": {
+    "精确短码/元器件提问": {
+      "total": 40,
+      "hit": 35,
+      "hit_rate": 87.5
+    },
+    "多表多参数联合核验": {
+      "total": 30,
+      "hit": 26,
+      "hit_rate": 86.7
+    },
+    "高危停机及应急场景": {
+      "total": 30,
+      "hit": 17,
+      "hit_rate": 56.7
+    }
+  },
+  "defect_distribution": {
+    "CODE_DRIFT": 3,
+    "CHUNK_BROKEN": 7,
+    "DATA_SILO": 12
+  },
+  "latency_avg_ms": 6.5,
+  "latency_p95_ms": 17.4,
+  "latency_max_ms": 29.4,
+  "token_prompt_avg": 836.8,
+  "token_completion_avg": 221.4,
+  "pipeline": {
+    "assets": {
+      "files": 17,
+      "chars": 62405,
+      "folders": 8,
+      "by_folder": {
+        "保养计划": {
+          "files": 1,
+          "chars": 3543
+        },
+        "制度文件": {
+          "files": 2,
+          "chars": 4585
+        },
+        "台账与票样": {
+          "files": 4,
+          "chars": 8376
+        },
+        "培训材料": {
+          "files": 1,
+          "chars": 3989
+        },
+        "备件管理": {
+          "files": 1,
+          "chars": 3527
+        },
+        "应急演练": {
+          "files": 5,
+          "chars": 15844
+        },
+        "故障库": {
+          "files": 1,
+          "chars": 16281
+        },
+        "点检标准": {
+          "files": 2,
+          "chars": 6260
+        }
+      }
+    },
+    "index": {
+      "chunks": 172,
+      "docs": 17,
+      "avg_chars": 407.9,
+      "backend": "faiss",
+      "metric": "cosine",
+      "index_type": "HNSW"
+    },
+    "embedder": "lsa-jieba-1024",
+    "generator": "offline-template",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "top_k": 3,
+    "dim": 1024
+  }
+}
