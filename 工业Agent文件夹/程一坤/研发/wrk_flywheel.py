@@ -63,7 +63,7 @@ def _save(path, obj):
 
 
 def _snapshot(tag):
-    """增量前快照（chunks + 图谱）→ 支持回滚（工单验收：快照可回滚并附记录）"""
+    """增量前快照（chunks + 图谱）→ 支持回滚（快照可回滚并附记录）"""
     os.makedirs(SNAPSHOT_DIR, exist_ok=True)
     snap = os.path.join(SNAPSHOT_DIR, f"pre_{tag}.json")
     manifest = {"tag": tag, "time": time.strftime("%H:%M:%S"),

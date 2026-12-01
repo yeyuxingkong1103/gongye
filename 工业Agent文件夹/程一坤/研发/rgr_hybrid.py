@@ -27,8 +27,8 @@ from kbp_chunk import DATA_DIR
 from rgr_query_rewriter import rewrite_cached
 
 RETRIEVAL_CONFIG_VERSION = "v1.0.3" # 检索配置版本（缓存键组成部分，改参必升版）
-RRF_K = 60 # RRF 常数 k（工单指定公式）
-DENSE_TOPN = 20 # Dense 召回深度（工单指定 Top-20）
+RRF_K = 60 # RRF 常数 k
+DENSE_TOPN = 20 # Dense 召回深度（Top-20）
 BM25_TOPN = 20 # BM25 召回深度
 FINAL_TOPK = 3 # 最终输出 Top-3
 RERANK_TIMEOUT = 3.0 # Reranker 超时（秒）
@@ -219,7 +219,7 @@ async def retrieve(query, top_k=FINAL_TOPK, use_cache=True, use_graph=True):
 
 
 async def bench(queries):
-    """双路并发 vs 串行 的 p50/p95 时延对比（工单验收锚点）"""
+    """双路并发 vs 串行 的 p50/p95 时延对比"""
     lat = []
     for q in queries:
         r = await retrieve(q, use_cache=False)

@@ -30,8 +30,8 @@ MANIFEST_PATH = os.path.join(DATA_DIR, "asset_manifest.jsonl") # 资产台账（
 ERRORS_PATH = os.path.join(DATA_DIR, "parse_errors.jsonl") # 解析异常留痕
 REPORT_PATH = os.path.join(DATA_DIR, "parse_report.json") # 耗时/加速比报告
 
-PARSE_TIMEOUT = 120 # 单文件解析超时（秒），工单指定
-MAX_RETRY = 3 # 失败重试上限，工单指定
+PARSE_TIMEOUT = 120 # 单文件解析超时（秒）
+MAX_RETRY = 3 # 失败重试上限
 BACKOFF_BASE = 1.0 # 指数退避基数：1s → 2s → 4s
 CONCURRENCY = 4 # 异步并发度
 
@@ -118,7 +118,7 @@ def _collect_docs():
 
 
 def _run_serial(docs):
-    """串行基线：用于对比加速比（工单验收锚点）"""
+    """串行基线：用于对比加速比"""
     t0 = time.time()
     n_ok = 0
     for p, rel, cat in docs:

@@ -27,7 +27,7 @@ import rgr_hybrid
 TRACE_PATH = os.path.join(PROJECT_ROOT, "研发", "data", "agent_trace.jsonl")
 MAX_STEPS = 20 # 最大执行步数（超限强制终止转人工）
 MAX_TOOLS = 15 # 最大工具调用数
-CONF_THRESHOLD = 0.75 # 低置信度阈值（工单指定 <0.75 转人工）
+CONF_THRESHOLD = 0.75 # 低置信度阈值（<0.75 转人工）
 TRACE = [] # 当前请求的 span 收集器（请求结束统一落盘）
 
 
@@ -42,7 +42,7 @@ def _run_async(coro):
 
 
 class AgentState(TypedDict):
-    """强类型 Agent State（工单指定字段全覆盖）"""
+    """强类型 Agent State（业务字段全覆盖）"""
     session_id: str # 会话标识 = thread_id（Checkpoint 恢复键）
     device_id: str # 设备 ID
     query_raw: str # 原始 Query
@@ -203,7 +203,7 @@ def n_output(state):
     state = dict(state, steps_used=state["steps_used"] + 1)
     spares = [{"part_no": "SP-INV-IGBT-03", "quantity": 1, "stock_status": "PENDING_CHECK"}] \
         if "变频" in state["query_norm"] or "IGBT" in state["query_norm"] else []
-    diag = { # 工单指定六要素 Schema
+    diag = { # 六要素 Schema
         "fault_classification": {"device_id": state["device_id"],
                                  "fault_type": (state.get("graph_result") or {}).get("fault", "变频器过流故障"),
                                  "fault_code": state.get("evidence", [{}])[0].get("entities", [])[:1] or ["ERR04"],

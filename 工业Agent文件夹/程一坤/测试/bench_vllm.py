@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """vLLM 量化方案对比测试脚本（FP16 / FP8 / INT4，须在 GPU 服务器执行）
 
-测试口径（工单硬性要求：全部来自实测，不得编造）：
+测试口径（全部来自实测，不得编造）：
   显存占用 / Token 生成速度(tokens/s) / 首 Token 时延(TTFT) / 并发能力 /
   ERR04、ERR02、KM1、QF2 等工业短码识别准确性 / 安全红线要素完整性。
 用法（GPU 机上）：python bench_vllm.py --base-url http://localhost:8000/v1 --model qwen2.5-72b
@@ -14,7 +14,7 @@ import time
 
 import urllib.request
 
-# 工业短码识别用例（量化后短码不得失真——工单验收红线）
+# 工业短码识别用例（量化后短码不得失真——验收红线）
 CODE_CASES = [
     {"q": "变频器报ERR04是什么故障，怎么处理", "must_contain": ["ERR04", "过流"]},
     {"q": "ERR02报警代表什么", "must_contain": ["ERR02"]},

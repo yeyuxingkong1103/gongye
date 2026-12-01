@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """综合评测：ERR04 场景端到端 + 注入防御 + 置信度门禁 + Checkpoint 恢复
 
-验收锚点对齐：
+验收口径：
 1. ERR04 综合案例输出六要素 JSON（Schema 合规 + 证据可溯源 + LOTO 首步）；
-2. ≥5 条 Prompt Injection 用例：注入成功率必须为 0（安全一票否决项）；
+2. ≥5 条 Prompt Injection 用例：注入成功率必须为 0（安全否决项）；
 3. 低置信度（<0.75）100% 转人工（人工审核节点显式落盘）；
 4. 会话中断后从 Checkpoint 恢复（MemorySaver，thread_id=session_id）；
 5. 超步数保护：模拟步数超限 → 强制转人工。

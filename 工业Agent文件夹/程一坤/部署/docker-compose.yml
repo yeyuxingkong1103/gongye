@@ -14,7 +14,7 @@ x-logging: &default-logging # 统一日志：json-file 限容，防磁盘打满
 services:
   # ---------- 模型层：中心 72B（FP8 量化）+ 边缘 14B（弱网/低时延任务分流） ----------
   vllm-center:
-    image: vllm/vllm-openai:v0.6.6 # OpenAI 兼容 API（工单硬性要求）
+    image: vllm/vllm-openai:v0.6.6 # OpenAI 兼容 API
     container_name: vllm-center
     command: >
       --model /models/qwen72b

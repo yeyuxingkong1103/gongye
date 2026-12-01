@@ -92,7 +92,7 @@ def create(wo):
     if not validate_schema(wo)["ok"]:
         checks.append(f"Schema 校验失败: {validate_schema(wo)['missing']}")
     if checks:
-        return {"ok": False, "blocked": checks} # 拦截并说明原因（工单指定第 11 条）
+        return {"ok": False, "blocked": checks} # 拦截并说明原因
     wos = _load(WO_PATH, {})
     wid = wo["workorder_id"]
     if wid in wos:

@@ -46,7 +46,7 @@
 - 健康检查：`GET /health` + Compose healthcheck + `restart: on-failure`；
 - 红线：禁止把任何生产数据发到外部模型 API——网关仅允许配置内网 `LLM_BASE_URL`，外网地址在配置层白名单禁用。
 
-## 5. 性能验收（工单硬指标）
+## 5. 性能验收
 
 - **并发提升 3.2 倍**：`测试/load_test.py` 优化前（串行 vLLM 默认参数）与优化后（FP8 + max-num-seqs + 边缘分流）各跑一轮，同硬件/同测试集/同负载对比 `throughput_rps`；
 - Token 生成速度、显存、TTFT：`bench_vllm.py` + `nvidia-smi` 采样留证；

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """.2/1.3：Badcase 自动识别、分类、定位与治理闭环
 
-分类体系（工单指定）：六类缺陷 CODE_DRIFT / CHUNK_BROKEN / NO_ACTION /
+分类体系：六类缺陷 CODE_DRIFT / CHUNK_BROKEN / NO_ACTION /
 HALLUCINATION / TOOL_FAILURE / SAFETY_VIOLATION × 四级严重度 P0(安全)~P3(一般)。
 治理闭环：发现(自动识别)→分析(AI辅助+原始证据，不编造原因)→修复(关联Commit)
         →复测(原问题重跑)→关闭(Git Issue 留痕)。全程记录 badcases_05.jsonl。

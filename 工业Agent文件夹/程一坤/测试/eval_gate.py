@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """统一质量门禁 eval_gate.py（RAG 三指标 + Agent 评测 + 安全专项）
 
-用法（工单指定统一入口）：
+用法（统一入口）：
   python eval_gate.py --dataset 黄金测试集.jsonl --mode full
 门禁三态：
   PASS —— RAG 三指标 + Agent 质量 + 安全专项全部达标

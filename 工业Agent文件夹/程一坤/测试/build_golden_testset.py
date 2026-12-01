@@ -178,7 +178,7 @@ def build():
     out_path = os.path.join(TEST_DIR, "黄金测试集.jsonl")
     samples, seq = [], 0
 
-    # 一、案例库精确短码提问（50 条，占 50%——高于工单 40% 下限，保证工业代码覆盖）
+    # 一、案例库精确短码提问（50 条，占 50%——保证工业代码覆盖）
     for n, q, ents, spare in CASES:
         seq += 1
         samples.append({

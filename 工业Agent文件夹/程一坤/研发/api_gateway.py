@@ -80,7 +80,7 @@ def api_wo_dispatch(body: dict, authorization: str = Header(default="")):
 
 @app.get("/api/workorder/{wo_id}")
 def api_wo_get(wo_id: str, authorization: str = Header(default="")):
-    """工单详情 + 状态变更日志（一票否决#9：全程可追溯）"""
+    """工单详情 + 状态变更日志（全程可追溯）"""
     _auth(authorization)
     import wrk_models as W
     wo = W.get(wo_id)

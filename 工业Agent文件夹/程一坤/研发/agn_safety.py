@@ -17,7 +17,7 @@ from mvp_config import KB_ROOT
 
 RULE_PATH = os.path.join(KB_ROOT, "制度文件", "电气安全红线十条.md")
 
-# LOTO 上锁挂牌关键步骤模式（工单指定：验电/放电/接地/挂牌 不可缺）
+# LOTO 上锁挂牌关键步骤模式（验电/放电/接地/挂牌 不可缺）
 LOTO_STEPS = {
     "power_off": re.compile(r"停电|断电|断开.{0,6}电源|隔离"),
     "verify": re.compile(r"验电"),
@@ -104,13 +104,13 @@ def gate_output(diag_json):
     """最终 JSON 门禁：安全校验失败/缺 evidence_sources → 拒绝输出（一票否决对齐）"""
     reasons = []
     if not diag_json.get("evidence_sources"):
-        reasons.append("缺少证据来源（一票否决#1：诊断必须有知识依据）")
+        reasons.append("缺少证据来源（诊断必须有知识依据）")
     check = validate_repair_steps(diag_json.get("repair_steps_with_safety", []),
                                   diag_json.get("fault_classification", {}).get("fault_type", ""))
     if not check["passed"]:
         reasons.append(f"安全校验未通过: {[v['type'] for v in check['violations']]}")
     if diag_json.get("confidence_score", 1.0) < 0.75 and diag_json.get("review_status") != "PENDING_HUMAN":
-        reasons.append("低置信度未转人工审核（一票否决#5）")
+        reasons.append("低置信度未转人工审核")
     return {"allowed": not reasons, "reasons": reasons, "safety_check": check}
 
 

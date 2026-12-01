@@ -80,7 +80,7 @@ def eval_baseline(golden, rt):
 
 async def eval_hybrid(golden, first_run=False):
     """混合检索全量评测（异步批量，含缓存命中统计）"""
-    # ① 批量异步改写（异步加速比统计，工单任务1 锚点）
+    # ① 批量异步改写（异步加速比统计锚点）
     rw_results, rw_stats = await rewrite_batch([s["query"] for s in golden])
     hits, mrr, misses = 0, 0.0, []
     lat = []

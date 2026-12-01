@@ -102,7 +102,7 @@ def recommend_technicians(wo, technicians=None, top_n=3):
     site = wo.get("site_id", "")
     hard_filter, scored = [], []
     for t in techs:
-        # ① 资质硬性过滤：要求文本与证书名做子串匹配；缺证/过期 → 强制排除（一票否决#6）
+        # ① 资质硬性过滤：要求文本与证书名做子串匹配；缺证/过期 → 强制排除
         certs = {c["name"] for c in t.get("certificates", []) if c.get("valid", True)}
         skill_ok = any(cert and cert.rstrip("证") in req_skill for cert in certs)
         if not skill_ok:

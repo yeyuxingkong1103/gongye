@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """SCADA 实时数据工具（Scada-LTS 客户端，带完整异常治理链）
 
-异常治理链（工单硬性要求）：超时 5s → 有限重试 ≤2（指数退避）→ 降级 Fallback。
+异常治理链：超时 5s → 有限重试 ≤2（指数退避）→ 降级 Fallback。
 降级两级：① Scada-LTS 服务不可达 → 使用带 MOCK 标记的模拟测点（绝不伪装成真实采集）；
           ② 即使 MOCK 也标注 data_status="MOCK"，诊断端据此降低证据等级。
 异步封装：多测点 asyncio.gather 并发查询，记录并发度与耗时。
@@ -17,11 +17,11 @@ import aiohttp # fastapi 已依赖 httpx/aiohttp 任一；此处用 aiohttp 做�
 SCADA_BASE_URL = os.environ.get("SCADA_BASE_URL", "") # 如 http://scada-lts:8080/ScadaLTS
 SCADA_USER = os.environ.get("SCADA_USER", "admin")
 SCADA_PASS = os.environ.get("SCADA_PASS", "admin")
-TIMEOUT_S = 5.0 # 单次请求超时（工单指定 5s）
-MAX_RETRY = 2 # 有限重试（工单指定 ≤2）
+TIMEOUT_S = 5.0 # 单次请求超时（5s）
+MAX_RETRY = 2 # 有限重试（≤2）
 CALL_LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "scada_calls.jsonl")
 
-# 重点监控参数表（工单指定六项）→ Scada-LTS 测点 XID 映射；MOCK 值仅链路演示用
+# 重点监控参数表（六项）→ Scada-LTS 测点 XID 映射；MOCK 值仅链路演示用
 POINTS = {
     "DP_MOTOR_CURR_U": {"name": "A相电流", "unit": "A", "mock": 42.5, "limit": 55},
     "DP_MOTOR_CURR_V": {"name": "B相电流", "unit": "A", "mock": 41.8, "limit": 55},

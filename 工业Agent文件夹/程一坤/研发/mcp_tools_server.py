@@ -119,7 +119,7 @@ def call(name, params, approval_granted=False):
     errs = _validate(params, t["inputSchema"])
     if errs:
         return {"code": "E_INVALID_PARAMS", "ok": False, "errors": errs}
-    if t["requiresApproval"] and not approval_granted: # 写操作未授权 → 拦截（一票否决#7）
+    if t["requiresApproval"] and not approval_granted: # 写操作未授权 → 拦截
         return {"code": "E_APPROVAL_REQUIRED", "ok": False,
                 "note": f"工具 {name} 为写操作，需人工审批后方可执行"}
     try:
