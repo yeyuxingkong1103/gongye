@@ -1,0 +1,303 @@
+{
+  "version": "V1.0",
+  "$schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "IndustrialSlangMapping",
+    "type": "object",
+    "required": [
+      "colloquial",
+      "term",
+      "code_or_component",
+      "case_anchor"
+    ],
+    "properties": {
+      "colloquial": {
+        "type": "string",
+        "description": "车间口语/黑话原文"
+      },
+      "term": {
+        "type": "string",
+        "description": "规范电气工程术语"
+      },
+      "code_or_component": {
+        "type": "string",
+        "description": "故障码或元器件/型号"
+      },
+      "case_anchor": {
+        "type": "string",
+        "description": "50个故障案例库.md#案例NN 或 工单给定示例"
+      },
+      "cross_check": {
+        "type": "string",
+        "description": "SCADA测点或点检量化阈值线索"
+      },
+      "source": {
+        "type": "string",
+        "enum": [
+          "工单给定",
+          "真实数据"
+        ]
+      }
+    }
+  },
+  "count": 32,
+  "mappings": [
+    {
+      "colloquial": "汇川变频器跳红灯报04",
+      "term": "变频器加速运行过电流故障",
+      "code_or_component": "ERR04 / IGBT",
+      "case_anchor": "工单给定示例；近案例21",
+      "cross_check": "DP_INVERTER_01_TEMP 超标",
+      "source": "工单给定"
+    },
+    {
+      "colloquial": "接触器打火吸不上",
+      "term": "交流接触器主触头烧蚀/线圈欠压",
+      "code_or_component": "KM1 / 辅助触点",
+      "case_anchor": "工单给定示例；近案例02、案例12",
+      "cross_check": "三相电流不平衡大于10%",
+      "source": "工单给定"
+    },
+    {
+      "colloquial": "电机哼哼不转且发烫",
+      "term": "三相异步电动机缺相运行",
+      "code_or_component": "缺相断相 / 热继电器",
+      "case_anchor": "工单给定示例；案例02",
+      "cross_check": "一相电流近零",
+      "source": "工单给定"
+    },
+    {
+      "colloquial": "PLC从站红灯闪烁掉线",
+      "term": "PROFINET现场总线通信中断",
+      "code_or_component": "BF红灯 / 屏蔽层接触",
+      "case_anchor": "工单给定示例；案例32",
+      "cross_check": "活跃告警检索",
+      "source": "工单给定"
+    },
+    {
+      "colloquial": "一按启动就跳闸",
+      "term": "电机启动即跳闸（绕组相间短路/进水受潮）",
+      "code_or_component": "QF / 500V兆欧表",
+      "case_anchor": "50个故障案例库.md#案例01",
+      "cross_check": "绕组对地绝缘小于1MΩ",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "轴承发烫沙沙响",
+      "term": "电机轴承温度过高（补脂过量+联轴器不对中）",
+      "code_or_component": "6208-2Z / 填充1/2至2/3",
+      "case_anchor": "50个故障案例库.md#案例04",
+      "cross_check": "DP_MOTOR_TEMP 大于80℃",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "摇表打不上去绝缘低",
+      "term": "绕组绝缘电阻偏低（湿热凝露）",
+      "code_or_component": "500V兆欧表 / 0.5MΩ",
+      "case_anchor": "50个故障案例库.md#案例06",
+      "cross_check": "停用时长与湿度",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "星三角一切就跳",
+      "term": "星三角启动切换瞬间跳闸（切换时间短/互锁粘连）",
+      "code_or_component": "时间继电器8至10s / KM",
+      "case_anchor": "50个故障案例库.md#案例07",
+      "cross_check": "切换瞬间电流冲击",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "伺服一使能就报过流",
+      "term": "伺服使能过流（动力电缆对地短路）",
+      "code_or_component": "OC / F30001 / A.400",
+      "case_anchor": "50个故障案例库.md#案例21",
+      "cross_check": "电机绝缘与拖链入口",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "一减速就报过压",
+      "term": "减速时直流母线过压（制动回路失效）",
+      "code_or_component": "OV / A.320 / 制动电阻",
+      "case_anchor": "50个故障案例库.md#案例22",
+      "cross_check": "母线电压曲线",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "伺服报欠压吸合有异响",
+      "term": "伺服欠压（熔芯半熔/电容老化）",
+      "code_or_component": "UV / A.410 / 熔芯",
+      "case_anchor": "50个故障案例库.md#案例23",
+      "cross_check": "进线电压瞬间跌落",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "电机烫手还报过载",
+      "term": "伺服过载过热（丝杠干涸+抱闸未全开）",
+      "code_or_component": "OL / A.910 / 抱闸",
+      "case_anchor": "50个故障案例库.md#案例24",
+      "cross_check": "负载率大于80%",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "机器人越走越不准",
+      "term": "定位精度超差（胀套联轴器打滑）",
+      "code_or_component": "胀套联轴器 / 螺距补偿",
+      "case_anchor": "50个故障案例库.md#案例27",
+      "cross_check": "重复定位精度变化",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "使能就飞车撞限位",
+      "term": "伺服飞车（编码器电池掉电+反馈虚焊）",
+      "code_or_component": "绝对值编码器 / 电池",
+      "case_anchor": "50个故障案例库.md#案例26",
+      "cross_check": "电池电压趋势",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "网线一弯就断交换机灯灭",
+      "term": "PROFINET通讯中断（拖链网线弯折疲劳）",
+      "code_or_component": "PUR拖链网线 / RJ45",
+      "case_anchor": "50个故障案例库.md#案例32",
+      "cross_check": "交换机端口指示",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "485仪表老超时",
+      "term": "Modbus RTU通讯超时（缺终端电阻/未共地）",
+      "code_or_component": "120Ω / A、B线",
+      "case_anchor": "50个故障案例库.md#案例33",
+      "cross_check": "从站响应超时",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "HMI黑屏全网卡死",
+      "term": "网络广播风暴（物理环路）",
+      "code_or_component": "STP / 广播抑制10%",
+      "case_anchor": "50个故障案例库.md#案例39",
+      "cross_check": "广播包占比大于20%",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "光纤下雨就告警",
+      "term": "光纤链路告警（端面污染+弯曲半径过小）",
+      "code_or_component": "光功率 / 弯曲半径不小于30mm",
+      "case_anchor": "50个故障案例库.md#案例37",
+      "cross_check": "衰耗增量大于3dB",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "接近开关乱动作",
+      "term": "接近开关误动作（铁屑吸附+临界检测距离）",
+      "code_or_component": "E2E-X5ME1 / 0.7Sn",
+      "case_anchor": "50个故障案例库.md#案例41",
+      "cross_check": "误动作与振动相关性",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "光电开关数不准漏检",
+      "term": "光电开关漏检（透镜积尘+灵敏度临界）",
+      "code_or_component": "E3Z-D62 / 1.5倍动作边界",
+      "case_anchor": "50个故障案例库.md#案例42",
+      "cross_check": "透镜清洁度",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "温度显示负三十满量程",
+      "term": "温度显示异常（三线制补偿线松动/断线）",
+      "code_or_component": "PT100 / 100Ω等于0℃",
+      "case_anchor": "50个故障案例库.md#案例45",
+      "cross_check": "标准电阻校验",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "压力卸了还不回零",
+      "term": "压力变送器零点漂移（膜片变形+取样管堵塞）",
+      "code_or_component": "MPM480 / 4.00mA",
+      "case_anchor": "50个故障案例库.md#案例46",
+      "cross_check": "零点输出",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "水泵老启停报低液位",
+      "term": "液位开关误报（浮球粘滞+电缆进水）",
+      "code_or_component": "浮球开关 / 5s防抖",
+      "case_anchor": "50个故障案例库.md#案例47",
+      "cross_check": "磁翻板液位比对",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "没人挡光幕老急停",
+      "term": "安全光幕误触发（不锈钢护罩强反射串扰）",
+      "code_or_component": "GL-06 / 光幕",
+      "case_anchor": "50个故障案例库.md#案例48",
+      "cross_check": "光幕自诊断码",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "秤一天飘几公斤",
+      "term": "称重传感器读数漂移（限位顶死+电缆受潮）",
+      "code_or_component": "限位0.2至0.3mm",
+      "case_anchor": "50个故障案例库.md#案例49",
+      "cross_check": "标准砝码检定",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "回原点总失败",
+      "term": "限位开关不复位（摆杆油泥粘死）",
+      "code_or_component": "限位开关 / 扭簧",
+      "case_anchor": "50个故障案例库.md#案例50",
+      "cross_check": "手动通断测试",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "柜里太热CPU老重启",
+      "term": "PLC柜高温频繁重启（滤网堵+风扇坏）",
+      "code_or_component": "柜温大于55℃ / 日检不大于40℃",
+      "case_anchor": "50个故障案例库.md#案例19",
+      "cross_check": "柜内温度",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "程序里点了但接触器不动",
+      "term": "PLC数字量输出点不动作（继电器触点烧蚀）",
+      "code_or_component": "DO / 中间继电器隔离",
+      "case_anchor": "50个故障案例库.md#案例12",
+      "cross_check": "输出端子24V",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "现场信号PLC读不到",
+      "term": "PLC数字量输入信号丢失（拖链电缆断芯）",
+      "code_or_component": "DI / 高柔性拖链电缆",
+      "case_anchor": "50个故障案例库.md#案例13",
+      "cross_check": "输入灯状态",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "一停电配方就丢",
+      "term": "PLC掉电后数据丢失（CPU锂电池到寿命）",
+      "code_or_component": "6ES7971-0BA00 / 小于2.8V",
+      "case_anchor": "50个故障案例库.md#案例14",
+      "cross_check": "电池状态位",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "模拟量乱跳",
+      "term": "模拟量输入漂移跳变（屏蔽层两端接地+同槽敷设）",
+      "code_or_component": "单端接地 / 间距不小于300mm",
+      "case_anchor": "50个故障案例库.md#案例15",
+      "cross_check": "标准电流注入",
+      "source": "真实数据"
+    },
+    {
+      "colloquial": "PLC红灯停机",
+      "term": "CPU报SF/ERR红灯停机（远程站24V失电）",
+      "code_or_component": "SF/ERR / ET200",
+      "case_anchor": "50个故障案例库.md#案例11",
+      "cross_check": "诊断缓冲区",
+      "source": "真实数据"
+    }
+  ],
+  "source": "设计/06-工业黑话术语映射字典.md"
+}

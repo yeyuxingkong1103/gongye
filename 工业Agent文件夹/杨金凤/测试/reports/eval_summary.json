@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-11-30 18:32:24",
+  "dataset": "测试\\golden_test_set.jsonl",
+  "sample_count": 205,
+  "retrieval_config_version": "retrieval-v1.2.0",
+  "schemes": {
+    "fixed": {
+      "Hit@3": 0.4829,
+      "Recall@3": 0.4829,
+      "MRR": 0.3935,
+      "p50_ms": 0.07,
+      "p95_ms": 0.1,
+      "defects": {
+        "CHUNK_BROKEN": 106
+      },
+      "elapsed_s": 0.12
+    },
+    "anchor": {
+      "Hit@3": 0.6439,
+      "Recall@3": 0.6439,
+      "MRR": 0.5846,
+      "p50_ms": 0.07,
+      "p95_ms": 0.09,
+      "defects": {
+        "CHUNK_BROKEN": 70,
+        "NO_ACTION": 3
+      },
+      "elapsed_s": 0.11
+    },
+    "parent_child": {
+      "Hit@3": 0.7073,
+      "Recall@3": 0.7073,
+      "MRR": 0.6667,
+      "p50_ms": 0.08,
+      "p95_ms": 0.1,
+      "defects": {
+        "CHUNK_BROKEN": 57,
+        "NO_ACTION": 3
+      },
+      "elapsed_s": 0.19
+    },
+    "hybrid": {
+      "Hit@3": 0.9317,
+      "Recall@3": 0.9317,
+      "MRR": 0.8976,
+      "p50_ms": 1.62,
+      "p95_ms": 1.96,
+      "defects": {
+        "CHUNK_BROKEN": 7,
+        "NO_ACTION": 7
+      },
+      "elapsed_s": 0.37
+    }
+  },
+  "note": "Fixed/Anchor/Parent-Child 为本地哈希向量 Dense 基线；Hybrid 为完整增强检索。ERR04 母胎场景教学库无精确案例，命中判定按'过流'同类案例计，低置信度仍转人工。"
+}

@@ -1,0 +1,189 @@
+# ============================================================
+# 工业设备故障智能诊断与工单管理 Agent —— 生产编排
+# ------------------------------------------------------------
+# 一键启动：cp .env.example .env 并填写占位符后，执行 scripts/start.sh
+#
+# 【重要】轻量实现裁剪说明：
+#   qdrant / neo4j / redis / mysql 这四项数据服务，在本项目的
+#   “轻量实现”中允许裁剪：直接把对应服务整段注释掉，业务后端改用
+#   本地 JSON 文件（如 data/*.json）存储向量、图谱、缓存与业务数据。
+#   裁剪后请同步删除 agent-api 的 depends_on 中对应条目，并在
+#   .env 中设置 STORAGE_BACKEND=local-json。
+#   完整生产栈则保留全部服务（推荐）。
+#
+# 安全约定：
+#   - 所有密码/密钥均来自 .env（${VAR}），本文件禁止明文密钥；
+#   - 数据服务端口默认不映射到宿主机，仅通过内部网络 agent-net 访问；
+#   - 如需临时调试，可自行解开 ports 注释，但禁止在公网环境暴露。
+# ============================================================
+
+name: agent-diag
+
+services:
+
+  # ---------- 业务后端（FastAPI + LangGraph Agent） ----------
+  agent-api:
+    # 生产必须使用带 Commit SHA 的镜像 Tag（见 ci.yml），禁止 latest
+    image: ${AGENT_API_IMAGE:-agent-diag:dev}
+    build:
+      context: ..
+      dockerfile: 部署/Dockerfile
+    container_name: agent-api
+    env_file:
+      - .env
+    environment:
+      STORAGE_BACKEND: ${STORAGE_BACKEND:-full-stack}
+      VLLM_BASE_URL: ${VLLM_BASE_URL:-http://vllm-service:8000/v1}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - agent-data:/app/data
+      - agent-logs:/app/logs
+    networks:
+      - agent-net
+    depends_on:
+      redis:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+      neo4j:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)\""]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+
+  # ---------- 向量库（Qdrant）：可裁剪，替换为本地 JSON ----------
+  qdrant:
+    image: qdrant/qdrant:v1.7.4
+    container_name: agent-qdrant
+    # ports:
+    #   - "127.0.0.1:6333:6333"   # 仅调试时解开
+    volumes:
+      - qdrant-storage:/qdrant/storage
+    networks:
+      - agent-net
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:6333/healthz > /dev/null || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # ---------- 知识图谱（Neo4j）：可裁剪，替换为本地 JSON ----------
+  neo4j:
+    image: neo4j:5.20-community
+    container_name: agent-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?请在 .env 中设置 NEO4J_PASSWORD}
+      NEO4J_server_memory_heap_initial__size: ${NEO4J_HEAP_INIT:-512m}
+      NEO4J_server_memory_heap_max__size: ${NEO4J_HEAP_MAX:-1G}
+    # ports:
+    #   - "127.0.0.1:7474:7474"   # 仅调试时解开
+    #   - "127.0.0.1:7687:7687"
+    volumes:
+      - neo4j-data:/data
+      - neo4j-logs:/logs
+    networks:
+      - agent-net
+    restart: unless-stopped
+    healthcheck:
+      # 仅做端口连通性检查，避免依赖镜像内是否安装 curl/wget
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/7474' || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+
+  # ---------- 缓存 / 任务队列（Redis）：可裁剪，替换为本地 JSON ----------
+  redis:
+    image: redis:7.2-alpine
+    container_name: agent-redis
+    # 注入同名变量供 healthcheck 在容器内解析（$$ == 转义后的 $）
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?请在 .env 中设置 REDIS_PASSWORD}
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?请在 .env 中设置 REDIS_PASSWORD}", "--appendonly", "yes"]
+    # ports:
+    #   - "127.0.0.1:6379:6379"   # 仅调试时解开
+    volumes:
+      - redis-data:/data
+    networks:
+      - agent-net
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  # ---------- 业务库（MySQL）：可裁剪，替换为本地 JSON ----------
+  mysql:
+    image: mysql:8.0
+    container_name: agent-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?请在 .env 中设置 MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-agent_diag}
+      MYSQL_USER: ${MYSQL_USER:-agent}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?请在 .env 中设置 MYSQL_PASSWORD}
+      TZ: Asia/Shanghai
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    # ports:
+    #   - "127.0.0.1:3306:3306"   # 仅调试时解开
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks:
+      - agent-net
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+  # ---------- 网关 / 静态前端（Nginx） ----------
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: agent-nginx
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      # - "${HTTPS_PORT:-443}:443"   # 启用 HTTPS 时解开（证书见 03 文档）
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ../frontend/dist:/usr/share/nginx/html:ro
+      - nginx-logs:/var/log/nginx
+    networks:
+      - agent-net
+    depends_on:
+      agent-api:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://127.0.0.1/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+# ---------- 持久化卷 ----------
+volumes:
+  agent-data:
+  agent-logs:
+  qdrant-storage:
+  neo4j-data:
+  neo4j-logs:
+  redis-data:
+  mysql-data:
+  nginx-logs:
+
+# ---------- 内部网络 ----------
+# 不设置 internal:true，因为 agent-api 需要访问内网 SCADA/ERP/EAM；
+# 出网限制由工厂防火墙与安全组负责（数据不出内网红线）。
+networks:
+  agent-net:
+    driver: bridge

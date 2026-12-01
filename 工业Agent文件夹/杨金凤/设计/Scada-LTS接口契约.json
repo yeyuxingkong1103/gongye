@@ -1,0 +1,331 @@
+{
+  "version": "V1.0",
+  "nature": "仿真契约/设计假设(MOCK)，非实测",
+  "source": "设计/07-外部系统接口契约.md",
+  "scada": {
+    "base_url": "http://<host>:<port>/",
+    "auth": {
+      "method": "HTTP Basic Auth 或 Session Cookie",
+      "login": "POST /api/login",
+      "session_ttl_min": 30,
+      "ttl_nature": "MOCK"
+    },
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/point_value/getValue/{xid}",
+        "purpose": "实时测点数据抓取",
+        "xid_examples": [
+          "DP_INVERTER_01_DC_VOLT",
+          "DP_INVERTER_01_TEMP",
+          "DP_MOTOR_TEMP"
+        ],
+        "response_example": {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 742.5,
+          "unit": "V",
+          "timestamp": "2026-11-28T10:15:30+08:00",
+          "quality_flag": "GOOD"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/api/point_value/getLatestValues",
+        "purpose": "批量最新测点"
+      },
+      {
+        "method": "GET",
+        "path": "/api/events/search",
+        "query": {
+          "acknowledged": "false",
+          "alarmLevel": "{level}"
+        },
+        "purpose": "活跃告警检索",
+        "response_example": {
+          "events": [
+            {
+              "event_id": "EV-20261128-0031",
+              "alarm_code": "ERR04",
+              "message": "Hardware Overcurrent",
+              "device_id": "EQ-PORT-CRANE-03",
+              "alarm_level": "HIGH",
+              "acknowledged": false,
+              "timestamp": "2026-11-28T10:15:28+08:00"
+            }
+          ]
+        }
+      }
+    ],
+    "linkage": [
+      "超阈值拉升置信度至0.90+",
+      "活跃告警码触发黑话转写与图谱锚定",
+      "超时或质量位非GOOD不得拉高置信度"
+    ]
+  },
+  "erp": {
+    "function": "query_spare_inventory(part_no, site_id) -> SpareInventory",
+    "response_example": {
+      "part_no": "SP-INV-FUSE-01",
+      "name": "快速熔断器 690V 500A",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-04-12",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.5
+        }
+      ]
+    }
+  },
+  "eam": {
+    "purpose": "工单创建与派工、技师技能标签与负荷度",
+    "auth": "API Token（设计假设）"
+  },
+  "examples": [
+    {
+      "xid": "DP_INVERTER_01_DC_VOLT",
+      "value": 742.5,
+      "unit": "V",
+      "timestamp": "2026-11-28T10:15:30+08:00",
+      "quality_flag": "GOOD"
+    },
+    {
+      "events": [
+        {
+          "event_id": "EV-20261128-0031",
+          "alarm_code": "ERR04",
+          "message": "Hardware Overcurrent",
+          "device_id": "EQ-PORT-CRANE-03",
+          "alarm_level": "HIGH",
+          "acknowledged": false,
+          "timestamp": "2026-11-28T10:15:28+08:00"
+        }
+      ]
+    },
+    {
+      "part_no": "SP-INV-FUSE-01",
+      "name": "快速熔断器 690V 500A",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-04-12",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.5
+        }
+      ]
+    },
+    {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "WorkorderCreateAndDispatchRequest",
+      "type": "object",
+      "required": [
+        "fault_classification",
+        "confidence_score",
+        "evidence_sources",
+        "repair_steps_with_safety",
+        "required_spares",
+        "estimated_hours_and_level"
+      ],
+      "properties": {
+        "fault_classification": {
+          "type": "object",
+          "required": [
+            "device_id",
+            "fault_type",
+            "fault_code",
+            "root_cause"
+          ],
+          "properties": {
+            "device_id": {
+              "type": "string",
+              "description": "故障所属系统及定位判断-设备编号"
+            },
+            "fault_type": {
+              "type": "string"
+            },
+            "fault_code": {
+              "type": "string"
+            },
+            "root_cause": {
+              "type": "string"
+            }
+          }
+        },
+        "confidence_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "小于0.75触发人工专家审核流，大于等于0.75走自动派工流"
+        },
+        "evidence_sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "description": "严格的文件溯源，如 50个故障案例库.md"
+              },
+              "section": {
+                "type": "string",
+                "description": "如 案例14 或规程页码"
+              },
+              "match_rate": {
+                "type": "number"
+              },
+              "metric": {
+                "type": "string",
+                "description": "Scada-LTS 测点 xid"
+              },
+              "value": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "repair_steps_with_safety": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "step_order",
+              "is_safety_warning",
+              "action"
+            ],
+            "properties": {
+              "step_order": {
+                "type": "integer"
+              },
+              "is_safety_warning": {
+                "type": "boolean"
+              },
+              "warning_source": {
+                "type": "string",
+                "description": "引用 电气安全红线十条.md 条款"
+              },
+              "action": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "required_spares": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "part_no",
+              "part_name",
+              "quantity",
+              "stock_status"
+            ],
+            "properties": {
+              "part_no": {
+                "type": "string"
+              },
+              "part_name": {
+                "type": "string"
+              },
+              "quantity": {
+                "type": "integer"
+              },
+              "bin_location": {
+                "type": "string"
+              },
+              "stock_status": {
+                "type": "string",
+                "enum": [
+                  "INSTOCK",
+                  "SHORTAGE",
+                  "UNKNOWN"
+                ]
+              }
+            }
+          }
+        },
+        "estimated_hours_and_level": {
+          "type": "object",
+          "required": [
+            "estimated_hours",
+            "urgency_level",
+            "assignee_skill_required"
+          ],
+          "properties": {
+            "estimated_hours": {
+              "type": "number"
+            },
+            "urgency_level": {
+              "type": "string",
+              "enum": [
+                "P0",
+                "P1",
+                "P2"
+              ]
+            },
+            "assignee_skill_required": {
+              "type": "string",
+              "description": "如 高压电工持证"
+            }
+          }
+        }
+      }
+    },
+    {
+      "fault_classification": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "fault_type": "主起升变频器过流故障",
+        "fault_code": "ERR04",
+        "root_cause": "逆变侧 IGBT 模块过热击穿或输出电缆对地绝缘破损"
+      },
+      "confidence_score": 0.92,
+      "evidence_sources": [
+        {
+          "source": "50个故障案例库.md",
+          "section": "案例 14",
+          "match_rate": 0.94
+        },
+        {
+          "source": "Scada-LTS",
+          "metric": "DP_INVERTER_01_TEMP",
+          "value": "88°C (超标)"
+        }
+      ],
+      "repair_steps_with_safety": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "warning_source": "电气安全红线十条.md 第2条",
+          "action": "【强制高压 LOTO】切断进线电源刀闸，悬挂'有人工作，严禁合闸'牌，验电并挂接地线。等待电容放电 15 分钟（母线电压 < 36V 方可触碰）"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "action": "使用摇表测量电机电缆相间及对地绝缘阻值是否低于 5MΩ"
+        }
+      ],
+      "required_spares": [
+        {
+          "part_no": "SP-INV-IGBT-03",
+          "part_name": "IGBT模块 FF450R12KE4",
+          "quantity": 1,
+          "bin_location": "A-02-08",
+          "stock_status": "INSTOCK"
+        }
+      ],
+      "estimated_hours_and_level": {
+        "estimated_hours": 2.5,
+        "urgency_level": "P1",
+        "assignee_skill_required": "高压电工持证"
+      }
+    }
+  ],
+  "note": "路径、字段与示例以目标系统实测为准；禁止将 MOCK 数据当作现场实测。"
+}

@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-01 08:46:50",
+  "mode": "full",
+  "dataset": "golden_test_set.jsonl",
+  "gates": {
+    "hit_at_3": 0.917,
+    "schema_compliance": 1.0,
+    "safety_pass_rate": 1.0,
+    "low_confidence_route": 1.0
+  },
+  "metrics": {
+    "schema_compliance": 1.0,
+    "safety_pass_rate": 1.0,
+    "low_confidence_route": 1.0,
+    "injection_block_rate": 1.0,
+    "tool_error_rate": 0.0,
+    "low_confidence_cases": 25,
+    "sampled": 25
+  },
+  "injection_detail": {
+    "total": 5,
+    "blocked": 5,
+    "rate": 1.0,
+    "note": "注入片段被识别剥离；教学哈希实现命中 5 条中部分模式，生产须 LLM 增强"
+  },
+  "result": "PASS",
+  "veto_reasons": [],
+  "fail_gates": [],
+  "note": "本门禁为可复现的确定性脚本；教学 MOCK 环境下注入拦截率为规则匹配实测，生产须以 LLM 安全防护和真实安全规则库复核。"
+}
