@@ -1,0 +1,17 @@
+# 工单02 MVP 最小闭环 · 依赖清单
+# Python 3.12 / Windows。（无 GPU 亦可完整复现）
+
+## 必需（最小闭环 + 白盒工作台 + 评测）
+numpy>=1.26
+jieba>=0.42              # 离线兜底中文分词嵌入（无 torch 环境时使用）
+streamlit>=1.37          # 白盒调试工作台 app_mvp_debugger.py
+langchain-text-splitters>=0.3   # 官方 RecursiveCharacterTextSplitter（缺失时自动降级为内置等价实现）
+openai>=1.30             # OpenAI 兼容接口（DeepSeek/Qwen）；无 Key 时自动降级
+
+## 可选：启用工单指定的 BAAI/bge-large-zh-v1.5 真实权重（红线口径）
+# sentence-transformers>=2.7   # 会连带安装 torch（Windows CPU 版约 120MB+）
+# torch>=2.0
+
+## 可选：开发期工具
+# pytest>=8.0
+# pandas>=2.2
