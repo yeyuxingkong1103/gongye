@@ -1,0 +1,150 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{font-family:"Microsoft YaHei",sans-serif;max-width:1280px;margin:24px auto;color:#1f2937;line-height:1.65}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #cbd5e1;padding:6px 8px;vertical-align:top}th{background:#4472c4;color:#fff}h1,h2,h3{color:#2f5597}code{background:#f1f5f9;padding:1px 4px}pre{background:#f8fafc;border:1px solid #cbd5e1;padding:12px;overflow:auto}</style></head><body><h1>工单 01 交付物与最低强制验收标准对照表</h1>
+<blockquote>
+<p>依据：工单 01 PDF 第 13 页「五、交付物验收标准 / 1、交付物与最低强制验收标准」。
+状态口径：<code>✅ 已完成</code> / <code>⚠️ 部分完成（有明确替代或待补证据）</code> / <code>❌ 未完成</code>。</p>
+</blockquote>
+<hr />
+<h2>一、四项交付物逐条对照</h2>
+<table>
+<thead>
+<tr>
+<th>序号</th>
+<th>工单要求的交付物</th>
+<th>要求格式</th>
+<th>最低强制验收标准（红线，缺一不可）</th>
+<th>本次状态</th>
+<th>证据/文件位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>《母胎产品业务解构与 ROI 核算报告》</td>
+<td><code>.pdf + .xlsx</code></td>
+<td>① 完整还原母胎 3 类角色与 4 大业务痛点；② 100% 对齐 6 大 ROI 指标账单（定位时长 47→3.2 分钟、MTTR 6.8→2.6 小时、独立处置率 34%→81%、流转周期 4.1→1.3 天、复发率 28%→9%、上手周期 6~12 个月→约 6 周）</td>
+<td>⚠️ 内容 100% 完成；XLSX 已交付；PDF 因当前文档工具链不支持生成，暂以 Markdown 替代</td>
+<td><code>design/母胎产品业务解构与ROI核算报告.md</code>；<code>design/母胎产品业务解构与ROI核算报告.xlsx</code>（ROI 公式复算通过）；<code>test/screenshots/01-工单01验收标准.png</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td>《工业数据源盘点与 Scada-LTS 接口契约》</td>
+<td><code>.xlsx + .json</code></td>
+<td>① 完整覆盖 Electrical-Equipment-Maintenance-System 的 8 个核心目录共 17 份核心文件建档；② 产出 Scada-LTS 实时数据点获取、告警检索 API 的可执行 Python/Curl 验证用例与 Schema；③ 产出 ERP 备件预占与 EAM 派发 Mock 数据</td>
+<td>✅ 已完成（运行截图待补，见下方缺口）</td>
+<td><code>design/工业数据源盘点与接口探查规范.md</code>；<code>design/工业数据源盘点与Scada-LTS接口契约.xlsx</code>；<code>design/scada_api_contracts.json</code>；<code>coding/asset_inventory_builder.py</code>；<code>coding/scada_contract_probe.py</code>；<code>test/asset_inventory.json</code>（17 条）；<code>test/scada_probe_result.json</code>（5/5 PASS）</td>
+</tr>
+<tr>
+<td>3</td>
+<td>《工业黑话与规范术语映射词典 V1.0》</td>
+<td><code>.json</code></td>
+<td>基于《50个故障案例库.md》提炼，包含不少于 30 组「车间黑话 ↔ 规范术语 ↔ 故障码 ↔ 元器件」映射</td>
+<td>✅ 已完成：40 组</td>
+<td><code>design/工业黑话与规范术语映射词典.json</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>《系统业务流程图与 Agent 架构技术规格书（PRD）》</td>
+<td><code>.md + .pdf</code></td>
+<td>① 包含端到端 As-Is / To-Be 跨角色业务泳道图；② 包含 LangGraph 状态机技术架构图；③ 包含严格溯源的 6 大输出要素完整 JSON Schema 定义</td>
+<td>⚠️ 内容 100% 完成；Markdown 已交付；PDF 同第 1 项限制</td>
+<td><code>design/业务流程与Agent架构技术规格书.md</code>（含 3 张 Mermaid 图、六要素 Schema、LOTO 十条）；<code>test/screenshots/</code> 内流程图截图</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>二、交付格式缺口与替代方案</h2>
+<table>
+<thead>
+<tr>
+<th>缺口</th>
+<th>原因</th>
+<th>替代方案</th>
+<th>需要用户做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两份 PDF 未生成</td>
+<td>当前文档工具链不支持 PDF 产出（不允许用浏览器打印或第三方转换器绕过）</td>
+<td>已提供内容一致的 Markdown，且第 1、2 项另有 XLSX 版本；第 4 项 Mermaid 图可单独渲染为 PNG</td>
+<td>在支持 Markdown→PDF 导出的环境（如 Typora / VS Code 插件 / Word）中导出；如需要，我可继续提供 DOCX 版本供手工另存为 PDF</td>
+</tr>
+<tr>
+<td>Scada-LTS 本地化部署运行截图</td>
+<td>本机 Docker 守护进程未启动，也无 Java/Gradle</td>
+<td>已提供 <code>deploy/install.sh</code>、<code>deploy/start.sh</code>、<code>deploy/stop.sh</code>（幂等、带日志），以及源码级接口探查与 Mock 验证结果</td>
+<td>启动 Docker Desktop 后执行 <code>bash deploy/start.sh</code>，再按截图清单补采</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>三、项目讲解要求对照（PDF 第 14 页）</h2>
+<table>
+<thead>
+<tr>
+<th>讲解项</th>
+<th>要求</th>
+<th>对应材料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>母胎业务逻辑</td>
+<td>讲清四大模块端到端闭环、角色痛点与跨角色流转</td>
+<td><code>design/母胎产品业务解构与ROI核算报告.md</code> 第三、四章；<code>design/业务流程与Agent架构技术规格书.md</code> 第一、二章；<code>design/工单01项目讲解稿.md</code></td>
+</tr>
+<tr>
+<td>数据资产</td>
+<td>有哪些数据、为何有价值、如何使用（MinerU→锚点分块→向量库+图谱→检索→推理→飞轮回填）</td>
+<td><code>design/工业数据源盘点与接口探查规范.md</code> 第一章；<code>test/asset_inventory.json</code></td>
+</tr>
+<tr>
+<td>外部系统</td>
+<td>SCADA / ERP / EAM 各提供什么、接口如何对接、认证与凭证生命周期</td>
+<td><code>design/工业数据源盘点与接口探查规范.md</code> 第二、三章；<code>design/scada_api_contracts.json</code></td>
+</tr>
+<tr>
+<td>重点问题</td>
+<td>为何 RAG+Agent、LOTO 为何强制前置、置信度 &lt;0.75 为何转人工、17 份与 12,000 份口径</td>
+<td><code>design/业务流程与Agent架构技术规格书.md</code> 第五、七章；<code>design/工单01项目讲解稿.md</code></td>
+</tr>
+<tr>
+<td>AI 提效</td>
+<td>用了什么 AI、解决什么问题、如何验收</td>
+<td><code>design/AI工具应用与指令工程记录.md</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>四、可复现性自检</h2>
+<table>
+<thead>
+<tr>
+<th>自检项</th>
+<th>命令/方式</th>
+<th>期望结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资产台账重建</td>
+<td><code>python coding/asset_inventory_builder.py</code></td>
+<td>17 份文档、8 个目录，SHA-256 与既有台账一致（生成时间除外）</td>
+</tr>
+<tr>
+<td>接口用例复跑</td>
+<td><code>python coding/scada_contract_probe.py</code></td>
+<td>5/5 PASS，模式 <code>MOCK_VERIFIED</code></td>
+</tr>
+<tr>
+<td>在线接口探测</td>
+<td><code>python coding/scada_contract_probe.py --live</code>（需先启动 Scada-LTS）</td>
+<td>模式变为 <code>RUNTIME_TESTED</code>，结果覆盖 Mock 文件</td>
+</tr>
+<tr>
+<td>Excel 公式</td>
+<td>打开 <code>母胎产品业务解构与ROI核算报告.xlsx</code></td>
+<td>「ROI核算」G 列改善幅度自动计算；「停机成本测算」B10:B15 自动计算</td>
+</tr>
+</tbody>
+</table></body></html>

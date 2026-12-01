@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>E2 · B6 结构化安全审计</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;color:#1d2733;
+margin:0;padding:24px 28px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:16px;margin:20px 0 8px}
+.sub{color:#5c6b7a;font-size:12.5px;margin-bottom:14px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:14px 16px;
+margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:12.5px;font-weight:600;margin-right:7px}
+.badge.blue{background:#eef2fb;color:#1c4fa1}
+.badge.warn{background:#fff4e5;color:#a35d00}
+.badge.gray{background:#eef1f5;color:#5c6b7a}
+table{border-collapse:collapse;width:100%;font-size:12.3px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code,.mono{font-family:Consolas,"Courier New",monospace;font-size:12px}
+.kv td:first-child{width:215px;color:#5c6b7a}
+.pass{color:#0a7f3f;font-weight:600}.fail{color:#c0392b;font-weight:600}
+pre{background:#0f1b2a;color:#d7e3f2;padding:11px 13px;border-radius:7px;
+font:12px/1.75 Consolas,monospace;overflow-x:auto;margin:6px 0}
+pre .old{color:#ff9c8a}pre .new{color:#8ce0a8}
+.footer{color:#8a97a6;font-size:11.5px;margin-top:14px}
+</style></head><body>
+<h1>E2 · 结构化安全审计 — 真实事件与脱敏明细</h1><div class="sub">事件来自本轮真实 HTTP 请求触发的 SQLite 落库，非预写</div>
+<div id="root"></div>
+<div class="footer">证据：test/data/b6_security_verify.json（details.integ / scan_report）</div>
+<script id="evidence" type="application/json">{"verify": {"schema": "b6.security_verify/v1", "time": "2026-11-30T21:19:15", "total": 43, "passed": 43, "failed": 0, "all_passed": true, "note": "真实 HTTP/真实 SQLite/真实日志；未模拟响应、未预写数字", "details": {"unit": {"redactor_counters": {"query": 5, "header": 2, "json": 1, "kv": 1, "path": 1}}, "equivalence": {"api_selftest": {"total": 29, "passed": 29}, "security_regression": {"total": 14, "passed": 14}, "note": "默认零配置，未注入任何 APP_AUTH_*/B6 变量；证据另存不覆盖历史"}, "integ": {"port": 61466, "log_bytes": 1735, "audit_rows": 9, "user_rows": 2, "audit_events": ["AUTH_LOGIN_DENIED", "AUTH_LOGIN_OK", "AUTH_REGISTER_OK", "AUTH_UNAUTHORIZED", "BOOTSTRAP_ADMIN_CREATED", "SAFETY_INJECTION_BLOCKED", "SECRET_LEAK_SCAN", "SERVICE_START"]}, "scan_report": {"db": {"tables": ["audit_events", "badcases", "knowledge", "questions", "request_logs", "sessions", "trace_spans", "traces", "users", "workorders"], "columns_scanned": 75, "design_allow": [{"table": "sessions", "column": "token", "note": "服务端会话凭据（B4 导出已排除 sessions 表）"}, {"table": "users", "column": "password_hash", "note": "PBKDF2-SHA256 派生哈希，非明文口令"}, {"table": "users", "column": "salt", "note": "每用户随机盐，非密钥"}], "known_secret_hits": 0, "findings": [], "ok": true}, "logs": [{"file": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b6_integ__9_3ulok\\logs\\webapp.log", "exists": true, "bytes": 879, "known_secret_hits": 0, "pattern_hits": [], "ok": true}, {"file": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b6_integ__9_3ulok\\server.log", "exists": true, "bytes": 879, "known_secret_hits": 0, "pattern_hits": [], "ok": true}], "runtime_tree": {"roots": ["C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b6_integ__9_3ulok"], "suspicious": [], "note": "只读列举；S3 阶段 B 私钥处置需用户单独确认，本项不删不移"}, "redactor_counters": {"query": 0, "header": 0, "json": 0, "kv": 0, "path": 0}, "known_secrets_count": 4, "platform_note": "Vault / KMS / 云密钥管理服务的动态拉取依赖托管平台能力；当前发布沙箱未提供该能力，未实现、未模拟、未伪造（B6 平台依赖部分，本地仅落地环境变量与 *_FILE 标准注入接口）", "ok": true, "scope_note": "仅覆盖本次注入的已知明文与 4 类常见泄漏模式；运行时目录为只读列举，不代表已清理"}}, "cases": [{"name": "U01 LogRedactor query 分享码", "passed": true, "detail": "GET /api/health?sharecode=***REDACTED*** HTTP/1.1"}, {"name": "U01 LogRedactor query 自定义 ticket", "passed": true, "detail": "/api/x?ticket=***REDACTED***&limit=5"}, {"name": "U01 LogRedactor Authorization Bearer", "passed": true, "detail": "Authorization: ***REDACTED***"}, {"name": "U01 LogRedactor 自定义会话头", "passed": true, "detail": "X-Session-Token: ***REDACTED***"}, {"name": "U01 LogRedactor JSON 口令", "passed": true, "detail": "{\"username\":\"u\",\"password\":\"***REDACTED***\"}"}, {"name": "U01 LogRedactor key=value 口令", "passed": true, "detail": "password=***REDACTED***&user=x"}, {"name": "U01 LogRedactor 绝对路径", "passed": true, "detail": "db={DATA_DIR}\\app.db"}, {"name": "U02 保留 HTTP 状态码/方法(可排障)", "passed": true, "detail": "请求行结构未被整体抹除"}, {"name": "U03 普通业务参数不被误伤", "passed": true, "detail": "limit / q 保留原值"}, {"name": "U04 enabled=False 原样返回(对照)", "passed": true, "detail": "开关生效"}, {"name": "U05 env 来源解析", "passed": true, "detail": "meta={'source': 'env', 'present': True, 'length': 14, 'file_name': None}"}, {"name": "U06 *_FILE 优先且 strip 换行", "passed": true, "detail": "meta={'source': 'file', 'present': True, 'length': 15, 'file_name': 'admin.txt'}"}, {"name": "U07 未注入则空串(默认不建账号)", "passed": true, "detail": "meta={'source': 'none', 'present': False, 'length': 0, 'file_name': None}"}, {"name": "U08 平台密钥管理服务如实标注未实现", "passed": true, "detail": "['env', '*_FILE(secret mount)']"}, {"name": "U09 审计真实落库", "passed": true, "detail": "rows=1 ok=True"}, {"name": "U10 detail/path 明文口令与分享码已脱敏", "passed": true, "detail": "[{\"id\": 1, \"event\": \"AUTH_LOGIN_DENIED\", \"outcome\": \"DENIED\", \"actor\": \"tester\", \"detail\": \"{\\\"password\\\": \\\"***REDACTED***\\\", \\\"token\\\": \\\"***REDACTED***\\\"}\", \"path\": \"/"}, {"name": "U11 主体仅用户名不含凭据", "passed": true, "detail": "tester"}, {"name": "U12 本地只读查询可用(不新增公网端点)", "passed": true, "detail": "query/summary 直连只读"}, {"name": "U13 扫描器能检出明文日志(非恒真)", "passed": true, "detail": "hits=2 patterns=['assigned_secret']"}, {"name": "U14 脱敏后日志放行", "passed": true, "detail": "hits=0 patterns=[]"}, {"name": "U15 设计内明文字段被如实归类(不谎报)", "passed": true, "detail": "tables=10 cols=75"}, {"name": "E01 历史 API 自测 29/29 全通过(等价)", "passed": true, "detail": "29/29"}, {"name": "E02 历史 B1/B2 回归 14/14 全通过(等价)", "passed": true, "detail": "14/14"}, {"name": "I01 带分享码请求成功", "passed": true, "detail": "HTTP 200"}, {"name": "I02 注册成功", "passed": true, "detail": "HTTP 201"}, {"name": "I03 错误口令 401", "passed": true, "detail": "HTTP 401"}, {"name": "I04 登录签发 token", "passed": true, "detail": "HTTP 200"}, {"name": "I05 会话头鉴权可用", "passed": true, "detail": "HTTP 200"}, {"name": "I06 匿名访问受保护接口 401", "passed": true, "detail": "HTTP 401"}, {"name": "I07 提示注入被拦截 403", "passed": true, "detail": "HTTP 403"}, {"name": "I08 *_FILE 引导管理员登录", "passed": true, "detail": "HTTP 200 role=admin"}, {"name": "I09 真实日志零明文(分享码/口令/token)", "passed": true, "detail": "泄漏项=无"}, {"name": "I10 日志出现统一脱敏标记", "passed": true, "detail": "标记计数=4"}, {"name": "I11 日志绝对路径已映射为 {LABEL}", "passed": true, "detail": "含 {DATA_DIR} 标记"}, {"name": "I12 保留 HTTP 请求行便于排障", "passed": true, "detail": "请求行可见"}, {"name": "I13 审计表/账号表不含明文口令与分享码", "passed": true, "detail": "数据库明文凭据=0"}, {"name": "I14 users 表仅存 password_hash/salt(无明文字段)", "passed": true, "detail": "users=2 列=['id', 'username', 'password_hash', 'salt', 'role', 'display_name', 'created_at']"}, {"name": "I15 关键安全事件均已落审计", "passed": true, "detail": "缺失=无"}, {"name": "I16 审计 detail/path 全脱敏", "passed": true, "detail": "审计行=9"}, {"name": "I17 扫描器复核 DB 零明文", "passed": true, "detail": "findings=0 design_allow=3"}, {"name": "I18 扫描器复核两份真实日志零明文", "passed": true, "detail": "logs=[(0, []), (0, [])]"}, {"name": "I17a 改造前历史日志确有明文(真实缺陷证据)", "passed": true, "detail": "历史明文行=2（均为未脱敏）"}, {"name": "I17b 新增日志确有脱敏样本", "passed": true, "detail": "脱敏样本行=6"}]}, "logs": {"schema": "b6.log_redaction/v1", "before": {"source": "coding/webapp/logs/webapp.log（B6 改造前遗留的真实明文行，只读引用、未改写）", "lines": ["2026-11-30 20:27:12 HTTP \"GET /api/health?sharecode=whatever HTTP/1.1\" 200 -", "2026-11-30 20:27:58 HTTP \"GET /api/health?sharecode=whatever HTTP/1.1\" 200 -"]}, "after": {"source": "本轮 B6 独立服务真实日志（隔离临时目录，已脱敏）", "lines": ["2026-11-30 21:19:14 START host=0.0.0.0 port=61466 engine=LOCAL_RULE_PROXY_NO_LLM version=1.2.5 db={DATA_DIR}\\app.db", "2026-11-30 21:19:14 HTTP \"GET /api/health?sharecode=***REDACTED*** HTTP/1.1\" 200 -", "2026-11-30 21:19:14 HTTP \"POST /api/auth/register?sharecode=***REDACTED*** HTTP/1.1\" 201 -", "2026-11-30 21:19:14 START host=0.0.0.0 port=61466 engine=LOCAL_RULE_PROXY_NO_LLM version=1.2.5 db={DATA_DIR}\\app.db", "2026-11-30 21:19:14 HTTP \"GET /api/health?sharecode=***REDACTED*** HTTP/1.1\" 200 -", "2026-11-30 21:19:14 HTTP \"POST /api/auth/register?sharecode=***REDACTED*** HTTP/1.1\" 201 -"]}, "note": "同一份历史日志文件中，B6 生效前为明文、生效后为 ***REDACTED***；此处只取真正含明文的行作为 before，按用户要求不重写历史，仅证明新增日志已脱敏"}}</script>
+<script>
+const d=JSON.parse(document.getElementById('evidence').textContent);
+const ev=d.verify.details.integ.audit_events||[];
+const cnt=d.verify.details.integ.audit_rows;
+const tags=ev.map(e=>'<span class="badge gray" style="margin:2px">'+e+'</span>').join('');
+document.getElementById('root').innerHTML=
+ '<div class="card"><span class="badge">真实落库 '+cnt+' 条</span>'+
+ '<span class="badge blue">脱敏后写入</span>'+
+ '<span class="badge warn">不新增公网端点</span>'+
+ '<h2>本轮集成验证捕获的安全事件码</h2><div style="line-height:2.2">'+tags+'</div></div>'+
+ '<div class="card"><h2>审计表设计（audit_events）</h2><table class="kv">'+
+ '<tr><td>event</td><td>稳定事件码（15 类），供后续门禁 / 告警规则消费</td></tr>'+
+ '<tr><td>outcome</td><td class="mono">OK / DENIED / BLOCKED / ERROR</td></tr>'+
+ '<tr><td>actor</td><td>仅用户名或 system/anonymous，禁止 token / 口令</td></tr>'+
+ '<tr><td>detail / path</td><td>写入前统一经 LogRedactor 脱敏</td></tr>'+
+ '<tr><td>created_at</td><td>服务端 UTC 时间</td></tr>'+
+ '<tr><td>查询方式</td><td>本地只读 CLI / 验证脚本；不暴露 HTTP 端点（B2 教训）</td></tr>'+
+ '</table></div>'+
+ '<div class="card"><h2>设计内明文字段（如实归类，不谎报零泄漏）</h2><table>'+
+ '<tr><th>字段</th><th>语义</th></tr>'+
+ '<tr><td class="mono">sessions.token</td><td>服务端会话凭据，B4 导出已排除 sessions 表</td></tr>'+
+ '<tr><td class="mono">users.password_hash</td><td>PBKDF2-SHA256 派生哈希，非明文口令</td></tr>'+
+ '<tr><td class="mono">users.salt</td><td>每用户随机盐，非密钥</td></tr>'+
+ '</table><div class="sub" style="margin-top:8px">扫描器只判定「敏感值是否跑到设计外的列」，'+
+ '本轮 findings=0、design_allow=3。</div></div>';
+</script>
+</body></html>

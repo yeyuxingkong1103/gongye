@@ -1,0 +1,48 @@
+{
+  "tag": "after",
+  "scenarios": [
+    {
+      "name": "natural_reload",
+      "e3": {
+        "nullQ": [],
+        "errors": [],
+        "toasts": []
+      }
+    },
+    {
+      "name": "constructed_race",
+      "e3": {
+        "nullQ": [
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at <anonymous>:1:12"
+          }
+        ],
+        "errors": [],
+        "toasts": []
+      }
+    }
+  ],
+  "shots": [
+    {
+      "file": "87-E3-after-自然刷新后监控看板.png",
+      "bytes": 64909,
+      "scene": "natural_reload"
+    },
+    {
+      "file": "88-E3-after-竞态场景结果.png",
+      "bytes": 64909,
+      "scene": "constructed_race"
+    }
+  ],
+  "checks": {
+    "login": true,
+    "monitor": true,
+    "natural_reload_error_toasts": 0,
+    "race_error_toasts": 0,
+    "monitor_after_race": true
+  },
+  "errors": [],
+  "race_stacks": [],
+  "passed": true
+}

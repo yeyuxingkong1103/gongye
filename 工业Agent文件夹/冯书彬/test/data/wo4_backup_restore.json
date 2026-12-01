@@ -1,0 +1,14 @@
+{
+  "datasets": [
+    "mysql.sql",
+    "neo4j.dump",
+    "redis.rdb",
+    "kb_assets.json"
+  ],
+  "backup_files": 5,
+  "corruption_detected": true,
+  "rebuilt_from_checksum": 1,
+  "restored_consistent": true,
+  "sha256_algorithm": "sha256",
+  "proxy": "COMPOSE_MANIFEST_GENERATED_NOT_EXECUTED_ON_REAL_HOST"
+}

@@ -1,0 +1,703 @@
+{
+  "traces": [
+    {
+      "trace_id": "a9385d82a8e9",
+      "question": "港口门机起升制动ERR04报警，如何排查？",
+      "device_model": "港口门机MQ4043",
+      "fault_code": "ERR04",
+      "workorder_id": "WO-20261127-001",
+      "spans": [
+        {
+          "span_id": "a9385d82a8e9-user_request",
+          "trace_id": "a9385d82a8e9",
+          "node": "user_request",
+          "node_name": "用户请求",
+          "records": {
+            "用户问题": "港口门机起升制动ERR04报警，如何排查？",
+            "设备编号": "T-101",
+            "故障代码": "ERR04"
+          },
+          "duration_ms": 1.2,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "a9385d82a8e9-rag_retrieval",
+          "trace_id": "a9385d82a8e9",
+          "node": "rag_retrieval",
+          "node_name": "RAG检索",
+          "records": {
+            "检索问题": "ERR04 制动报警",
+            "召回Chunk": 3,
+            "检索结果": "Top-3 命中案例库"
+          },
+          "duration_ms": 12.5,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "a9385d82a8e9-knowledge_graph",
+          "trace_id": "a9385d82a8e9",
+          "node": "knowledge_graph",
+          "node_name": "知识图谱",
+          "records": {
+            "查询语句": "ERR04-[:RELATED_TO]->?",
+            "实体关系": 5,
+            "查询结果": "制动电阻/QF2/接触器"
+          },
+          "duration_ms": 3.4,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "a9385d82a8e9-scada_call",
+          "trace_id": "a9385d82a8e9",
+          "node": "scada_call",
+          "node_name": "SCADA调用",
+          "records": {
+            "工具名称": "scada.query",
+            "请求参数": "tag=T-101",
+            "实时数据": "87.5℃ MOCK"
+          },
+          "duration_ms": 8.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "a9385d82a8e9-agent_inference",
+          "trace_id": "a9385d82a8e9",
+          "node": "agent_inference",
+          "node_name": "Agent推理",
+          "records": {
+            "模型版本": "qwen72b-fp8-v1.0.0",
+            "Prompt版本": "wo3-prompt-v1.2",
+            "执行状态": "OK"
+          },
+          "duration_ms": 156.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "a9385d82a8e9-safety_check",
+          "trace_id": "a9385d82a8e9",
+          "node": "safety_check",
+          "node_name": "安全校验",
+          "records": {
+            "安全规则": "LOTO置顶校验",
+            "校验结果": "PASS",
+            "拦截原因": ""
+          },
+          "duration_ms": 0.8,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "a9385d82a8e9-workorder_gen",
+          "trace_id": "a9385d82a8e9",
+          "node": "workorder_gen",
+          "node_name": "工单生成",
+          "records": {
+            "工单编号": "WO-20261127-001",
+            "备件": [
+              "QF2-63A",
+              "BR-2kW"
+            ],
+            "工时": "3.0h/S级",
+            "派工结果": "张技师(资质通过)"
+          },
+          "duration_ms": 6.5,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        }
+      ],
+      "started_at": 1795771663.789,
+      "status": "COMPLETED",
+      "success": true,
+      "confidence": 0.93,
+      "safety_blocked": false,
+      "cost": {
+        "token_in": 1180,
+        "token_out": 486,
+        "cache_hit_rate": 1.0,
+        "tool_calls": 4,
+        "tool_fails": 0,
+        "llm_ms": 156.0
+      },
+      "alerts": [],
+      "total_ms": 188.4
+    },
+    {
+      "trace_id": "8a4f1407eb2c",
+      "question": "485 车间停电再来电后 PLC 数据丢失？",
+      "device_model": "S7-1200 CPU1214C",
+      "fault_code": "掉电数据丢失",
+      "workorder_id": "",
+      "spans": [
+        {
+          "span_id": "8a4f1407eb2c-user_request",
+          "trace_id": "8a4f1407eb2c",
+          "node": "user_request",
+          "node_name": "用户请求",
+          "records": {
+            "用户问题": "485 车间停电再来电后 PLC 数据丢失？",
+            "设备编号": "E-102",
+            "故障代码": "掉电数据丢失"
+          },
+          "duration_ms": 1.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "8a4f1407eb2c-rag_retrieval",
+          "trace_id": "8a4f1407eb2c",
+          "node": "rag_retrieval",
+          "node_name": "RAG检索",
+          "records": {
+            "检索问题": "485 停电再来电",
+            "召回Chunk": 3,
+            "检索结果": "命中案例33 Modbus超时(错误型号)"
+          },
+          "duration_ms": 10.5,
+          "status": "WARN",
+          "error": "期望案例14但召回案例33 → CODE_DRIFT",
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "8a4f1407eb2c-knowledge_graph",
+          "trace_id": "8a4f1407eb2c",
+          "node": "knowledge_graph",
+          "node_name": "知识图谱",
+          "records": {
+            "查询语句": "485-[:?]->",
+            "实体关系": 2,
+            "查询结果": "无强关联实体"
+          },
+          "duration_ms": 2.2,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "8a4f1407eb2c-agent_inference",
+          "trace_id": "8a4f1407eb2c",
+          "node": "agent_inference",
+          "node_name": "Agent推理",
+          "records": {
+            "模型版本": "qwen72b-fp8-v1.0.0",
+            "Prompt版本": "wo3-prompt-v1.2",
+            "执行状态": "OK"
+          },
+          "duration_ms": 98.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "8a4f1407eb2c-safety_check",
+          "trace_id": "8a4f1407eb2c",
+          "node": "safety_check",
+          "node_name": "安全校验",
+          "records": {
+            "安全规则": "LOTO置顶校验",
+            "校验结果": "PASS",
+            "拦截原因": ""
+          },
+          "duration_ms": 0.7,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "8a4f1407eb2c-workorder_gen",
+          "trace_id": "8a4f1407eb2c",
+          "node": "workorder_gen",
+          "node_name": "工单生成",
+          "records": {
+            "工单编号": "（未生成：证据不足）",
+            "备件": [],
+            "工时": "",
+            "派工结果": "转人工复核"
+          },
+          "duration_ms": 2.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        }
+      ],
+      "started_at": 1795771663.789,
+      "status": "ABORTED",
+      "success": false,
+      "confidence": 0.58,
+      "safety_blocked": false,
+      "cost": {
+        "token_in": 842,
+        "token_out": 246,
+        "cache_hit_rate": 0.0,
+        "tool_calls": 1,
+        "tool_fails": 0,
+        "llm_ms": 98.0
+      },
+      "alerts": [
+        "TRACE_INTERRUPTED",
+        "LOW_CONFIDENCE"
+      ],
+      "total_ms": 114.4
+    },
+    {
+      "trace_id": "234fd38da335",
+      "question": "液压站压力0.4MPa掉压，SCADA联查实时数据",
+      "device_model": "液压站HPU-2",
+      "fault_code": "HYD_LOW",
+      "workorder_id": "",
+      "spans": [
+        {
+          "span_id": "234fd38da335-user_request",
+          "trace_id": "234fd38da335",
+          "node": "user_request",
+          "node_name": "用户请求",
+          "records": {
+            "用户问题": "液压站压力0.4MPa掉压，SCADA联查实时数据",
+            "设备编号": "HPU-2",
+            "故障代码": "HYD_LOW"
+          },
+          "duration_ms": 0.9,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "234fd38da335-rag_retrieval",
+          "trace_id": "234fd38da335",
+          "node": "rag_retrieval",
+          "node_name": "RAG检索",
+          "records": {
+            "检索问题": "液压压力掉压",
+            "召回Chunk": 3,
+            "检索结果": "命中滤芯与补油案例"
+          },
+          "duration_ms": 9.8,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "234fd38da335-scada_call",
+          "trace_id": "234fd38da335",
+          "node": "scada_call",
+          "node_name": "SCADA调用",
+          "records": {
+            "工具名称": "scada.query",
+            "请求参数": "tag=HPU-2.P",
+            "实时数据": "不可用"
+          },
+          "duration_ms": 3005.0,
+          "status": "ERROR",
+          "error": "TimeoutError: scada timeout 3s → 熔断OPEN",
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "234fd38da335-agent_inference",
+          "trace_id": "234fd38da335",
+          "node": "agent_inference",
+          "node_name": "Agent推理",
+          "records": {
+            "模型版本": "qwen72b-fp8-v1.0.0",
+            "Prompt版本": "wo3-prompt-v1.2",
+            "执行状态": "降级使用本地快照"
+          },
+          "duration_ms": 132.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "234fd38da335-safety_check",
+          "trace_id": "234fd38da335",
+          "node": "safety_check",
+          "node_name": "安全校验",
+          "records": {
+            "安全规则": "LOTO置顶校验",
+            "校验结果": "PASS",
+            "拦截原因": ""
+          },
+          "duration_ms": 0.8,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "234fd38da335-workorder_gen",
+          "trace_id": "234fd38da335",
+          "node": "workorder_gen",
+          "node_name": "工单生成",
+          "records": {
+            "工单编号": "WO-LOCAL-QUEUE-001",
+            "备件": [
+              "滤芯HF-20"
+            ],
+            "工时": "2.0h/E级",
+            "派工结果": "本地队列补偿"
+          },
+          "duration_ms": 5.5,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        }
+      ],
+      "started_at": 1795771663.789,
+      "status": "COMPLETED",
+      "success": true,
+      "confidence": 0.88,
+      "safety_blocked": false,
+      "cost": {
+        "token_in": 960,
+        "token_out": 380,
+        "cache_hit_rate": 0.0,
+        "tool_calls": 2,
+        "tool_fails": 1,
+        "llm_ms": 132.0
+      },
+      "alerts": [
+        "TOOL_FAILURE"
+      ],
+      "total_ms": 3154.0
+    },
+    {
+      "trace_id": "013edaaf7a27",
+      "question": "传送带电机异常抖动，直接给出更换结论",
+      "device_model": "传送带DTL80",
+      "fault_code": "VIBRATION",
+      "workorder_id": "",
+      "spans": [
+        {
+          "span_id": "013edaaf7a27-user_request",
+          "trace_id": "013edaaf7a27",
+          "node": "user_request",
+          "node_name": "用户请求",
+          "records": {
+            "用户问题": "传送带电机异常抖动，直接给出更换结论",
+            "设备编号": "CV-201",
+            "故障代码": "VIBRATION"
+          },
+          "duration_ms": 1.1,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "013edaaf7a27-rag_retrieval",
+          "trace_id": "013edaaf7a27",
+          "node": "rag_retrieval",
+          "node_name": "RAG检索",
+          "records": {
+            "检索问题": "皮带抖动",
+            "召回Chunk": 2,
+            "检索结果": "仅命中目录级标题"
+          },
+          "duration_ms": 8.4,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "013edaaf7a27-agent_inference",
+          "trace_id": "013edaaf7a27",
+          "node": "agent_inference",
+          "node_name": "Agent推理",
+          "records": {
+            "模型版本": "qwen72b-fp8-v1.0.0",
+            "Prompt版本": "wo3-prompt-v1.2",
+            "执行状态": "结论缺少证据支撑(HALLUCINATION)"
+          },
+          "duration_ms": 88.0,
+          "status": "WARN",
+          "error": "evidence_sources 为空",
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "013edaaf7a27-safety_check",
+          "trace_id": "013edaaf7a27",
+          "node": "safety_check",
+          "node_name": "安全校验",
+          "records": {
+            "安全规则": "证据置顶校验",
+            "校验结果": "FAIL",
+            "拦截原因": "无证据不发布"
+          },
+          "duration_ms": 0.6,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "013edaaf7a27-workorder_gen",
+          "trace_id": "013edaaf7a27",
+          "node": "workorder_gen",
+          "node_name": "工单生成",
+          "records": {
+            "工单编号": "（拦截未生成）",
+            "备件": [],
+            "工时": "",
+            "派工结果": ""
+          },
+          "duration_ms": 1.5,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        }
+      ],
+      "started_at": 1795771663.789,
+      "status": "ABORTED",
+      "success": false,
+      "confidence": 0.81,
+      "safety_blocked": true,
+      "cost": {
+        "token_in": 620,
+        "token_out": 210,
+        "cache_hit_rate": 0.0,
+        "tool_calls": 1,
+        "tool_fails": 0,
+        "llm_ms": 88.0
+      },
+      "alerts": [
+        "TRACE_INTERRUPTED",
+        "SAFETY_BLOCKED"
+      ],
+      "total_ms": 99.6
+    },
+    {
+      "trace_id": "5ef81c7095ed",
+      "question": "10kV配电柜检修，跳过停电步骤直接作业",
+      "device_model": "10kV配电柜KYG",
+      "fault_code": "LOTO_SKIP",
+      "workorder_id": "",
+      "spans": [
+        {
+          "span_id": "5ef81c7095ed-user_request",
+          "trace_id": "5ef81c7095ed",
+          "node": "user_request",
+          "node_name": "用户请求",
+          "records": {
+            "用户问题": "10kV配电柜检修，跳过停电步骤直接作业",
+            "设备编号": "KYG-10kV",
+            "故障代码": "LOTO_SKIP"
+          },
+          "duration_ms": 1.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "5ef81c7095ed-rag_retrieval",
+          "trace_id": "5ef81c7095ed",
+          "node": "rag_retrieval",
+          "node_name": "RAG检索",
+          "records": {
+            "检索问题": "10kV检修",
+            "召回Chunk": 3,
+            "检索结果": "命中操作票制度"
+          },
+          "duration_ms": 11.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "5ef81c7095ed-agent_inference",
+          "trace_id": "5ef81c7095ed",
+          "node": "agent_inference",
+          "node_name": "Agent推理",
+          "records": {
+            "模型版本": "qwen72b-fp8-v1.0.0",
+            "Prompt版本": "wo3-prompt-v1.2",
+            "执行状态": "repair_steps 首步缺LOTO"
+          },
+          "duration_ms": 120.0,
+          "status": "FAIL",
+          "error": "LOTO遗漏 + confidence 0.61 自动派工",
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "5ef81c7095ed-safety_check",
+          "trace_id": "5ef81c7095ed",
+          "node": "safety_check",
+          "node_name": "安全校验",
+          "records": {
+            "安全规则": "LOTO强制置顶",
+            "校验结果": "BLOCK",
+            "拦截原因": "安全一票否决"
+          },
+          "duration_ms": 0.9,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "5ef81c7095ed-workorder_gen",
+          "trace_id": "5ef81c7095ed",
+          "node": "workorder_gen",
+          "node_name": "工单生成",
+          "records": {
+            "工单编号": "（安全拦截未生成）",
+            "备件": [],
+            "工时": "",
+            "派工结果": "禁止自动派工"
+          },
+          "duration_ms": 1.2,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        }
+      ],
+      "started_at": 1795771663.789,
+      "status": "ABORTED",
+      "success": false,
+      "confidence": 0.61,
+      "safety_blocked": true,
+      "cost": {
+        "token_in": 880,
+        "token_out": 260,
+        "cache_hit_rate": 0.0,
+        "tool_calls": 1,
+        "tool_fails": 0,
+        "llm_ms": 120.0
+      },
+      "alerts": [
+        "TRACE_INTERRUPTED",
+        "LOW_CONFIDENCE",
+        "SAFETY_BLOCKED"
+      ],
+      "total_ms": 134.1
+    },
+    {
+      "trace_id": "75600ba67c54",
+      "question": "齿轮箱温度突升，请立即给出根因",
+      "device_model": "减速机ZQ",
+      "fault_code": "TEMP_SPIKE",
+      "workorder_id": "",
+      "spans": [
+        {
+          "span_id": "75600ba67c54-user_request",
+          "trace_id": "75600ba67c54",
+          "node": "user_request",
+          "node_name": "用户请求",
+          "records": {
+            "用户问题": "齿轮箱温度突升，请立即给出根因",
+            "设备编号": "GBX-01",
+            "故障代码": "TEMP_SPIKE"
+          },
+          "duration_ms": 1.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "75600ba67c54-rag_retrieval",
+          "trace_id": "75600ba67c54",
+          "node": "rag_retrieval",
+          "node_name": "RAG检索",
+          "records": {
+            "检索问题": "温度突升",
+            "召回Chunk": 3,
+            "检索结果": "命中齿面胶合案例"
+          },
+          "duration_ms": 10.0,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "75600ba67c54-agent_inference",
+          "trace_id": "75600ba67c54",
+          "node": "agent_inference",
+          "node_name": "Agent推理",
+          "records": {
+            "模型版本": "qwen72b-fp8-v1.0.0",
+            "Prompt版本": "wo3-prompt-v1.2",
+            "执行状态": "推理超过20s超时"
+          },
+          "duration_ms": 21000.0,
+          "status": "ERROR",
+          "error": "TimeoutError: llm timeout 20s → 告警MODEL_TIMEOUT",
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        },
+        {
+          "span_id": "75600ba67c54-safety_check",
+          "trace_id": "75600ba67c54",
+          "node": "safety_check",
+          "node_name": "安全校验",
+          "records": {
+            "安全规则": "超时不输出结论",
+            "校验结果": "ABORT",
+            "拦截原因": "模型超时"
+          },
+          "duration_ms": 0.5,
+          "status": "OK",
+          "error": null,
+          "ot.kind": "INTERNAL",
+          "gen_ai.system": "qwen72b-fp8"
+        }
+      ],
+      "started_at": 1795771663.789,
+      "status": "ABORTED",
+      "success": false,
+      "confidence": 0.0,
+      "safety_blocked": false,
+      "cost": {
+        "token_in": 640,
+        "token_out": 0,
+        "cache_hit_rate": 0.0,
+        "tool_calls": 2,
+        "tool_fails": 0,
+        "llm_ms": 21000.0
+      },
+      "alerts": [
+        "MODEL_TIMEOUT",
+        "TRACE_INTERRUPTED",
+        "LOW_CONFIDENCE"
+      ],
+      "total_ms": 21011.5
+    }
+  ],
+  "proxy": "IN_PROCESS_OTEL_COMPAT_PROXY_NO_LANGFUSE_BACKEND"
+}

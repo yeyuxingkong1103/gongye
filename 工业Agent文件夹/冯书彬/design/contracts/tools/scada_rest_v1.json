@@ -1,0 +1,57 @@
+{
+  "schema": "industrial.scada_rest_contract/v1",
+  "version": "v1.0",
+  "generated": "2026-11-30 (P0 工程化合规补齐：把既有契约归置到 contracts/tools/)",
+  "source": "design/scada_api_contracts.json（工单01 源码级核对产物；依据 Scada-LTS-develop/src + doc/RESTAPI/ScadaLTS_API_OAS3.yaml）",
+  "proxy": "MOCK_SCADA_SNAPSHOT_NOT_REALTIME_FROM_LTS — 本机无生产 Scada-LTS 实例，在线探查结果见 test/scada_probe_live_result.json（4 PASS / 2 可达不可验 / 0 FAIL）",
+  "corrections_vs_ticket_assumption": [
+    "工单假设的 POST /api/login 实际为页面登录 (/login.htm + JSESSIONID)，REST 登录态由 Common.getUser 判定",
+    "告警检索 /api/events/search 为 POST，不是 GET",
+    "源码无独立 quality 字段；由 enabled/ts/value 推导 GOOD/STALE/INVALID/UNAVAILABLE",
+    "MySQL 宿主机端口改 3307 避开 3306 占用；镜像切国内源"
+  ],
+  "base_url": "http://localhost:8080/Scada-LTS/api",
+  "auth": {
+    "mode": "HTTP Basic Auth + Session Cookie",
+    "login_endpoint": "GET /api/auth/{username}/{password}",
+    "status_endpoint": "GET /api/auth/isLogged/{username}",
+    "logout_endpoint": "GET /api/auth/logout/{username}"
+  },
+  "endpoints": [
+    {
+      "id": "POINT_VALUE",
+      "tool": "scada_get_point",
+      "method": "GET",
+      "path": "/api/point_value/getValue/{xid}",
+      "purpose": "实时测点快照（三相电流/母线电压/输出频率/IGBT 温度）",
+      "request_schema": {"type": "object", "required": ["xid"], "properties": {"xid": {"type": "string"}}},
+      "response_schema": {
+        "type": "object",
+        "required": ["xid", "value", "ts", "enabled"],
+        "properties": {
+          "xid": {"type": "string"},
+          "value": {"type": ["string", "number", "null"]},
+          "ts": {"type": "integer", "description": "毫秒时间戳"},
+          "enabled": {"type": "boolean"}
+        }
+      },
+      "quality_flag_policy": "源码无独立 quality 字段；由 enabled/ts/value 推导"
+    },
+    {
+      "id": "EVENT_SEARCH",
+      "tool": "scada_search_events",
+      "method": "POST",
+      "path": "/api/events/search",
+      "purpose": "活跃告警检索（如 ERR04 Hardware Overcurrent）",
+      "request_schema": {
+        "type": "object",
+        "properties": {
+          "startDate": {"type": "string"},
+          "endDate": {"type": "string"},
+          "alarmLevel": {"type": "integer"}
+        }
+      },
+      "response_schema": {"type": "array", "items": {"type": "object"}}
+    }
+  ]
+}

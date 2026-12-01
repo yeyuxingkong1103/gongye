@@ -1,0 +1,55 @@
+# 工单05：自动化质量门禁 CI 流水线（质量门禁结果控制 PR 合并与 Tag 发布）
+# 触发：知识库、模型或 Prompt 变更后自动执行回归评测（push + workflow_dispatch）
+# 诚实声明：本仓库为本地演示环境，此工作流为可移植定义，
+#   本地执行入口为 deploy/wo5_eval.sh（幂等、带日志）。
+name: quality-gate
+
+on:
+  push:
+    paths:
+      - "coding/**"          # 模型/检索/Agent 逻辑变更
+      - "design/工业黑话与规范术语映射词典.json"  # Prompt/词典变更
+      - "test/data/wo3_ke_chunks.json"           # 知识库变更
+  workflow_dispatch: {}
+
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unified eval gate (RAG + Agent + Safety)
+        run: |
+          cd coding
+          python eval_gate.py --dataset ../test/data/wo5_golden_test_set.jsonl --mode full
+
+      - name: Read gate verdict
+        id: gate
+        run: |
+          VERDICT=$(python -c "import json;print(json.load(open('test/data/wo5_gate_result.json',encoding='utf-8'))['verdict']['verdict'])")
+          echo "verdict=$VERDICT" >> $GITHUB_OUTPUT
+          STATE=$(python -c "import json;print(json.load(open('test/data/wo5_ci_status.json',encoding='utf-8'))['state'])")
+          echo "state=$STATE" >> $GITHUB_OUTPUT
+
+      - name: Enforce merge/tag policy (安全一票否决 / 回归2pp阻断)
+        run: |
+          STATE="${{ steps.gate.outputs.state }}"
+          echo "CI state = $STATE"
+          if [ "$STATE" != "success" ]; then
+            echo "::error::质量门禁未通过：禁止合并 PR 或发布 Tag"
+            exit 1
+          fi
+
+      - name: Upload eval reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: wo5-eval-reports
+          path: |
+            test/data/wo5_gate_result.json
+            test/data/wo5_ci_status.json
+            design/工单05-质量门禁评测报告.md

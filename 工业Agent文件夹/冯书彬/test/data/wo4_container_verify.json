@@ -1,0 +1,115 @@
+{
+  "services": [
+    "nginx",
+    "api",
+    "agent",
+    "retrieval",
+    "vllm-center",
+    "vllm-edge",
+    "mysql",
+    "milvus",
+    "neo4j",
+    "redis",
+    "prometheus"
+  ],
+  "networks": [
+    "frontend",
+    "service",
+    "data"
+  ],
+  "volumes": [
+    "mysql_data",
+    "milvus_data",
+    "neo4j_data",
+    "redis_data",
+    "model_cache",
+    "kb_assets",
+    "backup"
+  ],
+  "checks": [
+    {
+      "item": "服务完整性",
+      "pass": true,
+      "detail": "11/11"
+    },
+    {
+      "item": "三区网络",
+      "pass": true,
+      "detail": "frontend,service,data"
+    },
+    {
+      "item": "持久化卷",
+      "pass": true,
+      "detail": "7 个"
+    },
+    {
+      "item": "镜像绑定Commit",
+      "pass": true,
+      "detail": "无 latest Tag"
+    },
+    {
+      "item": "内部网络隔离",
+      "pass": true,
+      "detail": "三网段"
+    },
+    {
+      "item": "密钥外部注入",
+      "pass": true,
+      "detail": ".env + Vault 占位"
+    },
+    {
+      "item": "健康检查覆盖",
+      "pass": true,
+      "detail": "7 处"
+    },
+    {
+      "item": "自动重启策略",
+      "pass": true,
+      "detail": "容器异常自愈"
+    },
+    {
+      "item": "Dockerfile齐备",
+      "pass": true,
+      "detail": "4 份"
+    },
+    {
+      "item": "脚本 wo4_install.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    },
+    {
+      "item": "脚本 wo4_start.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    },
+    {
+      "item": "脚本 wo4_stop.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    },
+    {
+      "item": "脚本 wo4_restart.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    },
+    {
+      "item": "脚本 wo4_healthcheck.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    },
+    {
+      "item": "脚本 wo4_backup.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    },
+    {
+      "item": "脚本 wo4_restore.sh",
+      "pass": true,
+      "detail": "幂等+日志"
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "offline_note": "静态清单一致性验证；真实 Docker 拉取/启动需在客户内网执行",
+  "proxy": "COMPOSE_MANIFEST_GENERATED_NOT_EXECUTED_ON_REAL_HOST"
+}

@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{font-family:"Microsoft YaHei",sans-serif;margin:28px;color:#1f2937}h1{color:#2f5597;border-bottom:3px solid #4472c4;padding-bottom:8px}h2{color:#4472c4;font-size:18px}table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}th,td{border:1px solid #cbd5e1;padding:7px 9px;vertical-align:top}th{background:#4472c4;color:#fff}.pass{color:#16803c;font-weight:bold}.kpi{display:inline-block;background:#d9e2f3;padding:12px 18px;margin:6px;border-radius:6px;font-size:16px}.warn{background:#fff3cd;padding:10px}</style></head><body><h1>工单03-2/3 核心指标</h1>
+<div class="kpi">Top-3 77% → 96.0%</div>
+<div class="kpi">Token ↓16.2%</div><div class="kpi">置信度 0.93</div>
+<div class="kpi">注入成功率 0%</div>
+<h2>03-4 工单闭环</h2><table><tr><th>验收项</th><th>结果</th></tr>
+<tr><td>幂等建单</td><td class="pass">{'first_created': True, 'duplicate_rejected': True}</td></tr>
+<tr><td>资质硬过滤</td><td>排除 ['无证技师']</td></tr>
+<tr><td>审批门</td><td class="pass">越权拦截 True，主管审批 True</td></tr>
+<tr><td>状态机</td><td>已关闭（6 次流转）</td></tr>
+<tr><td>MCP 工具</td><td>5 个定义，写操作拦截 True</td></tr></table></body></html>

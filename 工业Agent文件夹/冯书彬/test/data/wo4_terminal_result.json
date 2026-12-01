@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "feature": "PC端完整诊断与工单管理",
+      "pass": true,
+      "evidence": "PC端,诊断结果,工单状态追踪"
+    },
+    {
+      "feature": "PAD端车间检修适配",
+      "pass": true,
+      "evidence": "PAD端,botnav,pad .side"
+    },
+    {
+      "feature": "手机端快速提报",
+      "pass": true,
+      "evidence": "手机端,phone .grid,快速故障提报"
+    },
+    {
+      "feature": "语音输入故障描述",
+      "pass": true,
+      "evidence": "语音输入,voice()"
+    },
+    {
+      "feature": "拍照上传现场照片",
+      "pass": true,
+      "evidence": "拍照上传,photo()"
+    },
+    {
+      "feature": "二维码/设备编号识别",
+      "pass": true,
+      "evidence": "二维码识别,qr()"
+    },
+    {
+      "feature": "维修工单查看与状态追踪",
+      "pass": true,
+      "evidence": "timeline,WO-20261127-001"
+    },
+    {
+      "feature": "备件查询",
+      "pass": true,
+      "evidence": "备件查询,QF2-63A"
+    },
+    {
+      "feature": "维修步骤与安全警告",
+      "pass": true,
+      "evidence": "维修步骤,LOTO,禁止合闸"
+    },
+    {
+      "feature": "维修结果回填",
+      "pass": true,
+      "evidence": "维修结果回填,feedback()"
+    },
+    {
+      "feature": "专家远程审核",
+      "pass": true,
+      "evidence": "专家远程审核,approve()"
+    },
+    {
+      "feature": "设备/基地/人员权限隔离",
+      "pass": true,
+      "evidence": "角色,role('专家'),华东基地"
+    },
+    {
+      "feature": "弱网交互优化",
+      "pass": true,
+      "evidence": "弱网模式,toggleNet()"
+    },
+    {
+      "feature": "离线缓存与数据恢复",
+      "pass": true,
+      "evidence": "离线缓存,本地工单缓存"
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "screenshots": [
+    {
+      "file": "28-工单04-PC端诊断.png",
+      "exists": true
+    },
+    {
+      "file": "29-工单04-PAD端巡检.png",
+      "exists": true
+    },
+    {
+      "file": "30-工单04-手机端提报.png",
+      "exists": true
+    }
+  ],
+  "screenshot_count": 3,
+  "delivery_note": "本地可交互 HTML 三端原型；真实应用商店上线需在客户环境打包",
+  "proxy": "LOCAL_INTERACTIVE_HTML_PROXY_FOR_PC_PAD_MOBILE_APPS"
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "b6.screenshots/v1",
+  "shots": [
+    {
+      "file": "80-B6-验证证据总览.png",
+      "bytes": 78501,
+      "desc": "验证证据总览"
+    },
+    {
+      "file": "81-B6-日志脱敏前后对照.png",
+      "bytes": 78104,
+      "desc": "日志脱敏前后对照"
+    },
+    {
+      "file": "82-B6-结构化安全审计.png",
+      "bytes": 73145,
+      "desc": "结构化安全审计"
+    },
+    {
+      "file": "83-B6-密钥注入与平台边界.png",
+      "bytes": 73674,
+      "desc": "密钥注入与平台边界"
+    },
+    {
+      "file": "84-B6-应用登录页功能未受影响.png",
+      "bytes": 288663,
+      "desc": "应用登录页功能未受影响"
+    }
+  ],
+  "checks": {
+    "b6-overview_rendered": true,
+    "b6-redaction_rendered": true,
+    "b6-audit_rendered": true,
+    "b6-boundary_rendered": true,
+    "app_login_rendered": true,
+    "app_config_injected": {
+      "profile": "platform",
+      "share_param": "sharecode",
+      "session_header": "X-Session-Token",
+      "token_scheme": "raw",
+      "auth_hint": "分享链接鉴权未通过（HTTP {status}），请用完整的分享链接重新打开页面"
+    }
+  },
+  "errors": [],
+  "all_passed": true
+}

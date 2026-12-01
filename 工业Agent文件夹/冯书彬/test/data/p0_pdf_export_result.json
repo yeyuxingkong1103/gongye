@@ -1,0 +1,32 @@
+{
+  "schema": "p0.pdf_export/v1",
+  "engine": "EDGE_HEADLESS_PRINT_TO_PDF",
+  "note": "真实导出，非占位；源为同名 Markdown；页数取不到时为 null，不伪造",
+  "jobs": [
+    {
+      "source_md": "母胎产品业务解构与ROI核算报告.md",
+      "target_pdf": "母胎产品业务解构与ROI核算报告.pdf",
+      "title": "工单01｜母胎产品业务解构与 ROI 核算报告",
+      "bytes": 409348,
+      "pages": 4,
+      "status": "OK"
+    },
+    {
+      "source_md": "业务流程与Agent架构技术规格书.md",
+      "target_pdf": "业务流程与Agent架构技术规格书.pdf",
+      "title": "工单01｜系统业务流程图与 Agent 架构技术规格书（PRD）",
+      "bytes": 423913,
+      "pages": 8,
+      "status": "OK"
+    },
+    {
+      "source_md": "WO-002-现场排雷与通用RAG缺陷剖析报告.md",
+      "target_pdf": "WO-002-REPORT.pdf",
+      "title": "工单02｜现场排雷与通用 RAG 缺陷剖析报告（WO-002-REPORT）",
+      "bytes": 385407,
+      "pages": 3,
+      "status": "OK"
+    }
+  ],
+  "all_ok": true
+}

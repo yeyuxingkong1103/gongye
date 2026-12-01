@@ -1,0 +1,168 @@
+{
+  "layers": {
+    "mysql_ledger": "JSON_PROXY: workorder_id/device/status/hours",
+    "redis_queue": "JSON_PROXY: dispatch queue + status cache",
+    "mongo_document": "JSON_PROXY: full order + execution log"
+  },
+  "orders": {
+    "WO-20261127--03-57902D": {
+      "workorder_id": "WO-20261127--03-57902D",
+      "device_id": "EQ-PORT-CRANE-03",
+      "base": "华东",
+      "fault_type": "主起升变频器过流故障",
+      "fault_code": "ERR04",
+      "status": "已关闭",
+      "confidence_score": 0.93,
+      "evidence_sources": [
+        {
+          "source": "故障库/50个故障案例库.md",
+          "type": "KNOWLEDGE",
+          "text": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI "
+        },
+        {
+          "source": "故障库/50个故障案例库.md",
+          "type": "KNOWLEDGE",
+          "text": "### 案例 04｜电机轴承温度过高\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）"
+        },
+        {
+          "source": "故障库/50个故障案例库.md",
+          "type": "KNOWLEDGE",
+          "text": "\n| 日期 | 案例编号 | 维护内容（新增/修订/补充记录） | 修订人 | 审核 |\n|---|---|---|---|---|\n| 2025-08-02（示例） | 案例 04 | 补充记录：3# 输送线电机轴承高温，确认为补脂过量+"
+        },
+        {
+          "source": "故障库/50个故障案例库.md",
+          "type": "GRAPH",
+          "text": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+        },
+        {
+          "source": "故障库/50个故障案例库.md",
+          "type": "GRAPH",
+          "text": "电机动力电缆被防护罩铁皮割破，对地短路。"
+        },
+        {
+          "source": "故障库/50个故障案例库.md",
+          "type": "GRAPH",
+          "text": "电缆穿金属件处一律加护口；日检目视电缆外观。"
+        },
+        {
+          "source": "DP_INVERTER_01_DC_VOLT",
+          "type": "SCADA",
+          "data_status": "MOCK",
+          "value": 540.0,
+          "evidence_level": "NORMAL"
+        },
+        {
+          "source": "DP_INVERTER_01_TEMP",
+          "type": "SCADA",
+          "data_status": "MOCK",
+          "value": 88.0,
+          "evidence_level": "NORMAL"
+        },
+        {
+          "source": "DP_MOTOR_01_CURRENT_U",
+          "type": "SCADA",
+          "data_status": "MOCK",
+          "value": 42.5,
+          "evidence_level": "NORMAL"
+        },
+        {
+          "source": "DP_MOTOR_01_CURRENT_V",
+          "type": "SCADA",
+          "data_status": "MOCK",
+          "value": 41.8,
+          "evidence_level": "NORMAL"
+        },
+        {
+          "source": "DP_MOTOR_01_CURRENT_W",
+          "type": "SCADA",
+          "data_status": "MOCK",
+          "value": 0.0,
+          "evidence_level": "NORMAL"
+        },
+        {
+          "source": "DP_INVERTER_01_FREQ",
+          "type": "SCADA",
+          "data_status": "MOCK",
+          "value": null,
+          "evidence_level": "DEGRADED"
+        }
+      ],
+      "repair_steps": [
+        {
+          "step_order": 1,
+          "is_safety_warning": true,
+          "action": "按适用电气安全规程完成停电→验电→放电→挂接地线→挂牌上锁"
+        },
+        {
+          "step_order": 2,
+          "is_safety_warning": false,
+          "action": "测量直流母线电压与IGBT驱动波形，确认过流根因"
+        },
+        {
+          "step_order": 3,
+          "is_safety_warning": false,
+          "action": "更换确认损坏的IGBT模块并复测绝缘"
+        }
+      ],
+      "required_spares": [
+        {
+          "part_no": "SP-INV-IGBT-03",
+          "quantity": 1,
+          "stock_status": "PENDING_CHECK"
+        }
+      ],
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "safety_check": {
+        "passed": true,
+        "missing": [],
+        "reason": "OK"
+      },
+      "created_at": 1795764669.9808183
+    }
+  },
+  "state_log": [
+    {
+      "workorder_id": "WO-20261127--03-57902D",
+      "from": null,
+      "to": "待创建",
+      "operator": "AGENT",
+      "ts": 1795764669.9809194
+    },
+    {
+      "workorder_id": "WO-20261127--03-57902D",
+      "from": "待创建",
+      "to": "待审批",
+      "operator": "AGENT",
+      "ts": 1795764670.0908961
+    },
+    {
+      "workorder_id": "WO-20261127--03-57902D",
+      "from": "待审批",
+      "to": "已派工",
+      "operator": "维修主管",
+      "ts": 1795764670.095618
+    },
+    {
+      "workorder_id": "WO-20261127--03-57902D",
+      "from": "已派工",
+      "to": "维修中",
+      "operator": "张工",
+      "ts": 1795764670.0993862
+    },
+    {
+      "workorder_id": "WO-20261127--03-57902D",
+      "from": "维修中",
+      "to": "待审核",
+      "operator": "张工",
+      "ts": 1795764670.104007
+    },
+    {
+      "workorder_id": "WO-20261127--03-57902D",
+      "from": "待审核",
+      "to": "已关闭",
+      "operator": "专家",
+      "ts": 1795764670.1097295
+    }
+  ]
+}

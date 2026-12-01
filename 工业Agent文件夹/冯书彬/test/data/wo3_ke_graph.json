@@ -1,0 +1,1100 @@
+{
+  "schema": "wo3.knowledge_graph/v1",
+  "graph_proxy": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J_MERGE_CYPHER",
+  "fact_count": 131,
+  "entity_count": 183,
+  "dedup_removed": 0,
+  "err04_path": [
+    {
+      "head": "ERR04",
+      "relation": "SCENARIO_MAP_TO",
+      "tail": "案例14/案例21（变频器过流）",
+      "source_document": "design/工业黑话与规范术语映射词典.json",
+      "source_section": "汇川变频器跳红灯报04",
+      "evidence": "黑话词典映射，非案例库原文，属场景别名"
+    },
+    {
+      "head": "14",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 14｜PLC 掉电后数据丢失",
+      "evidence": "案例 14｜PLC 掉电后数据丢失｜14→HAS_ROOT_CAUSE→CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）"
+    },
+    {
+      "head": "21",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "电机动力电缆被防护罩铁皮割破，对地短路。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 21｜伺服使能即报过流",
+      "evidence": "案例 21｜伺服使能即报过流｜21→HAS_ROOT_CAUSE→电机动力电缆被防护罩铁皮割破，对地短路。"
+    },
+    {
+      "head": "21",
+      "relation": "PREVENT_BY",
+      "tail": "电缆穿金属件处一律加护口；日检目视电缆外观。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 21｜伺服使能即报过流",
+      "evidence": "案例 21｜伺服使能即报过流｜21→PREVENT_BY→电缆穿金属件处一律加护口；日检目视电缆外观。"
+    },
+    {
+      "head": "电机动力电缆被防护罩铁皮割破，对地短路。",
+      "relation": "REPAIR_BY",
+      "tail": "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 21｜伺服使能即报过流",
+      "evidence": "案例 21｜伺服使能即报过流｜电机动力电缆被防护罩铁皮割破，对地短路。→REPAIR_BY→更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。"
+    }
+  ],
+  "cypher_count": 131,
+  "facts": [
+    {
+      "head": "01",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "接线盒密封失效进水受潮，绕组相间短路。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 01｜电机启动即跳闸",
+      "evidence": "案例 01｜电机启动即跳闸｜01→HAS_ROOT_CAUSE→接线盒密封失效进水受潮，绕组相间短路。"
+    },
+    {
+      "head": "接线盒密封失效进水受潮，绕组相间短路。",
+      "relation": "REPAIR_BY",
+      "tail": "拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 01｜电机启动即跳闸",
+      "evidence": "案例 01｜电机启动即跳闸｜接线盒密封失效进水受潮，绕组相间短路。→REPAIR_BY→拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；"
+    },
+    {
+      "head": "01",
+      "relation": "PREVENT_BY",
+      "tail": "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 01｜电机启动即跳闸",
+      "evidence": "案例 01｜电机启动即跳闸｜01→PREVENT_BY→接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+    },
+    {
+      "head": "02",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 02｜电机缺相运行",
+      "evidence": "案例 02｜电机缺相运行｜02→HAS_ROOT_CAUSE→接触器一相触点烧蚀氧化，接触电阻过大近乎断路。"
+    },
+    {
+      "head": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+      "relation": "REPAIR_BY",
+      "tail": "更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 02｜电机缺相运行",
+      "evidence": "案例 02｜电机缺相运行｜接触器一相触点烧蚀氧化，接触电阻过大近乎断路。→REPAIR_BY→更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校"
+    },
+    {
+      "head": "02",
+      "relation": "PREVENT_BY",
+      "tail": "接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 02｜电机缺相运行",
+      "evidence": "案例 02｜电机缺相运行｜02→PREVENT_BY→接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器"
+    },
+    {
+      "head": "03",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "电源电压本身不平衡，叠加端子松动发热氧化。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 03｜三相电流不平衡",
+      "evidence": "案例 03｜三相电流不平衡｜03→HAS_ROOT_CAUSE→电源电压本身不平衡，叠加端子松动发热氧化。"
+    },
+    {
+      "head": "电源电压本身不平衡，叠加端子松动发热氧化。",
+      "relation": "REPAIR_BY",
+      "tail": "紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电部门/检查变压器分接头。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 03｜三相电流不平衡",
+      "evidence": "案例 03｜三相电流不平衡｜电源电压本身不平衡，叠加端子松动发热氧化。→REPAIR_BY→紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电"
+    },
+    {
+      "head": "03",
+      "relation": "PREVENT_BY",
+      "tail": "端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 03｜三相电流不平衡",
+      "evidence": "案例 03｜三相电流不平衡｜03→PREVENT_BY→端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。"
+    },
+    {
+      "head": "04",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 04｜电机轴承温度过高",
+      "evidence": "案例 04｜电机轴承温度过高｜04→HAS_ROOT_CAUSE→补脂过量（超过轴承腔 2/3）+ 联轴器不对中。"
+    },
+    {
+      "head": "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。",
+      "relation": "REPAIR_BY",
+      "tail": "清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 04｜电机轴承温度过高",
+      "evidence": "案例 04｜电机轴承温度过高｜补脂过量（超过轴承腔 2/3）+ 联轴器不对中。→REPAIR_BY→清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》"
+    },
+    {
+      "head": "04",
+      "relation": "PREVENT_BY",
+      "tail": "按 2000h 定量补脂并做记录；年度保养做激光对中复校。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 04｜电机轴承温度过高",
+      "evidence": "案例 04｜电机轴承温度过高｜04→PREVENT_BY→按 2000h 定量补脂并做记录；年度保养做激光对中复校。"
+    },
+    {
+      "head": "05",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 05｜电机振动超标",
+      "evidence": "案例 05｜电机振动超标｜05→HAS_ROOT_CAUSE→地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。"
+    },
+    {
+      "head": "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。",
+      "relation": "REPAIR_BY",
+      "tail": "紧固地脚螺栓并重新调平垫实；更换轴承并做转子动平衡校验。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 05｜电机振动超标",
+      "evidence": "案例 05｜电机振动超标｜地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。→REPAIR_BY→紧固地脚螺栓并重新调平垫实；更换轴承并做转子动平衡校验。"
+    },
+    {
+      "head": "05",
+      "relation": "PREVENT_BY",
+      "tail": "振动纳入日检手感+月度数值测量，建立振动趋势台账。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 05｜电机振动超标",
+      "evidence": "案例 05｜电机振动超标｜05→PREVENT_BY→振动纳入日检手感+月度数值测量，建立振动趋势台账。"
+    },
+    {
+      "head": "06",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "车间湿热+电机停用一个月，绕组受潮凝露。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 06｜绕组绝缘电阻偏低",
+      "evidence": "案例 06｜绕组绝缘电阻偏低｜06→HAS_ROOT_CAUSE→车间湿热+电机停用一个月，绕组受潮凝露。"
+    },
+    {
+      "head": "车间湿热+电机停用一个月，绕组受潮凝露。",
+      "relation": "REPAIR_BY",
+      "tail": "热风（或碘钨灯，控温 ≤80℃）烘干至绝缘 ≥1MΩ 再投运；更换接线盒干燥剂。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 06｜绕组绝缘电阻偏低",
+      "evidence": "案例 06｜绕组绝缘电阻偏低｜车间湿热+电机停用一个月，绕组受潮凝露。→REPAIR_BY→热风（或碘钨灯，控温 ≤80℃）烘干至绝缘 ≥1MΩ 再投运"
+    },
+    {
+      "head": "06",
+      "relation": "PREVENT_BY",
+      "tail": "停用电机每周空载运行 30min 驱潮；雨季前专项摇测。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 06｜绕组绝缘电阻偏低",
+      "evidence": "案例 06｜绕组绝缘电阻偏低｜06→PREVENT_BY→停用电机每周空载运行 30min 驱潮；雨季前专项摇测。"
+    },
+    {
+      "head": "07",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 07｜星三角启动切换瞬间跳闸",
+      "evidence": "案例 07｜星三角启动切换瞬间跳闸｜07→HAS_ROOT_CAUSE→切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互"
+    },
+    {
+      "head": "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短",
+      "relation": "REPAIR_BY",
+      "tail": "重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 07｜星三角启动切换瞬间跳闸",
+      "evidence": "案例 07｜星三角启动切换瞬间跳闸｜切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短→REPAIR_BY→重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证"
+    },
+    {
+      "head": "07",
+      "relation": "PREVENT_BY",
+      "tail": "时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 07｜星三角启动切换瞬间跳闸",
+      "evidence": "案例 07｜星三角启动切换瞬间跳闸｜07→PREVENT_BY→时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。"
+    },
+    {
+      "head": "08",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+      "evidence": "案例 08｜变频电机轴承频繁损坏（电蚀）｜08→HAS_ROOT_CAUSE→变频器共模电压产生轴电流，放电电蚀轴承滚道。"
+    },
+    {
+      "head": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+      "relation": "REPAIR_BY",
+      "tail": "非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+      "evidence": "案例 08｜变频电机轴承频繁损坏（电蚀）｜变频器共模电压产生轴电流，放电电蚀轴承滚道。→REPAIR_BY→非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 "
+    },
+    {
+      "head": "08",
+      "relation": "PREVENT_BY",
+      "tail": "变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+      "evidence": "案例 08｜变频电机轴承频繁损坏（电蚀）｜08→PREVENT_BY→变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压"
+    },
+    {
+      "head": "09",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 09｜电机接线盒端子烧黑",
+      "evidence": "案例 09｜电机接线盒端子烧黑｜09→HAS_ROOT_CAUSE→冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。"
+    },
+    {
+      "head": "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。",
+      "relation": "REPAIR_BY",
+      "tail": "重新压接匹配规格线鼻子，接触面涂导电膏，力矩扳手按规定力矩紧固；碳化严重的电缆截断重做。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 09｜电机接线盒端子烧黑",
+      "evidence": "案例 09｜电机接线盒端子烧黑｜冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。→REPAIR_BY→重新压接匹配规格线鼻子，接触面涂导电膏，力矩扳手按规定力矩紧"
+    },
+    {
+      "head": "09",
+      "relation": "PREVENT_BY",
+      "tail": "端子红外测温纳入周检；检修后一律力矩紧固并做标记线。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 09｜电机接线盒端子烧黑",
+      "evidence": "案例 09｜电机接线盒端子烧黑｜09→PREVENT_BY→端子红外测温纳入周检；检修后一律力矩紧固并做标记线。"
+    },
+    {
+      "head": "10",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 10｜绕线式电机集电环冒火花",
+      "evidence": "案例 10｜绕线式电机集电环冒火花｜10→HAS_ROOT_CAUSE→碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环"
+    },
+    {
+      "head": "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。",
+      "relation": "REPAIR_BY",
+      "tail": "上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整各刷压力均匀。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 10｜绕线式电机集电环冒火花",
+      "evidence": "案例 10｜绕线式电机集电环冒火花｜碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。→REPAIR_BY→上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整"
+    },
+    {
+      "head": "10",
+      "relation": "PREVENT_BY",
+      "tail": "月检碳刷长度与压力；保持集电环与刷握清洁无油污。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 10｜绕线式电机集电环冒火花",
+      "evidence": "案例 10｜绕线式电机集电环冒火花｜10→PREVENT_BY→月检碳刷长度与压力；保持集电环与刷握清洁无油污。"
+    },
+    {
+      "head": "11",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 11｜CPU 报 SF/ERR 红灯停机",
+      "evidence": "案例 11｜CPU 报 SF/ERR 红灯停机｜11→HAS_ROOT_CAUSE→某 ET200 远程站 24V 电源失电，CPU 报总线访问"
+    },
+    {
+      "head": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+      "relation": "REPAIR_BY",
+      "tail": "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 11｜CPU 报 SF/ERR 红灯停机",
+      "evidence": "案例 11｜CPU 报 SF/ERR 红灯停机｜某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。→REPAIR_BY→恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程"
+    },
+    {
+      "head": "12",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 12｜PLC 数字量输出点不动作",
+      "evidence": "案例 12｜PLC 数字量输出点不动作｜12→HAS_ROOT_CAUSE→继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。"
+    },
+    {
+      "head": "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。",
+      "relation": "REPAIR_BY",
+      "tail": "更换输出模块（或备用通道改点并修改地址映射）；高动作频率回路改\"晶体管输出+中间继电器\"隔离。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 12｜PLC 数字量输出点不动作",
+      "evidence": "案例 12｜PLC 数字量输出点不动作｜继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。→REPAIR_BY→更换输出模块（或备用通道改点并修改地址映射）；高动作频率回路"
+    },
+    {
+      "head": "13",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "拖链内电缆长期弯折疲劳断芯。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 13｜PLC 数字量输入信号丢失",
+      "evidence": "案例 13｜PLC 数字量输入信号丢失｜13→HAS_ROOT_CAUSE→拖链内电缆长期弯折疲劳断芯。"
+    },
+    {
+      "head": "拖链内电缆长期弯折疲劳断芯。",
+      "relation": "REPAIR_BY",
+      "tail": "更换高柔性拖链电缆并重新穿管固定；预留备用芯。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 13｜PLC 数字量输入信号丢失",
+      "evidence": "案例 13｜PLC 数字量输入信号丢失｜拖链内电缆长期弯折疲劳断芯。→REPAIR_BY→更换高柔性拖链电缆并重新穿管固定；预留备用芯。"
+    },
+    {
+      "head": "14",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 14｜PLC 掉电后数据丢失",
+      "evidence": "案例 14｜PLC 掉电后数据丢失｜14→HAS_ROOT_CAUSE→CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）"
+    },
+    {
+      "head": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持",
+      "relation": "REPAIR_BY",
+      "tail": "在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 14｜PLC 掉电后数据丢失",
+      "evidence": "案例 14｜PLC 掉电后数据丢失｜CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持→REPAIR_BY→在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。"
+    },
+    {
+      "head": "15",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 15｜模拟量输入漂移跳变",
+      "evidence": "案例 15｜模拟量输入漂移跳变｜15→HAS_ROOT_CAUSE→屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合"
+    },
+    {
+      "head": "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。",
+      "relation": "REPAIR_BY",
+      "tail": "屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 15｜模拟量输入漂移跳变",
+      "evidence": "案例 15｜模拟量输入漂移跳变｜屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。→REPAIR_BY→屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥30"
+    },
+    {
+      "head": "16",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 16｜PLC 扫描周期过长",
+      "evidence": "案例 16｜PLC 扫描周期过长｜16→HAS_ROOT_CAUSE→技术改造新增程序整段放在主循环同步执行，单周期达 500ms"
+    },
+    {
+      "head": "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。",
+      "relation": "REPAIR_BY",
+      "tail": "长任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 16｜PLC 扫描周期过长",
+      "evidence": "案例 16｜PLC 扫描周期过长｜技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。→REPAIR_BY→长任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；"
+    },
+    {
+      "head": "16",
+      "relation": "PREVENT_BY",
+      "tail": "程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 16｜PLC 扫描周期过长",
+      "evidence": "案例 16｜PLC 扫描周期过长｜16→PREVENT_BY→程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视"
+    },
+    {
+      "head": "17",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 17｜扩展模块无法识别",
+      "evidence": "案例 17｜扩展模块无法识别｜17→HAS_ROOT_CAUSE→控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。"
+    },
+    {
+      "head": "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。",
+      "relation": "REPAIR_BY",
+      "tail": "干燥处理、更换损坏模块与总线连接器；柜顶加装防漏挡板并封堵穿线孔。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 17｜扩展模块无法识别",
+      "evidence": "案例 17｜扩展模块无法识别｜控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。→REPAIR_BY→干燥处理、更换损坏模块与总线连接器；柜顶加装防漏挡板并封堵穿"
+    },
+    {
+      "head": "17",
+      "relation": "PREVENT_BY",
+      "tail": "控制柜防护等级（IP54）年检；柜顶严禁开孔走线。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 17｜扩展模块无法识别",
+      "evidence": "案例 17｜扩展模块无法识别｜17→PREVENT_BY→控制柜防护等级（IP54）年检；柜顶严禁开孔走线。"
+    },
+    {
+      "head": "18",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 18｜输出公共端熔丝熔断整排失效",
+      "evidence": "案例 18｜输出公共端熔丝熔断整排失效｜18→HAS_ROOT_CAUSE→一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。"
+    },
+    {
+      "head": "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。",
+      "relation": "REPAIR_BY",
+      "tail": "更换电磁阀与同规格熔丝，逐路恢复验证。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 18｜输出公共端熔丝熔断整排失效",
+      "evidence": "案例 18｜输出公共端熔丝熔断整排失效｜一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。→REPAIR_BY→更换电磁阀与同规格熔丝，逐路恢复验证。"
+    },
+    {
+      "head": "19",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 19｜PLC 柜高温频繁重启",
+      "evidence": "案例 19｜PLC 柜高温频繁重启｜19→HAS_ROOT_CAUSE→滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过"
+    },
+    {
+      "head": "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。",
+      "relation": "REPAIR_BY",
+      "tail": "更换风扇、清洗滤网、加装柜用工业空调，柜温告警（>45℃）上传 MES。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 19｜PLC 柜高温频繁重启",
+      "evidence": "案例 19｜PLC 柜高温频繁重启｜滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。→REPAIR_BY→更换风扇、清洗滤网、加装柜用工业空调，柜温告警（>45℃）上"
+    },
+    {
+      "head": "19",
+      "relation": "PREVENT_BY",
+      "tail": "柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防更换。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 19｜PLC 柜高温频繁重启",
+      "evidence": "案例 19｜PLC 柜高温频繁重启｜19→PREVENT_BY→柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防"
+    },
+    {
+      "head": "20",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 20｜变频器运行时 PLC 输入误动作",
+      "evidence": "案例 20｜变频器运行时 PLC 输入误动作｜20→HAS_ROOT_CAUSE→变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系"
+    },
+    {
+      "head": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+      "relation": "REPAIR_BY",
+      "tail": "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 20｜变频器运行时 PLC 输入误动作",
+      "evidence": "案例 20｜变频器运行时 PLC 输入误动作｜变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。→REPAIR_BY→加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源"
+    },
+    {
+      "head": "20",
+      "relation": "PREVENT_BY",
+      "tail": "变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 20｜变频器运行时 PLC 输入误动作",
+      "evidence": "案例 20｜变频器运行时 PLC 输入误动作｜20→PREVENT_BY→变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤"
+    },
+    {
+      "head": "21",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "电机动力电缆被防护罩铁皮割破，对地短路。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 21｜伺服使能即报过流",
+      "evidence": "案例 21｜伺服使能即报过流｜21→HAS_ROOT_CAUSE→电机动力电缆被防护罩铁皮割破，对地短路。"
+    },
+    {
+      "head": "电机动力电缆被防护罩铁皮割破，对地短路。",
+      "relation": "REPAIR_BY",
+      "tail": "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 21｜伺服使能即报过流",
+      "evidence": "案例 21｜伺服使能即报过流｜电机动力电缆被防护罩铁皮割破，对地短路。→REPAIR_BY→更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。"
+    },
+    {
+      "head": "21",
+      "relation": "PREVENT_BY",
+      "tail": "电缆穿金属件处一律加护口；日检目视电缆外观。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 21｜伺服使能即报过流",
+      "evidence": "案例 21｜伺服使能即报过流｜21→PREVENT_BY→电缆穿金属件处一律加护口；日检目视电缆外观。"
+    },
+    {
+      "head": "22",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 22｜减速时直流母线过压",
+      "evidence": "案例 22｜减速时直流母线过压｜22→HAS_ROOT_CAUSE→制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。"
+    },
+    {
+      "head": "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。",
+      "relation": "REPAIR_BY",
+      "tail": "更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必要时更换更大功率制动电阻。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 22｜减速时直流母线过压",
+      "evidence": "案例 22｜减速时直流母线过压｜制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。→REPAIR_BY→更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必"
+    },
+    {
+      "head": "22",
+      "relation": "PREVENT_BY",
+      "tail": "母线电压纳入趋势监视；制动电阻温度纳入点检。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 22｜减速时直流母线过压",
+      "evidence": "案例 22｜减速时直流母线过压｜22→PREVENT_BY→母线电压纳入趋势监视；制动电阻温度纳入点检。"
+    },
+    {
+      "head": "23",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 23｜伺服报欠压",
+      "evidence": "案例 23｜伺服报欠压｜23→HAS_ROOT_CAUSE→主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。"
+    },
+    {
+      "head": "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。",
+      "relation": "REPAIR_BY",
+      "tail": "三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 23｜伺服报欠压",
+      "evidence": "案例 23｜伺服报欠压｜主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。→REPAIR_BY→三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。"
+    },
+    {
+      "head": "23",
+      "relation": "PREVENT_BY",
+      "tail": "熔断器年检测温+目视；驱动器 5 年返厂评估电容。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 23｜伺服报欠压",
+      "evidence": "案例 23｜伺服报欠压｜23→PREVENT_BY→熔断器年检测温+目视；驱动器 5 年返厂评估电容。"
+    },
+    {
+      "head": "24",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 24｜伺服过载/过热",
+      "evidence": "案例 24｜伺服过载/过热｜24→HAS_ROOT_CAUSE→丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。"
+    },
+    {
+      "head": "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。",
+      "relation": "REPAIR_BY",
+      "tail": "清洗丝杠导轨重新按油脂表润滑；抱闸间隙调整至 0.1～0.3mm 并验证开启电流。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 24｜伺服过载/过热",
+      "evidence": "案例 24｜伺服过载/过热｜丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。→REPAIR_BY→清洗丝杠导轨重新按油脂表润滑；抱闸间隙调整至 0.1～0.3"
+    },
+    {
+      "head": "24",
+      "relation": "PREVENT_BY",
+      "tail": "负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 24｜伺服过载/过热",
+      "evidence": "案例 24｜伺服过载/过热｜24→PREVENT_BY→负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁"
+    },
+    {
+      "head": "25",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 25｜编码器报警",
+      "evidence": "案例 25｜编码器报警｜25→HAS_ROOT_CAUSE→编码器插头被切削液渗入腐蚀，针脚接触不良。"
+    },
+    {
+      "head": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "relation": "REPAIR_BY",
+      "tail": "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 25｜编码器报警",
+      "evidence": "案例 25｜编码器报警｜编码器插头被切削液渗入腐蚀，针脚接触不良。→REPAIR_BY→更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动"
+    },
+    {
+      "head": "25",
+      "relation": "PREVENT_BY",
+      "tail": "插头密封纳入点检；编码器线独立金属管敷设。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 25｜编码器报警",
+      "evidence": "案例 25｜编码器报警｜25→PREVENT_BY→插头密封纳入点检；编码器线独立金属管敷设。"
+    },
+    {
+      "head": "26",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 26｜伺服飞车",
+      "evidence": "案例 26｜伺服飞车｜26→HAS_ROOT_CAUSE→绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控"
+    },
+    {
+      "head": "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。",
+      "relation": "REPAIR_BY",
+      "tail": "重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 26｜伺服飞车",
+      "evidence": "案例 26｜伺服飞车｜绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。→REPAIR_BY→重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG "
+    },
+    {
+      "head": "27",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 27｜定位精度超差",
+      "evidence": "案例 27｜定位精度超差｜27→HAS_ROOT_CAUSE→电机与丝杠间胀套联轴器松动打滑，丢转累积误差。"
+    },
+    {
+      "head": "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。",
+      "relation": "REPAIR_BY",
+      "tail": "按规定力矩重新紧固胀套（并做防松标记），重新校零点、刷新螺距补偿表。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 27｜定位精度超差",
+      "evidence": "案例 27｜定位精度超差｜电机与丝杠间胀套联轴器松动打滑，丢转累积误差。→REPAIR_BY→按规定力矩重新紧固胀套（并做防松标记），重新校零点、刷新螺距"
+    },
+    {
+      "head": "27",
+      "relation": "PREVENT_BY",
+      "tail": "关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 27｜定位精度超差",
+      "evidence": "案例 27｜定位精度超差｜27→PREVENT_BY→关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。"
+    },
+    {
+      "head": "28",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 28｜伺服低速抖动异响",
+      "evidence": "案例 28｜伺服低速抖动异响｜28→HAS_ROOT_CAUSE→丝杠轴承座刚性不足，机械共振点落入速度环带宽内。"
+    },
+    {
+      "head": "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。",
+      "relation": "REPAIR_BY",
+      "tail": "设置陷波滤波器避开共振频率；加固轴承座/提高联接刚性后重新整定增益。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 28｜伺服低速抖动异响",
+      "evidence": "案例 28｜伺服低速抖动异响｜丝杠轴承座刚性不足，机械共振点落入速度环带宽内。→REPAIR_BY→设置陷波滤波器避开共振频率；加固轴承座/提高联接刚性后重新整"
+    },
+    {
+      "head": "29",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 29｜再生电阻过热烧毁",
+      "evidence": "案例 29｜再生电阻过热烧毁｜29→HAS_ROOT_CAUSE→工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力"
+    },
+    {
+      "head": "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。",
+      "relation": "REPAIR_BY",
+      "tail": "更换更大功率外置制动电阻并独立风冷；按新工况重设制动参数。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 29｜再生电阻过热烧毁",
+      "evidence": "案例 29｜再生电阻过热烧毁｜工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。→REPAIR_BY→更换更大功率外置制动电阻并独立风冷；按新工况重设制动参数。"
+    },
+    {
+      "head": "29",
+      "relation": "PREVENT_BY",
+      "tail": "工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 29｜再生电阻过热烧毁",
+      "evidence": "案例 29｜再生电阻过热烧毁｜29→PREVENT_BY→工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。"
+    },
+    {
+      "head": "30",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 30｜使能即报过载且电机不转",
+      "evidence": "案例 30｜使能即报过载且电机不转｜30→HAS_ROOT_CAUSE→抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。"
+    },
+    {
+      "head": "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。",
+      "relation": "REPAIR_BY",
+      "tail": "更换抱闸整流器，实测抱闸完全开启后再使能；抱闸开启状态接入 PLC 监控。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 30｜使能即报过载且电机不转",
+      "evidence": "案例 30｜使能即报过载且电机不转｜抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。→REPAIR_BY→更换抱闸整流器，实测抱闸完全开启后再使能；抱闸开启状态接入 "
+    },
+    {
+      "head": "31",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 31｜PROFIBUS 从站周期性掉站",
+      "evidence": "案例 31｜PROFIBUS 从站周期性掉站｜31→HAS_ROOT_CAUSE→DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m"
+    },
+    {
+      "head": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+      "relation": "REPAIR_BY",
+      "tail": "重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 31｜PROFIBUS 从站周期性掉站",
+      "evidence": "案例 31｜PROFIBUS 从站周期性掉站｜DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。→REPAIR_BY→重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立"
+    },
+    {
+      "head": "31",
+      "relation": "PREVENT_BY",
+      "tail": "通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 31｜PROFIBUS 从站周期性掉站",
+      "evidence": "案例 31｜PROFIBUS 从站周期性掉站｜31→PREVENT_BY→通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。"
+    },
+    {
+      "head": "32",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "拖链内使用普通网线，弯折疲劳断股。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 32｜PROFINET 通讯中断",
+      "evidence": "案例 32｜PROFINET 通讯中断｜32→HAS_ROOT_CAUSE→拖链内使用普通网线，弯折疲劳断股。"
+    },
+    {
+      "head": "拖链内使用普通网线，弯折疲劳断股。",
+      "relation": "REPAIR_BY",
+      "tail": "更换工业级 PUR 拖链网线，两端重新压接并做通断标记。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 32｜PROFINET 通讯中断",
+      "evidence": "案例 32｜PROFINET 通讯中断｜拖链内使用普通网线，弯折疲劳断股。→REPAIR_BY→更换工业级 PUR 拖链网线，两端重新压接并做通断标记。"
+    },
+    {
+      "head": "33",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "后期新增从站未接终端电阻且未做共地，总线信号反射。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 33｜Modbus RTU 通讯超时",
+      "evidence": "案例 33｜Modbus RTU 通讯超时｜33→HAS_ROOT_CAUSE→后期新增从站未接终端电阻且未做共地，总线信号反射。"
+    },
+    {
+      "head": "后期新增从站未接终端电阻且未做共地，总线信号反射。",
+      "relation": "REPAIR_BY",
+      "tail": "首末端加装终端电阻，做等电位联结，按从站数重新整定轮询周期与超时。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 33｜Modbus RTU 通讯超时",
+      "evidence": "案例 33｜Modbus RTU 通讯超时｜后期新增从站未接终端电阻且未做共地，总线信号反射。→REPAIR_BY→首末端加装终端电阻，做等电位联结，按从站数重新整定轮询周期与"
+    },
+    {
+      "head": "34",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "办公网电脑私接入生产交换机，广播流量挤占带宽。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 34｜上位机与 PLC 以太网丢包",
+      "evidence": "案例 34｜上位机与 PLC 以太网丢包｜34→HAS_ROOT_CAUSE→办公网电脑私接入生产交换机，广播流量挤占带宽。"
+    },
+    {
+      "head": "办公网电脑私接入生产交换机，广播流量挤占带宽。",
+      "relation": "REPAIR_BY",
+      "tail": "生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端口 shutdown。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 34｜上位机与 PLC 以太网丢包",
+      "evidence": "案例 34｜上位机与 PLC 以太网丢包｜办公网电脑私接入生产交换机，广播流量挤占带宽。→REPAIR_BY→生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端"
+    },
+    {
+      "head": "35",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 35｜总线传输模拟量偶发跳满量程",
+      "evidence": "案例 35｜总线传输模拟量偶发跳满量程｜35→HAS_ROOT_CAUSE→大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值"
+    },
+    {
+      "head": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+      "relation": "REPAIR_BY",
+      "tail": "接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 35｜总线传输模拟量偶发跳满量程",
+      "evidence": "案例 35｜总线传输模拟量偶发跳满量程｜大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。→REPAIR_BY→接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新"
+    },
+    {
+      "head": "36",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "核心交换机电源模块电容老化宕机（已连续运行 6 年）。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 36｜核心交换机故障整网瘫痪",
+      "evidence": "案例 36｜核心交换机故障整网瘫痪｜36→HAS_ROOT_CAUSE→核心交换机电源模块电容老化宕机（已连续运行 6 年）。"
+    },
+    {
+      "head": "核心交换机电源模块电容老化宕机（已连续运行 6 年）。",
+      "relation": "REPAIR_BY",
+      "tail": "更换电源模块，恢复最新配置备份；网络改造为环形冗余（MRP/STP），核心层双电源。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 36｜核心交换机故障整网瘫痪",
+      "evidence": "案例 36｜核心交换机故障整网瘫痪｜核心交换机电源模块电容老化宕机（已连续运行 6 年）。→REPAIR_BY→更换电源模块，恢复最新配置备份；网络改造为环形冗余（MRP/"
+    },
+    {
+      "head": "36",
+      "relation": "PREVENT_BY",
+      "tail": "交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列入《年度保养计划》周期表第 16 项）。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 36｜核心交换机故障整网瘫痪",
+      "evidence": "案例 36｜核心交换机故障整网瘫痪｜36→PREVENT_BY→交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列"
+    },
+    {
+      "head": "37",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 37｜光纤链路告警时通时断",
+      "evidence": "案例 37｜光纤链路告警时通时断｜37→HAS_ROOT_CAUSE→尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。"
+    },
+    {
+      "head": "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。",
+      "relation": "REPAIR_BY",
+      "tail": "无尘签+无水乙醇清洁端面，重新盘纤并固定弯曲半径，重测光功率留档。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 37｜光纤链路告警时通时断",
+      "evidence": "案例 37｜光纤链路告警时通时断｜尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。→REPAIR_BY→无尘签+无水乙醇清洁端面，重新盘纤并固定弯曲半径，重测光功率"
+    },
+    {
+      "head": "37",
+      "relation": "PREVENT_BY",
+      "tail": "光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 37｜光纤链路告警时通时断",
+      "evidence": "案例 37｜光纤链路告警时通时断｜37→PREVENT_BY→光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。"
+    },
+    {
+      "head": "38",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "室外架空线路感应雷击，浪涌损坏中继器。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 38｜RS485 中继器损坏远端失联",
+      "evidence": "案例 38｜RS485 中继器损坏远端失联｜38→HAS_ROOT_CAUSE→室外架空线路感应雷击，浪涌损坏中继器。"
+    },
+    {
+      "head": "室外架空线路感应雷击，浪涌损坏中继器。",
+      "relation": "REPAIR_BY",
+      "tail": "更换中继器，室外线路两端加装信号 SPD 防雷器，做好等电位连接与接地。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 38｜RS485 中继器损坏远端失联",
+      "evidence": "案例 38｜RS485 中继器损坏远端失联｜室外架空线路感应雷击，浪涌损坏中继器。→REPAIR_BY→更换中继器，室外线路两端加装信号 SPD 防雷器，做好等电位"
+    },
+    {
+      "head": "38",
+      "relation": "PREVENT_BY",
+      "tail": "室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 38｜RS485 中继器损坏远端失联",
+      "evidence": "案例 38｜RS485 中继器损坏远端失联｜38→PREVENT_BY→室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。"
+    },
+    {
+      "head": "39",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 39｜网络广播风暴致采集中断",
+      "evidence": "案例 39｜网络广播风暴致采集中断｜39→HAS_ROOT_CAUSE→操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广"
+    },
+    {
+      "head": "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。",
+      "relation": "REPAIR_BY",
+      "tail": "拆除私接设备；全部交换机启用 STP + 广播风暴抑制（如 10%）；端口绑定。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 39｜网络广播风暴致采集中断",
+      "evidence": "案例 39｜网络广播风暴致采集中断｜操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。→REPAIR_BY→拆除私接设备；全部交换机启用 STP + 广播风暴抑制（如 "
+    },
+    {
+      "head": "40",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 40｜新增远程 IO 站无法组态",
+      "evidence": "案例 40｜新增远程 IO 站无法组态｜40→HAS_ROOT_CAUSE→现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件"
+    },
+    {
+      "head": "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。",
+      "relation": "REPAIR_BY",
+      "tail": "用调试工具对设备赋名，更新 GSDML 后重新组态下载并保存归档。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 40｜新增远程 IO 站无法组态",
+      "evidence": "案例 40｜新增远程 IO 站无法组态｜现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。→REPAIR_BY→用调试工具对设备赋名，更新 GSDML 后重新组态下载并保存"
+    },
+    {
+      "head": "40",
+      "relation": "PREVENT_BY",
+      "tail": "建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一致性核对\"必检项。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 40｜新增远程 IO 站无法组态",
+      "evidence": "案例 40｜新增远程 IO 站无法组态｜40→PREVENT_BY→建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一"
+    },
+    {
+      "head": "41",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 41｜接近开关误动作",
+      "evidence": "案例 41｜接近开关误动作｜41→HAS_ROOT_CAUSE→机加工切削屑吸附感应面，且安装距离过近处于临界检测区。"
+    },
+    {
+      "head": "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。",
+      "relation": "REPAIR_BY",
+      "tail": "清理感应面，重调检测距离至 0.7Sn 以内，改用齐平式/防焊型接近开关。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 41｜接近开关误动作",
+      "evidence": "案例 41｜接近开关误动作｜机加工切削屑吸附感应面，且安装距离过近处于临界检测区。→REPAIR_BY→清理感应面，重调检测距离至 0.7Sn 以内，改用齐平式/防"
+    },
+    {
+      "head": "41",
+      "relation": "PREVENT_BY",
+      "tail": "机加工线传感器纳入周清洁；检测距离写入点检表。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 41｜接近开关误动作",
+      "evidence": "案例 41｜接近开关误动作｜41→PREVENT_BY→机加工线传感器纳入周清洁；检测距离写入点检表。"
+    },
+    {
+      "head": "42",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 42｜光电开关漏检",
+      "evidence": "案例 42｜光电开关漏检｜42→HAS_ROOT_CAUSE→粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。"
+    },
+    {
+      "head": "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。",
+      "relation": "REPAIR_BY",
+      "tail": "清洁透镜并重新标定灵敏度（动作边界的 1.5 倍），加装防尘罩与压缩空气吹扫。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 42｜光电开关漏检",
+      "evidence": "案例 42｜光电开关漏检｜粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。→REPAIR_BY→清洁透镜并重新标定灵敏度（动作边界的 1.5 倍），加装防尘"
+    },
+    {
+      "head": "42",
+      "relation": "PREVENT_BY",
+      "tail": "透镜纳入日检清洁；换产品型号时重新标定光电参数。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 42｜光电开关漏检",
+      "evidence": "案例 42｜光电开关漏检｜42→PREVENT_BY→透镜纳入日检清洁；换产品型号时重新标定光电参数。"
+    },
+    {
+      "head": "43",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 43｜增量编码器丢脉冲",
+      "evidence": "案例 43｜增量编码器丢脉冲｜43→HAS_ROOT_CAUSE→干扰毛刺被高速计数器计入，多计脉冲造成累计误差。"
+    },
+    {
+      "head": "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。",
+      "relation": "REPAIR_BY",
+      "tail": "编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 43｜增量编码器丢脉冲",
+      "evidence": "案例 43｜增量编码器丢脉冲｜干扰毛刺被高速计数器计入，多计脉冲造成累计误差。→REPAIR_BY→编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电"
+    },
+    {
+      "head": "44",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "编码器电池电压临界，掉电时多圈数据部分丢失。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 44｜绝对值编码器数据跳变",
+      "evidence": "案例 44｜绝对值编码器数据跳变｜44→HAS_ROOT_CAUSE→编码器电池电压临界，掉电时多圈数据部分丢失。"
+    },
+    {
+      "head": "编码器电池电压临界，掉电时多圈数据部分丢失。",
+      "relation": "REPAIR_BY",
+      "tail": "更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 44｜绝对值编码器数据跳变",
+      "evidence": "案例 44｜绝对值编码器数据跳变｜编码器电池电压临界，掉电时多圈数据部分丢失。→REPAIR_BY→更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。"
+    },
+    {
+      "head": "45",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "三线制补偿线中一根端子松动，桥路失衡读数飘负。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 45｜温度显示异常",
+      "evidence": "案例 45｜温度显示异常｜45→HAS_ROOT_CAUSE→三线制补偿线中一根端子松动，桥路失衡读数飘负。"
+    },
+    {
+      "head": "三线制补偿线中一根端子松动，桥路失衡读数飘负。",
+      "relation": "REPAIR_BY",
+      "tail": "紧固端子；用标准电阻/校验仪对显示通道校验并记录。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 45｜温度显示异常",
+      "evidence": "案例 45｜温度显示异常｜三线制补偿线中一根端子松动，桥路失衡读数飘负。→REPAIR_BY→紧固端子；用标准电阻/校验仪对显示通道校验并记录。"
+    },
+    {
+      "head": "45",
+      "relation": "PREVENT_BY",
+      "tail": "端子紧固纳入周检；温度仪表年度校验。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 45｜温度显示异常",
+      "evidence": "案例 45｜温度显示异常｜45→PREVENT_BY→端子紧固纳入周检；温度仪表年度校验。"
+    },
+    {
+      "head": "46",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "膜片曾受水击超压冲击微量变形+取样管杂质。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 46｜压力变送器零点漂移",
+      "evidence": "案例 46｜压力变送器零点漂移｜46→HAS_ROOT_CAUSE→膜片曾受水击超压冲击微量变形+取样管杂质。"
+    },
+    {
+      "head": "膜片曾受水击超压冲击微量变形+取样管杂质。",
+      "relation": "REPAIR_BY",
+      "tail": "更换变送器并送检调校；取样管定期排污，泵出口加装缓冲器。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 46｜压力变送器零点漂移",
+      "evidence": "案例 46｜压力变送器零点漂移｜膜片曾受水击超压冲击微量变形+取样管杂质。→REPAIR_BY→更换变送器并送检调校；取样管定期排污，泵出口加装缓冲器。"
+    },
+    {
+      "head": "47",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 47｜液位开关误报水泵频繁启停",
+      "evidence": "案例 47｜液位开关误报水泵频繁启停｜47→HAS_ROOT_CAUSE→浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。"
+    },
+    {
+      "head": "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。",
+      "relation": "REPAIR_BY",
+      "tail": "清洗除垢浮球、重做电缆密封；控制逻辑加 5s 防抖延时；关键水池改双开关冗余。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 47｜液位开关误报水泵频繁启停",
+      "evidence": "案例 47｜液位开关误报水泵频繁启停｜浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。→REPAIR_BY→清洗除垢浮球、重做电缆密封；控制逻辑加 5s 防抖延时；关键"
+    },
+    {
+      "head": "47",
+      "relation": "PREVENT_BY",
+      "tail": "液位开关季度检查清洗；水泵启停逻辑统一加延时。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 47｜液位开关误报水泵频繁启停",
+      "evidence": "案例 47｜液位开关误报水泵频繁启停｜47→PREVENT_BY→液位开关季度检查清洗；水泵启停逻辑统一加延时。"
+    },
+    {
+      "head": "48",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 48｜安全光幕误触发停机",
+      "evidence": "案例 48｜安全光幕误触发停机｜48→HAS_ROOT_CAUSE→现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。"
+    },
+    {
+      "head": "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。",
+      "relation": "REPAIR_BY",
+      "tail": "调整光幕角度避开反射路径、加装遮光板，重新对光并做遮挡试验验证。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 48｜安全光幕误触发停机",
+      "evidence": "案例 48｜安全光幕误触发停机｜现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。→REPAIR_BY→调整光幕角度避开反射路径、加装遮光板，重新对光并做遮挡试验验"
+    },
+    {
+      "head": "49",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 49｜称重传感器读数漂移",
+      "evidence": "案例 49｜称重传感器读数漂移｜49→HAS_ROOT_CAUSE→秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。"
+    },
+    {
+      "head": "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。",
+      "relation": "REPAIR_BY",
+      "tail": "调整限位间隙 0.2～0.3mm，更换受潮传感器，重做接头密封与热缩，重新标定。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 49｜称重传感器读数漂移",
+      "evidence": "案例 49｜称重传感器读数漂移｜秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。→REPAIR_BY→调整限位间隙 0.2～0.3mm，更换受潮传感器，重做接头密"
+    },
+    {
+      "head": "49",
+      "relation": "PREVENT_BY",
+      "tail": "称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入岗位规程。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 49｜称重传感器读数漂移",
+      "evidence": "案例 49｜称重传感器读数漂移｜49→PREVENT_BY→称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入"
+    },
+    {
+      "head": "50",
+      "relation": "HAS_ROOT_CAUSE",
+      "tail": "摆杆转轴被切削液油泥粘死，动作后不复位。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 50｜限位开关不复位",
+      "evidence": "案例 50｜限位开关不复位｜50→HAS_ROOT_CAUSE→摆杆转轴被切削液油泥粘死，动作后不复位。"
+    },
+    {
+      "head": "摆杆转轴被切削液油泥粘死，动作后不复位。",
+      "relation": "REPAIR_BY",
+      "tail": "清洗或整体更换限位开关，加装防护罩避免油泥直喷，重校动作位置。",
+      "source_document": "故障库/50个故障案例库.md",
+      "source_section": "案例 50｜限位开关不复位",
+      "evidence": "案例 50｜限位开关不复位｜摆杆转轴被切削液油泥粘死，动作后不复位。→REPAIR_BY→清洗或整体更换限位开关，加装防护罩避免油泥直喷，重校动作位置"
+    }
+  ]
+}

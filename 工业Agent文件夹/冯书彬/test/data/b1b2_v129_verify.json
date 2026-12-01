@@ -1,0 +1,125 @@
+{
+  "base": "https://industrial-fault-agent.app.workbuddy.host",
+  "executed_at": "2026-11-30T14:12:32Z",
+  "total": 14,
+  "passed": 14,
+  "failed": 0,
+  "all_passed": true,
+  "note": "真实 HTTP 请求结果，非模拟；默认配置为 B1/B2 修复后状态",
+  "cases": [
+    {
+      "case": "01 健康检查",
+      "method": "GET",
+      "path": "/api/health",
+      "status": 200,
+      "passed": true,
+      "detail": "status=200 version=1.2.5"
+    },
+    {
+      "case": "02 登录页前端无明文演示口令",
+      "method": "GET",
+      "path": "/js/views-auth.js",
+      "status": 200,
+      "passed": true,
+      "detail": "views-auth.js 不含公开口令与一键填充"
+    },
+    {
+      "case": "03 旧演示口令 admin 登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "04 旧演示口令 engineer 登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "05 旧演示口令 inspector 登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "06 调试端点匿名访问被拦截",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "07 保留名 admin 注册被拒",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 409,
+      "passed": true,
+      "detail": "HTTP 409 / 期望 409"
+    },
+    {
+      "case": "08 注册自选admin被强制降权",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "passed": true,
+      "detail": "role=inspector"
+    },
+    {
+      "case": "09 新账号登录成功",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "passed": true,
+      "detail": "签发 token"
+    },
+    {
+      "case": "10 当前身份为 inspector",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "passed": true,
+      "detail": "username=b1b2_2f2b26aa role=inspector"
+    },
+    {
+      "case": "11 调试端点默认下线（已登录也404）",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 404,
+      "passed": true,
+      "detail": "HTTP 404 / 期望 404"
+    },
+    {
+      "case": "12 业务接口未受影响",
+      "method": "GET",
+      "path": "/api/knowledge?q=%E8%B7%B3%E9%97%B8",
+      "status": 200,
+      "passed": true,
+      "detail": "知识检索命中 2 条"
+    },
+    {
+      "case": "13 登出销毁会话",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "passed": true,
+      "detail": "logged_out"
+    },
+    {
+      "case": "14 登出后 token 失效",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    }
+  ],
+  "tag": "v129",
+  "account": "b1b2_2f2b26aa"
+}

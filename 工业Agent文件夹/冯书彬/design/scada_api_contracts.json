@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "source": "Scada-LTS-develop/src + doc/RESTAPI/ScadaLTS_API_OAS3.yaml（源码级核对）",
+  "base_url": "http://localhost:8080/Scada-LTS/api",
+  "auth": {
+    "mode": "HTTP Basic Auth + Session Cookie（Common.getUser 判定登录态）",
+    "login_endpoint": "GET /api/auth/{username}/{password}",
+    "status_endpoint": "GET /api/auth/isLogged/{username}",
+    "logout_endpoint": "GET /api/auth/logout/{username}",
+    "note": "工单假设的 POST /api/login 实际为页面登录，不是 REST 登录接口"
+  },
+  "endpoints": [
+    {
+      "id": "POINT_VALUE",
+      "method": "GET",
+      "path": "/api/point_value/getValue/{xid}",
+      "purpose": "实时测点快照（三相电流/母线电压/输出频率/IGBT温度）",
+      "response_schema": {
+        "type": "object",
+        "required": ["xid", "value", "ts", "enabled"],
+        "properties": {
+          "id": {"type": "integer"},
+          "xid": {"type": "string"},
+          "name": {"type": "string"},
+          "value": {"type": ["string", "number", "null"]},
+          "formattedValue": {"type": "string"},
+          "ts": {"type": "integer", "description": "毫秒时间戳"},
+          "type": {"type": "string"},
+          "enabled": {"type": "boolean"}
+        },
+        "quality_flag_policy": "源码无独立 quality 字段；由 enabled/ts/value 推导 GOOD/STALE/INVALID/UNAVAILABLE"
+      },
+      "curl": "curl -u admin:admin 'http://localhost:8080/Scada-LTS/api/point_value/getValue/DP_INVERTER_01_DC_VOLT'"
+    },
+    {
+      "id": "EVENT_SEARCH",
+      "method": "POST",
+      "path": "/api/events/search",
+      "purpose": "活跃告警检索（如 ERR04 Hardware Overcurrent）",
+      "request_schema": {
+        "type": "object",
+        "properties": {
+          "startDate": {"type": "string"},
+          "endDate": {"type": "string"},
+          "alarmLevel": {"type": "integer"},
+          "keywords": {"type": "string"},
+          "status": {"type": "string"},
+          "limit": {"type": "integer"},
+          "offset": {"type": "integer"}
+        }
+      },
+      "response_schema": {
+        "type": "object",
+        "required": ["events"],
+        "properties": {
+          "events": {"type": "array", "items": {"type": "object"}},
+          "total": {"type": "integer"}
+        }
+      },
+      "curl": "curl -u admin:admin -H 'Content-Type: application/json' -d '{\"alarmLevel\":3,\"limit\":20}' 'http://localhost:8080/Scada-LTS/api/events/search'"
+    },
+    {
+      "id": "ERP_INVENTORY_MOCK",
+      "method": "POST",
+      "path": "/api/erp/v1/inventory/query",
+      "purpose": "ERP 备件库存与跨仓调拨（Mock）",
+      "response_schema": {
+        "type": "object",
+        "required": ["part_no", "local_stock", "safety_stock", "is_shortage", "bin_location"],
+        "properties": {
+          "part_no": {"type": "string"},
+          "name": {"type": "string"},
+          "local_stock": {"type": "integer"},
+          "safety_stock": {"type": "integer"},
+          "is_shortage": {"type": "boolean"},
+          "bin_location": {"type": "string"},
+          "cross_warehouse": {"type": "array", "items": {"type": "object"}},
+          "stock_data_status": {"const": "MOCK"}
+        }
+      },
+      "curl": "curl -H 'Content-Type: application/json' -d '{\"part_no\":\"SP-INV-FUSE-01\",\"site_id\":\"East_China\"}' 'http://localhost:8080/api/erp/v1/inventory/query'"
+    },
+    {
+      "id": "EAM_WORKORDER_MOCK",
+      "method": "POST",
+      "path": "/api/eam/v1/workorder/create_and_dispatch",
+      "purpose": "承接六要素诊断 JSON 创建并派工（Mock；写操作须主管审批）",
+      "request_schema": {
+        "type": "object",
+        "required": ["fault_classification", "confidence_score", "evidence_sources", "repair_steps_with_safety", "required_spares", "estimated_hours_and_level"],
+        "properties": {
+          "fault_classification": {"type": "object"},
+          "confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+          "evidence_sources": {"type": "array", "minItems": 1},
+          "repair_steps_with_safety": {"type": "array", "minItems": 1},
+          "required_spares": {"type": "array"},
+          "estimated_hours_and_level": {"type": "object"}
+        }
+      },
+      "curl": "curl -H 'Content-Type: application/json' -d @diagnosis.json 'http://localhost:8080/api/eam/v1/workorder/create_and_dispatch'"
+    }
+  ],
+  "verification_modes": {
+    "SOURCE_VERIFIED": "已从源码与 OAS3 逐项核对，未运行实例",
+    "MOCK_VERIFIED": "使用内置 Mock 响应执行 Schema 校验",
+    "RUNTIME_TESTED": "Docker 实例已启动并实测；登录方式为表单 POST /login.htm 获取 JSESSIONID，Basic Auth 不足以访问 REST API",
+    "REACHABLE_NO_DATA": "接口可达，但空实例无测点，无法验证真实返回结构",
+    "REACHABLE_ERROR": "接口可达且方法确认存在，但空实例事件表返回 500，无法验证返回结构"
+  },
+  "runtime_result": "test/scada_probe_live_result.json：6 条用例，4 PASS / 2 可达不可验 / 0 FAIL",
+  "runtime_screenshots": ["test/screenshots/10-Scada-LTS运行成功-登录页.png", "test/screenshots/11-Scada-LTS运行成功-控制台.png"]
+}

@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>s3b-safety</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;color:#1d2733;
+margin:0;padding:22px 26px}
+h1{font-size:22px;margin:0 0 5px}h2{font-size:15px;margin:18px 0 7px}
+.sub{color:#5c6b7a;font-size:12.5px;margin-bottom:13px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:13px 15px;
+margin-bottom:11px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:12.5px;font-weight:600;margin-right:7px}
+.badge.blue{background:#eef2fb;color:#1c4fa1}
+.badge.warn{background:#fff4e5;color:#a35d00}
+table{border-collapse:collapse;width:100%;font-size:12.2px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code,.mono{font-family:Consolas,"Courier New",monospace;font-size:11.8px}
+.pass{color:#0a7f3f;font-weight:600}.fail{color:#c0392b;font-weight:600}
+pre{background:#0f1b2a;color:#d7e3f2;padding:10px 12px;border-radius:7px;
+font:11.8px/1.7 Consolas,monospace;overflow-x:auto;margin:6px 0}
+.footer{color:#8a97a6;font-size:11.5px;margin-top:13px}
+</style></head><body>
+<h1>S3 阶段 B · 安全边界与可恢复性</h1><div class="sub">方案 A 核心：私钥不做内容备份、送回收站可恢复、到期前不清空</div>
+<div id="root"></div><div class="footer">⚠️ 2026-12-30 到期清空回收站后私钥才不可逆；本轮未清空</div>
+<script id="evidence" type="application/json">{"badge1": "回收站可恢复", "badge2": "29 天窗口", "sections": [{"kind": "kv", "title": "实测安全边界", "rows": [["非私钥备份目录", "deploy/backups/s3_phase_b_backup_20261201/"], ["备份校验", "235/235 + 系统级 235 OK / 0 FAILED"], ["备份泄露面", "零私钥文件 / 零 PRIVATE KEY 正文"], ["回收站 $I 元数据扫描", "87 条"], ["4 私钥 / 2 日志可恢复", "逐个核实原路径"], ["D5 冷备包", "s3_phase_b_cold_20261201_082244.tar.gz"], ["冷备条目数", "244"], ["冷备包内私钥", "0 命中（文件名 + 正文双重扫描）"], ["T04 purge 脚本", "默认 dry-run，仅验证未执行"]]}, {"kind": "table", "title": "回收站可恢复性断言", "head": ["断言", "结果", "原始证据"], "rows": [["V17 回收站 4 私钥均有 $I 元数据(可恢复)", "PASS", "['ca-key.pem', 'client-key.pem', 'private_key.pem', 'server-key.pem']"], ["V18 回收站 2 日志均有 $I 元数据(可恢复)", "PASS", "['release_prepublish_20261130-221044', 'release_prepublish_20261201-074703']"]]}, {"kind": "pre", "title": "purge --apply 三重硬闸门", "text": "1) 当前时间 >= 2026-12-30 19:12:42（D4 保留期到期）\n2) S3_PURGE_CONFIRM=YES_DESTROY_AFTER_RETENTION\n3) 系统存在 gio trash / trash-put（找不到即拒绝，绝不 rm）\n只处置写死的单一目录 deploy/backups/db_data_20261130_191242"}]}</script>
+<script>
+const d = JSON.parse(document.getElementById('evidence').textContent);
+const r = document.getElementById('root');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
+  '>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tbl = (head, rows) => '<table><tr>' + head.map(h=>'<th>'+esc(h)+'</th>').join('')
+  + '</tr>' + rows.map(x=>'<tr>'+x.map(y=>'<td>'+esc(y)+'</td>').join('')+'</tr>').join('')
+  + '</table>';
+const card = (title, body) => '<div class="card"><h2>'+esc(title)+'</h2>'+body+'</div>';
+let out = '';
+out += '<div class="card"><span class="badge">' + esc(d.badge1) + '</span>'
+     + '<span class="badge blue">' + esc(d.badge2) + '</span>'
+     + '<span class="badge warn">回收站可恢复 · 非永久删除</span></div>';
+for (const sec of d.sections) {
+  if (sec.kind === 'kv') out += card(sec.title, tbl(['项','实测值'], sec.rows));
+  else if (sec.kind === 'table') out += card(sec.title, tbl(sec.head, sec.rows));
+  else if (sec.kind === 'pre') out += card(sec.title, '<pre>'+esc(sec.text)+'</pre>');
+}
+r.innerHTML = out;
+</script></body></html>

@@ -1,0 +1,1552 @@
+{
+  "schema": "p0.slang_mapping_eval/v1",
+  "engine": "BIGRAM_JACCARD_LEXICAL_PROXY_NO_LLM",
+  "source": "design/工业黑话与规范术语映射词典.json（40 组）",
+  "threshold": 0.3,
+  "dataset": {
+    "exact": 40,
+    "variant": 40,
+    "total": 80
+  },
+  "metrics": {
+    "mapping_accuracy": 0.9875,
+    "term_only_accuracy": 0.9875,
+    "unknown_count": 1,
+    "unknown_rate": 0.0125,
+    "by_group": {
+      "exact": {
+        "total": 40,
+        "correct": 40,
+        "accuracy": 1.0
+      },
+      "variant": {
+        "total": 40,
+        "correct": 39,
+        "accuracy": 0.975
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "SL-E001",
+      "group": "exact",
+      "query": "汇川变频器跳红灯报04",
+      "golden": {
+        "standard_term": "变频器加速运行过电流故障",
+        "fault_code": "ERR04",
+        "case_id": "案例14/案例21"
+      },
+      "predicted": {
+        "standard_term": "变频器加速运行过电流故障",
+        "fault_code": "ERR04",
+        "case_id": "案例14/案例21",
+        "matched_slang": "汇川变频器跳红灯报04"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V001",
+      "group": "variant",
+      "query": "汇川变频器红灯报04",
+      "golden": {
+        "standard_term": "变频器加速运行过电流故障",
+        "fault_code": "ERR04",
+        "case_id": "案例14/案例21"
+      },
+      "predicted": {
+        "standard_term": "变频器加速运行过电流故障",
+        "fault_code": "ERR04",
+        "case_id": "案例14/案例21",
+        "matched_slang": "汇川变频器跳红灯报04"
+      },
+      "score": 0.7273,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E002",
+      "group": "exact",
+      "query": "接触器打火吸不上",
+      "golden": {
+        "standard_term": "交流接触器主触头烧蚀/线圈欠压",
+        "fault_code": "",
+        "case_id": "案例02/案例12"
+      },
+      "predicted": {
+        "standard_term": "交流接触器主触头烧蚀/线圈欠压",
+        "fault_code": "",
+        "case_id": "案例02/案例12",
+        "matched_slang": "接触器打火吸不上"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V002",
+      "group": "variant",
+      "query": "接触器打火吸没上",
+      "golden": {
+        "standard_term": "交流接触器主触头烧蚀/线圈欠压",
+        "fault_code": "",
+        "case_id": "案例02/案例12"
+      },
+      "predicted": {
+        "standard_term": "交流接触器主触头烧蚀/线圈欠压",
+        "fault_code": "",
+        "case_id": "案例02/案例12",
+        "matched_slang": "接触器打火吸不上"
+      },
+      "score": 0.5556,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E003",
+      "group": "exact",
+      "query": "电机哼哼不转且发烫",
+      "golden": {
+        "standard_term": "三相异步电动机缺相运行",
+        "fault_code": "缺相断相",
+        "case_id": "案例02"
+      },
+      "predicted": {
+        "standard_term": "三相异步电动机缺相运行",
+        "fault_code": "缺相断相",
+        "case_id": "案例02",
+        "matched_slang": "电机哼哼不转且发烫"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V003",
+      "group": "variant",
+      "query": "电机哼哼有点不转且发烫",
+      "golden": {
+        "standard_term": "三相异步电动机缺相运行",
+        "fault_code": "缺相断相",
+        "case_id": "案例02"
+      },
+      "predicted": {
+        "standard_term": "三相异步电动机缺相运行",
+        "fault_code": "缺相断相",
+        "case_id": "案例02",
+        "matched_slang": "电机哼哼不转且发烫"
+      },
+      "score": 0.6364,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E004",
+      "group": "exact",
+      "query": "PLC从站红灯闪烁掉线",
+      "golden": {
+        "standard_term": "PROFINET现场总线通信中断",
+        "fault_code": "BF红灯",
+        "case_id": "案例32"
+      },
+      "predicted": {
+        "standard_term": "PROFINET现场总线通信中断",
+        "fault_code": "BF红灯",
+        "case_id": "案例32",
+        "matched_slang": "PLC从站红灯闪烁掉线"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V004",
+      "group": "variant",
+      "query": "PLC从站灯闪烁掉线",
+      "golden": {
+        "standard_term": "PROFINET现场总线通信中断",
+        "fault_code": "BF红灯",
+        "case_id": "案例32"
+      },
+      "predicted": {
+        "standard_term": "PROFINET现场总线通信中断",
+        "fault_code": "BF红灯",
+        "case_id": "案例32",
+        "matched_slang": "PLC从站红灯闪烁掉线"
+      },
+      "score": 0.7273,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E005",
+      "group": "exact",
+      "query": "一按启动就跳闸",
+      "golden": {
+        "standard_term": "电机启动即跳闸/主回路短路",
+        "fault_code": "",
+        "case_id": "案例01"
+      },
+      "predicted": {
+        "standard_term": "电机启动即跳闸/主回路短路",
+        "fault_code": "",
+        "case_id": "案例01",
+        "matched_slang": "一按启动就跳闸"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V005",
+      "group": "variant",
+      "query": "一按启动就断闸",
+      "golden": {
+        "standard_term": "电机启动即跳闸/主回路短路",
+        "fault_code": "",
+        "case_id": "案例01"
+      },
+      "predicted": {
+        "standard_term": "电机启动即跳闸/主回路短路",
+        "fault_code": "",
+        "case_id": "案例01",
+        "matched_slang": "一按启动就跳闸"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E006",
+      "group": "exact",
+      "query": "星三角一切换就跳",
+      "golden": {
+        "standard_term": "星三角切换瞬间过电流/互锁触点粘连",
+        "fault_code": "",
+        "case_id": "案例07"
+      },
+      "predicted": {
+        "standard_term": "星三角切换瞬间过电流/互锁触点粘连",
+        "fault_code": "",
+        "case_id": "案例07",
+        "matched_slang": "星三角一切换就跳"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V006",
+      "group": "variant",
+      "query": "星三角一这切换就跳",
+      "golden": {
+        "standard_term": "星三角切换瞬间过电流/互锁触点粘连",
+        "fault_code": "",
+        "case_id": "案例07"
+      },
+      "predicted": {
+        "standard_term": "星三角切换瞬间过电流/互锁触点粘连",
+        "fault_code": "",
+        "case_id": "案例07",
+        "matched_slang": "星三角一切换就跳"
+      },
+      "score": 0.6667,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E007",
+      "group": "exact",
+      "query": "轴承吱吱响烫手",
+      "golden": {
+        "standard_term": "电机轴承温度过高/润滑异常",
+        "fault_code": "",
+        "case_id": "案例04"
+      },
+      "predicted": {
+        "standard_term": "电机轴承温度过高/润滑异常",
+        "fault_code": "",
+        "case_id": "案例04",
+        "matched_slang": "轴承吱吱响烫手"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V007",
+      "group": "variant",
+      "query": "轴承吱响烫手",
+      "golden": {
+        "standard_term": "电机轴承温度过高/润滑异常",
+        "fault_code": "",
+        "case_id": "案例04"
+      },
+      "predicted": {
+        "standard_term": "电机轴承温度过高/润滑异常",
+        "fault_code": "",
+        "case_id": "案例04",
+        "matched_slang": "轴承吱吱响烫手"
+      },
+      "score": 0.8333,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E008",
+      "group": "exact",
+      "query": "搓板纹轴承坏得快",
+      "golden": {
+        "standard_term": "变频电机轴承电蚀（轴电流放电）",
+        "fault_code": "",
+        "case_id": "案例08"
+      },
+      "predicted": {
+        "standard_term": "变频电机轴承电蚀（轴电流放电）",
+        "fault_code": "",
+        "case_id": "案例08",
+        "matched_slang": "搓板纹轴承坏得快"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V008",
+      "group": "variant",
+      "query": "搓板纹轴承坏得快了",
+      "golden": {
+        "standard_term": "变频电机轴承电蚀（轴电流放电）",
+        "fault_code": "",
+        "case_id": "案例08"
+      },
+      "predicted": {
+        "standard_term": "变频电机轴承电蚀（轴电流放电）",
+        "fault_code": "",
+        "case_id": "案例08",
+        "matched_slang": "搓板纹轴承坏得快"
+      },
+      "score": 0.875,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E009",
+      "group": "exact",
+      "query": "接线盒糊了有焦味",
+      "golden": {
+        "standard_term": "电机接线端子烧蚀/接触电阻过大",
+        "fault_code": "",
+        "case_id": "案例09"
+      },
+      "predicted": {
+        "standard_term": "电机接线端子烧蚀/接触电阻过大",
+        "fault_code": "",
+        "case_id": "案例09",
+        "matched_slang": "接线盒糊了有焦味"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V009",
+      "group": "variant",
+      "query": "接线盒糊了了有焦味",
+      "golden": {
+        "standard_term": "电机接线端子烧蚀/接触电阻过大",
+        "fault_code": "",
+        "case_id": "案例09"
+      },
+      "predicted": {
+        "standard_term": "电机接线端子烧蚀/接触电阻过大",
+        "fault_code": "",
+        "case_id": "案例09",
+        "matched_slang": "接线盒糊了有焦味"
+      },
+      "score": 0.875,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E010",
+      "group": "exact",
+      "query": "集电环冒火花",
+      "golden": {
+        "standard_term": "绕线式电机碳刷压力不均/集电环烧蚀",
+        "fault_code": "",
+        "case_id": "案例10"
+      },
+      "predicted": {
+        "standard_term": "绕线式电机碳刷压力不均/集电环烧蚀",
+        "fault_code": "",
+        "case_id": "案例10",
+        "matched_slang": "集电环冒火花"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V010",
+      "group": "variant",
+      "query": "集电环火花",
+      "golden": {
+        "standard_term": "绕线式电机碳刷压力不均/集电环烧蚀",
+        "fault_code": "",
+        "case_id": "案例10"
+      },
+      "predicted": {
+        "standard_term": "绕线式电机碳刷压力不均/集电环烧蚀",
+        "fault_code": "",
+        "case_id": "案例10",
+        "matched_slang": "集电环冒火花"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E011",
+      "group": "exact",
+      "query": "摇表打不住",
+      "golden": {
+        "standard_term": "绕组绝缘电阻偏低/受潮凝露",
+        "fault_code": "",
+        "case_id": "案例06"
+      },
+      "predicted": {
+        "standard_term": "绕组绝缘电阻偏低/受潮凝露",
+        "fault_code": "",
+        "case_id": "案例06",
+        "matched_slang": "摇表打不住"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V011",
+      "group": "variant",
+      "query": "摇表打没住",
+      "golden": {
+        "standard_term": "绕组绝缘电阻偏低/受潮凝露",
+        "fault_code": "",
+        "case_id": "案例06"
+      },
+      "predicted": {
+        "standard_term": "绕组绝缘电阻偏低/受潮凝露",
+        "fault_code": "",
+        "case_id": "案例06",
+        "matched_slang": "摇表打不住"
+      },
+      "score": 0.3333,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E012",
+      "group": "exact",
+      "query": "电流三相差得多",
+      "golden": {
+        "standard_term": "三相电流不平衡",
+        "fault_code": "",
+        "case_id": "案例03"
+      },
+      "predicted": {
+        "standard_term": "三相电流不平衡",
+        "fault_code": "",
+        "case_id": "案例03",
+        "matched_slang": "电流三相差得多"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V012",
+      "group": "variant",
+      "query": "电流三的相差得多",
+      "golden": {
+        "standard_term": "三相电流不平衡",
+        "fault_code": "",
+        "case_id": "案例03"
+      },
+      "predicted": {
+        "standard_term": "三相电流不平衡",
+        "fault_code": "",
+        "case_id": "案例03",
+        "matched_slang": "电流三相差得多"
+      },
+      "score": 0.625,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E013",
+      "group": "exact",
+      "query": "机身抖得厉害",
+      "golden": {
+        "standard_term": "电机振动超标",
+        "fault_code": "",
+        "case_id": "案例05"
+      },
+      "predicted": {
+        "standard_term": "电机振动超标",
+        "fault_code": "",
+        "case_id": "案例05",
+        "matched_slang": "机身抖得厉害"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V013",
+      "group": "variant",
+      "query": "机身抖厉害",
+      "golden": {
+        "standard_term": "电机振动超标",
+        "fault_code": "",
+        "case_id": "案例05"
+      },
+      "predicted": {
+        "standard_term": "电机振动超标",
+        "fault_code": "",
+        "case_id": "案例05",
+        "matched_slang": "机身抖得厉害"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E014",
+      "group": "exact",
+      "query": "CPU亮红灯停机",
+      "golden": {
+        "standard_term": "PLC SF/ERR红灯/远程站失电",
+        "fault_code": "SF/ERR",
+        "case_id": "案例11"
+      },
+      "predicted": {
+        "standard_term": "PLC SF/ERR红灯/远程站失电",
+        "fault_code": "SF/ERR",
+        "case_id": "案例11",
+        "matched_slang": "CPU亮红灯停机"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V014",
+      "group": "variant",
+      "query": "CPU亮红灯停机了",
+      "golden": {
+        "standard_term": "PLC SF/ERR红灯/远程站失电",
+        "fault_code": "SF/ERR",
+        "case_id": "案例11"
+      },
+      "predicted": {
+        "standard_term": "PLC SF/ERR红灯/远程站失电",
+        "fault_code": "SF/ERR",
+        "case_id": "案例11",
+        "matched_slang": "CPU亮红灯停机"
+      },
+      "score": 0.875,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E015",
+      "group": "exact",
+      "query": "输出点不吸合",
+      "golden": {
+        "standard_term": "PLC数字量输出模块触点烧蚀",
+        "fault_code": "",
+        "case_id": "案例12"
+      },
+      "predicted": {
+        "standard_term": "PLC数字量输出模块触点烧蚀",
+        "fault_code": "",
+        "case_id": "案例12",
+        "matched_slang": "输出点不吸合"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V015",
+      "group": "variant",
+      "query": "输出点有点不吸合",
+      "golden": {
+        "standard_term": "PLC数字量输出模块触点烧蚀",
+        "fault_code": "",
+        "case_id": "案例12"
+      },
+      "predicted": {
+        "standard_term": "PLC数字量输出模块触点烧蚀",
+        "fault_code": "",
+        "case_id": "案例12",
+        "matched_slang": "输出点不吸合"
+      },
+      "score": 0.7143,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E016",
+      "group": "exact",
+      "query": "输入灯不亮",
+      "golden": {
+        "standard_term": "PLC数字量输入信号丢失",
+        "fault_code": "",
+        "case_id": "案例13"
+      },
+      "predicted": {
+        "standard_term": "PLC数字量输入信号丢失",
+        "fault_code": "",
+        "case_id": "案例13",
+        "matched_slang": "输入灯不亮"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V016",
+      "group": "variant",
+      "query": "输入不亮",
+      "golden": {
+        "standard_term": "PLC数字量输入信号丢失",
+        "fault_code": "",
+        "case_id": "案例13"
+      },
+      "predicted": {
+        "standard_term": "PLC数字量输入信号丢失",
+        "fault_code": "",
+        "case_id": "案例13",
+        "matched_slang": "输入灯不亮"
+      },
+      "score": 0.4,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E017",
+      "group": "exact",
+      "query": "停电后配方没了",
+      "golden": {
+        "standard_term": "PLC掉电保持数据丢失",
+        "fault_code": "",
+        "case_id": "案例14"
+      },
+      "predicted": {
+        "standard_term": "PLC掉电保持数据丢失",
+        "fault_code": "",
+        "case_id": "案例14",
+        "matched_slang": "停电后配方没了"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V017",
+      "group": "variant",
+      "query": "停电后配方没了了",
+      "golden": {
+        "standard_term": "PLC掉电保持数据丢失",
+        "fault_code": "",
+        "case_id": "案例14"
+      },
+      "predicted": {
+        "standard_term": "PLC掉电保持数据丢失",
+        "fault_code": "",
+        "case_id": "案例14",
+        "matched_slang": "停电后配方没了"
+      },
+      "score": 0.8571,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E018",
+      "group": "exact",
+      "query": "模拟量乱跳",
+      "golden": {
+        "standard_term": "模拟量输入漂移跳变/地环流干扰",
+        "fault_code": "AI",
+        "case_id": "案例15"
+      },
+      "predicted": {
+        "standard_term": "模拟量输入漂移跳变/地环流干扰",
+        "fault_code": "AI",
+        "case_id": "案例15",
+        "matched_slang": "模拟量乱跳"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V018",
+      "group": "variant",
+      "query": "模拟这量乱跳",
+      "golden": {
+        "standard_term": "模拟量输入漂移跳变/地环流干扰",
+        "fault_code": "AI",
+        "case_id": "案例15"
+      },
+      "predicted": {
+        "standard_term": "模拟量输入漂移跳变/地环流干扰",
+        "fault_code": "AI",
+        "case_id": "案例15",
+        "matched_slang": "模拟量乱跳"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E019",
+      "group": "exact",
+      "query": "动作慢看门狗超时",
+      "golden": {
+        "standard_term": "PLC扫描周期过长",
+        "fault_code": "WDT",
+        "case_id": "案例16"
+      },
+      "predicted": {
+        "standard_term": "PLC扫描周期过长",
+        "fault_code": "WDT",
+        "case_id": "案例16",
+        "matched_slang": "动作慢看门狗超时"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V019",
+      "group": "variant",
+      "query": "动作慢看狗超时",
+      "golden": {
+        "standard_term": "PLC扫描周期过长",
+        "fault_code": "WDT",
+        "case_id": "案例16"
+      },
+      "predicted": {
+        "standard_term": "PLC扫描周期过长",
+        "fault_code": "WDT",
+        "case_id": "案例16",
+        "matched_slang": "动作慢看门狗超时"
+      },
+      "score": 0.625,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E020",
+      "group": "exact",
+      "query": "扩展模块不认",
+      "golden": {
+        "standard_term": "PLC扩展模块总线插槽故障",
+        "fault_code": "I/O访问错误",
+        "case_id": "案例17"
+      },
+      "predicted": {
+        "standard_term": "PLC扩展模块总线插槽故障",
+        "fault_code": "I/O访问错误",
+        "case_id": "案例17",
+        "matched_slang": "扩展模块不认"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V020",
+      "group": "variant",
+      "query": "扩展模块没认",
+      "golden": {
+        "standard_term": "PLC扩展模块总线插槽故障",
+        "fault_code": "I/O访问错误",
+        "case_id": "案例17"
+      },
+      "predicted": {
+        "standard_term": "PLC扩展模块总线插槽故障",
+        "fault_code": "I/O访问错误",
+        "case_id": "案例17",
+        "matched_slang": "扩展模块不认"
+      },
+      "score": 0.4286,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E021",
+      "group": "exact",
+      "query": "整排阀不动",
+      "golden": {
+        "standard_term": "输出公共端熔丝熔断",
+        "fault_code": "",
+        "case_id": "案例18"
+      },
+      "predicted": {
+        "standard_term": "输出公共端熔丝熔断",
+        "fault_code": "",
+        "case_id": "案例18",
+        "matched_slang": "整排阀不动"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V021",
+      "group": "variant",
+      "query": "整排了阀不动",
+      "golden": {
+        "standard_term": "输出公共端熔丝熔断",
+        "fault_code": "",
+        "case_id": "案例18"
+      },
+      "predicted": {
+        "standard_term": "输出公共端熔丝熔断",
+        "fault_code": "",
+        "case_id": "案例18",
+        "matched_slang": "整排阀不动"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E022",
+      "group": "exact",
+      "query": "柜里太热老重启",
+      "golden": {
+        "standard_term": "PLC柜高温过温复位",
+        "fault_code": "",
+        "case_id": "案例19"
+      },
+      "predicted": {
+        "standard_term": "PLC柜高温过温复位",
+        "fault_code": "",
+        "case_id": "案例19",
+        "matched_slang": "柜里太热老重启"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V022",
+      "group": "variant",
+      "query": "柜里太老重启",
+      "golden": {
+        "standard_term": "PLC柜高温过温复位",
+        "fault_code": "",
+        "case_id": "案例19"
+      },
+      "predicted": {
+        "standard_term": "PLC柜高温过温复位",
+        "fault_code": "",
+        "case_id": "案例19",
+        "matched_slang": "柜里太热老重启"
+      },
+      "score": 0.5714,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E023",
+      "group": "exact",
+      "query": "变频器一开输入乱跳",
+      "golden": {
+        "standard_term": "变频器干扰导致PLC输入误动作",
+        "fault_code": "",
+        "case_id": "案例20"
+      },
+      "predicted": {
+        "standard_term": "变频器干扰导致PLC输入误动作",
+        "fault_code": "",
+        "case_id": "案例20",
+        "matched_slang": "变频器一开输入乱跳"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V023",
+      "group": "variant",
+      "query": "变频器一开输入乱断",
+      "golden": {
+        "standard_term": "变频器干扰导致PLC输入误动作",
+        "fault_code": "",
+        "case_id": "案例20"
+      },
+      "predicted": {
+        "standard_term": "变频器干扰导致PLC输入误动作",
+        "fault_code": "",
+        "case_id": "案例20",
+        "matched_slang": "变频器一开输入乱跳"
+      },
+      "score": 0.7778,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E024",
+      "group": "exact",
+      "query": "伺服使能就过流",
+      "golden": {
+        "standard_term": "伺服驱动器过流故障",
+        "fault_code": "ERR04/OC",
+        "case_id": "案例21"
+      },
+      "predicted": {
+        "standard_term": "伺服驱动器过流故障",
+        "fault_code": "ERR04/OC",
+        "case_id": "案例21",
+        "matched_slang": "伺服使能就过流"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V024",
+      "group": "variant",
+      "query": "伺服使的能就过流",
+      "golden": {
+        "standard_term": "伺服驱动器过流故障",
+        "fault_code": "ERR04/OC",
+        "case_id": "案例21"
+      },
+      "predicted": {
+        "standard_term": "伺服驱动器过流故障",
+        "fault_code": "ERR04/OC",
+        "case_id": "案例21",
+        "matched_slang": "伺服使能就过流"
+      },
+      "score": 0.625,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E025",
+      "group": "exact",
+      "query": "减速时报过压",
+      "golden": {
+        "standard_term": "直流母线过压",
+        "fault_code": "OV",
+        "case_id": "案例22"
+      },
+      "predicted": {
+        "standard_term": "直流母线过压",
+        "fault_code": "OV",
+        "case_id": "案例22",
+        "matched_slang": "减速时报过压"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V025",
+      "group": "variant",
+      "query": "减速时过压",
+      "golden": {
+        "standard_term": "直流母线过压",
+        "fault_code": "OV",
+        "case_id": "案例22"
+      },
+      "predicted": {
+        "standard_term": "直流母线过压",
+        "fault_code": "OV",
+        "case_id": "案例22",
+        "matched_slang": "减速时报过压"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E026",
+      "group": "exact",
+      "query": "伺服报欠压",
+      "golden": {
+        "standard_term": "伺服驱动器欠压故障",
+        "fault_code": "UV",
+        "case_id": "案例23"
+      },
+      "predicted": {
+        "standard_term": "伺服驱动器欠压故障",
+        "fault_code": "UV",
+        "case_id": "案例23",
+        "matched_slang": "伺服报欠压"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V026",
+      "group": "variant",
+      "query": "伺服显示欠压",
+      "golden": {
+        "standard_term": "伺服驱动器欠压故障",
+        "fault_code": "UV",
+        "case_id": "案例23"
+      },
+      "predicted": null,
+      "score": 0.2857,
+      "correct": false,
+      "term_only_correct": false
+    },
+    {
+      "id": "SL-E027",
+      "group": "exact",
+      "query": "伺服过载发热",
+      "golden": {
+        "standard_term": "伺服过载/过热",
+        "fault_code": "OH",
+        "case_id": "案例24"
+      },
+      "predicted": {
+        "standard_term": "伺服过载/过热",
+        "fault_code": "OH",
+        "case_id": "案例24",
+        "matched_slang": "伺服过载发热"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V027",
+      "group": "variant",
+      "query": "伺服过有点载发热",
+      "golden": {
+        "standard_term": "伺服过载/过热",
+        "fault_code": "OH",
+        "case_id": "案例24"
+      },
+      "predicted": {
+        "standard_term": "伺服过载/过热",
+        "fault_code": "OH",
+        "case_id": "案例24",
+        "matched_slang": "伺服过载发热"
+      },
+      "score": 0.5,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E028",
+      "group": "exact",
+      "query": "编码器报警",
+      "golden": {
+        "standard_term": "编码器信号异常",
+        "fault_code": "ENC",
+        "case_id": "案例25"
+      },
+      "predicted": {
+        "standard_term": "编码器信号异常",
+        "fault_code": "ENC",
+        "case_id": "案例25",
+        "matched_slang": "编码器报警"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V028",
+      "group": "variant",
+      "query": "编码报警",
+      "golden": {
+        "standard_term": "编码器信号异常",
+        "fault_code": "ENC",
+        "case_id": "案例25"
+      },
+      "predicted": {
+        "standard_term": "编码器信号异常",
+        "fault_code": "ENC",
+        "case_id": "案例25",
+        "matched_slang": "编码器报警"
+      },
+      "score": 0.4,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E029",
+      "group": "exact",
+      "query": "伺服飞车",
+      "golden": {
+        "standard_term": "伺服速度环失控",
+        "fault_code": "",
+        "case_id": "案例26"
+      },
+      "predicted": {
+        "standard_term": "伺服速度环失控",
+        "fault_code": "",
+        "case_id": "案例26",
+        "matched_slang": "伺服飞车"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V029",
+      "group": "variant",
+      "query": "伺服飞车了",
+      "golden": {
+        "standard_term": "伺服速度环失控",
+        "fault_code": "",
+        "case_id": "案例26"
+      },
+      "predicted": {
+        "standard_term": "伺服速度环失控",
+        "fault_code": "",
+        "case_id": "案例26",
+        "matched_slang": "伺服飞车"
+      },
+      "score": 0.75,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E030",
+      "group": "exact",
+      "query": "定位不准",
+      "golden": {
+        "standard_term": "定位精度超差",
+        "fault_code": "",
+        "case_id": "案例27"
+      },
+      "predicted": {
+        "standard_term": "定位精度超差",
+        "fault_code": "",
+        "case_id": "案例27",
+        "matched_slang": "定位不准"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V030",
+      "group": "variant",
+      "query": "定位这不准",
+      "golden": {
+        "standard_term": "定位精度超差",
+        "fault_code": "",
+        "case_id": "案例27"
+      },
+      "predicted": {
+        "standard_term": "定位精度超差",
+        "fault_code": "",
+        "case_id": "案例27",
+        "matched_slang": "定位不准"
+      },
+      "score": 0.4,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E031",
+      "group": "exact",
+      "query": "低速咯噔响",
+      "golden": {
+        "standard_term": "伺服低速抖动异响",
+        "fault_code": "",
+        "case_id": "案例28"
+      },
+      "predicted": {
+        "standard_term": "伺服低速抖动异响",
+        "fault_code": "",
+        "case_id": "案例28",
+        "matched_slang": "低速咯噔响"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V031",
+      "group": "variant",
+      "query": "低速噔响",
+      "golden": {
+        "standard_term": "伺服低速抖动异响",
+        "fault_code": "",
+        "case_id": "案例28"
+      },
+      "predicted": {
+        "standard_term": "伺服低速抖动异响",
+        "fault_code": "",
+        "case_id": "案例28",
+        "matched_slang": "低速咯噔响"
+      },
+      "score": 0.4,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E032",
+      "group": "exact",
+      "query": "再生电阻烧了",
+      "golden": {
+        "standard_term": "再生电阻过热烧毁",
+        "fault_code": "",
+        "case_id": "案例29"
+      },
+      "predicted": {
+        "standard_term": "再生电阻过热烧毁",
+        "fault_code": "",
+        "case_id": "案例29",
+        "matched_slang": "再生电阻烧了"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V032",
+      "group": "variant",
+      "query": "再生电阻烧了了",
+      "golden": {
+        "standard_term": "再生电阻过热烧毁",
+        "fault_code": "",
+        "case_id": "案例29"
+      },
+      "predicted": {
+        "standard_term": "再生电阻过热烧毁",
+        "fault_code": "",
+        "case_id": "案例29",
+        "matched_slang": "再生电阻烧了"
+      },
+      "score": 0.8333,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E033",
+      "group": "exact",
+      "query": "PROFIBUS老掉站",
+      "golden": {
+        "standard_term": "PROFIBUS从站周期性掉站",
+        "fault_code": "OB86",
+        "case_id": "案例31"
+      },
+      "predicted": {
+        "standard_term": "PROFIBUS从站周期性掉站",
+        "fault_code": "OB86",
+        "case_id": "案例31",
+        "matched_slang": "PROFIBUS老掉站"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V033",
+      "group": "variant",
+      "query": "PROFI了BUS老掉站",
+      "golden": {
+        "standard_term": "PROFIBUS从站周期性掉站",
+        "fault_code": "OB86",
+        "case_id": "案例31"
+      },
+      "predicted": {
+        "standard_term": "PROFIBUS从站周期性掉站",
+        "fault_code": "OB86",
+        "case_id": "案例31",
+        "matched_slang": "PROFIBUS老掉站"
+      },
+      "score": 0.75,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E034",
+      "group": "exact",
+      "query": "Modbus老超时",
+      "golden": {
+        "standard_term": "Modbus RTU通讯超时",
+        "fault_code": "TIMEOUT",
+        "case_id": "案例33"
+      },
+      "predicted": {
+        "standard_term": "Modbus RTU通讯超时",
+        "fault_code": "TIMEOUT",
+        "case_id": "案例33",
+        "matched_slang": "Modbus老超时"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V034",
+      "group": "variant",
+      "query": "Modbs老超时",
+      "golden": {
+        "standard_term": "Modbus RTU通讯超时",
+        "fault_code": "TIMEOUT",
+        "case_id": "案例33"
+      },
+      "predicted": {
+        "standard_term": "Modbus RTU通讯超时",
+        "fault_code": "TIMEOUT",
+        "case_id": "案例33",
+        "matched_slang": "Modbus老超时"
+      },
+      "score": 0.6667,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E035",
+      "group": "exact",
+      "query": "HMI刷新卡顿",
+      "golden": {
+        "standard_term": "上位机与PLC以太网丢包",
+        "fault_code": "CRC/FCS",
+        "case_id": "案例34"
+      },
+      "predicted": {
+        "standard_term": "上位机与PLC以太网丢包",
+        "fault_code": "CRC/FCS",
+        "case_id": "案例34",
+        "matched_slang": "HMI刷新卡顿"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V035",
+      "group": "variant",
+      "query": "HMI刷新卡顿了",
+      "golden": {
+        "standard_term": "上位机与PLC以太网丢包",
+        "fault_code": "CRC/FCS",
+        "case_id": "案例34"
+      },
+      "predicted": {
+        "standard_term": "上位机与PLC以太网丢包",
+        "fault_code": "CRC/FCS",
+        "case_id": "案例34",
+        "matched_slang": "HMI刷新卡顿"
+      },
+      "score": 0.8571,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E036",
+      "group": "exact",
+      "query": "温度瞬间跳满量程",
+      "golden": {
+        "standard_term": "总线模拟量偶发跳满量程",
+        "fault_code": "",
+        "case_id": "案例35"
+      },
+      "predicted": {
+        "standard_term": "总线模拟量偶发跳满量程",
+        "fault_code": "",
+        "case_id": "案例35",
+        "matched_slang": "温度瞬间跳满量程"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V036",
+      "group": "variant",
+      "query": "温度瞬间的跳满量程",
+      "golden": {
+        "standard_term": "总线模拟量偶发跳满量程",
+        "fault_code": "",
+        "case_id": "案例35"
+      },
+      "predicted": {
+        "standard_term": "总线模拟量偶发跳满量程",
+        "fault_code": "",
+        "case_id": "案例35",
+        "matched_slang": "温度瞬间跳满量程"
+      },
+      "score": 0.6667,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E037",
+      "group": "exact",
+      "query": "全网上不了",
+      "golden": {
+        "standard_term": "核心交换机故障整网瘫痪",
+        "fault_code": "",
+        "case_id": "案例36"
+      },
+      "predicted": {
+        "standard_term": "核心交换机故障整网瘫痪",
+        "fault_code": "",
+        "case_id": "案例36",
+        "matched_slang": "全网上不了"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V037",
+      "group": "variant",
+      "query": "全网不了",
+      "golden": {
+        "standard_term": "核心交换机故障整网瘫痪",
+        "fault_code": "",
+        "case_id": "案例36"
+      },
+      "predicted": {
+        "standard_term": "核心交换机故障整网瘫痪",
+        "fault_code": "",
+        "case_id": "案例36",
+        "matched_slang": "全网上不了"
+      },
+      "score": 0.4,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E038",
+      "group": "exact",
+      "query": "接近开关误动作",
+      "golden": {
+        "standard_term": "接近开关误动作/感应距离漂移",
+        "fault_code": "",
+        "case_id": "案例41"
+      },
+      "predicted": {
+        "standard_term": "接近开关误动作/感应距离漂移",
+        "fault_code": "",
+        "case_id": "案例41",
+        "matched_slang": "接近开关误动作"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V038",
+      "group": "variant",
+      "query": "接近开关误动作了",
+      "golden": {
+        "standard_term": "接近开关误动作/感应距离漂移",
+        "fault_code": "",
+        "case_id": "案例41"
+      },
+      "predicted": {
+        "standard_term": "接近开关误动作/感应距离漂移",
+        "fault_code": "",
+        "case_id": "案例41",
+        "matched_slang": "接近开关误动作"
+      },
+      "score": 0.8571,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E039",
+      "group": "exact",
+      "query": "光幕误触发停机",
+      "golden": {
+        "standard_term": "安全光幕误触发",
+        "fault_code": "",
+        "case_id": "案例48"
+      },
+      "predicted": {
+        "standard_term": "安全光幕误触发",
+        "fault_code": "",
+        "case_id": "案例48",
+        "matched_slang": "光幕误触发停机"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V039",
+      "group": "variant",
+      "query": "光幕误有点触发停机",
+      "golden": {
+        "standard_term": "安全光幕误触发",
+        "fault_code": "",
+        "case_id": "案例48"
+      },
+      "predicted": {
+        "standard_term": "安全光幕误触发",
+        "fault_code": "",
+        "case_id": "案例48",
+        "matched_slang": "光幕误触发停机"
+      },
+      "score": 0.5556,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-E040",
+      "group": "exact",
+      "query": "限位不复位",
+      "golden": {
+        "standard_term": "限位开关不复位/机械卡滞",
+        "fault_code": "",
+        "case_id": "案例50"
+      },
+      "predicted": {
+        "standard_term": "限位开关不复位/机械卡滞",
+        "fault_code": "",
+        "case_id": "案例50",
+        "matched_slang": "限位不复位"
+      },
+      "score": 1.0,
+      "correct": true,
+      "term_only_correct": true
+    },
+    {
+      "id": "SL-V040",
+      "group": "variant",
+      "query": "限位复位",
+      "golden": {
+        "standard_term": "限位开关不复位/机械卡滞",
+        "fault_code": "",
+        "case_id": "案例50"
+      },
+      "predicted": {
+        "standard_term": "限位开关不复位/机械卡滞",
+        "fault_code": "",
+        "case_id": "案例50",
+        "matched_slang": "限位不复位"
+      },
+      "score": 0.4,
+      "correct": true,
+      "term_only_correct": true
+    }
+  ],
+  "limitations": [
+    "无真实 LLM / 向量库；匹配为字符 bigram 词法代理",
+    "exact 组与词典同源，准确率主要反映链路连通性，不代表泛化能力",
+    "variant 组为确定性规则扰动，用于检验口语差异下的鲁棒性",
+    "工单03-0「诊断准确率≥90%」未由本评测覆盖（需真实 LLM 生成结论），列为 P1"
+  ]
+}

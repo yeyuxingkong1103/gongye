@@ -1,0 +1,99 @@
+{
+  "schema": "industrial.mcp_tools/v1",
+  "version": "v1.0",
+  "generated": "2026-11-30 (P0 工程化合规补齐)",
+  "source": "coding/wo3_wo_erp.py::ToolRouter.TOOLS（5 个工具，源码级提取；inputSchema 依据 MockERPClient/SpareAgent/DispatchAgent 的真实参数补全）",
+  "proxy": "MCP_DYNAMIC_DISCOVERY_PROXY — 本机无真实 MCP Server / ERP / EAM / SCADA，契约为可复现本地代理，不冒充真实系统",
+  "approval_policy": "readOnly=true 允许 Agent 自主调用；readOnly=false 必须 requiresApproval=true 且经 SUPERVISOR 审批，未审批写操作被阻断并告警 UNAPPROVED_WRITE_BLOCKED",
+  "validation": "coding/p0_mcp_tool_selection_eval.py 基于本契约执行工具选择评测；coding/wo3_wo_run.py 执行只读/写操作审批门验收",
+  "tools": [
+    {
+      "name": "scada_get_point",
+      "description": "只读工具：读取 SCADA 实时测点快照（母线电压/三相电流/输出频率/IGBT 温度等），用于故障证据采集",
+      "readOnly": true,
+      "requiresApproval": false,
+      "risk": "LOW",
+      "inputSchema": {
+        "type": "object",
+        "required": ["xid"],
+        "properties": {
+          "xid": {"type": "string", "description": "Scada-LTS 测点 XID，如 DP_INVERTER_01_DC_VOLT"},
+          "scope": {"type": "string", "enum": ["LATEST", "HISTORY"], "default": "LATEST"}
+        }
+      },
+      "keywords": ["测点", "实时", "快照", "电压", "电流", "母线", "频率", "温度", "IGBT", "SCADA", "读值", "数据点", "当前值", "采样"]
+    },
+    {
+      "name": "erp_query_inventory",
+      "description": "只读工具：按料号并发查询多基地 ERP 备件库存与安全库存，支持超时降级为 UNKNOWN 并阻断自动派工",
+      "readOnly": true,
+      "requiresApproval": false,
+      "risk": "LOW",
+      "inputSchema": {
+        "type": "object",
+        "required": ["part_no", "sites"],
+        "properties": {
+          "part_no": {"type": "string", "description": "备件料号，如 SP-INV-IGBT-03"},
+          "sites": {"type": "array", "items": {"type": "string"}, "description": "基地列表，如 East_China / South_China"}
+        }
+      },
+      "keywords": ["库存", "备件", "查询", "ERP", "安全库存", "料号", "仓库", "有没有", "剩多少", "缺件", "在库"]
+    },
+    {
+      "name": "eam_create_workorder",
+      "description": "写操作工具：在 EAM 创建维修工单并触发派工状态机；须主管审批，幂等去重，非法状态流转返回冲突",
+      "readOnly": false,
+      "requiresApproval": true,
+      "risk": "HIGH",
+      "inputSchema": {
+        "type": "object",
+        "required": ["device_id", "fault_code", "approver"],
+        "properties": {
+          "device_id": {"type": "string", "description": "设备编号，如 EQ-PORT-CRANE-03"},
+          "fault_code": {"type": "string", "description": "故障码，如 ERR04"},
+          "priority": {"type": "string", "enum": ["P0", "P1", "P2", "P3"], "default": "P2"},
+          "approver": {"type": "string", "description": "主管账号；角色须为 SUPERVISOR"}
+        }
+      },
+      "keywords": ["工单", "创建", "建单", "派工", "EAM", "报修", "维修单", "提报", "新建", "下发"]
+    },
+    {
+      "name": "erp_deduct_stock",
+      "description": "写操作工具：领用备件并扣减 ERP 库存；须主管审批，扣减量不得超过在库数量",
+      "readOnly": false,
+      "requiresApproval": true,
+      "risk": "HIGH",
+      "inputSchema": {
+        "type": "object",
+        "required": ["part_no", "quantity", "site", "approver"],
+        "properties": {
+          "part_no": {"type": "string"},
+          "quantity": {"type": "integer", "minimum": 1},
+          "site": {"type": "string"},
+          "approver": {"type": "string"}
+        }
+      },
+      "keywords": ["扣减", "领用", "出库", "消耗", "扣库存", "备件领用", "减库存", "用料", "发放"]
+    },
+    {
+      "name": "erp_cross_warehouse_transfer",
+      "description": "写操作工具：跨仓调拨备件（本地缺件时生成调拨草稿，含 ETA）；须主管审批，草稿状态 DRAFT 不直接执行",
+      "readOnly": false,
+      "requiresApproval": true,
+      "risk": "HIGH",
+      "inputSchema": {
+        "type": "object",
+        "required": ["part_no", "from_site", "to_site", "quantity", "approver"],
+        "properties": {
+          "part_no": {"type": "string"},
+          "from_site": {"type": "string"},
+          "to_site": {"type": "string"},
+          "quantity": {"type": "integer", "minimum": 1},
+          "eta_days": {"type": "number"},
+          "approver": {"type": "string"}
+        }
+      },
+      "keywords": ["调拨", "跨仓", "转仓", "调货", "移库", "从仓", "到仓", "ETA", "缺件调拨", "异地库存"]
+    }
+  ]
+}

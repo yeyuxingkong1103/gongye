@@ -1,0 +1,196 @@
+{
+  "whitelist_allowed": true,
+  "whitelist_denied": true,
+  "token_rotated": true,
+  "token_old_revoked": true,
+  "token_new_valid": true,
+  "webhook_dedup": true,
+  "degradation": {
+    "scenarios": [
+      {
+        "scenario": "SCADA不可用",
+        "trigger": "连续5次超时",
+        "circuit": "OPEN",
+        "fallback_source": "CIRCUIT_OPEN_FALLBACK",
+        "business_continuity": true,
+        "data_status": null
+      },
+      {
+        "scenario": "ERP超时",
+        "trigger": "接口5s超时",
+        "fallback_source": "LOCAL_INVENTORY_FALLBACK",
+        "requiresApproval": true,
+        "business_continuity": true
+      },
+      {
+        "scenario": "EAM故障",
+        "trigger": "建单接口不可用",
+        "fallback_source": "LOCAL_QUEUE_COMPENSATION",
+        "webhook_first": true,
+        "webhook_duplicate": false,
+        "idempotent": true,
+        "business_continuity": true
+      },
+      {
+        "scenario": "vLLM服务重启",
+        "trigger": "中心72B服务不可用",
+        "routed_to": "edge7",
+        "health_check_interval_s": 30,
+        "restart_trigger": "连续3次健康检查失败",
+        "business_continuity": true
+      },
+      {
+        "scenario": "断网弱网",
+        "trigger": "车间网络中断",
+        "mode": "EDGE_OFFLINE",
+        "model": "Qwen2.5-7B INT4",
+        "kb": "LOCAL_KIT",
+        "available_actions": [
+          "短码诊断",
+          "LOTO步骤",
+          "本地工单缓存"
+        ],
+        "business_continuity": true
+      }
+    ],
+    "governance": {
+      "breakers": {
+        "scada": {
+          "system": "scada",
+          "state": "OPEN",
+          "fails": 5
+        },
+        "erp": {
+          "system": "erp",
+          "state": "CLOSED",
+          "fails": 1
+        },
+        "eam": {
+          "system": "eam",
+          "state": "CLOSED",
+          "fails": 1
+        }
+      },
+      "tokens": {
+        "issued": 3,
+        "revoked": 0,
+        "ttl_s": 3600,
+        "rotate_s": 1800
+      },
+      "audit_count": 8,
+      "leak_count": 0,
+      "timeouts": {
+        "scada": 3,
+        "erp": 5,
+        "eam": 5,
+        "vllm": 20
+      },
+      "retries": {
+        "scada": 2,
+        "erp": 1,
+        "eam": 1,
+        "vllm": 1
+      }
+    },
+    "zones": [
+      "Agent服务区",
+      "数据库区",
+      "业务系统接入区"
+    ],
+    "proxies": {
+      "scada": "MOCK_SCADA_NOT_REALTIME",
+      "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+      "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM"
+    }
+  },
+  "topology": {
+    "zones": [
+      {
+        "name": "Agent服务区",
+        "cidr": "10.20.0.0/24",
+        "services": [
+          "nginx",
+          "api",
+          "agent"
+        ],
+        "ingress": "HTTPS 443 from 三基地VPN/专线"
+      },
+      {
+        "name": "AI推理区",
+        "cidr": "10.20.1.0/24",
+        "services": [
+          "vllm-center",
+          "vllm-edge",
+          "retrieval",
+          "prometheus"
+        ],
+        "ingress": "仅服务区"
+      },
+      {
+        "name": "数据区",
+        "cidr": "10.20.2.0/24",
+        "services": [
+          "mysql",
+          "milvus",
+          "neo4j",
+          "redis"
+        ],
+        "ingress": "仅服务区/推理区，禁止出网"
+      },
+      {
+        "name": "业务系统接入区",
+        "cidr": "10.20.3.0/24（客户侧）",
+        "services": [
+          "SCADA",
+          "ERP",
+          "EAM"
+        ],
+        "ingress": "白名单 + Token 双向认证"
+      }
+    ],
+    "whitelist": {
+      "scada": [
+        "10.20.2.11",
+        "10.20.2.12"
+      ],
+      "erp": [
+        "10.20.2.21"
+      ],
+      "eam": [
+        "10.20.2.31"
+      ]
+    },
+    "bases": {
+      "华东": "中心 72B + 全量数据",
+      "华南": "边缘 14B + 区域知识包",
+      "西南": "边缘 7B + 离线模式"
+    },
+    "encryption": "TLS1.3 + 内网证书 + Vault 密钥轮换",
+    "proxies": {
+      "inference": "VLLM_OPENAI_API_PROXY_NO_REAL_GPU_OR_QWEN_WEIGHTS",
+      "quantization": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT",
+      "vector_db": "IN_MEMORY_HNSW_PROXY_FOR_MILVUS",
+      "graph_db": "IN_MEMORY_QUINTUPLE_PROXY_FOR_NEO4J",
+      "cache": "IN_MEMORY_TTL_PROXY_FOR_REDIS",
+      "mysql": "JSON_STORE_PROXY_FOR_MYSQL",
+      "scada": "MOCK_SCADA_NOT_REALTIME",
+      "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+      "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM",
+      "monitor": "IN_PROCESS_TRACE_PROXY_FOR_OPENTELEMETRY_GENAI",
+      "deploy": "COMPOSE_MANIFEST_GENERATED_NOT_EXECUTED_ON_REAL_HOST"
+    }
+  },
+  "proxies": {
+    "inference": "VLLM_OPENAI_API_PROXY_NO_REAL_GPU_OR_QWEN_WEIGHTS",
+    "quantization": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT",
+    "vector_db": "IN_MEMORY_HNSW_PROXY_FOR_MILVUS",
+    "graph_db": "IN_MEMORY_QUINTUPLE_PROXY_FOR_NEO4J",
+    "cache": "IN_MEMORY_TTL_PROXY_FOR_REDIS",
+    "mysql": "JSON_STORE_PROXY_FOR_MYSQL",
+    "scada": "MOCK_SCADA_NOT_REALTIME",
+    "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+    "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM",
+    "monitor": "IN_PROCESS_TRACE_PROXY_FOR_OPENTELEMETRY_GENAI",
+    "deploy": "COMPOSE_MANIFEST_GENERATED_NOT_EXECUTED_ON_REAL_HOST"
+  }
+}

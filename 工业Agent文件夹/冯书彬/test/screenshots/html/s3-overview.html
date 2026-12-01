@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>S3 阶段 A · db_data 隔离总览</title><style>body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;
+color:#1d2733;margin:0;padding:26px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:16px;margin:20px 0 8px}
+.sub{color:#5c6b7a;font-size:13px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:15px;
+margin-bottom:13px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:13px;font-weight:600;margin-right:8px}
+.badge.warn{background:#fff4e5;color:#a35b00}
+table{border-collapse:collapse;width:1100px;font-size:12.5px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code{font-size:11.5px;color:#0b4f9e;word-break:break-all}
+pre{background:#f7f9fc;border:1px solid #e3e8ef;border-radius:6px;padding:10px;
+font-size:12px;color:#22303f;overflow:auto}
+.footer{font-size:12px;color:#7a8794;margin-top:12px}</style></head><body>
+<h1>S3 阶段 A · db_data 隔离总览</h1><div class="sub">纯移动隔离、可逆、零删除；数据来自系统实测 JSON</div>
+<div class="card"><span class='badge'>16/16 PASS</span><span class='badge'>237 文件 / 203.23 MB</span><span class='badge'>删除 0 · 压缩 0</span></div><div class='card'><h2>一、隔离结果（实测）</h2><table><tr><th>项</th><th>值</th></tr><tr><td>原路径</td><td><code>deploy/db_data（已不存在）</code></td></tr><tr><td>隔离副本</td><td><code>deploy/backups/db_data_20261130_191242</code></td></tr><tr><td>源路径消失</td><td><code>True</code></td></tr><tr><td>文件数 / 字节</td><td><code>237 / 213097057</code></td></tr><tr><td>移动后校验</td><td><code>237/237 全匹配，all_ok=True</code></td></tr><tr><td>mysql 容器状态</td><td><code>false（未启动/未停止）</code></td></tr><tr><td>私钥</td><td><code>4 个，阶段 A 随整体隔离保留</code></td></tr><tr><td>特殊文件</td><td><code>mysql.sock</code></td></tr><tr><td>回滚命令</td><td><code>mv deploy/backups/db_data_20261130_191242 deploy/db_data</code></td></tr></table></div><div class='card'><h2>二、独立复核 16 项</h2><table><tr><th>结果</th><th>检查项</th><th>实测详情</th></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>01 原路径 deploy/db_data 已消失</td><td>exists=False</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>02 隔离副本目录存在</td><td>C:\Users\Administrator\Desktop\工业\deploy\backups\db_data_20261130_191242</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>03 LATEST 指针指向本次隔离副本</td><td>db_data_20261130_191242</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>04 隔离副本文件数 = 237 + 3 证据</td><td>actual=240 (原始237 + SHA256SUMS/RUNTIME_ASSETS/ROLLBACK)</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>05 原始数据字节数一致</td><td>total=213124282 (>= 213097057, 差额为3个小证据文件)</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>06 SHA256SUMS 为 LF 且 236 条有效</td><td>rows=236 CRLF=False</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>07 Python 独立重算 236 个哈希全匹配</td><td>mismatched=0 []</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>08 系统 sha256sum -c 236 OK / 0 FAILED</td><td>ok=236 failed=0 warnings=0 rc=0</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>09 JSON 清单摘要与文件实际哈希一致</td><td>54b206445344a22b...</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>10 socket 特殊文件随整体保留</td><td>special=['mysql.sock']</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>11 4 个私钥仍在隔离副本（阶段A零删除）</td><td>keys=['ca-key.pem', 'client-key.pem', 'private_key.pem', 'server-key.pem']</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>12 scadalts 56 张表空间文件完整</td><td>files=56 (唯一不可重建资产)</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>13 证据 JSON 关键字段自洽</td><td>deleted=0 checked=237 matched=237 all_ok=True</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>14 隔离脚本幂等重跑不二次移动</td><td>rc=0 status=already_quarantined</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>15 design/manifest.json 历史快照未改写</td><td>git status 干净</td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>16 compose 仍挂载 ./db_data（下次重建空库）</td><td>挂载配置保持不变，未启动容器</td></tr></table></div>
+<div class="footer">本机实测证据 · S3 阶段 A · 零删除可逆隔离</div>
+</body></html>

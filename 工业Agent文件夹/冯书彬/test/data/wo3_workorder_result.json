@@ -1,0 +1,304 @@
+{
+  "schema": "wo3.workorder_result/v1",
+  "proxies": {
+    "parser": "MARKDOWN_STRUCTURE_PARSER_PROXY_FOR_MINERU_QWEN_VL_OCR",
+    "vector_store": "IN_MEMORY_COSINE_INDEX_EQUIVALENT_TO_HNSW_EXHAUSTIVE",
+    "embedding": "DETERMINISTIC_CHAR_HASH_1024_PROXY_FOR_BGE_LARGE_ZH_V1_5",
+    "graph_db": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J_MERGE_CYPHER",
+    "reranker": "HEURISTIC_RERANK_PROXY_FOR_BGE_RERANKER",
+    "cache": "IN_MEMORY_TTL_CACHE_PROXY_FOR_REDIS",
+    "document_store": "JSON_FILE_STORE_PROXY_FOR_MONGODB_MYSQL",
+    "llm": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM",
+    "scada": "MOCK_SCADA_SNAPSHOT_NOT_REALTIME_FROM_LTS",
+    "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+    "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM"
+  },
+  "workorder": {
+    "workorder_id": "WO-20261127--03-57902D",
+    "device_id": "EQ-PORT-CRANE-03",
+    "base": "华东",
+    "fault_type": "主起升变频器过流故障",
+    "fault_code": "ERR04",
+    "status": "待创建",
+    "confidence_score": 0.93,
+    "evidence_sources": [
+      {
+        "source": "故障库/50个故障案例库.md",
+        "type": "KNOWLEDGE",
+        "text": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI "
+      },
+      {
+        "source": "故障库/50个故障案例库.md",
+        "type": "KNOWLEDGE",
+        "text": "### 案例 04｜电机轴承温度过高\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）"
+      },
+      {
+        "source": "故障库/50个故障案例库.md",
+        "type": "KNOWLEDGE",
+        "text": "\n| 日期 | 案例编号 | 维护内容（新增/修订/补充记录） | 修订人 | 审核 |\n|---|---|---|---|---|\n| 2025-08-02（示例） | 案例 04 | 补充记录：3# 输送线电机轴承高温，确认为补脂过量+"
+      },
+      {
+        "source": "故障库/50个故障案例库.md",
+        "type": "GRAPH",
+        "text": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+      },
+      {
+        "source": "故障库/50个故障案例库.md",
+        "type": "GRAPH",
+        "text": "电机动力电缆被防护罩铁皮割破，对地短路。"
+      },
+      {
+        "source": "故障库/50个故障案例库.md",
+        "type": "GRAPH",
+        "text": "电缆穿金属件处一律加护口；日检目视电缆外观。"
+      },
+      {
+        "source": "DP_INVERTER_01_DC_VOLT",
+        "type": "SCADA",
+        "data_status": "MOCK",
+        "value": 540.0,
+        "evidence_level": "NORMAL"
+      },
+      {
+        "source": "DP_INVERTER_01_TEMP",
+        "type": "SCADA",
+        "data_status": "MOCK",
+        "value": 88.0,
+        "evidence_level": "NORMAL"
+      },
+      {
+        "source": "DP_MOTOR_01_CURRENT_U",
+        "type": "SCADA",
+        "data_status": "MOCK",
+        "value": 42.5,
+        "evidence_level": "NORMAL"
+      },
+      {
+        "source": "DP_MOTOR_01_CURRENT_V",
+        "type": "SCADA",
+        "data_status": "MOCK",
+        "value": 41.8,
+        "evidence_level": "NORMAL"
+      },
+      {
+        "source": "DP_MOTOR_01_CURRENT_W",
+        "type": "SCADA",
+        "data_status": "MOCK",
+        "value": 0.0,
+        "evidence_level": "NORMAL"
+      },
+      {
+        "source": "DP_INVERTER_01_FREQ",
+        "type": "SCADA",
+        "data_status": "MOCK",
+        "value": null,
+        "evidence_level": "DEGRADED"
+      }
+    ],
+    "repair_steps": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "action": "按适用电气安全规程完成停电→验电→放电→挂接地线→挂牌上锁"
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "测量直流母线电压与IGBT驱动波形，确认过流根因"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "更换确认损坏的IGBT模块并复测绝缘"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK"
+      }
+    ],
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "safety_check": {
+      "passed": true,
+      "missing": [],
+      "reason": "OK"
+    },
+    "created_at": 1795764975.0325785
+  },
+  "schema_valid": {
+    "valid": true,
+    "missing": []
+  },
+  "idempotency": {
+    "first_created": true,
+    "duplicate_rejected": true
+  },
+  "erp_stock": {
+    "is_shortage": true,
+    "transfer_draft": {
+      "from": "South_China",
+      "to": "East_China",
+      "part_no": "SP-INV-IGBT-03",
+      "quantity": 2,
+      "eta_days": 1.5,
+      "status": "DRAFT",
+      "requires_approval": true
+    },
+    "rows": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "site": "East_China",
+        "stock": 0,
+        "safety": 2,
+        "bin": null,
+        "stock_data_status": "MOCK",
+        "source": "MOCK_ERP",
+        "ts": 1795764975
+      },
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "site": "South_China",
+        "stock": 12,
+        "safety": 2,
+        "bin": "B-03",
+        "stock_data_status": "MOCK",
+        "source": "MOCK_ERP",
+        "ts": 1795764975
+      },
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "site": "West_China",
+        "stock": 4,
+        "safety": 2,
+        "bin": "A-11",
+        "stock_data_status": "MOCK",
+        "source": "MOCK_ERP",
+        "ts": 1795764975
+      }
+    ]
+  },
+  "erp_failure": {
+    "block_dispatch": true,
+    "reason": "ERP_STOCK_UNKNOWN"
+  },
+  "dispatch": {
+    "recommended": [
+      {
+        "name": "李工",
+        "score": 0.895,
+        "reason": "高压电气资质+技能匹配"
+      },
+      {
+        "name": "张工",
+        "score": 0.865,
+        "reason": "高压电气资质+技能匹配"
+      }
+    ],
+    "excluded_no_cert": [
+      "无证技师"
+    ],
+    "requires_approval": true
+  },
+  "approval": {
+    "unauthorized_blocked": true,
+    "alarm": "USER_TECHNICIAN_ATTEMPTED_DISPATCH",
+    "approved": true,
+    "approver": "维修主管"
+  },
+  "state_machine": {
+    "final_state": "已关闭",
+    "transition_count": 6,
+    "states": [
+      "待创建",
+      "待审批",
+      "已派工",
+      "维修中",
+      "待审核",
+      "已关闭"
+    ]
+  },
+  "flywheel": {
+    "published": {
+      "published": true,
+      "version": "v2",
+      "incremental_count": 1
+    },
+    "rollback": {
+      "published": false,
+      "rolled_back_to": "v2"
+    },
+    "error_queue": [
+      {
+        "version": "v3",
+        "reason": "REGRESSION_FAILED",
+        "rolled_back_to": "v2",
+        "ts": 1795764975.1331725
+      }
+    ]
+  },
+  "mcp": {
+    "read_only_call": {
+      "ok": true,
+      "tool": "erp_query_inventory",
+      "discovered_via": "MCP_DYNAMIC_DISCOVERY_PROXY"
+    },
+    "write_blocked": true,
+    "write_approved": true,
+    "tool_definitions": [
+      {
+        "name": "scada_get_point",
+        "description": "只读工具；Agent可自主调用",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "requiresApproval": false
+      },
+      {
+        "name": "erp_query_inventory",
+        "description": "只读工具；Agent可自主调用",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "requiresApproval": false
+      },
+      {
+        "name": "eam_create_workorder",
+        "description": "写操作工具；须主管授权",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "requiresApproval": true
+      },
+      {
+        "name": "erp_deduct_stock",
+        "description": "写操作工具；须主管授权",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "requiresApproval": true
+      },
+      {
+        "name": "erp_cross_warehouse_transfer",
+        "description": "写操作工具；须主管授权",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "requiresApproval": true
+      }
+    ],
+    "definition_count": 5
+  }
+}

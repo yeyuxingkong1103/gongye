@@ -1,0 +1,117 @@
+{
+  "environment": "LOCAL_PROXY_CPU_NO_GPU_NO_REAL_VLLM",
+  "same_hardware": true,
+  "same_test_set": true,
+  "same_request_load": true,
+  "baseline": {
+    "mode": "BASELINE_SERIAL_1_WORKER_CENTER_FP16",
+    "requests": 16,
+    "workers": 1,
+    "total_s": 10.443,
+    "throughput_rps": 1.53,
+    "avg_ms": 652.7,
+    "p95_ms": 653.2,
+    "p99_ms": 653.5
+  },
+  "optimized": {
+    "mode": "OPTIMIZED_8_WORKERS_EDGE_INT4",
+    "requests": 16,
+    "workers": 8,
+    "total_s": 0.223,
+    "throughput_rps": 71.69,
+    "avg_ms": 90.1,
+    "p95_ms": 137.7,
+    "p99_ms": 137.8,
+    "cache": {
+      "hits": 0,
+      "misses": 16,
+      "hit_rate": 0.0
+    }
+  },
+  "optimized_same_tier": {
+    "mode": "OPTIMIZED_SAME_TIER_8_WORKERS_CENTER_FP8",
+    "requests": 16,
+    "workers": 8,
+    "total_s": 0.8,
+    "throughput_rps": 20.0,
+    "avg_ms": 398.8,
+    "p95_ms": 399.7,
+    "p99_ms": 399.9
+  },
+  "speedup": 13.05,
+  "speedup_note": "验收采用保守口径：同为72B，仅比较并发worker+FP8优化；含边缘路由与INT4的完整优化另列 speedup_full",
+  "speedup_full": 46.83,
+  "speedup_target": 3.2,
+  "speedup_pass": true,
+  "concurrency_sweep": [
+    {
+      "concurrency": 1,
+      "total_s": 2.083,
+      "throughput_rps": 7.68,
+      "avg_ms": 130.2
+    },
+    {
+      "concurrency": 4,
+      "total_s": 0.544,
+      "throughput_rps": 29.42,
+      "avg_ms": 34.0
+    },
+    {
+      "concurrency": 8,
+      "total_s": 0.317,
+      "throughput_rps": 50.4,
+      "avg_ms": 19.8
+    },
+    {
+      "concurrency": 16,
+      "total_s": 0.204,
+      "throughput_rps": 78.59,
+      "avg_ms": 12.7
+    },
+    {
+      "concurrency": 32,
+      "total_s": 0.206,
+      "throughput_rps": 77.57,
+      "avg_ms": 12.9
+    },
+    {
+      "concurrency": 64,
+      "total_s": 0.21,
+      "throughput_rps": 76.33,
+      "avg_ms": 13.1
+    }
+  ],
+  "node_latency_ms": [
+    {
+      "node": "retrieval",
+      "avg_ms": 3.29
+    },
+    {
+      "node": "graph",
+      "avg_ms": 3.33
+    },
+    {
+      "node": "scada",
+      "avg_ms": 2.64
+    },
+    {
+      "node": "llm",
+      "avg_ms": 114.75
+    },
+    {
+      "node": "safety",
+      "avg_ms": 3.48
+    },
+    {
+      "node": "workorder",
+      "avg_ms": 3.74
+    }
+  ],
+  "end_to_end_p95_ms": 137.7,
+  "token_stats": {
+    "tokens_per_s_estimated": 80.62,
+    "source": "BITWIDTH_ANALYTICAL_MODEL",
+    "p95_ms": 137.7
+  },
+  "proxy": "VLLM_OPENAI_API_PROXY_NO_REAL_GPU_OR_QWEN_WEIGHTS"
+}

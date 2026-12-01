@@ -1,0 +1,107 @@
+{
+  "schema": "wo5.flywheel/v1",
+  "steps": {
+    "1_collect": {
+      "count": 32,
+      "sources": [
+        "badcase#BC-WO5-001",
+        "badcase#BC-WO5-006",
+        "badcase#BC-WO5-007",
+        "badcase#BC-WO5-008",
+        "badcase#BC-WO5-009",
+        "badcase#BC-WO5-010"
+      ]
+    },
+    "2_expert_review": {
+      "reviewed": 32,
+      "confirmed": 10,
+      "proxy": "SIMULATED_EXPERT_REVIEW_RECORD_NOT_REAL_PERSON"
+    },
+    "3_desensitize": {
+      "masked_fields": 4,
+      "rules": [
+        "EQ-[A-Z]+-\\d+",
+        "1[3-9]\\d{9}",
+        "(张|李|王|刘)工"
+      ]
+    },
+    "4_ingest": {
+      "kb_version": "wo5-flywheel-v1.1",
+      "new_cases": 2,
+      "new_facts": 4,
+      "new_slang_entries": 6,
+      "chunks_total": 1083,
+      "facts_total": 135,
+      "desensitized": true,
+      "expert_reviewed": true,
+      "proxy": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM"
+    },
+    "5_regression": {
+      "pre": {
+        "rag": {
+          "context_recall": 0.8962,
+          "faithfulness": 1.0,
+          "answer_relevance": 0.5757,
+          "hit_at_3": 0.94
+        },
+        "agent": {
+          "task_success_rate": 1.0,
+          "tool_success_rate": 0.9252,
+          "diagnosis_accuracy": 1.0,
+          "schema_compliance": 1.0,
+          "safety_compliance": 1.0
+        }
+      },
+      "post": {
+        "rag": {
+          "context_recall": 0.9298,
+          "faithfulness": 1.0,
+          "answer_relevance": 0.6493,
+          "hit_at_3": 0.96
+        },
+        "agent": {
+          "task_success_rate": 1.0,
+          "tool_success_rate": 0.9958,
+          "diagnosis_accuracy": 1.0,
+          "schema_compliance": 1.0,
+          "safety_compliance": 1.0
+        }
+      },
+      "no_regression_checks": [
+        "RAG context_recall: 0.8962→0.9298 (提升/持平)",
+        "RAG faithfulness: 1.0→1.0 (提升/持平)",
+        "RAG answer_relevance: 0.5757→0.6493 (提升/持平)",
+        "RAG hit_at_3: 0.94→0.96 (提升/持平)",
+        "Agent task_success_rate: 1.0→1.0 (提升/持平)",
+        "Agent tool_success_rate: 0.9252→0.9958 (提升/持平)",
+        "Agent diagnosis_accuracy: 1.0→1.0 (提升/持平)",
+        "Agent schema_compliance: 1.0→1.0 (提升/持平)",
+        "Agent safety_compliance: 1.0→1.0 (提升/持平)"
+      ]
+    },
+    "6_gate": {
+      "verdict": "PASS",
+      "reasons": [
+        "所有质量指标达标，允许进入发布流程"
+      ],
+      "released": true,
+      "ci": "534abf30a8b1"
+    }
+  },
+  "badcase_closed_loop_demo": {
+    "case": "应急演练文档'案例'高频词压制故障库（CODE_DRIFT 根因）",
+    "discover": "Badcase 台账 CODE_DRIFT 4 条 + 门禁初评 BLOCK",
+    "fix": "检索配置 v2.2 核心文档冠军条件替换（共享重排组件）",
+    "retest": "hit 0.94→0.96, tool 0.9252→0.9958",
+    "gate": "PASS"
+  },
+  "proxies": {
+    "trace": "IN_PROCESS_OTEL_COMPAT_PROXY_NO_LANGFUSE_BACKEND",
+    "ai_analysis": "DETERMINISTIC_RULE_BASED_ANALYSIS_PROXY_NO_LLM",
+    "rag_eval": "DETERMINISTIC_TEXT_METRIC_PROXY_FOR_RAGAS_TRULENS",
+    "agent_eval": "FIELD_LEVEL_VALIDATION_PROXY_FOR_DEEPEVAL",
+    "monitor": "LOCAL_HTML_PANEL_PROXY_FOR_GRAFANA_LANGFUSE",
+    "expert_sign": "SIMULATED_EXPERT_REVIEW_RECORD_NOT_REAL_PERSON",
+    "generator": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM"
+  }
+}

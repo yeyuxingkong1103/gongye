@@ -1,0 +1,65 @@
+{
+  "schema": "s3.phase_b_inventory/v1",
+  "generated_at": "2026-12-01T08:06:00+08:00",
+  "nature": "READ_ONLY_INVENTORY_NO_DELETION",
+  "project_root": "C:\\Users\\Administrator\\Desktop\\工业",
+  "quarantine_dir": "deploy/backups/db_data_20261130_191242",
+  "baseline": {
+    "total_files": 240,
+    "total_bytes": 213124282,
+    "pem_private_count": 4,
+    "pem_public_or_cert_count": 4,
+    "other_key_files_in_workspace": 0,
+    "tar_or_zip_cold_backups": 0,
+    "git_objects_matching_pem": 0,
+    "mysql_container_running": false,
+    "mysqld_process": false,
+    "gitignore_deploy_backups": ".gitignore:13",
+    "gitignore_logs": ".gitignore:8",
+    "quarantine_latest_pointer": "db_data_20261130_191242",
+    "retention_start": "2026-11-30 19:12:42",
+    "retention_due_plus_30d": "2026-12-30 19:12:42",
+    "retention_remaining_days": 29
+  },
+  "destroy_candidates": [
+    {"path": "deploy/backups/db_data_20261130_191242/ca-key.pem", "bytes": 1680, "sha256": "a6913dd856e360a3f43a52c65b00b2cbdb5ac470f3d7adaf7bb625b3b4110d4a", "type": "PRIVATE_KEY", "role": "MySQL CA"},
+    {"path": "deploy/backups/db_data_20261130_191242/client-key.pem", "bytes": 1680, "sha256": "23a4a549d10d74d33ba8967d357dad49a31ced0d60baccc903d1eead9a5ae8a3", "type": "PRIVATE_KEY", "role": "MySQL client"},
+    {"path": "deploy/backups/db_data_20261130_191242/private_key.pem", "bytes": 1680, "sha256": "cdf51fefbfb140bb2dee44f6569aa23a3e0d6c34bc7ed88da195bd271efae496", "type": "PRIVATE_KEY", "role": "MySQL built-in RSA"},
+    {"path": "deploy/backups/db_data_20261130_191242/server-key.pem", "bytes": 1680, "sha256": "722a0c8683c40511148c5e36112ef23f7d07223915037278842e55cf9535d157", "type": "PRIVATE_KEY", "role": "MySQL server"}
+  ],
+  "must_keep": [
+    {"path": "deploy/backups/db_data_20261130_191242/ca.pem", "bytes": 1112, "sha256": "6d8e9349496cdef480ed51b9c0951a97b9a9600709ad7df7b5dc466254abc658", "type": "CERTIFICATE"},
+    {"path": "deploy/backups/db_data_20261130_191242/client-cert.pem", "bytes": 1112, "sha256": "1903a7427c24d0b3c90af851e4a40b17e477510c6f8faacb377448dbf509f373", "type": "CERTIFICATE"},
+    {"path": "deploy/backups/db_data_20261130_191242/public_key.pem", "bytes": 452, "sha256": "00e8ed02e8b78c8bd0896335d73aedb1bf27f2267e4094c812fa91cf108d1750", "type": "PUBLIC_KEY"},
+    {"path": "deploy/backups/db_data_20261130_191242/server-cert.pem", "bytes": 1112, "sha256": "852a31d47032bd5f37c3804f48228dd45f1bb8c348b8bf4e49ac509fc54626db", "type": "CERTIFICATE"}
+  ],
+  "out_of_scope_related_residue": [
+    {"path": "logs/release_prepublish_20261130-221044/webapp.log", "bytes": 55311, "lines": 765, "plaintext_sharecode_lines": 2, "password_lines": 0, "token_header_lines": 0, "redacted_lines": 6, "sha256": "ecdaa4475319c371360c642debb50cc453c31f349daaf2673d81ed8f22e1683b"},
+    {"path": "logs/release_prepublish_20261201-074703/webapp.log", "bytes": 66992, "lines": 919, "plaintext_sharecode_lines": 2, "password_lines": 0, "token_header_lines": 0, "redacted_lines": 9, "sha256": "6663f1d061f6ba200d98e1829f60c42663a8e5de650e0bb1b543c3d496f3b43f"}
+  ],
+  "collateral_effects": {
+    "SHA256SUMS_private_key_lines": [51, 54, 176, 235],
+    "expected_post_destroy_verify": "4 FAILED for the removed files, 232 OK for the rest; original SHA256SUMS kept unchanged per history-not-rewrite",
+    "RUNTIME_ASSETS_md_lines": "32-54 needs an appended status note, original text preserved",
+    "ROLLBACK_md": "one-mv full rollback no longer fully holds after private keys are destroyed"
+  },
+  "out_of_scope_finding": {
+    "path": "deploy/docker-compose.yml",
+    "lines": [12, 14],
+    "issue": "plaintext weak MySQL passwords in compose file; .env.example already uses __INJECT_BY_VAULT__",
+    "handling": "reported only, not merged into phase B destroy action"
+  },
+  "decision_required": [
+    "approve_inventory_scope",
+    "choose_backup_vs_destroy_plan_A_or_B_or_C",
+    "include_two_log_backups_or_not",
+    "recycle_bin_window_align_with_D4_or_immediate",
+    "D5_tar_after_D3_or_skip",
+    "compose_password_separate_task_or_not",
+    "keep_per_item_pause_protocol"
+  ],
+  "actions_not_taken_this_round": [
+    "no delete", "no move", "no compress", "no rewrite of any pem/crt/log",
+    "no purge script written", "no git commit", "no tag", "no redeploy"
+  ]
+}

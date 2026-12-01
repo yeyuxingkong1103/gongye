@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>S3 阶段 A · 回滚与阶段 B 待确认</title><style>body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;
+color:#1d2733;margin:0;padding:26px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:16px;margin:20px 0 8px}
+.sub{color:#5c6b7a;font-size:13px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:15px;
+margin-bottom:13px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:13px;font-weight:600;margin-right:8px}
+.badge.warn{background:#fff4e5;color:#a35b00}
+table{border-collapse:collapse;width:1100px;font-size:12.5px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code{font-size:11.5px;color:#0b4f9e;word-break:break-all}
+pre{background:#f7f9fc;border:1px solid #e3e8ef;border-radius:6px;padding:10px;
+font-size:12px;color:#22303f;overflow:auto}
+.footer{font-size:12px;color:#7a8794;margin-top:12px}</style></head><body>
+<h1>S3 阶段 A · 回滚与阶段 B 待确认</h1><div class="sub">本轮只做阶段 A；任何删除/销毁动作均需再次单独确认</div>
+<div class="card"><span class='badge warn'>阶段 B 未执行</span><span class='badge'>需二次确认</span><span class='badge'>保留期建议 30 天</span></div><div class='card'><h2>一、回滚（一次 mv，完全可逆）</h2><pre>cd &lt;项目根&gt;
+mv deploy/backups/db_data_20261130_191242 deploy/db_data</pre><div class='sub'>回滚会恢复原 MySQL 物理数据目录，含 scadalts 56 张表空间业务数据；回滚前请确认 mysql 容器处于停止状态。</div></div><div class='card'><h2>二、五个决策点（D1 已确认，其余待定）</h2><table><tr><th>#</th><th>实际处置</th></tr><tr><td>D1</td><td>confirmed: 用户确认执行阶段 A</td></tr><tr><td>D2</td><td>deploy/backups/db_data_<时间戳>/</td></tr><tr><td>D3</td><td>阶段 A 零删除，私钥随整体隔离保留；销毁待阶段 B 二次确认</td></tr><tr><td>D4</td><td>保留期建议 30 天，阶段 B 另行确认</td></tr><tr><td>D5</td><td>本轮未打 tar（避免私钥二次扩散），待用户单独确认</td></tr></table></div><div class='card'><h2>三、阶段 B 待二次确认</h2><table><tr><th>项</th><th>说明</th></tr><tr><td>D3 私钥销毁</td><td>4 个自签私钥建议从隔离副本单独销毁；MySQL 重建会自动生成新的一套</td></tr><tr><td>D4 保留期</td><td>建议 30 天，到期后才压缩或销毁整个隔离副本</td></tr><tr><td>D5 tar.gz</td><td>本轮未打：打包会再复制一份私钥、扩大泄露面，与「私钥不留存」冲突，待单独确认</td></tr><tr><td>purge.sh</td><td>阶段 B 专用销毁脚本本轮不编写、不执行</td></tr></table></div><div class='card'><h2>四、影响范围（实测）</h2><table><tr><th>对象</th><th>结论</th></tr><tr><td>工单01–06 交付物 / test/data / seed.json</td><td>不依赖该目录，无影响</td></tr><tr><td>线上 industrial-fault-agent</td><td>不使用 MySQL，本次隔离不影响线上服务（线上仍为 v1.2.5）</td></tr><tr><td>docker-compose.yml</td><td>仍挂载 ./db_data:/var/lib/mysql，下次启动按 MYSQL_DATABASE=scadalts 重建空库（预期行为）</td></tr><tr><td>design/manifest.json</td><td>v0.1-03-1 历史快照，按「历史不重写」保持原样</td></tr></table></div>
+<div class="footer">本机实测证据 · S3 阶段 A · 零删除可逆隔离</div>
+</body></html>

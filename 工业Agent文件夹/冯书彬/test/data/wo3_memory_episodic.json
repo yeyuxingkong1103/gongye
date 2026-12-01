@@ -1,0 +1,396 @@
+{
+  "EQ-PORT-CRANE-03::SESS-ERR04-001": [
+    {
+      "conclusion": {
+        "confirmed_facts": [
+          {
+            "source": "DP_INVERTER_01_DC_VOLT",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 540.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_TEMP",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 88.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_U",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 42.5,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_V",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 41.8,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_W",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 0.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_FREQ",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": null,
+            "evidence_level": "DEGRADED"
+          }
+        ],
+        "candidate_causes": [
+          {
+            "candidate": "IGBT模块异常",
+            "status": "待检测确认",
+            "basis": "知识库案例 + 现场温度/缺相证据"
+          }
+        ],
+        "pending_checks": [
+          {
+            "item": "现场测量 IGBT 驱动波形与直流母线电压",
+            "reason": "SCADA 数据为 MOCK，需实测确认"
+          }
+        ],
+        "conflicts": [],
+        "threshold_breaches": [
+          {
+            "xid": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "threshold": 80.0,
+            "operator": "max",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_MOTOR_01_CURRENT_W",
+            "value": 0.0,
+            "unit": "A",
+            "threshold": 5.0,
+            "operator": "min",
+            "data_status": "MOCK"
+          }
+        ]
+      },
+      "ts": 1795764533.0938616,
+      "source_type": "MEMORY",
+      "memory_id": "MEM-0000"
+    },
+    {
+      "conclusion": {
+        "confirmed_facts": [
+          {
+            "source": "DP_INVERTER_01_DC_VOLT",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 540.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_TEMP",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 88.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_U",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 42.5,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_V",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 41.8,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_W",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 0.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_FREQ",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": null,
+            "evidence_level": "DEGRADED"
+          }
+        ],
+        "candidate_causes": [
+          {
+            "candidate": "IGBT模块异常",
+            "status": "待检测确认",
+            "basis": "知识库案例 + 现场温度/缺相证据"
+          }
+        ],
+        "pending_checks": [
+          {
+            "item": "现场测量 IGBT 驱动波形与直流母线电压",
+            "reason": "SCADA 数据为 MOCK，需实测确认"
+          }
+        ],
+        "conflicts": [],
+        "threshold_breaches": [
+          {
+            "xid": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "threshold": 80.0,
+            "operator": "max",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_MOTOR_01_CURRENT_W",
+            "value": 0.0,
+            "unit": "A",
+            "threshold": 5.0,
+            "operator": "min",
+            "data_status": "MOCK"
+          }
+        ]
+      },
+      "ts": 1795764606.9539404,
+      "source_type": "MEMORY",
+      "memory_id": "MEM-0001"
+    },
+    {
+      "conclusion": {
+        "confirmed_facts": [
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "KNOWLEDGE",
+            "text": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI "
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "KNOWLEDGE",
+            "text": "### 案例 04｜电机轴承温度过高\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "KNOWLEDGE",
+            "text": "\n| 日期 | 案例编号 | 维护内容（新增/修订/补充记录） | 修订人 | 审核 |\n|---|---|---|---|---|\n| 2025-08-02（示例） | 案例 04 | 补充记录：3# 输送线电机轴承高温，确认为补脂过量+"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "GRAPH",
+            "text": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "GRAPH",
+            "text": "电机动力电缆被防护罩铁皮割破，对地短路。"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "GRAPH",
+            "text": "电缆穿金属件处一律加护口；日检目视电缆外观。"
+          },
+          {
+            "source": "DP_INVERTER_01_DC_VOLT",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 540.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_TEMP",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 88.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_U",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 42.5,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_V",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 41.8,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_W",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 0.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_FREQ",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": null,
+            "evidence_level": "DEGRADED"
+          }
+        ],
+        "candidate_causes": [
+          {
+            "candidate": "IGBT模块异常",
+            "status": "待检测确认",
+            "basis": "知识库案例 + 现场温度/缺相证据"
+          }
+        ],
+        "pending_checks": [
+          {
+            "item": "现场测量 IGBT 驱动波形与直流母线电压",
+            "reason": "SCADA 数据为 MOCK，需实测确认"
+          }
+        ],
+        "conflicts": [],
+        "threshold_breaches": [
+          {
+            "xid": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "threshold": 80.0,
+            "operator": "max",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_MOTOR_01_CURRENT_W",
+            "value": 0.0,
+            "unit": "A",
+            "threshold": 5.0,
+            "operator": "min",
+            "data_status": "MOCK"
+          }
+        ]
+      },
+      "ts": 1795764629.0903416,
+      "source_type": "MEMORY",
+      "memory_id": "MEM-0002"
+    },
+    {
+      "conclusion": {
+        "confirmed_facts": [
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "KNOWLEDGE",
+            "text": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI "
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "KNOWLEDGE",
+            "text": "### 案例 04｜电机轴承温度过高\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润滑脂变稀外溢。\n- **排查步骤**：①红外测温定位驱动端/非驱动端；②听诊棒判断异音性质（缺脂\"吱吱\"/疲劳\"咔哒\"）"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "KNOWLEDGE",
+            "text": "\n| 日期 | 案例编号 | 维护内容（新增/修订/补充记录） | 修订人 | 审核 |\n|---|---|---|---|---|\n| 2025-08-02（示例） | 案例 04 | 补充记录：3# 输送线电机轴承高温，确认为补脂过量+"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "GRAPH",
+            "text": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "GRAPH",
+            "text": "电机动力电缆被防护罩铁皮割破，对地短路。"
+          },
+          {
+            "source": "故障库/50个故障案例库.md",
+            "type": "GRAPH",
+            "text": "电缆穿金属件处一律加护口；日检目视电缆外观。"
+          },
+          {
+            "source": "DP_INVERTER_01_DC_VOLT",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 540.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_TEMP",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 88.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_U",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 42.5,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_V",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 41.8,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_MOTOR_01_CURRENT_W",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": 0.0,
+            "evidence_level": "NORMAL"
+          },
+          {
+            "source": "DP_INVERTER_01_FREQ",
+            "type": "SCADA",
+            "data_status": "MOCK",
+            "value": null,
+            "evidence_level": "DEGRADED"
+          }
+        ],
+        "candidate_causes": [
+          {
+            "candidate": "IGBT模块异常",
+            "status": "待检测确认",
+            "basis": "知识库案例 + 现场温度/缺相证据"
+          }
+        ],
+        "pending_checks": [
+          {
+            "item": "现场测量 IGBT 驱动波形与直流母线电压",
+            "reason": "SCADA 数据为 MOCK，需实测确认"
+          }
+        ],
+        "conflicts": [],
+        "threshold_breaches": [
+          {
+            "xid": "DP_INVERTER_01_TEMP",
+            "value": 88.0,
+            "unit": "℃",
+            "threshold": 80.0,
+            "operator": "max",
+            "data_status": "MOCK"
+          },
+          {
+            "xid": "DP_MOTOR_01_CURRENT_W",
+            "value": 0.0,
+            "unit": "A",
+            "threshold": 5.0,
+            "operator": "min",
+            "data_status": "MOCK"
+          }
+        ]
+      },
+      "ts": 1795764945.707853,
+      "source_type": "MEMORY",
+      "memory_id": "MEM-0003"
+    }
+  ]
+}

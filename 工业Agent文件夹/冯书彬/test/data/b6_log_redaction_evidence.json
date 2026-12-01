@@ -1,0 +1,22 @@
+{
+  "schema": "b6.log_redaction/v1",
+  "before": {
+    "source": "coding/webapp/logs/webapp.log（B6 改造前遗留的真实明文行，只读引用、未改写）",
+    "lines": [
+      "2026-11-30 20:27:12 HTTP \"GET /api/health?sharecode=whatever HTTP/1.1\" 200 -",
+      "2026-11-30 20:27:58 HTTP \"GET /api/health?sharecode=whatever HTTP/1.1\" 200 -"
+    ]
+  },
+  "after": {
+    "source": "本轮 B6 独立服务真实日志（隔离临时目录，已脱敏）",
+    "lines": [
+      "2026-12-01 07:39:16 START host=0.0.0.0 port=58052 engine=LOCAL_RULE_PROXY_NO_LLM version=1.2.9 db={DATA_DIR}\\app.db",
+      "2026-12-01 07:39:16 HTTP \"GET /api/health?sharecode=***REDACTED*** HTTP/1.1\" 200 -",
+      "2026-12-01 07:39:16 HTTP \"POST /api/auth/register?sharecode=***REDACTED*** HTTP/1.1\" 201 -",
+      "2026-12-01 07:39:16 START host=0.0.0.0 port=58052 engine=LOCAL_RULE_PROXY_NO_LLM version=1.2.9 db={DATA_DIR}\\app.db",
+      "2026-12-01 07:39:16 HTTP \"GET /api/health?sharecode=***REDACTED*** HTTP/1.1\" 200 -",
+      "2026-12-01 07:39:16 HTTP \"POST /api/auth/register?sharecode=***REDACTED*** HTTP/1.1\" 201 -"
+    ]
+  },
+  "note": "同一份历史日志文件中，B6 生效前为明文、生效后为 ***REDACTED***；此处只取真正含明文的行作为 before，按用户要求不重写历史，仅证明新增日志已脱敏"
+}

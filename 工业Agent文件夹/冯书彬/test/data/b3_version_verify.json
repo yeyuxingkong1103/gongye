@@ -1,0 +1,150 @@
+{
+  "schema": "b3.version_verify/v1",
+  "time": "2026-11-30T18:45:41",
+  "gate_time": "2026-11-30T18:45:16",
+  "head": "56977c0b65d2d78c6c78a53c2791f0bcf6571cb4",
+  "versions": {
+    "git_commit_sha": "56977c0b65d2",
+    "git_commit_full": "56977c0b65d2d78c6c78a53c2791f0bcf6571cb4",
+    "git_tag": "v1.2.4-2-g56977c0",
+    "git_branch": "main",
+    "git_dirty": true,
+    "git_changed_files": 9,
+    "model_version": "NO_REAL_LLM|TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM",
+    "generator_proxy": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM",
+    "model_note": "本机无 GPU/vLLM/Qwen 权重，模型字段为代理声明而非真实模型版本",
+    "prompt_version": "TEMPLATE_PROMPT_CONCAT@d24cc82fd2d9",
+    "prompt_source": "coding/mvp_pipeline.py",
+    "prompt_note": "模板化拼接代理，无外部 LLM 与 Prompt 管理平台",
+    "kb_version": "KB+GOLDEN@00a53e8f14a1(dataset=v2.0)",
+    "dataset_size": 124,
+    "kb_note": "内容指纹取自真实结果文件；无 DVC / 向量库版本服务",
+    "retrieval_config": "v2.2-domain-anchor@d3e98e14(core_docs=6)",
+    "retrieval_source": "wo5_eval_rag.RagEvaluator.run() 输出",
+    "contract_version": "v1.0",
+    "contract_source": "design/contracts/tools/mcp_tools_v1.json",
+    "contract_note": "v1.1 迁移版本见 migrations/，不冒充真实 MCP Server",
+    "collected_at": "2026-11-30T18:45:16",
+    "collector": "wo5_version_resolver.VersionResolver@v1",
+    "sources": {
+      "design/manifest.json": "proxies.llm",
+      "coding/mvp_pipeline.py": "sha256:d24cc82fd2d9",
+      "test/data/wo3_knowledge.json": "sha256:9ffcfd2b558d",
+      "test/data/wo5_golden_test_set.jsonl": "sha256:4955b4e09b1e",
+      "test/data/wo5_dataset_meta.json": "dataset_version=v2.0",
+      "design/contracts/tools/mcp_tools_v1.json": "version=v1.0"
+    },
+    "warnings": [],
+    "proxy_note": "所有版本字段均为运行时真实采集；本项目无真实 LLM/Ragas/DeepEval/向量库，值含 *_PROXY / NO_REAL_LLM 标识"
+  },
+  "checks": [
+    {
+      "name": "01 git_commit_sha = HEAD 前 12 位",
+      "actual": "56977c0b65d2",
+      "expected": "56977c0b65d2",
+      "passed": true,
+      "detail": "git rev-parse HEAD"
+    },
+    {
+      "name": "02 git_commit_full = 完整 HEAD",
+      "actual": "56977c0b65d2d78c6c78a53c2791f0bcf6571cb4",
+      "expected": "56977c0b65d2d78c6c78a53c2791f0bcf6571cb4",
+      "passed": true,
+      "detail": "git rev-parse HEAD"
+    },
+    {
+      "name": "03 git_tag = git describe",
+      "actual": "v1.2.4-2-g56977c0",
+      "expected": "v1.2.4-2-g56977c0",
+      "passed": true,
+      "detail": "git describe --tags --always"
+    },
+    {
+      "name": "04 git_branch = main",
+      "actual": "main",
+      "expected": "main",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "05 prompt 指纹 = mvp_pipeline.py",
+      "actual": "d24cc82fd2d9",
+      "expected": "d24cc82fd2d9",
+      "passed": true,
+      "detail": "PROMPT_TEMPLATE 所在文件"
+    },
+    {
+      "name": "06 kb 组合指纹 = 知识库+Golden Set",
+      "actual": "00a53e8f14a1",
+      "expected": "00a53e8f14a1",
+      "passed": true,
+      "detail": "两个真实结果文件内容指纹"
+    },
+    {
+      "name": "07 dataset 版本 = dataset_meta",
+      "actual": "v2.0",
+      "expected": "v2.0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "08 retrieval_config = 当次 RAG 评测输出",
+      "actual": "v2.2-domain-anchor@d3e98e14(core_docs=6)",
+      "expected": "v2.2-domain-anchor@d3e98e14(core_docs=6)",
+      "passed": true,
+      "detail": "wo5_eval_rag.RagEvaluator.run() 真实输出"
+    },
+    {
+      "name": "09 retrieval 指纹 = wo5_rerank.py 前 8 位",
+      "actual": "d3e98e14",
+      "expected": "d3e98e14",
+      "passed": true,
+      "detail": "重排实现文件"
+    },
+    {
+      "name": "10 contract_version = 契约 JSON",
+      "actual": "v1.0",
+      "expected": "v1.0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "11 模型字段带 NO_REAL_LLM",
+      "actual": "True",
+      "expected": "True",
+      "passed": true,
+      "detail": "不冒充真实 GPU/Qwen 版本"
+    },
+    {
+      "name": "12 旧静态版本值已清除",
+      "actual": "[]",
+      "expected": "[]",
+      "passed": true,
+      "detail": "旧字符串不得残留"
+    },
+    {
+      "name": "13 CI commit 关联同一真实提交",
+      "actual": "56977c0b65d2",
+      "expected": "56977c0b65d2",
+      "passed": true,
+      "detail": "wo5_ci_status.json"
+    },
+    {
+      "name": "14 门禁结论 PASS",
+      "actual": "PASS",
+      "expected": "PASS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "15 历史归档仍为原始 534abf3（未重写）",
+      "actual": "True",
+      "expected": "True",
+      "passed": true,
+      "detail": "归档数=2, 值=['534abf30a8b1', '534abf30a8b1']"
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "conclusion": "PASS"
+}

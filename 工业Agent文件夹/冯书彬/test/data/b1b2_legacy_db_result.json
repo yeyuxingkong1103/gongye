@@ -1,0 +1,78 @@
+{
+  "base": "http://127.0.0.1:8899",
+  "executed_at": "2026-11-30T10:21:05Z",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "all_passed": true,
+  "note": "真实 HTTP 请求结果，非模拟；默认配置为 B1/B2 修复后状态",
+  "cases": [
+    {
+      "case": "01 残留账号 admin（密码正确）登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "02 残留账号 engineer（密码正确）登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "03 残留账号 inspector（密码正确）登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "04 残留会话访问 me 失效",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "05 残留会话访问调试端点失效",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "06 新账号注册不受影响",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "passed": true,
+      "detail": "HTTP 201 / 期望 201"
+    },
+    {
+      "case": "07 新账号登录成功",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "passed": true,
+      "detail": "签发 token"
+    },
+    {
+      "case": "08 新账号身份为 inspector",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "passed": true,
+      "detail": "role=inspector"
+    }
+  ],
+  "mode": "legacy SQLite residual simulation",
+  "residual_accounts_in_db": 3,
+  "residual_token_prefix": "legacy_dfr4Z"
+}

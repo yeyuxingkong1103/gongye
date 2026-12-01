@@ -1,0 +1,39 @@
+{
+  "schema": "v129.second_release_probe/v1",
+  "time": "2026-12-01T07:47:38",
+  "wake_statuses": [
+    200
+  ],
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "server": "openresty",
+      "body": "{\"ok\": true, \"data\": {\"status\": \"ok\", \"version\": \"1.2.9\", \"engine\": \"LOCAL_RULE_PROXY_NO_LLM\", \"port\": 3000, \"storage\": \"SQLITE_FILE\", \"live_models\": false}}"
+    },
+    {
+      "path": "/api/meta",
+      "status": 200,
+      "server": "openresty",
+      "body": "{\"ok\": true, \"data\": {\"name\": \"工业设备故障智能诊断与工单管理平台\", \"version\": \"1.2.9\", \"engine\": \"LOCAL_RULE_PROXY_NO_LLM\", \"notice\": \"诊断推理为确定性本地代理，未接真实 LLM/SCADA/ERP/EAM\"}}"
+    },
+    {
+      "path": "/api/auth/config",
+      "status": 200,
+      "server": "openresty",
+      "body": "{\"ok\": true, \"data\": {\"profile\": \"platform\", \"share_param\": \"sharecode\", \"session_header\": \"X-Session-Token\", \"token_scheme\": \"raw\", \"auth_hint\": \"分享链接鉴权未通过（HTTP {status}），请用完整的分享链接重新打开页面\"}}"
+    },
+    {
+      "path": "/api/debug/session",
+      "status": 401,
+      "server": "openresty",
+      "body": "{\"ok\": false, \"error\": {\"code\": \"UNAUTHORIZED\", \"message\": \"登录已失效，请重新登录\"}}"
+    },
+    {
+      "path": "/api/monitor/summary",
+      "status": 401,
+      "server": "openresty",
+      "body": "{\"ok\": false, \"error\": {\"code\": \"UNAUTHORIZED\", \"message\": \"登录已失效，请重新登录\"}}"
+    }
+  ]
+}

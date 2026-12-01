@@ -1,0 +1,23 @@
+{
+  "url": "https://industrial-fault-agent.app.workbuddy.host/?sharecode=NOFAOCCA4S",
+  "checks": {
+    "login_page_rendered": true,
+    "login_clicked": true,
+    "shell_rendered": true,
+    "engine_chip": true,
+    "monitor_rendered": true
+  },
+  "shots": [
+    {
+      "file": "45-工单06-线上真实点击登录成功.png",
+      "bytes": 43436
+    },
+    {
+      "file": "46-工单06-线上监控看板API放行.png",
+      "bytes": 36987
+    }
+  ],
+  "errors": [],
+  "engine": "LOCAL_RULE_PROXY_NO_LLM",
+  "passed": true
+}

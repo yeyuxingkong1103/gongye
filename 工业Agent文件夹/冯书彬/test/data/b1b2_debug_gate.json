@@ -1,0 +1,61 @@
+{
+  "base": "http://127.0.0.1:8898",
+  "executed_at": "2026-11-30T10:21:43Z",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "all_passed": true,
+  "note": "真实 HTTP 请求结果，非模拟；默认配置为 B1/B2 修复后状态",
+  "cases": [
+    {
+      "case": "01 引导管理员登录",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "passed": true,
+      "detail": "role=admin"
+    },
+    {
+      "case": "02 管理员可访问诊断端点",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 200,
+      "passed": true,
+      "detail": "sessions_count=3"
+    },
+    {
+      "case": "03 注册普通账号",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "passed": true,
+      "detail": "HTTP 201 / 期望 201"
+    },
+    {
+      "case": "04 普通账号登录",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "passed": true,
+      "detail": "登录成功"
+    },
+    {
+      "case": "05 普通账号访问诊断端点被拒",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 403,
+      "passed": true,
+      "detail": "HTTP 403 / 期望 403"
+    },
+    {
+      "case": "06 匿名访问诊断端点被拒",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    }
+  ],
+  "mode": "APP_DEBUG_ENDPOINT=1",
+  "admin_user": "sysadmin"
+}

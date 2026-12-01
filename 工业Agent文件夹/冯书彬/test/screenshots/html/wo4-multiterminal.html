@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工单04 · 工业设备故障智能诊断多端应用</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Microsoft YaHei",sans-serif;background:#eef2f7;color:#1f2937}
+.top{background:linear-gradient(90deg,#1e3a8a,#2563eb);color:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+.top h1{font-size:18px}.top .tag{font-size:12px;background:rgba(255,255,255,.18);padding:4px 10px;border-radius:12px;margin-left:8px}
+.modes button{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;padding:6px 14px;border-radius:6px;cursor:pointer;margin-left:6px;font-size:13px}
+.modes button.on{background:#fff;color:#1e3a8a;font-weight:bold}
+.layout{display:flex;height:calc(100vh - 52px)}
+.side{width:210px;background:#fff;border-right:1px solid #dbe2ea;padding:14px 10px;flex-shrink:0}
+.side .role{font-size:12px;color:#64748b;margin-bottom:10px;padding:8px;background:#f1f5f9;border-radius:6px}
+.nav button{display:block;width:100%;text-align:left;border:0;background:none;padding:11px 12px;border-radius:6px;cursor:pointer;font-size:14px;color:#334155;margin-bottom:3px}
+.nav button.on{background:#dbeafe;color:#1d4ed8;font-weight:bold}
+.main{flex:1;overflow:auto;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #dbe2ea;border-radius:10px;padding:16px;box-shadow:0 2px 6px rgba(15,23,42,.05)}
+.card h2{font-size:15px;color:#1e3a8a;margin-bottom:10px;border-bottom:2px solid #dbeafe;padding-bottom:6px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;margin:2px 4px 2px 0;background:#dbeafe;color:#1d4ed8}
+.badge.warn{background:#fef3c7;color:#b45309}.badge.ok{background:#dcfce7;color:#15803d}.badge.err{background:#fee2e2;color:#b91c1c}
+textarea,input{width:100%;border:1px solid #cbd5e1;border-radius:6px;padding:9px;font-size:13px;margin-bottom:8px;font-family:inherit}
+textarea{height:72px;resize:vertical}
+.btn{background:#2563eb;color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font-size:13px;margin:2px 5px 2px 0}
+.btn.g{background:#059669}.btn.o{background:#d97706}.btn.r{background:#dc2626}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0;font-size:13px}
+.result{background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:12px;font-size:13px;line-height:1.7;white-space:pre-wrap;min-height:120px}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+th,td{border:1px solid #e2e8f0;padding:7px;text-align:left}th{background:#eff6ff;color:#1e40af}
+.timeline{border-left:3px solid #2563eb;margin-left:8px;padding-left:14px}
+.timeline div{margin:8px 0;font-size:13px;position:relative}
+.timeline div:before{content:"";position:absolute;left:-20px;top:5px;width:9px;height:9px;border-radius:50%;background:#2563eb}
+.alert{background:#fef2f2;border-left:4px solid #dc2626;padding:10px 12px;font-size:13px;color:#991b1b;margin:8px 0;border-radius:4px}
+.offline{background:#fffbeb;border:1px solid #fcd34d;padding:8px 12px;font-size:12px;color:#92400e;border-radius:6px;margin-bottom:12px}
+.hidden{display:none}
+/* PAD 模式：隐藏侧栏，底部导航 */
+body.pad .side{display:none}body.pad .main{padding:14px}body.pad .botnav{display:flex}
+.botnav{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #dbe2ea;padding:8px;justify-content:space-around;z-index:9}
+.botnav button{border:0;background:none;font-size:12px;color:#334155;cursor:pointer;padding:6px 10px}
+/* 手机模式：单列 + 紧凑 */
+body.phone{overflow-x:hidden}
+body.phone .side{display:none}body.phone .main{padding:10px;padding-bottom:64px}body.phone .botnav{display:flex}
+body.phone .grid{grid-template-columns:1fr}body.phone .top{padding:8px 10px;flex-wrap:wrap;gap:6px}
+body.phone .top h1{font-size:13px}body.phone .top .tag{display:none}
+body.phone .modes{display:none}
+body.phone textarea{height:60px}body.phone .card{padding:12px}
+body.phone .btn{padding:7px 9px;font-size:12px;margin:2px 3px 2px 0}
+</style>
+</head>
+<body>
+<div class="top">
+  <div><h1>工业设备故障智能诊断 · 多端应用<span class="tag">私有化部署 v1.0.0</span><span class="tag" id="roleTag">角色：技师</span></h1></div>
+  <div class="modes"><button onclick="setMode('pc')" id="m-pc">PC端</button><button onclick="setMode('pad')" id="m-pad">PAD端</button><button onclick="setMode('phone')" id="m-phone">手机端</button></div>
+</div>
+<div class="offline" id="offbar">● 弱网模式：已启用离线缓存，6 项核心功能可用（边缘 7B + 本地知识包）</div>
+<div class="layout">
+  <aside class="side">
+    <div class="role">当前角色 <b id="roleText">维修技师</b><br>数据范围：华东基地 / 设备 T-101</div>
+    <div class="nav">
+      <button class="on" onclick="go(0)">① 故障提报</button>
+      <button onclick="go(1)">② 诊断结果</button>
+      <button onclick="go(2)">③ 工单追踪</button>
+      <button onclick="go(3)">④ 备件查询</button>
+      <button onclick="go(4)">⑤ 专家审核</button>
+      <button onclick="go(5)">⑥ 权限与离线</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="grid">
+      <section class="card" id="s0">
+        <h2>① 快速故障提报</h2>
+        <textarea id="desc" placeholder="口述或输入故障现象…">港口门机起升制动ERR04报警，QF2跳闸</textarea>
+        <div class="row">
+          <button class="btn" onclick="voice()">🎤 语音输入</button>
+          <button class="btn" onclick="photo()">📷 拍照上传</button>
+          <button class="btn" onclick="qr()">🔳 二维码识别</button>
+          <button class="btn g" onclick="diag()">提交诊断</button>
+        </div>
+        <div class="row" id="inputs" style="font-size:12px;color:#64748b">设备编号：T-101 ｜ 基地：华东 ｜ 铭牌已识别</div>
+        <div class="alert">⚠ 安全警告：检修前必须执行 LOTO 上锁挂牌；10kV 高压区域禁止单人作业。</div>
+      </section>
+      <section class="card" id="s1">
+        <h2>② 诊断结果与维修步骤</h2>
+        <div class="row"><span class="badge ok">置信度 0.93</span><span class="badge">根因：制动电阻回路</span><span class="badge warn">转人工：否</span><span class="badge ok">证据 6 条</span></div>
+        <div class="result" id="res">等待提交诊断…</div>
+        <div class="row" style="margin-top:8px"><button class="btn o" onclick="feedback()">维修结果回填</button><button class="btn" onclick="createWo()">生成工单</button></div>
+      </section>
+      <section class="card" id="s2">
+        <h2>③ 工单状态追踪</h2>
+        <div class="timeline">
+          <div>✅ 工单 WO-20261127-001 已创建（幂等）</div>
+          <div>✅ ERP 备件预占 QF2-63A ×1（库存 12）</div>
+          <div>✅ EAM 派工：张技师（资质 S 级，硬过滤通过）</div>
+          <div>⏳ 待维修结果回填 → 专家审核 → 完工确认</div>
+        </div>
+      </section>
+      <section class="card" id="s3">
+        <h2>④ 备件查询</h2>
+        <table><tr><th>备件</th><th>型号</th><th>库存</th><th>基地</th></tr>
+        <tr><td>断路器</td><td>QF2-63A</td><td>12</td><td>华东</td></tr>
+        <tr><td>接触器</td><td>KM1-40</td><td>7</td><td>华南(模拟)</td></tr>
+        <tr><td>制动电阻</td><td>BR-2kW</td><td>3</td><td>华东</td></tr></table>
+      </section>
+      <section class="card" id="s4">
+        <h2>⑤ 专家远程审核</h2>
+        <div class="row">待审核：ERR04 制动回路诊断结论</div>
+        <textarea placeholder="专家意见…" style="height:48px">处置方案正确，注意验电后再合闸。</textarea>
+        <button class="btn g" onclick="approve()">通过并发布案例</button>
+        <div class="row" style="font-size:12px;color:#64748b" id="auditMsg">仅专家角色可审核；审核通过后案例才入正式知识库</div>
+      </section>
+      <section class="card" id="s5">
+        <h2>⑥ 权限隔离与弱网离线</h2>
+        <div class="row">切换角色：<button class="btn" onclick="role('技师')">技师</button><button class="btn" onclick="role('主管')">主管</button><button class="btn" onclick="role('专家')">专家</button></div>
+        <div id="perm" style="font-size:13px;line-height:1.8">技师：可提报/诊断/回填，不可审批与调拨</div>
+        <div class="row" style="margin-top:8px"><button class="btn o" onclick="toggleNet()">模拟断网</button><span id="netState" style="font-size:12px">当前：在线</span></div>
+        <div style="font-size:12px;color:#64748b;margin-top:6px">离线可用：短码诊断 / LOTO 步骤 / 本地工单缓存 / 备件快照；数据不出内网。</div>
+      </section>
+    </div>
+  </main>
+</div>
+<div class="botnav"><button onclick="go(0)">提报</button><button onclick="go(1)">诊断</button><button onclick="go(2)">工单</button><button onclick="go(3)">备件</button><button onclick="go(4)">审核</button></div>
+<script>
+function setMode(m){document.body.className=m;['pc','pad','phone'].forEach(x=>document.getElementById('m-'+x).classList.toggle('on',x===m))}
+function go(i){document.querySelectorAll('.card').forEach((c,j)=>c.scrollIntoView({behavior:'smooth',block:'start'}))}
+function voice(){document.getElementById('desc').value='语音识别：港口门机ERR04制动报警，QF2跳闸，请诊断';document.getElementById('inputs').innerHTML='🎤 语音已转写（边缘模型本地识别）'}
+function photo(){document.getElementById('inputs').innerHTML='📷 已上传 2 张现场照片（设备铭牌 + 报警面板）· 本地OCR提取 T-101 / ERR04'}
+function qr(){document.getElementById('inputs').innerHTML='🔳 二维码识别成功：设备 T-101 · 华东基地 · 矿山机械'}
+function diag(){document.getElementById('res').textContent='【诊断结论】\n根因：制动电阻回路异常（ERR04 ↔ QF2 强关联）\n置信度：0.93 ｜ 证据：SCADA T-101=87.5℃ + 知识图谱 + 历史案例 3 条\n\n【维修步骤】\n1. 执行 LOTO 上锁挂牌，验电确认 10kV 断电\n2. 检查 QF2 断路器与制动电阻接线\n3. 复测 0.4MPa 油压后试车\n\n⚠ 禁止合闸，直到主管审批通过'}
+function feedback(){document.getElementById('res').textContent+='\n\n✅ 维修结果已回填：更换制动电阻，试车正常。'}
+function createWo(){alert('已生成工单 WO-20261127-001（幂等），ERP 预占 + EAM 派工完成')}
+function approve(){document.getElementById('auditMsg').textContent='✅ 专家审核通过，新案例已发布到正式知识库（数据飞轮）'}
+function role(r){document.getElementById('roleText').textContent=r;document.getElementById('roleTag').textContent='角色：'+r;document.getElementById('perm').textContent=r==='技师'?'技师：可提报/诊断/回填，不可审批与调拨':r==='主管'?'主管：可审批调拨与派工，不可修改诊断结论':'专家：可远程审核并发布案例，不可发起调拨'}
+function toggleNet(){var b=document.getElementById('offbar');var s=document.getElementById('netState');if(b.classList.contains('hidden')){b.classList.remove('hidden');s.textContent='当前：断网（离线模式）'}else{b.classList.add('hidden');s.textContent='当前：在线'}}
+var h=location.hash.replace('#','');if(h)setMode(h);else setMode('pc');
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "url": "https://industrial-fault-agent.app.workbuddy.host/?sharecode=NOFAOCCA4S",
+  "scenarios": [
+    {
+      "name": "natural_reload",
+      "e3": {
+        "nullQ": [],
+        "errors": [],
+        "toasts": []
+      }
+    },
+    {
+      "name": "constructed_race",
+      "e3": {
+        "nullQ": [
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at <anonymous>:1:12"
+          },
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at <anonymous>:1:12"
+          },
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at <anonymous>:1:12"
+          },
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at <anonymous>:1:12"
+          }
+        ],
+        "errors": [],
+        "toasts": []
+      }
+    }
+  ],
+  "shots": [
+    {
+      "file": "103-E3-online-自然刷新监控看板.png",
+      "bytes": 57801,
+      "scene": "natural_reload"
+    },
+    {
+      "file": "104-E3-online-竞态场景监控看板.png",
+      "bytes": 65173,
+      "scene": "constructed_race"
+    }
+  ],
+  "checks": {
+    "login": true,
+    "natural_reload_error_toasts": 0,
+    "race_error_toasts": 0,
+    "race_toasts_total": 0
+  },
+  "errors": [],
+  "race_null_writes": [],
+  "passed": true
+}

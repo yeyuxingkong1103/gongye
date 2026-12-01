@@ -1,0 +1,8 @@
+{
+  "EQ-PORT-CRANE-03": {
+    "fault_code": "ERR04",
+    "device_type": "港口门机",
+    "source_type": "MEMORY",
+    "updated_at": 1795764945.7116375
+  }
+}

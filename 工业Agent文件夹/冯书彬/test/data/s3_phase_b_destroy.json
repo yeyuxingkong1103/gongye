@@ -1,0 +1,177 @@
+{
+  "schema": "s3.phase_b_destroy/v1",
+  "time": "2026-12-01T08:20:34",
+  "preconditions": {
+    "backup_ok": true,
+    "backup_files": 235,
+    "backup_private_leak": [],
+    "recycle_probe": {
+      "probe_path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\s3_recycle_probe_e4uxn22a.txt",
+      "rc_ok": true,
+      "absent": true,
+      "ok": true
+    },
+    "pre_private_hashes": {
+      "ca-key.pem": "a6913dd856e360a3f43a52c65b00b2cbdb5ac470f3d7adaf7bb625b3b4110d4a",
+      "client-key.pem": "23a4a549d10d74d33ba8967d357dad49a31ced0d60baccc903d1eead9a5ae8a3",
+      "private_key.pem": "cdf51fefbfb140bb2dee44f6569aa23a3e0d6c34bc7ed88da195bd271efae496",
+      "server-key.pem": "722a0c8683c40511148c5e36112ef23f7d07223915037278842e55cf9535d157"
+    },
+    "pre_log_hashes": {
+      "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261130-221044\\webapp.log": "ecdaa4475319c371360c642debb50cc453c31f349daaf2673d81ed8f22e1683b",
+      "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261201-074703\\webapp.log": "6663f1d061f6ba200d98e1829f60c42663a8e5de650e0bb1b543c3d496f3b43f"
+    },
+    "ok": true
+  },
+  "before": {
+    "must_keep_hashes": {
+      "ca.pem": "6d8e9349496cdef480ed51b9c0951a97b9a9600709ad7df7b5dc466254abc658",
+      "client-cert.pem": "1903a7427c24d0b3c90af851e4a40b17e477510c6f8faacb377448dbf509f373",
+      "public_key.pem": "00e8ed02e8b78c8bd0896335d73aedb1bf27f2267e4094c812fa91cf108d1750",
+      "server-cert.pem": "852a31d47032bd5f37c3804f48228dd45f1bb8c348b8bf4e49ac509fc54626db"
+    },
+    "quarantine_file_count": 240,
+    "quarantine_bytes": 213124282
+  },
+  "batch1_private": {
+    "batches": [
+      {
+        "index": 1,
+        "paths": [
+          "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\ca-key.pem",
+          "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\client-key.pem",
+          "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\private_key.pem",
+          "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\server-key.pem"
+        ],
+        "rc": 0,
+        "aborted": false,
+        "ok": true,
+        "post_verify": [
+          {
+            "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\ca-key.pem",
+            "exists": false
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\client-key.pem",
+            "exists": false
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\private_key.pem",
+            "exists": false
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\server-key.pem",
+            "exists": false
+          }
+        ],
+        "all_absent": true
+      }
+    ],
+    "all_ok": true,
+    "pre_verify": [
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\ca-key.pem",
+        "exists": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\client-key.pem",
+        "exists": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\private_key.pem",
+        "exists": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\server-key.pem",
+        "exists": true
+      }
+    ],
+    "missing_before_send": [],
+    "post_verify": [
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\ca-key.pem",
+        "exists": false
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\client-key.pem",
+        "exists": false
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\private_key.pem",
+        "exists": false
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\server-key.pem",
+        "exists": false
+      }
+    ],
+    "stopped_early": false
+  },
+  "batch2_logs": {
+    "batches": [
+      {
+        "index": 1,
+        "paths": [
+          "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261130-221044\\webapp.log",
+          "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261201-074703\\webapp.log"
+        ],
+        "rc": 0,
+        "aborted": false,
+        "ok": true,
+        "post_verify": [
+          {
+            "path": "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261130-221044\\webapp.log",
+            "exists": false
+          },
+          {
+            "path": "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261201-074703\\webapp.log",
+            "exists": false
+          }
+        ],
+        "all_absent": true
+      }
+    ],
+    "all_ok": true,
+    "pre_verify": [
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261130-221044\\webapp.log",
+        "exists": true
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261201-074703\\webapp.log",
+        "exists": true
+      }
+    ],
+    "missing_before_send": [],
+    "post_verify": [
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261130-221044\\webapp.log",
+        "exists": false
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Desktop\\工业\\logs\\release_prepublish_20261201-074703\\webapp.log",
+        "exists": false
+      }
+    ],
+    "stopped_early": false
+  },
+  "after": {
+    "must_keep_hashes": {
+      "ca.pem": "6d8e9349496cdef480ed51b9c0951a97b9a9600709ad7df7b5dc466254abc658",
+      "client-cert.pem": "1903a7427c24d0b3c90af851e4a40b17e477510c6f8faacb377448dbf509f373",
+      "public_key.pem": "00e8ed02e8b78c8bd0896335d73aedb1bf27f2267e4094c812fa91cf108d1750",
+      "server-cert.pem": "852a31d47032bd5f37c3804f48228dd45f1bb8c348b8bf4e49ac509fc54626db"
+    },
+    "quarantine_file_count": 236,
+    "quarantine_bytes": 213117562
+  },
+  "must_keep_unchanged": true,
+  "quarantine_count_delta": -4,
+  "post_sums": {
+    "path": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242\\SHA256SUMS_PHASE_B",
+    "kept_lines": 234,
+    "removed_private_entries": 4,
+    "original_untouched": true
+  },
+  "all_ok": true
+}

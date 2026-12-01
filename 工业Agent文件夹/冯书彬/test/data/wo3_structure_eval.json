@@ -1,0 +1,67 @@
+{
+  "schema": "wo3.structure_eval/v1",
+  "purpose": "验证锚点/Parent-Child 在结构完整性上优于固定基线（工单02分块破碎修复）",
+  "case_count": 30,
+  "strategies": [
+    {
+      "strategy": "fixed",
+      "total": 30,
+      "struct_hits": 20,
+      "structure_score": 0.6667,
+      "by_category": {
+        "跨页表格": {
+          "hits": 1,
+          "total": 10
+        },
+        "LOTO安全框": {
+          "hits": 9,
+          "total": 10
+        },
+        "五段式案例": {
+          "hits": 10,
+          "total": 10
+        }
+      }
+    },
+    {
+      "strategy": "anchor",
+      "total": 30,
+      "struct_hits": 23,
+      "structure_score": 0.7667,
+      "by_category": {
+        "跨页表格": {
+          "hits": 5,
+          "total": 10
+        },
+        "LOTO安全框": {
+          "hits": 8,
+          "total": 10
+        },
+        "五段式案例": {
+          "hits": 10,
+          "total": 10
+        }
+      }
+    },
+    {
+      "strategy": "parent_child",
+      "total": 30,
+      "struct_hits": 10,
+      "structure_score": 0.3333,
+      "by_category": {
+        "跨页表格": {
+          "hits": 0,
+          "total": 10
+        },
+        "LOTO安全框": {
+          "hits": 5,
+          "total": 10
+        },
+        "五段式案例": {
+          "hits": 5,
+          "total": 10
+        }
+      }
+    }
+  ]
+}

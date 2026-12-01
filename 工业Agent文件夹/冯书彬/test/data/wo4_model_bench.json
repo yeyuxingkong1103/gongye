@@ -1,0 +1,291 @@
+{
+  "quant_center": {
+    "model": "center",
+    "test_set_size": 5,
+    "out_tokens_per_request": 12,
+    "latency_note": "墙钟时间为本地代理实测；显存为位宽解析计算值，非 GPU 测量",
+    "rows": [
+      {
+        "quantization": "FP16",
+        "bits": 16,
+        "memory_gb": 172.8,
+        "first_token_ms": 220.0,
+        "tokens_per_s": 27.8,
+        "total_ms_est": 652.0,
+        "wall_clock_ms_measured": 3265.6,
+        "quality_factor": 1.0,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 1.0
+      },
+      {
+        "quantization": "FP8",
+        "bits": 8,
+        "memory_gb": 82.08,
+        "first_token_ms": 164.2,
+        "tokens_per_s": 51.4,
+        "total_ms_est": 397.7,
+        "wall_clock_ms_measured": 1992.1,
+        "quality_factor": 0.995,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 1.64
+      },
+      {
+        "quantization": "INT4",
+        "bits": 4,
+        "memory_gb": 39.6,
+        "first_token_ms": 125.0,
+        "tokens_per_s": 80.6,
+        "total_ms_est": 274.0,
+        "wall_clock_ms_measured": 1373.0,
+        "quality_factor": 0.972,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 2.38
+      }
+    ],
+    "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+  },
+  "quant_edge14": {
+    "model": "edge14",
+    "test_set_size": 5,
+    "out_tokens_per_request": 12,
+    "latency_note": "墙钟时间为本地代理实测；显存为位宽解析计算值，非 GPU 测量",
+    "rows": [
+      {
+        "quantization": "FP16",
+        "bits": 16,
+        "memory_gb": 33.6,
+        "first_token_ms": 110.0,
+        "tokens_per_s": 55.6,
+        "total_ms_est": 326.0,
+        "wall_clock_ms_measured": 1633.5,
+        "quality_factor": 1.0,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 1.0
+      },
+      {
+        "quantization": "FP8",
+        "bits": 8,
+        "memory_gb": 15.96,
+        "first_token_ms": 82.1,
+        "tokens_per_s": 102.8,
+        "total_ms_est": 198.8,
+        "wall_clock_ms_measured": 997.0,
+        "quality_factor": 0.995,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 1.64
+      },
+      {
+        "quantization": "INT4",
+        "bits": 4,
+        "memory_gb": 7.7,
+        "first_token_ms": 62.5,
+        "tokens_per_s": 161.1,
+        "total_ms_est": 137.0,
+        "wall_clock_ms_measured": 687.5,
+        "quality_factor": 0.972,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 2.38
+      }
+    ],
+    "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+  },
+  "quant_edge7": {
+    "model": "edge7",
+    "test_set_size": 5,
+    "out_tokens_per_request": 12,
+    "latency_note": "墙钟时间为本地代理实测；显存为位宽解析计算值，非 GPU 测量",
+    "rows": [
+      {
+        "quantization": "FP16",
+        "bits": 16,
+        "memory_gb": 16.8,
+        "first_token_ms": 65.0,
+        "tokens_per_s": 100.0,
+        "total_ms_est": 185.0,
+        "wall_clock_ms_measured": 928.6,
+        "quality_factor": 1.0,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 1.0
+      },
+      {
+        "quantization": "FP8",
+        "bits": 8,
+        "memory_gb": 7.98,
+        "first_token_ms": 48.5,
+        "tokens_per_s": 185.0,
+        "total_ms_est": 113.4,
+        "wall_clock_ms_measured": 570.1,
+        "quality_factor": 0.995,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 1.63
+      },
+      {
+        "quantization": "INT4",
+        "bits": 4,
+        "memory_gb": 3.85,
+        "first_token_ms": 36.9,
+        "tokens_per_s": 290.0,
+        "total_ms_est": 78.3,
+        "wall_clock_ms_measured": 394.9,
+        "quality_factor": 0.972,
+        "critical_tokens_kept": "5/5",
+        "short_code_loss": 0,
+        "speedup_vs_fp16": 2.35
+      }
+    ],
+    "proxy": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT"
+  },
+  "routing": {
+    "cases": [
+      {
+        "query": "ERR04 门机制动报警",
+        "routed_to": "edge7",
+        "center_cost_cny": 0.000324,
+        "actual_cost_cny": 2.8e-05,
+        "saved_cny": 0.000296,
+        "offline": false,
+        "confidence": 1.0
+      },
+      {
+        "query": "QF2 跳闸与 KM1 触点检查",
+        "routed_to": "edge7",
+        "center_cost_cny": 0.000348,
+        "actual_cost_cny": 3e-05,
+        "saved_cny": 0.000318,
+        "offline": false,
+        "confidence": 1.0
+      },
+      {
+        "query": "10kV 配电柜 LOTO 步骤",
+        "routed_to": "edge7",
+        "center_cost_cny": 0.00026,
+        "actual_cost_cny": 2.2e-05,
+        "saved_cny": 0.000238,
+        "offline": false,
+        "confidence": 1.0
+      },
+      {
+        "query": "请综合图谱与 SCADA 做根因分析",
+        "routed_to": "center",
+        "center_cost_cny": 0.00032,
+        "actual_cost_cny": 0.00032,
+        "saved_cny": 0.0,
+        "offline": false,
+        "confidence": 0.62
+      },
+      {
+        "query": "现场断网，查询 ERR02 处理步骤",
+        "routed_to": "edge7",
+        "center_cost_cny": 0.000384,
+        "actual_cost_cny": 3.3e-05,
+        "saved_cny": 0.000351,
+        "offline": true,
+        "confidence": 1.0
+      }
+    ],
+    "hot_query_cache_test": {
+      "queries": [
+        "ERR04 门机制动报警",
+        "QF2 跳闸与 KM1 触点检查",
+        "ERR02 轴承温度异常处理",
+        "10kV LOTO 步骤"
+      ],
+      "rounds_per_query": 8,
+      "hit_rate": 0.9375,
+      "hits": 30,
+      "misses": 2
+    },
+    "total_center_cost_cny": 0.001636,
+    "total_actual_cost_cny": 0.000433,
+    "saved_cny": 0.001203,
+    "saved_pct": 73.5,
+    "edge_routed": 4,
+    "cost_summary": {
+      "total_requests": 57,
+      "total_tokens": 2559,
+      "total_cost_cny": 0.010975,
+      "by_model": {
+        "center": {
+          "requests": 21,
+          "tokens": 923,
+          "cost_cny": 0.00858
+        },
+        "edge14": {
+          "requests": 15,
+          "tokens": 708,
+          "cost_cny": 0.001656
+        },
+        "edge7": {
+          "requests": 21,
+          "tokens": 928,
+          "cost_cny": 0.000739
+        }
+      }
+    },
+    "cache": {
+      "hits": 30,
+      "misses": 57,
+      "hit_rate": 0.3448
+    }
+  },
+  "health": {
+    "events": [
+      {
+        "seq": 1,
+        "healthy": true,
+        "fails": 1,
+        "action": null
+      },
+      {
+        "seq": 2,
+        "healthy": true,
+        "fails": 2,
+        "action": null
+      },
+      {
+        "seq": 3,
+        "healthy": true,
+        "fails": 0,
+        "action": "RESTART_CENTER"
+      },
+      {
+        "seq": 4,
+        "healthy": true,
+        "fails": 1,
+        "action": null
+      },
+      {
+        "seq": 5,
+        "healthy": true,
+        "fails": 0,
+        "action": null
+      }
+    ],
+    "restart_triggered": true,
+    "restart_count": 1,
+    "recovered": true,
+    "interval_s": 30,
+    "max_fail": 3
+  },
+  "proxies": {
+    "inference": "VLLM_OPENAI_API_PROXY_NO_REAL_GPU_OR_QWEN_WEIGHTS",
+    "quantization": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT",
+    "vector_db": "IN_MEMORY_HNSW_PROXY_FOR_MILVUS",
+    "graph_db": "IN_MEMORY_QUINTUPLE_PROXY_FOR_NEO4J",
+    "cache": "IN_MEMORY_TTL_PROXY_FOR_REDIS",
+    "mysql": "JSON_STORE_PROXY_FOR_MYSQL",
+    "scada": "MOCK_SCADA_NOT_REALTIME",
+    "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+    "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM",
+    "monitor": "IN_PROCESS_TRACE_PROXY_FOR_OPENTELEMETRY_GENAI",
+    "deploy": "COMPOSE_MANIFEST_GENERATED_NOT_EXECUTED_ON_REAL_HOST"
+  }
+}

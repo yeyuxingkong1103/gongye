@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工业设备故障智能诊断与工单管理 Agent · 页面导航</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Microsoft YaHei",sans-serif;background:#f4f6fa;color:#1f2937;padding:24px}
+.wrap{max-width:960px;margin:0 auto}
+header{background:#fff;border:1px solid #dbe2ea;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+h1{font-size:20px;color:#1e3a8a;margin-bottom:6px}
+.sub{font-size:13px;color:#64748b;margin-bottom:12px}
+.note{font-size:12px;line-height:1.8;color:#92400e;background:#fffbeb;border-left:4px solid #f59e0b;padding:10px 12px;border-radius:0 6px 6px 0}
+section{background:#fff;border:1px solid #dbe2ea;border-radius:12px;padding:16px 20px;margin-bottom:14px}
+h2{font-size:15px;color:#1e3a8a;border-bottom:2px solid #dbeafe;padding-bottom:8px;margin-bottom:10px;display:flex;justify-content:space-between}
+h2 .cnt{font-size:12px;color:#64748b;font-weight:normal}
+ul{list-style:none}
+li{border-bottom:1px solid #f1f5f9;padding:9px 2px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+li:last-child{border-bottom:0}
+a{font-size:14px;color:#1d4ed8;text-decoration:none}
+a:hover{text-decoration:underline}
+.desc{font-size:12px;color:#64748b}
+.tag{font-size:11px;padding:2px 8px;border-radius:10px;background:#dbeafe;color:#1d4ed8}
+.tag.live{background:#dcfce7;color:#15803d}
+footer{font-size:12px;color:#64748b;line-height:1.9;padding:4px 6px}
+code{background:#eef2f7;padding:2px 6px;border-radius:4px;font-family:Consolas,monospace;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>工业设备故障智能诊断与工单管理 Agent</h1>
+<p class="sub">前端演示与验收页面导航 · 共 13 个页面 · 覆盖工单 01–05</p>
+<p class="note">诚实声明：以下均为本地静态单页（内联样式与脚本，无外部依赖、无后端服务、非线上系统）。页面数据来自 test/data 下的同源结果文件；本机无真实 LLM / GPU / Milvus / Ragas，所有指标为可复现的确定性代理口径（*_PROXY）。</p>
+</header>
+
+<section>
+<h2>工单 01 · 产业认知与数据源 <span class="cnt">4 页</span></h2>
+<ul>
+<li><a href="07-母胎业务解构与ROI报告.html">07 · 母胎业务解构与 ROI 报告</a><span class="desc">业务解构、6 大 ROI 指标</span></li>
+<li><a href="08-业务流程与Agent架构规格书.html">08 · 业务流程与 Agent 架构规格书</a><span class="desc">流程、角色与技术架构</span></li>
+<li><a href="09-工单01验收对照表.html">09 · 工单01 交付物验收对照表</a><span class="desc">验收标准逐条核对</span></li>
+<li><a href="12-Scada-LTS在线测试结果.html">12 · Scada-LTS 在线测试结果</a><span class="desc">Docker 启动与接口契约探查</span></li>
+</ul>
+</section>
+
+<section>
+<h2>工单 02 · MVP RAG 基线 <span class="cnt">2 页</span></h2>
+<ul>
+<li><a href="13-MVP白盒调试工作台.html">13 · MVP 白盒调试工作台</a><span class="tag live">可交互</span><span class="desc">切块、检索、命中过程调试</span></li>
+<li><a href="14-黄金测试集概览.html">14 · 黄金测试集概览</a><span class="desc">Golden Set 100 条与 Schema</span></li>
+</ul>
+</section>
+
+<section>
+<h2>工单 03 · 知识工程 / 混合检索 / 诊断 Agent <span class="cnt">3 页</span></h2>
+<ul>
+<li><a href="19-工单03-ERR04综合验收.html">19 · ERR04 端到端综合验收</a><span class="desc">十五动作与一票否决</span></li>
+<li><a href="20-工单03-三方案对比.html">20 · 三方案对比</a><span class="desc">固定切块 / 锚点 / Parent-Child</span></li>
+<li><a href="21-工单03-检索与Agent指标.html">21 · 检索与 Agent 指标</a><span class="desc">Top-3 96%、Token、置信度、注入</span></li>
+</ul>
+</section>
+
+<section>
+<h2>工单 04 · 私有化部署与多端应用 <span class="cnt">2 页</span></h2>
+<ul>
+<li><a href="wo4-multiterminal.html">多端应用原型（PC / PAD / 手机）</a><span class="tag live">可交互</span><span class="desc">三端切换、诊断提报、工单流转，最接近真实前端</span></li>
+<li><a href="wo4-dashboard.html">部署验收总览看板</a><span class="tag live">可交互</span><span class="desc">容器、三端、灰度、回滚指标</span></li>
+</ul>
+</section>
+
+<section>
+<h2>工单 05 · 全链路监控与 Badcase 治理 <span class="cnt">2 页</span></h2>
+<ul>
+<li><a href="wo5-dashboard.html">全链路监控看板</a><span class="desc">7 节点 Trace、5 类告警、35 条 Badcase、RAG/Agent 指标</span></li>
+<li><a href="wo5-gate-flywheel.html">质量门禁与数据飞轮闭环</a><span class="desc">BLOCK → 治理 → PASS 真实闭环</span></li>
+</ul>
+</section>
+
+<footer>
+项目目录：<code>C:\Users\Administrator\Desktop\工业</code><br>
+页面目录：<code>test\screenshots\html\</code> · 也可直接双击任意 .html 离线打开（无需联网）。<br>
+本导航页为静态入口，不修改任何已有页面。
+</footer>
+</div>
+</body>
+</html>

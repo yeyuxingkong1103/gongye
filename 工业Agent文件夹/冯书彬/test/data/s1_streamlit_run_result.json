@@ -1,0 +1,38 @@
+{
+  "service": {
+    "health": "ok",
+    "ready_seconds": 2.53,
+    "page": [
+      200,
+      6467
+    ],
+    "pid": 31848
+  },
+  "probe": {
+    "url": "http://127.0.0.1:8501/",
+    "checks": {
+      "app_rendered": true,
+      "widgets_mounted": true,
+      "submit_clicked": true,
+      "answer_rendered": true
+    },
+    "shots": [
+      {
+        "file": "54-工单02-Streamlit白盒工作台真实启动.png",
+        "bytes": 52678
+      },
+      {
+        "file": "55-工单02-白盒工作台真实诊断结果.png",
+        "bytes": 128897
+      }
+    ],
+    "page_text": {
+      "title": "MVP 白盒调试工作台 · 通用 RAG 最小闭环",
+      "preset_count": 0,
+      "answer_summary": "Skip to main content\nDeploy\nMVP 白盒调试工作台 · 通用 RAG 最小闭环\n技师问答终端（面向『用』）\n\n故障描述 / 短代码\n\n预设 5 个工业代码 Badcase\n\nERR04\n\nERR02\n\nKM1\n\nQF2\n\nBF红灯\n\n一键复现 Badcase\n\n提交诊断\n\n根据知识库召回 3 个相关片段，针对“电机轴承温度过高怎么办？”：\n\n参考《故障库/50个故障案例库.md》案例 04｜电机轴承温度过高：### 案例 04｜电机轴承温度过高\n参考《故障库/50个故障案例库.md》案例 08｜变频电机轴承频繁损坏（电蚀）：### 案例 08｜变频电机轴承频繁损坏（电蚀）\n参考《点检标准/日点检表.md》二、电机（三相异步电机 / 变频电机）：## 二、电机（三相异步电机 / 变频电机）\n\n建议按上述文档中的排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。 【来源】故障库/50个故障案例库.md#案例 04｜电机轴承温度过高；故障库/50个故障案例库.md#案例 08｜变频电机轴承频繁损坏（电蚀）；点检标准/日点检表.md#二、电机（三相异步电机 /",
+      "top_cards": 3
+    },
+    "errors": [],
+    "passed": true
+  }
+}

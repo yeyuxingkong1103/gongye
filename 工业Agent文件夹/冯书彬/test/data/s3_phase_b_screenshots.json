@@ -1,0 +1,40 @@
+{
+  "schema": "s3.phase_b_screenshots/v1",
+  "shots": [
+    {
+      "file": "105-S3B-处置结果总览.png",
+      "bytes": 74042,
+      "desc": "处置结果总览"
+    },
+    {
+      "file": "106-S3B-逐文件处置清单.png",
+      "bytes": 82792,
+      "desc": "逐文件处置清单"
+    },
+    {
+      "file": "107-S3B-安全边界与可恢复性.png",
+      "bytes": 71219,
+      "desc": "安全边界与可恢复性"
+    },
+    {
+      "file": "108-S3B-保留期与后续决策.png",
+      "bytes": 70917,
+      "desc": "保留期与后续决策"
+    },
+    {
+      "file": "109-S3B-线上应用未受影响.png",
+      "bytes": 288672,
+      "desc": "线上应用未受影响"
+    }
+  ],
+  "checks": {
+    "overview_rendered": true,
+    "files_rendered": true,
+    "safety_rendered": true,
+    "retention_rendered": true,
+    "online_app_rendered": true,
+    "online_version_text": "工业设备故障智能诊断\n与工单管理平台\n\n面向设备工程师与现场巡检员的诊断闭环：知识检索 → 证据融合 → 安全校验 → 工单派发。\n\n真实运行的前后端应用：账号会话、诊断链路、工单与监控数据均由服务端 SQLite 持久化。\n\n7 节点 Trace\nLOTO 安全红线\n三端响应式\nSQLite 持久化\n账号登录\nIndustrialAgent v1.2.9 · 确定性本地代理推理引擎\n登录\n注册新账号\n账号\n密码\n登录\n首次使用请切换到"
+  },
+  "errors": [],
+  "all_passed": true
+}

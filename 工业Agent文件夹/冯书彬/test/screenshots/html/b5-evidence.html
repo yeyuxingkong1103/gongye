@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>E1 · B5 平台耦合改造真实证据</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;color:#1d2733;
+margin:0;padding:26px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:17px;margin:22px 0 8px}
+.sub{color:#5c6b7a;font-size:13px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:15px;
+margin-bottom:13px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:13px;font-weight:600;margin-right:8px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code{font-size:12px;color:#0b4f9e}.kv td:first-child{width:230px;color:#5c6b7a}
+.footer{color:#8a97a6;font-size:11.5px;margin-top:16px}
+</style></head><body>
+<h1>E1 · B5 平台耦合改造 — 真实验证证据</h1>
+<div class="sub">本机实测：三种鉴权 profile 各起独立服务，真实 HTTP 请求；不模拟、不预写数字</div>
+<div class="card">
+<span class="badge">37/37 PASS</span>
+<span class="badge" style="background:#eef2fb;color:#1c4fa1">历史 29+14 例复跑</span>
+<span class="badge" style="background:#fff4e5;color:#a35d00">默认零配置逐字等价线上 v1.2.5</span>
+<h2>验证概览</h2>
+<table class="kv">
+<tr><td>结果模式</td><td><code>ALL PASS</code></td></tr>
+<tr><td>执行时间</td><td>2026-11-30T20:28:01</td></tr>
+<tr><td>默认 profile 历史 API 自测</td><td>29 / 29 全通过</td></tr>
+<tr><td>默认 profile 历史 B1/B2 回归</td><td>14 / 14 全通过</td></tr>
+<tr><td>三 profile 独立端口</td><td>platform=49475 · standard=63528 · custom=51483</td></tr>
+</table></div>
+<div class="card"><h2>耦合点收敛对照</h2><table class="kv">
+<tr><th>耦合点</th><th>改造前（硬编码）</th><th>改造后（可配置）</th></tr>
+<tr><td>分享鉴权参数名</td><td><code>sharecode</code></td>
+<td><code>APP_SHARE_PARAM</code> / 内联注入，standard 为空</td></tr>
+<tr><td>会话令牌请求头</td><td><code>X-Session-Token</code></td>
+<td><code>APP_SESSION_HEADER</code> / standard 用 Authorization</td></tr>
+<tr><td>令牌封装方式</td><td>裸值</td><td><code>APP_TOKEN_SCHEME</code> raw / Bearer</td></tr>
+<tr><td>CORS 允许头</td><td>写死三头</td><td>按 profile 自动生成</td></tr>
+<tr><td>鉴权失败文案</td><td>写死「分享链接」</td><td><code>APP_AUTH_HINT</code> 模板</td></tr>
+</table></div>
+<div class="card"><h2>逐条断言（37 项）</h2>
+<table><tr><th style="width:60px">结果</th><th style="width:330px">用例</th>
+<th>真实观测值</th></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · 历史 API 自测 29 例全通过</td><td><code>29/29</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · 历史 B1/B2 回归 14 例全通过</td><td><code>14/14</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · config 预设逐字等价</td><td><code>{"profile": "platform", "share_param": "sharecode", "session_header": "X-Session-Token", "token_scheme": "raw"</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · CORS 逐字等价</td><td><code>实测=Content-Type, Authorization, X-Session-Token</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · 首页已注入 platform 配置</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · X-Session-Token 裸值可用</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · Bearer 回退可用</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>platform · 自定义头优先</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · config.profile</td><td><code>实测=standard 期望=standard</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · config.share_param</td><td><code>实测= 期望=</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · config.session_header</td><td><code>实测=Authorization 期望=Authorization</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · config.token_scheme</td><td><code>实测=Bearer 期望=Bearer</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 配置端点 200</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 首页内联注入配置</td><td><code>script=True profile=standard</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 占位符已被替换</td><td><code>残留=False</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · CORS 允许头</td><td><code>实测=Content-Type, Authorization</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 注册成功</td><td><code>HTTP 201</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 登录签发 token</td><td><code>HTTP 200 token=True</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 正确会话头可鉴权</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 业务接口可用</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 旧自定义头不再被接受</td><td><code>HTTP 401</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 裸值 Authorization 被拒</td><td><code>HTTP 401</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>standard · 无分享参数亦正常</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · config.profile</td><td><code>实测=custom 期望=custom</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · config.share_param</td><td><code>实测=ticket 期望=ticket</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · config.session_header</td><td><code>实测=X-Api-Token 期望=X-Api-Token</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · config.token_scheme</td><td><code>实测=raw 期望=raw</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 配置端点 200</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 首页内联注入配置</td><td><code>script=True profile=custom</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 占位符已被替换</td><td><code>残留=False</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · CORS 允许头</td><td><code>实测=Content-Type, X-Api-Token</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 注册成功</td><td><code>HTTP 201</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 登录签发 token</td><td><code>HTTP 200 token=True</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 正确会话头可鉴权</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 业务接口可用</td><td><code>HTTP 200</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 标准 Bearer 被拒（回退已关闭）</td><td><code>HTTP 401</code></td></tr><tr><td style='color:#0a7f3f;font-weight:600'>PASS</td><td>custom · 旧平台头被拒</td><td><code>HTTP 401</code></td></tr></table></div>
+<div class="footer">证据文件：test/data/b5_auth_verify.json ·
+test/data/b5_platform_api_selftest.json · test/data/b1b2_b5platform_verify.json</div>
+</body></html>

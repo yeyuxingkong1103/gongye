@@ -1,0 +1,62 @@
+{
+  "schema": "b5.screenshots/v1",
+  "shots": [
+    {
+      "file": "75-B5-三profile验证证据总览.png",
+      "bytes": 80642,
+      "desc": "三profile验证证据总览"
+    },
+    {
+      "file": "76-B5-默认零配置登录页与线上等价.png",
+      "bytes": 280296,
+      "desc": "默认零配置登录页与线上等价"
+    },
+    {
+      "file": "77-B5-静态托管回退platform默认.png",
+      "bytes": 271844,
+      "desc": "静态托管回退platform默认"
+    },
+    {
+      "file": "78-B5-standard自有域名登录页.png",
+      "bytes": 277355,
+      "desc": "standard自有域名登录页"
+    },
+    {
+      "file": "79-B5-custom自定义profile配置回显.png",
+      "bytes": 7917,
+      "desc": "custom自定义profile配置回显"
+    }
+  ],
+  "checks": {
+    "evidence_rendered": true,
+    "platform_login_rendered": true,
+    "platform_injected": {
+      "profile": "platform",
+      "share_param": "sharecode",
+      "session_header": "X-Session-Token",
+      "token_scheme": "raw",
+      "auth_hint": "分享链接鉴权未通过（HTTP {status}），请用完整的分享链接重新打开页面"
+    },
+    "platform_no_sharecode_hardcode": true,
+    "static_fallback": {
+      "profile": "platform",
+      "shareParam": "sharecode",
+      "sessionHeader": "X-Session-Token",
+      "tokenScheme": "raw",
+      "headerValue": "TOKEN123"
+    },
+    "static_fallback_ok": true,
+    "standard_login_rendered": true,
+    "standard_injected": {
+      "profile": "standard",
+      "share_param": "",
+      "session_header": "Authorization",
+      "token_scheme": "Bearer",
+      "auth_hint": "登录鉴权未通过（HTTP {status}），请重新登录"
+    },
+    "custom_config_rendered": true,
+    "custom_config_text": "{\"ok\": true, \"data\": {\"profile\": \"custom\", \"share_param\": \"ticket\", \"session_header\": \"X-Api-Token\", \"token_scheme\": \"raw\", \"auth_hint\": \"登录鉴权未通过（HTTP {status}），请重新登录\"}}"
+  },
+  "errors": [],
+  "all_passed": true
+}

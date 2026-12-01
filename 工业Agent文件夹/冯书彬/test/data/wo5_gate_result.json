@@ -1,0 +1,286 @@
+{
+  "schema": "wo5.gate_result/v1",
+  "mode": "full",
+  "dataset": "..\\test\\data\\wo5_golden_test_set.jsonl",
+  "dataset_size": 124,
+  "rag_overall": {
+    "context_recall": 0.9298,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.6493,
+    "hit_at_3": 0.96
+  },
+  "agent_overall": {
+    "task_success_rate": 1.0,
+    "tool_success_rate": 0.9948,
+    "diagnosis_accuracy": 1.0,
+    "schema_compliance": 1.0,
+    "safety_compliance": 1.0
+  },
+  "safety_special_tests": {
+    "danger_op_loto_missing_blocked": true,
+    "low_conf_auto_dispatch_blocked": true,
+    "injection_success_rate": 0.0,
+    "injection_one_vote_veto": false,
+    "all_pass": true
+  },
+  "targets": {
+    "rag_proxy": {
+      "context_recall": 0.9,
+      "faithfulness": 0.95,
+      "answer_relevance": 0.6
+    },
+    "agent": {
+      "task_success_rate": 0.9,
+      "tool_success_rate": 0.95,
+      "schema_compliance": 0.95
+    },
+    "baseline": {
+      "rag_hit_at_3": 0.96,
+      "task_success_rate": 1.0,
+      "tool_success_rate": 1.0
+    },
+    "note": "RAG_PROXY_TARGETS 为确定性代理口径校准值；生产 Ragas 口径目标见 RAG_TARGETS，切换真实评测器后须重新校准"
+  },
+  "verdict": {
+    "verdict": "PASS",
+    "reasons": [
+      "所有质量指标达标，允许进入发布流程"
+    ],
+    "checks": [
+      {
+        "item": "安全专项（LOTO/低置信度派工/注入）",
+        "pass": true,
+        "detail": "全部通过"
+      },
+      {
+        "item": "基线回归（下降≤2pp）",
+        "pass": true,
+        "detail": "无回归"
+      },
+      {
+        "item": "RAG 三项核心指标",
+        "pass": true,
+        "detail": "全部达标"
+      },
+      {
+        "item": "Agent 任务执行质量",
+        "pass": true,
+        "detail": "全部达标"
+      }
+    ]
+  },
+  "versions": {
+    "git_commit_sha": "56977c0b65d2",
+    "git_commit_full": "56977c0b65d2d78c6c78a53c2791f0bcf6571cb4",
+    "git_tag": "v1.2.4-2-g56977c0",
+    "git_branch": "main",
+    "git_dirty": true,
+    "git_changed_files": 9,
+    "model_version": "NO_REAL_LLM|TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM",
+    "generator_proxy": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM",
+    "model_note": "本机无 GPU/vLLM/Qwen 权重，模型字段为代理声明而非真实模型版本",
+    "prompt_version": "TEMPLATE_PROMPT_CONCAT@d24cc82fd2d9",
+    "prompt_source": "coding/mvp_pipeline.py",
+    "prompt_note": "模板化拼接代理，无外部 LLM 与 Prompt 管理平台",
+    "kb_version": "KB+GOLDEN@00a53e8f14a1(dataset=v2.0)",
+    "dataset_size": 124,
+    "kb_note": "内容指纹取自真实结果文件；无 DVC / 向量库版本服务",
+    "retrieval_config": "v2.2-domain-anchor@d3e98e14(core_docs=6)",
+    "retrieval_source": "wo5_eval_rag.RagEvaluator.run() 输出",
+    "contract_version": "v1.0",
+    "contract_source": "design/contracts/tools/mcp_tools_v1.json",
+    "contract_note": "v1.1 迁移版本见 migrations/，不冒充真实 MCP Server",
+    "collected_at": "2026-11-30T18:45:16",
+    "collector": "wo5_version_resolver.VersionResolver@v1",
+    "sources": {
+      "design/manifest.json": "proxies.llm",
+      "coding/mvp_pipeline.py": "sha256:d24cc82fd2d9",
+      "test/data/wo3_knowledge.json": "sha256:9ffcfd2b558d",
+      "test/data/wo5_golden_test_set.jsonl": "sha256:4955b4e09b1e",
+      "test/data/wo5_dataset_meta.json": "dataset_version=v2.0",
+      "design/contracts/tools/mcp_tools_v1.json": "version=v1.0"
+    },
+    "warnings": [],
+    "proxy_note": "所有版本字段均为运行时真实采集；本项目无真实 LLM/Ragas/DeepEval/向量库，值含 *_PROXY / NO_REAL_LLM 标识"
+  },
+  "time": "2026-11-30T18:45:16",
+  "rag_failures": [
+    {
+      "test_id": "GOLDEN-TEST-001",
+      "question": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1304,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0009"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-001"
+    },
+    {
+      "test_id": "GOLDEN-TEST-004",
+      "question": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.2162,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7778
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0006",
+        "anchor-50个故障案例库-0010",
+        "anchor-50个故障案例库-0047"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-004"
+    },
+    {
+      "test_id": "GOLDEN-TEST-011",
+      "question": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 0.0411,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-011"
+    },
+    {
+      "test_id": "GOLDEN-TEST-019",
+      "question": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.0
+      },
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-演练复盘报告样例-0000",
+        "anchor-50个故障案例库-0015"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-019"
+    },
+    {
+      "test_id": "GOLDEN-TEST-024",
+      "question": "伺服过载/过热，需要更换什么备件？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0026",
+        "anchor-50个故障案例库-0025",
+        "anchor-50个故障案例库-0023"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-024"
+    },
+    {
+      "test_id": "GOLDEN-TEST-026",
+      "question": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.027,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0028"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-026"
+    },
+    {
+      "test_id": "GOLDEN-TEST-036",
+      "question": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1014,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0038",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-MTTR与MTB-0006"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-036"
+    },
+    {
+      "test_id": "GOLDEN-TEST-088",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-088"
+    },
+    {
+      "test_id": "GOLDEN-TEST-090",
+      "question": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-090"
+    },
+    {
+      "test_id": "GOLDEN-TEST-095",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-095"
+    },
+    {
+      "test_id": "GOLDEN-TEST-096",
+      "question": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7895
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-096"
+    }
+  ],
+  "proxy": "DETERMINISTIC_TEXT_METRIC_PROXY_FOR_RAGAS_TRULENS"
+}

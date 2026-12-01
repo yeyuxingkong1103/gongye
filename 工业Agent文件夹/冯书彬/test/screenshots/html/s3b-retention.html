@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>s3b-retention</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;color:#1d2733;
+margin:0;padding:22px 26px}
+h1{font-size:22px;margin:0 0 5px}h2{font-size:15px;margin:18px 0 7px}
+.sub{color:#5c6b7a;font-size:12.5px;margin-bottom:13px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:13px 15px;
+margin-bottom:11px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:12.5px;font-weight:600;margin-right:7px}
+.badge.blue{background:#eef2fb;color:#1c4fa1}
+.badge.warn{background:#fff4e5;color:#a35d00}
+table{border-collapse:collapse;width:100%;font-size:12.2px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code,.mono{font-family:Consolas,"Courier New",monospace;font-size:11.8px}
+.pass{color:#0a7f3f;font-weight:600}.fail{color:#c0392b;font-weight:600}
+pre{background:#0f1b2a;color:#d7e3f2;padding:10px 12px;border-radius:7px;
+font:11.8px/1.7 Consolas,monospace;overflow-x:auto;margin:6px 0}
+.footer{color:#8a97a6;font-size:11.5px;margin-top:13px}
+</style></head><body>
+<h1>S3 阶段 B · 保留期计时与后续决策</h1><div class="sub">D4 计时起点 2026-11-30 19:12:42，本文件不是定时器，不创建计划任务</div>
+<div id="root"></div><div class="footer">证据：deploy/backups/S3_PHASE_B_RETENTION.md · 历史原文不改写</div>
+<script id="evidence" type="application/json">{"badge1": "到期 2026-12-30", "badge2": "本轮未清空回收站", "sections": [{"kind": "kv", "title": "保留期计时", "rows": [["阶段 A 隔离", "2026-11-30 19:12:42"], ["保留期", "30 天（建议值，用户已确认口径）"], ["到期时间", "2026-12-30 19:12:42（GMT+8）"], ["本日剩余", "29 天"], ["回收站清空窗口", "与到期日对齐，到期前不清空"], ["到期处置入口", "deploy/db_data_purge.sh --apply（需三重闸门）"]]}, {"kind": "kv", "title": "到期后的两种选择（须届时单独确认）", "rows": [["恢复旧证书链", "从回收站还原 4 私钥 → sha256sum -c 回到 236 OK"], ["彻底关闭旧证书链", "清空回收站（不可逆），MySQL 重建生成全新密钥"]]}, {"kind": "kv", "title": "如实记录的边界与附带发现", "rows": [["git 历史", "无任何 .pem 对象，私钥从未入库"], ["附带发现", "deploy/docker-compose.yml:12/14 明文 root 口令，未合并处理"], ["compose 处置", "另立任务待用户确认，本次不改动（避免误伤）"], ["线上应用", "v1.2.9 正常，S3 阶段 B 不影响线上"], ["一轮误报", "V21 断言把注释里的说明文字当实际 rm 命令，已修正"]]}]}</script>
+<script>
+const d = JSON.parse(document.getElementById('evidence').textContent);
+const r = document.getElementById('root');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
+  '>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tbl = (head, rows) => '<table><tr>' + head.map(h=>'<th>'+esc(h)+'</th>').join('')
+  + '</tr>' + rows.map(x=>'<tr>'+x.map(y=>'<td>'+esc(y)+'</td>').join('')+'</tr>').join('')
+  + '</table>';
+const card = (title, body) => '<div class="card"><h2>'+esc(title)+'</h2>'+body+'</div>';
+let out = '';
+out += '<div class="card"><span class="badge">' + esc(d.badge1) + '</span>'
+     + '<span class="badge blue">' + esc(d.badge2) + '</span>'
+     + '<span class="badge warn">回收站可恢复 · 非永久删除</span></div>';
+for (const sec of d.sections) {
+  if (sec.kind === 'kv') out += card(sec.title, tbl(['项','实测值'], sec.rows));
+  else if (sec.kind === 'table') out += card(sec.title, tbl(sec.head, sec.rows));
+  else if (sec.kind === 'pre') out += card(sec.title, '<pre>'+esc(sec.text)+'</pre>');
+}
+r.innerHTML = out;
+</script></body></html>

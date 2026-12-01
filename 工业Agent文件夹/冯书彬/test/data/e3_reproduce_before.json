@@ -1,0 +1,64 @@
+{
+  "tag": "before",
+  "scenarios": [
+    {
+      "name": "natural_reload",
+      "e3": {
+        "nullQ": [],
+        "errors": [],
+        "toasts": []
+      }
+    },
+    {
+      "name": "constructed_race",
+      "e3": {
+        "nullQ": [
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at <anonymous>:1:12"
+          },
+          {
+            "sel": "#engine-tag",
+            "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at DiagnosisView.loadMeta (http://127.0.0.1:63745/js/views-diagnosis.js:50:17)\n    at async DiagnosisView.render (http://127.0.0.1:63745/js/views-diagnosis.js:30:5)"
+          }
+        ],
+        "errors": [],
+        "toasts": [
+          {
+            "text": "Cannot set properties of null (setting 'textContent')",
+            "kind": "toast err",
+            "at": 1796046161318,
+            "stack": "Error\n    at <anonymous>:46:23\n    at NodeList.forEach (<anonymous>)\n    at <anonymous>:41:33\n    at Array.forEach (<anonymous>)\n    at MutationObserver.observe.childList (<anonymous>:40:10)"
+          }
+        ]
+      }
+    }
+  ],
+  "shots": [
+    {
+      "file": "85-E3-before-自然刷新后监控看板.png",
+      "bytes": 64909,
+      "scene": "natural_reload"
+    },
+    {
+      "file": "86-E3-before-竞态场景结果.png",
+      "bytes": 65979,
+      "scene": "constructed_race"
+    }
+  ],
+  "checks": {
+    "login": true,
+    "monitor": true,
+    "natural_reload_error_toasts": 0,
+    "race_error_toasts": 1,
+    "monitor_after_race": true
+  },
+  "errors": [],
+  "race_stacks": [
+    {
+      "sel": "#engine-tag",
+      "stack": "Error\n    at proto.<computed> [as querySelector] (<anonymous>:10:19)\n    at DiagnosisView.loadMeta (http://127.0.0.1:63745/js/views-diagnosis.js:50:17)\n    at async DiagnosisView.render (http://127.0.0.1:63745/js/views-diagnosis.js:30:5)"
+    }
+  ],
+  "passed": true
+}

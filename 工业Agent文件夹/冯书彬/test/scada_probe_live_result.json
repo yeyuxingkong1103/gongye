@@ -1,0 +1,102 @@
+{
+  "schema": "industrial.scada_contract_probe/v1",
+  "generated_at": "2026-11-27T14:18:33+08:00",
+  "mode": "RUNTIME_TESTED",
+  "base_url": "http://localhost:8080/Scada-LTS/api",
+  "summary": {
+    "total": 6,
+    "passed": 4,
+    "reachable_but_unverifiable": 2,
+    "failed": 0
+  },
+  "source_note": "接口路径/方法/返回结构经源码与OAS3核对；在线模式使用表单登录会话（Basic Auth 不足）",
+  "cases": [
+    {
+      "case": "AUTH_SESSION",
+      "method": "GET",
+      "path": "/api/auth/isLogged/{username}",
+      "errors": [],
+      "logged": true,
+      "status": "PASS",
+      "evidence": {
+        "_raw": "true"
+      }
+    },
+    {
+      "case": "POINT_VALUE",
+      "method": "GET",
+      "path": "/api/point_value/getValue/DP_INVERTER_01_DC_VOLT",
+      "errors": [
+        "http_404:实例无该测点"
+      ],
+      "quality_derived": "NOT_TESTABLE",
+      "quality_flag_source": "SOURCE_VERIFIED_ONLY",
+      "status": "REACHABLE_NO_DATA",
+      "evidence": {
+        "_http_status": 404,
+        "_body": ""
+      }
+    },
+    {
+      "case": "EVENT_SEARCH",
+      "method": "POST",
+      "path": "/api/events/search",
+      "errors": [
+        "http_500:实例事件表不可用"
+      ],
+      "status": "REACHABLE_ERROR",
+      "evidence": {
+        "_http_status": 500,
+        "_body": ""
+      }
+    },
+    {
+      "case": "EVENT_METHOD",
+      "method": "GET",
+      "path": "/api/events/search",
+      "errors": [],
+      "status": "PASS",
+      "evidence": {
+        "_http_status": 405,
+        "_body": ""
+      }
+    },
+    {
+      "case": "ERP_INVENTORY",
+      "method": "POST",
+      "path": "/api/erp/v1/inventory/query",
+      "errors": [],
+      "shortage_alert": false,
+      "status": "PASS",
+      "evidence": {
+        "part_no": "SP-INV-FUSE-01",
+        "name": "快速熔断器 690V 500A",
+        "local_stock": 4,
+        "safety_stock": 2,
+        "is_shortage": false,
+        "bin_location": "A-04-12",
+        "cross_warehouse": [
+          {
+            "site": "South_China",
+            "stock": 12,
+            "eta_days": 1.5
+          }
+        ],
+        "stock_data_status": "MOCK"
+      }
+    },
+    {
+      "case": "EAM_WORKORDER",
+      "method": "POST",
+      "path": "/api/eam/v1/workorder/create_and_dispatch",
+      "errors": [],
+      "routing": "AUTO_DISPATCH_PENDING_APPROVAL",
+      "status": "PASS",
+      "evidence": {
+        "workorder_no": "WO-MOCK-0001",
+        "dispatch_status": "PENDING_APPROVAL",
+        "data_status": "MOCK"
+      }
+    }
+  ]
+}

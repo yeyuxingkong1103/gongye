@@ -1,0 +1,1923 @@
+{
+  "schema": "wo3.hybrid_eval/v1",
+  "golden_size": 100,
+  "baseline_hit_at_3": 0.77,
+  "hybrid_hit_at_3": 0.96,
+  "target": 0.917,
+  "token_with_cache": 25140,
+  "token_no_cache": 30000,
+  "token_reduction": 0.162,
+  "cache_stats": {
+    "hits": 27,
+    "misses": 73,
+    "hit_rate": 0.27,
+    "tokens_saved": 3240
+  },
+  "latency": {
+    "p50_ms": 11.371,
+    "p95_ms": 30.824,
+    "count": 200
+  },
+  "details": [
+    {
+      "query": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0009"
+      ],
+      "latency_ms": 25.964,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "OB86 设备出现“电机\"嗡嗡\"声沉闷、转速下降、机身快速发热”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 0,
+      "rewritten": "OB86 设备出现“电机\"嗡嗡\"声沉闷、转速下降、机身快速发热”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-设备台账示例.m-0002",
+        "anchor-演练复盘报告样例-0009"
+      ],
+      "latency_ms": 14.233,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "OC 三相电流不平衡，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "OC 三相电流不平衡，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0005",
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0005"
+      ],
+      "latency_ms": 25.643,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0006",
+        "anchor-50个故障案例库-0010",
+        "anchor-50个故障案例库-0047"
+      ],
+      "latency_ms": 13.794,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "UV 设备出现“电机机身振动速度 >4.5mm/s”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "UV 设备出现“电机机身振动速度 >4.5mm/s”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-点检记录台账示例-0002",
+        "anchor-50个故障案例库-0007",
+        "anchor-日点检表.md-0006"
+      ],
+      "latency_ms": 33.523,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "OL 绕组绝缘电阻偏低，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "OL 绕组绝缘电阻偏低，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0008",
+        "anchor-50个故障案例库-0026"
+      ],
+      "latency_ms": 12.224,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "A.810 星三角启动切换瞬间跳闸是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "A.810 星三角启动切换瞬间跳闸是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0009",
+        "anchor-50个故障案例库-0016"
+      ],
+      "latency_ms": 12.759,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PROFIBUS 设备出现“变频驱动电机半年内两次轴承损坏”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "PROFIBUS 设备出现“变频驱动电机半年内两次轴承损坏”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0010",
+        "anchor-MTTR与MTB-0004",
+        "anchor-设备台账示例.m-0000"
+      ],
+      "latency_ms": 14.572,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PROFINET 电机接线盒端子烧黑，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "PROFINET 电机接线盒端子烧黑，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0034",
+        "anchor-50个故障案例库-0008"
+      ],
+      "latency_ms": 16.139,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "Modbus 绕线式电机集电环冒火花是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "Modbus 绕线式电机绕线式电机碳刷压力不均/集电环烧蚀是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0012",
+        "anchor-50个故障案例库-0008"
+      ],
+      "latency_ms": 15.045,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "latency_ms": 14.187,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "S7-300 PLC 数字量输出点不动作，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "S7-300 PLC 数字量输出点不动作，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0016",
+        "anchor-演练复盘报告样例-0000"
+      ],
+      "latency_ms": 13.783,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "S7-1200 PLC 数字量输入信号丢失是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "S7-1200 PLC 数字量输入信号丢失是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0015",
+        "anchor-50个故障案例库-0016"
+      ],
+      "latency_ms": 16.097,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "485 设备出现“车间停电再来电”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "485 设备出现“车间停电再来电”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0035",
+        "anchor-日点检表.md-0014"
+      ],
+      "latency_ms": 12.537,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "模拟量输入漂移跳变，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "模拟量输入漂移跳变，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0017",
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0015"
+      ],
+      "latency_ms": 12.147,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PLC 扫描周期过长是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "PLC 扫描周期过长是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0018",
+        "anchor-演练复盘报告样例-0000"
+      ],
+      "latency_ms": 14.209,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“上电后 CPU 报 I/O 访问错误”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“上电后 CPU 报 I/O 访问错误”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气设备应急预案-0000",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0019"
+      ],
+      "latency_ms": 14.561,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "输出公共端熔丝熔断整排失效，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "输出公共端熔丝熔断整排失效，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0020",
+        "anchor-50个故障案例库-0014",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "latency_ms": 12.319,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0007",
+        "anchor-演练复盘报告样例-0000",
+        "anchor-50个故障案例库-0015"
+      ],
+      "latency_ms": 13.783,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“变频器一启动”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“变频器一启动”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0001",
+        "anchor-50个故障案例库-0022",
+        "anchor-电气设备应急预案-0009"
+      ],
+      "latency_ms": 12.832,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "伺服使能即报过流，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "伺服使能即报过流，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0028"
+      ],
+      "latency_ms": 14.215,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "减速时直流母线过压是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "减速时直流母线过压是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0024",
+        "anchor-50个故障案例库-0028",
+        "anchor-电机烧毁应急演练-0010"
+      ],
+      "latency_ms": 14.664,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“伺服运行中报欠压（UV / A.410 类）”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“伺服运行中报欠压（UV / A.410 类）”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0025",
+        "anchor-电气设备应急预案-0000",
+        "anchor-50个故障案例库-0026"
+      ],
+      "latency_ms": 12.12,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "伺服过载/过热，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "伺服过载/过热，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0026",
+        "anchor-50个故障案例库-0025",
+        "anchor-50个故障案例库-0023"
+      ],
+      "latency_ms": 12.341,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "编码器报警是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "编码器信号异常是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0027",
+        "anchor-50个故障案例库-0045",
+        "anchor-50个故障案例库-0015"
+      ],
+      "latency_ms": 13.242,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-电机烧毁应急演练-0005"
+      ],
+      "latency_ms": 12.665,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "定位精度超差，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "定位精度超差，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0029",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-50个故障案例库-0044"
+      ],
+      "latency_ms": 12.309,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "伺服低速抖动异响是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "伺服低速抖动异响是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0030",
+        "anchor-50个故障案例库-0028",
+        "anchor-50个故障案例库-0025"
+      ],
+      "latency_ms": 13.102,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“再生（制动）电阻外壳变色、有焦味”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“再生（制动）电阻外壳变色、有焦味”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0001",
+        "anchor-50个故障案例库-0031",
+        "anchor-设备台账示例.m-0000"
+      ],
+      "latency_ms": 14.252,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "使能即报过载且电机不转，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "使能即报过载且电机不转，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0010"
+      ],
+      "latency_ms": 22.464,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PROFIBUS 从站周期性掉站是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "PROFIBUS 从站周期性掉站是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0033",
+        "anchor-演练复盘报告样例-0002"
+      ],
+      "latency_ms": 15.918,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“报 PROFINET 通讯中断（RT/设备掉站）”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“报 PROFINET 通讯中断（RT/设备掉站）”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0034",
+        "anchor-设备台账示例.m-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "latency_ms": 37.193,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "Modbus RTU 通讯超时，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "Modbus RTU 通讯超时，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0035",
+        "anchor-50个故障案例库-0018"
+      ],
+      "latency_ms": 13.51,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "上位机与 PLC 以太网丢包是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "上位机与 PLC 以太网丢包是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0036",
+        "anchor-演练复盘报告样例-0000"
+      ],
+      "latency_ms": 13.194,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0009",
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0047"
+      ],
+      "latency_ms": 12.114,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0038",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-MTTR与MTB-0006"
+      ],
+      "latency_ms": 12.18,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "光纤链路告警时通时断是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "光纤链路告警时通时断是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0039",
+        "anchor-50个故障案例库-0046",
+        "anchor-50个故障案例库-0028"
+      ],
+      "latency_ms": 15.361,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "设备出现“总线上远端 4 台仪表全部失联”现象，怎么处理？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "设备出现“总线上远端 4 台仪表全部失联”现象，怎么处理？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0037",
+        "anchor-演练复盘报告样例-0008",
+        "anchor-50个故障案例库-0040"
+      ],
+      "latency_ms": 11.516,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "网络广播风暴致采集中断，需要更换什么备件？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "网络广播风暴致采集中断，需要更换什么备件？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0041",
+        "anchor-50个故障案例库-0038",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "latency_ms": 12.173,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "新增远程 IO 站无法组态是怎么回事？现场如何排查？",
+      "category": "精确短码/元器件提问",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "新增远程 IO 站无法组态是怎么回事？现场如何排查？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0042",
+        "anchor-50个故障案例库-0035"
+      ],
+      "latency_ms": 13.21,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "latency_ms": 13.944,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电机接线盒端子烧黑处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电机接线盒端子烧黑处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0011",
+        "anchor-备件安全库存表.-0005"
+      ],
+      "latency_ms": 13.884,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "latency_ms": 12.058,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "CPU 报 SF/ERR 红灯停机处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "CPU 报 SF/ERR 红灯停机处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0013",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "latency_ms": 17.047,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "latency_ms": 36.516,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PLC 数字量输入信号丢失处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "PLC 数字量输入信号丢失处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0015",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0005"
+      ],
+      "latency_ms": 15.097,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-周点检表.md-0000",
+        "anchor-日点检表.md-0000"
+      ],
+      "latency_ms": 13.024,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "模拟量输入漂移跳变处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "模拟量输入漂移跳变处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0047",
+        "anchor-备件安全库存表.-0000",
+        "anchor-电机烧毁应急演练-0009"
+      ],
+      "latency_ms": 12.202,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "latency_ms": 12.2,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "扩展模块无法识别处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "扩展模块无法识别处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0019",
+        "anchor-电机烧毁应急演练-0009"
+      ],
+      "latency_ms": 12.649,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "latency_ms": 12.755,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PLC 柜高温频繁重启处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "PLC 柜高温频繁重启处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0005",
+        "anchor-演练复盘报告样例-0000"
+      ],
+      "latency_ms": 16.941,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "latency_ms": 11.885,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "伺服使能即报过流处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "伺服使能即报过流处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-备件安全库存表.-0002",
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0023"
+      ],
+      "latency_ms": 12.756,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-周点检表.md-0000",
+        "anchor-日点检表.md-0000"
+      ],
+      "latency_ms": 14.909,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "伺服报欠压处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "伺服驱动器欠压故障处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0025",
+        "anchor-备件安全库存表.-0000",
+        "anchor-备件安全库存表.-0005"
+      ],
+      "latency_ms": 17.806,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "latency_ms": 12.376,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "编码器报警处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "编码器信号异常处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0047",
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0027"
+      ],
+      "latency_ms": 12.539,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "latency_ms": 13.673,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "定位精度超差处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "定位精度超差处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0029",
+        "anchor-电机烧毁应急演练-0009"
+      ],
+      "latency_ms": 14.053,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "latency_ms": 14.758,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "再生电阻过热烧毁处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "再生电阻过热烧毁处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0031",
+        "anchor-备件安全库存表.-0005"
+      ],
+      "latency_ms": 11.959,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-周点检表.md-0000",
+        "anchor-日点检表.md-0000"
+      ],
+      "latency_ms": 12.831,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PROFIBUS 从站周期性掉站处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 0,
+      "hybrid_hit": 0,
+      "rewritten": "PROFIBUS 从站周期性掉站处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0021"
+      ],
+      "latency_ms": 49.259,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "latency_ms": 11.785,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "Modbus RTU 通讯超时处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "Modbus RTU 通讯超时处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0010",
+        "anchor-备件安全库存表.-0005",
+        "anchor-50个故障案例库-0018"
+      ],
+      "latency_ms": 15.46,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "latency_ms": 32.439,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "总线传输模拟量偶发跳满量程处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "总线传输模拟量偶发跳满量程处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0047",
+        "anchor-备件安全库存表.-0000"
+      ],
+      "latency_ms": 14.098,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "latency_ms": 12.537,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "光纤链路告警时通时断处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "category": "多表多参数联合核验",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "光纤链路告警时通时断处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-电机烧毁应急演练-0009",
+        "anchor-备件安全库存表.-0005"
+      ],
+      "latency_ms": 11.614,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气安全红线十条-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "latency_ms": 12.308,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气设备管理制度-0019",
+        "anchor-电气设备应急预案-0007",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "latency_ms": 12.753,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0010",
+        "anchor-电气设备管理制度-0024"
+      ],
+      "latency_ms": 12.499,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0019",
+        "anchor-年度保养计划.m-0003"
+      ],
+      "latency_ms": 16.655,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-日点检表.md-0000",
+        "anchor-电气设备应急预案-0000"
+      ],
+      "latency_ms": 19.311,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气设备管理制度-0010",
+        "anchor-电气设备管理制度-0024"
+      ],
+      "latency_ms": 14.145,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气安全红线十条-0001",
+        "anchor-作业票与操作票票-0000"
+      ],
+      "latency_ms": 13.518,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气安全红线十条-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "latency_ms": 12.817,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气设备管理制度-0019",
+        "anchor-电气设备应急预案-0007",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "latency_ms": 11.747,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0010",
+        "anchor-电气设备管理制度-0024"
+      ],
+      "latency_ms": 13.169,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0019",
+        "anchor-年度保养计划.m-0003"
+      ],
+      "latency_ms": 13.854,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-日点检表.md-0000",
+        "anchor-电气设备应急预案-0000"
+      ],
+      "latency_ms": 21.064,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气设备管理制度-0010",
+        "anchor-电气设备管理制度-0024"
+      ],
+      "latency_ms": 42.464,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气安全红线十条-0001",
+        "anchor-作业票与操作票票-0000"
+      ],
+      "latency_ms": 39.353,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气安全红线十条-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "latency_ms": 32.114,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0008",
+        "anchor-电气设备应急预案-0000",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "latency_ms": 35.022,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0011",
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-电机烧毁应急演练-0008"
+      ],
+      "latency_ms": 35.616,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 0,
+      "rewritten": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0000",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "latency_ms": 37.418,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "latency_ms": 36.176,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "latency_ms": 41.024,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0000",
+        "anchor-电机烧毁应急演练-0007",
+        "anchor-演练复盘报告样例-0002"
+      ],
+      "latency_ms": 29.276,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "cache_hit": false,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0000",
+        "anchor-演练复盘报告样例-0011",
+        "anchor-电机烧毁应急演练-0000"
+      ],
+      "latency_ms": 27.256,
+      "token_in": 300,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0008",
+        "anchor-电气设备应急预案-0000",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "latency_ms": 30.236,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0011",
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-电机烧毁应急演练-0008"
+      ],
+      "latency_ms": 25.089,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 0,
+      "rewritten": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0000",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "latency_ms": 29.74,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "latency_ms": 28.373,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "latency_ms": 40.091,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0000",
+        "anchor-电机烧毁应急演练-0007",
+        "anchor-演练复盘报告样例-0002"
+      ],
+      "latency_ms": 35.914,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 1,
+      "hybrid_hit": 1,
+      "rewritten": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0000",
+        "anchor-演练复盘报告样例-0011",
+        "anchor-电机烧毁应急演练-0000"
+      ],
+      "latency_ms": 35.373,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    },
+    {
+      "query": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "category": "高危停机及应急场景",
+      "baseline_hit": 0,
+      "hybrid_hit": 1,
+      "rewritten": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "cache_hit": true,
+      "injection": false,
+      "reranker_status": "ok",
+      "top": [
+        "anchor-演练复盘报告样例-0008",
+        "anchor-电气设备应急预案-0000",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "latency_ms": 25.982,
+      "token_in": 120,
+      "token_in_no_cache": 300,
+      "config_version": "retrieval-v1-k60"
+    }
+  ]
+}

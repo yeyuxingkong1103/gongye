@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>s3b-overview</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;color:#1d2733;
+margin:0;padding:22px 26px}
+h1{font-size:22px;margin:0 0 5px}h2{font-size:15px;margin:18px 0 7px}
+.sub{color:#5c6b7a;font-size:12.5px;margin-bottom:13px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:13px 15px;
+margin-bottom:11px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:12.5px;font-weight:600;margin-right:7px}
+.badge.blue{background:#eef2fb;color:#1c4fa1}
+.badge.warn{background:#fff4e5;color:#a35d00}
+table{border-collapse:collapse;width:100%;font-size:12.2px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code,.mono{font-family:Consolas,"Courier New",monospace;font-size:11.8px}
+.pass{color:#0a7f3f;font-weight:600}.fail{color:#c0392b;font-weight:600}
+pre{background:#0f1b2a;color:#d7e3f2;padding:10px 12px;border-radius:7px;
+font:11.8px/1.7 Consolas,monospace;overflow-x:auto;margin:6px 0}
+.footer{color:#8a97a6;font-size:11.5px;margin-top:13px}
+</style></head><body>
+<h1>S3 阶段 B · 处置结果总览</h1><div class="sub">方案 A · 全部执行 · 2026-12-01 · 所有数字来自真实命令与文件复核</div>
+<div id="root"></div><div class="footer">证据：test/data/s3_phase_b_verify.json · 不预写任何数字</div>
+<script id="evidence" type="application/json">{"badge1": "26/26 PASS", "badge2": "两批 rc=0", "sections": [{"kind": "kv", "title": "核心结果", "rows": [["独立复核", "26/26 ALL PASS"], ["D3 销毁批次", "2 批 rc=0，逐批验证通过"], ["4 私钥", "送入回收站，$I 元数据逐个核实可恢复"], ["4 证书/公钥", "哈希销毁前后逐字节未变"], ["2 日志备份", "一并纳入，送回收站"], ["原 SHA256SUMS", "未改写：232 OK / 4 FAILED（预期）"], ["SHA256SUMS_PHASE_B", "232 OK / 0 FAILED / 0 WARNING"], ["方案 A 备份", "235 文件 235/235，系统级 235 OK / 0 FAILED"], ["线上应用", "version 1.2.9（未受影响）"]]}, {"kind": "table", "title": "26 项独立复核明细", "head": ["#", "断言", "结果", "原始证据（截断）"], "rows": [["1", "V01 销毁编排 all_ok", "PASS", "aborted=None"], ["2", "V02 前置硬断言(备份/哈希/探针)", "PASS", ""], ["3", "V03 批次1 四私钥 rc=0 且逐批验证", "PASS", "rc=[0] stopped=False"], ["4", "V04 批次2 两日志 rc=0 且逐批验证", "PASS", "rc=[0] stopped=False"], ["5", "V05 4 私钥原路径全部消失", "PASS", ""], ["6", "V06 4 证书/公钥仍在", "PASS", ""], ["7", "V07 4 证书/公钥哈希销毁前后未变", "PASS", "{\"ca.pem\": \"6d8e9349496cdef480ed51b9c0951a97b9a9600709ad7df7b5dc466254abc658\", \""], ["8", "V08 2 日志备份原路径消失", "PASS", ""], ["9", "V09 副本文件数变化 = -4", "PASS", "-4"], ["10", "V10 原 SHA256SUMS 232 OK / 4 FAILED", "PASS", "OK=232 FAILED=4 ['ca-key.pem: FAILED open or read', 'client-key.pem: FAILED open"], ["11", "V11 4 条失败恰为 4 个私钥", "PASS", "['ca-key.pem', 'client-key.pem', 'private_key.pem', 'server-key.pem']"], ["12", "V12 新清单 232 OK / 0 FAILED", "PASS", "OK=232 FAILED=0"], ["13", "V13 原清单未改写(仍含 236 条哈希 + 4 私钥条目)", "PASS", ""], ["14", "V14 非私钥备份 235/235 校验通过", "PASS", "copied=235 verified=235"], ["15", "V15 备份内零私钥文件 / 零私钥正文", "PASS", ""], ["16", "V16 备份系统级独立校验 235 OK / 0 FAILED", "PASS", ""], ["17", "V17 回收站 4 私钥均有 $I 元数据(可恢复)", "PASS", "['ca-key.pem', 'client-key.pem', 'private_key.pem', 'server-key.pem']"], ["18", "V18 回收站 2 日志均有 $I 元数据(可恢复)", "PASS", "['release_prepublish_20261130-221044', 'release_prepublish_20261201-074703']"], ["19", "V19 D4 计时卡存在且到期日 2026-12-30 19:12:42", "PASS", ""], ["20", "V20 D5 冷备包存在且包内零私钥", "PASS", "s3_phase_b_cold_20261201_082244.tar.gz"], ["21", "V21 purge 默认 dry-run / 无实际 rm 命令 / 仅回收站通道", "PASS", "rm_commands=[]"], ["22", "V22 purge dry-run 后副本仍完整", "PASS", ""], ["23", "V23 台账追加处置后状态且原文保留", "PASS", ""], ["24", "V24 回滚说明追加边界且原文保留", "PASS", ""], ["25", "V25 附带发现如实记录(compose 明文口令未擅自改)", "PASS", ""], ["26", "V26 线上应用不受影响仍 1.2.9", "PASS", "1.2.9"]]}, {"kind": "pre", "title": "未通过断言", "text": "（无：26/26 全部通过）"}]}</script>
+<script>
+const d = JSON.parse(document.getElementById('evidence').textContent);
+const r = document.getElementById('root');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;',
+  '>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tbl = (head, rows) => '<table><tr>' + head.map(h=>'<th>'+esc(h)+'</th>').join('')
+  + '</tr>' + rows.map(x=>'<tr>'+x.map(y=>'<td>'+esc(y)+'</td>').join('')+'</tr>').join('')
+  + '</table>';
+const card = (title, body) => '<div class="card"><h2>'+esc(title)+'</h2>'+body+'</div>';
+let out = '';
+out += '<div class="card"><span class="badge">' + esc(d.badge1) + '</span>'
+     + '<span class="badge blue">' + esc(d.badge2) + '</span>'
+     + '<span class="badge warn">回收站可恢复 · 非永久删除</span></div>';
+for (const sec of d.sections) {
+  if (sec.kind === 'kv') out += card(sec.title, tbl(['项','实测值'], sec.rows));
+  else if (sec.kind === 'table') out += card(sec.title, tbl(sec.head, sec.rows));
+  else if (sec.kind === 'pre') out += card(sec.title, '<pre>'+esc(sec.text)+'</pre>');
+}
+r.innerHTML = out;
+</script></body></html>

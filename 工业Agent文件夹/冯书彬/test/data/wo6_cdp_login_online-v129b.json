@@ -1,0 +1,39 @@
+{
+  "url": "https://industrial-fault-agent.app.workbuddy.host/?sharecode=NOFAOCCA4S",
+  "tag": "online-v129b",
+  "account": "e2e_3b257a14",
+  "checks": {
+    "login_page_rendered": true,
+    "no_plain_demo_password": true,
+    "no_demo_fill_buttons": true,
+    "register_tab_clicked": true,
+    "register_submit_clicked": true,
+    "shell_rendered": true,
+    "engine_chip": true,
+    "monitor_rendered": true,
+    "monitor_data_loaded": true,
+    "legacy_login_rejected": true
+  },
+  "shots": [
+    {
+      "file": "99-online-v129b-登录页已移除公开演示账号.png",
+      "bytes": 288672
+    },
+    {
+      "file": "100-online-v129b-自助注册并登录成功.png",
+      "bytes": 43110
+    },
+    {
+      "file": "101-online-v129b-监控看板API正常.png",
+      "bytes": 66722
+    },
+    {
+      "file": "102-online-v129b-旧公开演示口令登录被拒.png",
+      "bytes": 299357
+    }
+  ],
+  "errors": [],
+  "engine": "LOCAL_RULE_PROXY_NO_LLM",
+  "role": "inspector",
+  "passed": true
+}

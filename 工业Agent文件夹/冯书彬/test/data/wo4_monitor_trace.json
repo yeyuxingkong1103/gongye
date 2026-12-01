@@ -1,0 +1,163 @@
+{
+  "selection": "OpenTelemetry GenAI 语义约定（进程内代理）",
+  "reason": "厂商中立、可对接 Langfuse/LangSmith；指标与 Trace 同源",
+  "sample_trace": {
+    "trace_id": "a4cc9ae6a6e1410f",
+    "user": "tech-0",
+    "query": "港口门机起升制动ERR04报警，如何排查？（工单1）",
+    "spans": [
+      {
+        "trace_id": "a4cc9ae6a6e1410f",
+        "node": "retrieval",
+        "span_id": "a4cc9ae6a6e1410f-retrieval",
+        "start_ms": 0.0,
+        "duration_ms": 0.02,
+        "status": "OK",
+        "attributes": {
+          "user": "tech-0",
+          "gen_ai.system": "qwen72b-fp8",
+          "query_preview": "港口门机起升制动ERR04报警，如何排查"
+        }
+      },
+      {
+        "trace_id": "a4cc9ae6a6e1410f",
+        "node": "graph",
+        "span_id": "a4cc9ae6a6e1410f-graph",
+        "start_ms": 0.03,
+        "duration_ms": 0.01,
+        "status": "OK",
+        "attributes": {
+          "user": "tech-0",
+          "gen_ai.system": "qwen72b-fp8",
+          "query_preview": "港口门机起升制动ERR04报警，如何排查"
+        }
+      },
+      {
+        "trace_id": "a4cc9ae6a6e1410f",
+        "node": "scada",
+        "span_id": "a4cc9ae6a6e1410f-scada",
+        "start_ms": 0.04,
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attributes": {
+          "user": "tech-0",
+          "gen_ai.system": "qwen72b-fp8",
+          "query_preview": "港口门机起升制动ERR04报警，如何排查"
+        }
+      },
+      {
+        "trace_id": "a4cc9ae6a6e1410f",
+        "node": "llm",
+        "span_id": "a4cc9ae6a6e1410f-llm",
+        "start_ms": 0.04,
+        "duration_ms": 115.86,
+        "status": "OK",
+        "attributes": {
+          "user": "tech-0",
+          "gen_ai.system": "qwen72b-fp8",
+          "query_preview": "港口门机起升制动ERR04报警，如何排查"
+        }
+      },
+      {
+        "trace_id": "a4cc9ae6a6e1410f",
+        "node": "safety",
+        "span_id": "a4cc9ae6a6e1410f-safety",
+        "start_ms": 115.91,
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attributes": {
+          "user": "tech-0",
+          "gen_ai.system": "qwen72b-fp8",
+          "query_preview": "港口门机起升制动ERR04报警，如何排查"
+        }
+      },
+      {
+        "trace_id": "a4cc9ae6a6e1410f",
+        "node": "workorder",
+        "span_id": "a4cc9ae6a6e1410f-workorder",
+        "start_ms": 115.91,
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attributes": {
+          "user": "tech-0",
+          "gen_ai.system": "qwen72b-fp8",
+          "query_preview": "港口门机起升制动ERR04报警，如何排查"
+        }
+      }
+    ],
+    "total_ms": 115.92,
+    "success": true,
+    "confidence": 0.93,
+    "safety_blocked": false,
+    "cost_cny": 3.9e-05,
+    "human_review": false
+  },
+  "trace_count": 16,
+  "metrics": {
+    "request_count": 16,
+    "success_rate": 1.0,
+    "p95_ms": 199.4,
+    "p99_ms": 199.4,
+    "node_avg_ms": {
+      "retrieval": 0.04,
+      "graph": 0.02,
+      "scada": 0.0,
+      "llm": 62.42,
+      "safety": 0.0,
+      "workorder": 0.0
+    },
+    "model_calls": 16,
+    "token_cost_cny": 0.000774,
+    "cache_hit_rate": 0.5,
+    "safety_blocks": 1,
+    "low_confidence_ratio": 0.0625,
+    "trace_nodes": [
+      "retrieval",
+      "graph",
+      "scada",
+      "llm",
+      "safety",
+      "workorder"
+    ]
+  },
+  "alerts": [
+    {
+      "rule": "p95_latency_ms",
+      "triggered": false,
+      "value": "199.4ms"
+    },
+    {
+      "rule": "error_rate",
+      "triggered": false,
+      "value": "0.0"
+    },
+    {
+      "rule": "cache_hit_min",
+      "triggered": false,
+      "value": "0.5"
+    },
+    {
+      "rule": "safety_block_min",
+      "triggered": false,
+      "value": "1"
+    },
+    {
+      "rule": "low_confidence_max",
+      "triggered": false,
+      "value": "0.0625"
+    },
+    {
+      "rule": "model_service_down",
+      "triggered": false,
+      "value": "all up"
+    }
+  ],
+  "alert_rules": {
+    "p95_latency_ms": 1500,
+    "error_rate": 0.02,
+    "cache_hit_min": 0.3,
+    "safety_block_min": 0,
+    "low_confidence_max": 0.15
+  },
+  "proxy": "IN_PROCESS_TRACE_PROXY_FOR_OPENTELEMETRY_GENAI"
+}

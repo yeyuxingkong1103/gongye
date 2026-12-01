@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>S3 阶段 A · 清单与系统级校验</title><style>body{font-family:"Microsoft YaHei",sans-serif;background:#f5f7fa;
+color:#1d2733;margin:0;padding:26px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:16px;margin:20px 0 8px}
+.sub{color:#5c6b7a;font-size:13px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:15px;
+margin-bottom:13px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e8f6ee;color:#0a7f3f;border-radius:6px;
+padding:3px 10px;font-size:13px;font-weight:600;margin-right:8px}
+.badge.warn{background:#fff4e5;color:#a35b00}
+table{border-collapse:collapse;width:1100px;font-size:12.5px}
+td,th{border-bottom:1px solid #eef1f5;padding:5px 8px;text-align:left;
+vertical-align:top}th{background:#f0f3f7;font-size:12px}
+code{font-size:11.5px;color:#0b4f9e;word-break:break-all}
+pre{background:#f7f9fc;border:1px solid #e3e8ef;border-radius:6px;padding:10px;
+font-size:12px;color:#22303f;overflow:auto}
+.footer{font-size:12px;color:#7a8794;margin-top:12px}</style></head><body>
+<h1>S3 阶段 A · 清单与系统级校验</h1><div class="sub">系统 sha256sum -c 逐条复核，非脚本自述</div>
+<div class="card"><span class='badge'>sha256sum -c 236 OK</span><span class='badge'>FAILED 0</span><span class='badge'>WARNING 0</span><span class='badge warn'>LF 换行修正后复核</span></div><div class='card'><h2>一、SHA256SUMS 真实片段（前 14 行）</h2><pre># SPECIAL (unix socket / 0 byte / 无法按字节读取，Windows 实测):
+#   mysql.sock  size=0
+d82ae0e39779d97037e77347e7e93ae67274b083d24a35226796925075ee9d33  #ib_16384_0.dblwr
+521394a9fa51a9f4700602e4cdc5a1fb1ca0c8b96b84a9126de24620a455a96c  #ib_16384_1.dblwr
+f44cb37e56b6a60437d28bccfb8487612eb4426218de5722ed4f7ff8ce547610  #innodb_redo/#ib_redo10
+93f900a60b4ae132154b6b91febb234f39cb48801fd1402d4a8e4aa6b56bd729  #innodb_redo/#ib_redo11
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo12_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo13_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo14_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo15_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo16_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo17_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo18_tmp
+3ef04f217d88298e8da77db7e129918f67bbc6964edff6095483c89aca6e017d  #innodb_redo/#ib_redo19_tmp</pre><div class='sub'>共 238 行：2 行 # 注释 + 236 条哈希；清单自身 SHA256 = <code>54b206445344a22b651db3b8...</code></div></div><div class='card'><h2>二、系统级独立校验</h2><table><tr><th>项</th><th>实测值</th></tr><tr><td>sha256sum -c 返回码</td><td>0</td></tr><tr><td>: OK 条数</td><td>236</td></tr><tr><td>FAILED 条数</td><td>0</td></tr><tr><td>WARNING 条数</td><td>0</td></tr><tr><td>Python 独立重算</td><td>236/236 匹配</td></tr></table></div><div class='card'><h2>三、特殊文件与私钥</h2><table><tr><th>项</th><th>值</th></tr><tr><td>不可按字节读取</td><td><code>mysql.sock</code>（0 字节 unix socket，按存在性+大小校验，不进 sha256sum -c）</td></tr><tr><td>4 个明文私钥</td><td><code>ca-key.pem, client-key.pem, private_key.pem, server-key.pem</code></td></tr><tr><td>阶段 A 处置</td><td>随整体隔离保留，未销毁、未外发（deploy/backups 已 gitignore）</td></tr></table></div>
+<div class="footer">本机实测证据 · S3 阶段 A · 零删除可逆隔离</div>
+</body></html>

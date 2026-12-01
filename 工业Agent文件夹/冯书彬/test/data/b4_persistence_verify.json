@@ -1,0 +1,118 @@
+{
+  "schema": "b4.persistence_verify/v1",
+  "time": "2026-12-01T07:39:49",
+  "tmp_dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b4_persist_jn494u6v",
+  "port": 62605,
+  "server_log": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b4_persist_jn494u6v\\server.out",
+  "username": "b4user_073934",
+  "checks": [
+    {
+      "name": "01 服务启动且 health=200",
+      "passed": true,
+      "detail": "port=62605 log=C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b4_persist_jn494u6v\\server.out"
+    },
+    {
+      "name": "02 注册业务账号",
+      "passed": true,
+      "detail": "HTTP 201 role=inspector"
+    },
+    {
+      "name": "03 登录签发 token",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "04 诊断生成 Trace",
+      "passed": true,
+      "detail": "trace_id=d8446ab4a88841bc"
+    },
+    {
+      "name": "05 由诊断结果建单",
+      "passed": true,
+      "detail": "HTTP 200 order=WO-20261130-7472BF"
+    },
+    {
+      "name": "06 工单列表可查",
+      "passed": true,
+      "detail": "HTTP 200 count=1"
+    },
+    {
+      "name": "07 CLI 在线热备生成",
+      "passed": true,
+      "detail": "dir=db_20261201_073938"
+    },
+    {
+      "name": "08 重复备份幂等跳过",
+      "passed": true,
+      "detail": "reason=identical_backup_recent"
+    },
+    {
+      "name": "09 备份 SHA256 + integrity_check",
+      "passed": true,
+      "detail": "ok=True integrity=ok"
+    },
+    {
+      "name": "10 业务数据导出",
+      "passed": true,
+      "detail": "users=1 orders=2 traces=7"
+    },
+    {
+      "name": "11 模拟沙箱重建：删除 app.db",
+      "passed": true,
+      "detail": "文件已移除"
+    },
+    {
+      "name": "12 重建后服务可用",
+      "passed": true,
+      "detail": "seed.json 重新初始化"
+    },
+    {
+      "name": "13 未迁移时旧账号确实丢失",
+      "passed": true,
+      "detail": "HTTP 401（证明数据确实被清空，非伪造）"
+    },
+    {
+      "name": "14 业务导出导入成功",
+      "passed": true,
+      "detail": "inserted={'users': 1, 'workorders': 1, 'traces': 1, 'trace_spans': 7, 'request_logs': 1, 'audit_events': 1}"
+    },
+    {
+      "name": "15 导入前自动留可回滚备份",
+      "passed": true,
+      "detail": "dir=db_20261201_073944"
+    },
+    {
+      "name": "16 迁移后服务重启",
+      "passed": true,
+      "detail": "复用导入后的库"
+    },
+    {
+      "name": "17 旧账号迁移后可登录",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "18 工单数据迁移后仍在",
+      "passed": true,
+      "detail": "order_id=WO-20261130-7472BF 命中=True"
+    },
+    {
+      "name": "19 整库恢复成功",
+      "passed": true,
+      "detail": "old_db_saved=True"
+    },
+    {
+      "name": "20 恢复后服务重启",
+      "passed": true,
+      "detail": "整库恢复路径"
+    },
+    {
+      "name": "21 恢复后旧账号可登录",
+      "passed": true,
+      "detail": "HTTP 200"
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "conclusion": "PASS"
+}

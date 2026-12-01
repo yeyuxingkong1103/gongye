@@ -1,0 +1,77 @@
+{
+  "zones": [
+    {
+      "name": "Agent服务区",
+      "cidr": "10.20.0.0/24",
+      "services": [
+        "nginx",
+        "api",
+        "agent"
+      ],
+      "ingress": "HTTPS 443 from 三基地VPN/专线"
+    },
+    {
+      "name": "AI推理区",
+      "cidr": "10.20.1.0/24",
+      "services": [
+        "vllm-center",
+        "vllm-edge",
+        "retrieval",
+        "prometheus"
+      ],
+      "ingress": "仅服务区"
+    },
+    {
+      "name": "数据区",
+      "cidr": "10.20.2.0/24",
+      "services": [
+        "mysql",
+        "milvus",
+        "neo4j",
+        "redis"
+      ],
+      "ingress": "仅服务区/推理区，禁止出网"
+    },
+    {
+      "name": "业务系统接入区",
+      "cidr": "10.20.3.0/24（客户侧）",
+      "services": [
+        "SCADA",
+        "ERP",
+        "EAM"
+      ],
+      "ingress": "白名单 + Token 双向认证"
+    }
+  ],
+  "whitelist": {
+    "scada": [
+      "10.20.2.11",
+      "10.20.2.12"
+    ],
+    "erp": [
+      "10.20.2.21"
+    ],
+    "eam": [
+      "10.20.2.31"
+    ]
+  },
+  "bases": {
+    "华东": "中心 72B + 全量数据",
+    "华南": "边缘 14B + 区域知识包",
+    "西南": "边缘 7B + 离线模式"
+  },
+  "encryption": "TLS1.3 + 内网证书 + Vault 密钥轮换",
+  "proxies": {
+    "inference": "VLLM_OPENAI_API_PROXY_NO_REAL_GPU_OR_QWEN_WEIGHTS",
+    "quantization": "BITWIDTH_ANALYTICAL_MODEL_PLUS_LOCAL_LATENCY_MEASUREMENT",
+    "vector_db": "IN_MEMORY_HNSW_PROXY_FOR_MILVUS",
+    "graph_db": "IN_MEMORY_QUINTUPLE_PROXY_FOR_NEO4J",
+    "cache": "IN_MEMORY_TTL_PROXY_FOR_REDIS",
+    "mysql": "JSON_STORE_PROXY_FOR_MYSQL",
+    "scada": "MOCK_SCADA_NOT_REALTIME",
+    "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+    "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM",
+    "monitor": "IN_PROCESS_TRACE_PROXY_FOR_OPENTELEMETRY_GENAI",
+    "deploy": "COMPOSE_MANIFEST_GENERATED_NOT_EXECUTED_ON_REAL_HOST"
+  }
+}

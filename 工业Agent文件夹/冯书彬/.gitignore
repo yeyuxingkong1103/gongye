@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.gguf
+.env
+*.key
+logs/
+.gitignore.local
+# 运行时数据目录（Docker MySQL/Scada-LTS 实例数据与日志，不入库）
+deploy/db_data/
+deploy/tomcat_log/
+deploy/backups/
+test/wo5_ref/
+# 工单06 Web 应用运行时数据库（线上从 seed.json 重新初始化，不入库）
+coding/webapp/data/app.db
+# B4 备份目录（含可能的口令哈希，不入库）
+coding/webapp/data/backups/
+coding/webapp/backups/

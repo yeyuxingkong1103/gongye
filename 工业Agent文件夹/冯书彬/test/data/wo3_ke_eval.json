@@ -1,0 +1,29 @@
+{
+  "schema": "wo3.chunk_eval/v1",
+  "embedding_proxy": "DETERMINISTIC_CHAR_HASH_1024_PROXY_FOR_BGE_LARGE_ZH_V1_5",
+  "golden_size": 100,
+  "strategies": [
+    {
+      "strategy": "fixed",
+      "total": 100,
+      "hits": 85,
+      "hit_at_3": 0.85,
+      "chunks": 147
+    },
+    {
+      "strategy": "anchor",
+      "total": 100,
+      "hits": 84,
+      "hit_at_3": 0.84,
+      "chunks": 228
+    },
+    {
+      "strategy": "parent_child",
+      "total": 100,
+      "hits": 79,
+      "hit_at_3": 0.79,
+      "chunks": 706
+    }
+  ],
+  "total_chunks": 1081
+}

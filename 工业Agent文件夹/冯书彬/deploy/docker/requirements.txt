@@ -1,0 +1,15 @@
+# 工单04 生产镜像锁定依赖版本（可复现构建，禁止浮动版本）
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+langgraph==0.2.60
+langchain-core==0.3.28
+pymilvus==2.5.5
+neo4j==5.28.1
+redis==5.2.1
+pymysql==1.1.1
+prometheus-client==0.21.1
+opentelemetry-sdk==1.29.0
+opentelemetry-semantic-conventions==0.50b0
+openai==1.55.3
+python-multipart==0.0.20

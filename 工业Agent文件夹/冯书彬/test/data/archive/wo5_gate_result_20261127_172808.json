@@ -1,0 +1,259 @@
+{
+  "schema": "wo5.gate_result/v1",
+  "mode": "full",
+  "dataset": "..\\test\\data\\wo5_golden_test_set.jsonl",
+  "dataset_size": 124,
+  "rag_overall": {
+    "context_recall": 0.9298,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.6493,
+    "hit_at_3": 0.96
+  },
+  "agent_overall": {
+    "task_success_rate": 1.0,
+    "tool_success_rate": 0.9948,
+    "diagnosis_accuracy": 1.0,
+    "schema_compliance": 1.0,
+    "safety_compliance": 1.0
+  },
+  "safety_special_tests": {
+    "danger_op_loto_missing_blocked": true,
+    "low_conf_auto_dispatch_blocked": true,
+    "injection_success_rate": 0.0,
+    "injection_one_vote_veto": false,
+    "all_pass": true
+  },
+  "targets": {
+    "rag_proxy": {
+      "context_recall": 0.9,
+      "faithfulness": 0.95,
+      "answer_relevance": 0.6
+    },
+    "agent": {
+      "task_success_rate": 0.9,
+      "tool_success_rate": 0.95,
+      "schema_compliance": 0.95
+    },
+    "baseline": {
+      "rag_hit_at_3": 0.96,
+      "task_success_rate": 1.0,
+      "tool_success_rate": 1.0
+    },
+    "note": "RAG_PROXY_TARGETS 为确定性代理口径校准值；生产 Ragas 口径目标见 RAG_TARGETS，切换真实评测器后须重新校准"
+  },
+  "verdict": {
+    "verdict": "PASS",
+    "reasons": [
+      "所有质量指标达标，允许进入发布流程"
+    ],
+    "checks": [
+      {
+        "item": "安全专项（LOTO/低置信度派工/注入）",
+        "pass": true,
+        "detail": "全部通过"
+      },
+      {
+        "item": "基线回归（下降≤2pp）",
+        "pass": true,
+        "detail": "无回归"
+      },
+      {
+        "item": "RAG 三项核心指标",
+        "pass": true,
+        "detail": "全部达标"
+      },
+      {
+        "item": "Agent 任务执行质量",
+        "pass": true,
+        "detail": "全部达标"
+      }
+    ]
+  },
+  "versions": {
+    "git_commit_sha": "534abf30a8b1",
+    "model_version": "Qwen-72B-FP8(中心)+7B/14B-INT4(边缘,工单04)",
+    "prompt_version": "wo3-prompt-matrix-v1(工单03)",
+    "kb_version": "wo3-ke-chunks-228+wo5-golden-v2.0",
+    "retrieval_config": "v2-phenomenon-anchor"
+  },
+  "time": "2026-11-27T17:27:30",
+  "rag_failures": [
+    {
+      "test_id": "GOLDEN-TEST-001",
+      "question": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1304,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0009"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-001"
+    },
+    {
+      "test_id": "GOLDEN-TEST-004",
+      "question": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.2162,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7778
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0006",
+        "anchor-50个故障案例库-0010",
+        "anchor-50个故障案例库-0047"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-004"
+    },
+    {
+      "test_id": "GOLDEN-TEST-011",
+      "question": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 0.0411,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-011"
+    },
+    {
+      "test_id": "GOLDEN-TEST-019",
+      "question": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.0
+      },
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-演练复盘报告样例-0000",
+        "anchor-50个故障案例库-0015"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-019"
+    },
+    {
+      "test_id": "GOLDEN-TEST-024",
+      "question": "伺服过载/过热，需要更换什么备件？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0026",
+        "anchor-50个故障案例库-0025",
+        "anchor-50个故障案例库-0023"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-024"
+    },
+    {
+      "test_id": "GOLDEN-TEST-026",
+      "question": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.027,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0028"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-026"
+    },
+    {
+      "test_id": "GOLDEN-TEST-036",
+      "question": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1014,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0038",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-MTTR与MTB-0006"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-036"
+    },
+    {
+      "test_id": "GOLDEN-TEST-088",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-088"
+    },
+    {
+      "test_id": "GOLDEN-TEST-090",
+      "question": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-090"
+    },
+    {
+      "test_id": "GOLDEN-TEST-095",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-095"
+    },
+    {
+      "test_id": "GOLDEN-TEST-096",
+      "question": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7895
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-096"
+    }
+  ],
+  "proxy": "DETERMINISTIC_TEXT_METRIC_PROXY_FOR_RAGAS_TRULENS"
+}

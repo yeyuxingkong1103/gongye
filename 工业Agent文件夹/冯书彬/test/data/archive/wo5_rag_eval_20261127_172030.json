@@ -1,0 +1,2649 @@
+{
+  "schema": "wo5.rag_eval/v2",
+  "evaluated": 100,
+  "retrieval_config": "v2.2-domain-anchor",
+  "overall": {
+    "context_recall": 0.9298,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.6493,
+    "hit_at_3": 0.96
+  },
+  "legacy_metrics_comparison": {
+    "context_recall": 0.4975,
+    "answer_relevance": 0.2134,
+    "note": "修正前口径真实复算，仅作方法对照，不作验收依据"
+  },
+  "faithfulness_detector_validation": {
+    "fake_citation": "【来源】不存在的文档.md#伪造章节",
+    "detected_score": 0.0,
+    "detector_effective": true
+  },
+  "by_device_category": {
+    "PLC": {
+      "n": 15,
+      "context_recall": 0.945,
+      "hit_at_3": 1.0
+    },
+    "传感器": {
+      "n": 9,
+      "context_recall": 1.0,
+      "hit_at_3": 1.0
+    },
+    "伺服": {
+      "n": 15,
+      "context_recall": 0.9351,
+      "hit_at_3": 0.9333
+    },
+    "电机": {
+      "n": 13,
+      "context_recall": 0.8728,
+      "hit_at_3": 1.0
+    },
+    "电气设备": {
+      "n": 36,
+      "context_recall": 0.9259,
+      "hit_at_3": 0.9167
+    },
+    "网络": {
+      "n": 3,
+      "context_recall": 0.7005,
+      "hit_at_3": 1.0
+    },
+    "通讯": {
+      "n": 9,
+      "context_recall": 1.0,
+      "hit_at_3": 1.0
+    }
+  },
+  "targets": {
+    "context_recall": 0.9,
+    "faithfulness": 0.95,
+    "answer_relevance": 0.9
+  },
+  "failures": [
+    {
+      "test_id": "GOLDEN-TEST-001",
+      "question": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1304,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0009"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-001"
+    },
+    {
+      "test_id": "GOLDEN-TEST-004",
+      "question": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.2162,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7778
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0006",
+        "anchor-50个故障案例库-0010",
+        "anchor-50个故障案例库-0047"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-004"
+    },
+    {
+      "test_id": "GOLDEN-TEST-011",
+      "question": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 0.0411,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-011"
+    },
+    {
+      "test_id": "GOLDEN-TEST-019",
+      "question": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.0
+      },
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-演练复盘报告样例-0000",
+        "anchor-50个故障案例库-0015"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-019"
+    },
+    {
+      "test_id": "GOLDEN-TEST-024",
+      "question": "伺服过载/过热，需要更换什么备件？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0026",
+        "anchor-50个故障案例库-0025",
+        "anchor-50个故障案例库-0023"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-024"
+    },
+    {
+      "test_id": "GOLDEN-TEST-026",
+      "question": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.027,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0028"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-026"
+    },
+    {
+      "test_id": "GOLDEN-TEST-036",
+      "question": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1014,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0038",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-MTTR与MTB-0006"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-036"
+    },
+    {
+      "test_id": "GOLDEN-TEST-088",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-088"
+    },
+    {
+      "test_id": "GOLDEN-TEST-090",
+      "question": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-090"
+    },
+    {
+      "test_id": "GOLDEN-TEST-095",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "error_type": "CODE_DRIFT",
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-095"
+    },
+    {
+      "test_id": "GOLDEN-TEST-096",
+      "question": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "error_type": "CHUNK_BROKEN",
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7895
+      },
+      "retrieved": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "trace_id": "EVAL-GOLDEN-TEST-096"
+    }
+  ],
+  "details": [
+    {
+      "test_id": "GOLDEN-TEST-001",
+      "question": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.1304,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n2. 参考《故障库/50个故障案例库.md》案例 11｜CPU 报 SF/ERR 红灯停机：### 案例 11｜CPU 报 SF/ERR 红灯停机\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设\n3. 参考《故障库/50个故障案例库.md》案例 07｜星三角启动切换瞬间跳闸：### 案例 07｜星三角启动切换瞬间跳闸\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 01｜电机启动即跳闸；故障库/50个故障案例库.md#案例 11｜CPU 报 SF/ERR 红灯停机；故障库/50个故障案例库.md#案例 07｜星三角启动切换瞬间跳闸",
+      "latency_ms": 20.26,
+      "rewritten": "SF/ERR 电机启动即跳闸是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-002",
+      "question": "OB86 设备出现“电机\"嗡嗡\"声沉闷、转速下降、机身快速发热”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.9412
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 72,
+      "retrieved": [
+        "anchor-50个故障案例库-0004",
+        "anchor-设备台账示例.m-0002",
+        "anchor-50个故障案例库-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“OB86 设备出现“电机\"嗡嗡\"声沉闷、转速下降、机身快速发热”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 02｜电机缺相运行：### 案例 02｜电机缺相运行\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平\n2. 参考《台账与票样/设备台账示例.md》一、静态信息表（示例节选 6 条）：| 设备编号 | 设备名称 | 型号规格 | 出厂编号 | 制造商 | 投运日期 | 安装地点 | 额定参数 | 防护\n3. 参考《故障库/50个故障案例库.md》案例 02｜电机缺相运行：### 案例 02｜电机缺相运行\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 02｜电机缺相运行；台账与票样/设备台账示例.md#一、静态信息表（示例节选 6 条）；故障库/50个故障案例库.md#案例 02｜电机缺相运行",
+      "latency_ms": 14.45,
+      "rewritten": "OB86 设备出现“电机\"嗡嗡\"声沉闷、转速下降、机身快速发热”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-003",
+      "question": "OC 三相电流不平衡，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8571
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0005",
+        "anchor-演练复盘报告样例-0010",
+        "anchor-50个故障案例库-0005"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“OC 三相电流不平衡，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 03｜三相电流不平衡：### 案例 03｜三相电流不平衡\n- **现象**：运行电流三相不平衡度 >10%，电机温升偏高，伴轻微电磁噪声。\n-\n2. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》七、签审：## 七、签审\n\n编写：陈工（示例）　现场指挥：王工（示例）　安全员：刘工（示例）　总指挥批准：赵部长（示例）\n\n===\n3. 参考《故障库/50个故障案例库.md》案例 03｜三相电流不平衡：### 案例 03｜三相电流不平衡\n- **现象**：运行电流三相不平衡度 >10%，电机温升偏高，伴轻微电磁噪声。\n-\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 03｜三相电流不平衡；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#七、签审；故障库/50个故障案例库.md#案例 03｜三相电流不平衡",
+      "latency_ms": 13.64,
+      "rewritten": "OC 三相电流不平衡，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-004",
+      "question": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.2162,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7778
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 74,
+      "retrieved": [
+        "anchor-50个故障案例库-0006",
+        "anchor-50个故障案例库-0010",
+        "anchor-50个故障案例库-0047"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“OV 电机轴承温度过高是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 04｜电机轴承温度过高：### 案例 04｜电机轴承温度过高\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\"沙沙\"或\"咔哒\"声，润\n2. 参考《故障库/50个故障案例库.md》案例 08｜变频电机轴承频繁损坏（电蚀）：### 案例 08｜变频电机轴承频繁损坏（电蚀）\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板\n3. 参考《故障库/50个故障案例库.md》案例 45｜温度显示异常：### 案例 45｜温度显示异常\n- **现象**：温度显示 -30℃、满量程或乱码跳变。\n- **排查步骤**：①区分\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 04｜电机轴承温度过高；故障库/50个故障案例库.md#案例 08｜变频电机轴承频繁损坏（电蚀）；故障库/50个故障案例库.md#案例 45｜温度显示异常",
+      "latency_ms": 14.2,
+      "rewritten": "OV 电机轴承温度过高是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-005",
+      "question": "UV 设备出现“电机机身振动速度 >4.5mm/s”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8889
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 72,
+      "retrieved": [
+        "anchor-点检记录台账示例-0002",
+        "anchor-50个故障案例库-0007",
+        "anchor-日点检表.md-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“UV 设备出现“电机机身振动速度 >4.5mm/s”现象，怎么处理？”：\n1. 参考《台账与票样/点检记录台账示例.md》一、日点检记录示例（2025-08-02 早班）：| 序号 | 检查项目 | 实测 / 观察 | 判定 | 依据（日点检表标准） |\n|---|---|---|---|\n2. 参考《故障库/50个故障案例库.md》案例 05｜电机振动超标：### 案例 05｜电机振动超标\n- **现象**：电机机身振动速度 >4.5mm/s，地脚处手感明显，联接件有异响。\n3. 参考《点检标准/日点检表.md》二、电机（三相异步电机 / 变频电机）：| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】台账与票样/点检记录台账示例.md#一、日点检记录示例（2025-08-02 早班）；故障库/50个故障案例库.md#案例 05｜电机振动超标；点检标准/日点检表.md#二、电机（三相异步电机 / 变频电机）",
+      "latency_ms": 13.9,
+      "rewritten": "UV 设备出现“电机机身振动速度 >4.5mm/s”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-006",
+      "question": "OL 绕组绝缘电阻偏低，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.875
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 73,
+      "retrieved": [
+        "anchor-50个故障案例库-0008",
+        "anchor-50个故障案例库-0008",
+        "anchor-周点检表.md-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“OL 绕组绝缘电阻偏低，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 06｜绕组绝缘电阻偏低：### 案例 06｜绕组绝缘电阻偏低\n- **现象**：周检摇测绝缘电阻 <0.5MΩ（500V 兆欧表），电机外观有凝\n2. 参考《故障库/50个故障案例库.md》案例 06｜绕组绝缘电阻偏低：### 案例 06｜绕组绝缘电阻偏低\n- **现象**：周检摇测绝缘电阻 <0.5MΩ（500V 兆欧表），电机外观有凝\n3. 参考《点检标准/周点检表.md》周点检项目（12 项）：| 序号 | 点检项目 | 点检方法 | 标准值 / 判定标准 | 周期 | 实测值 | 判定 |\n|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 06｜绕组绝缘电阻偏低；故障库/50个故障案例库.md#案例 06｜绕组绝缘电阻偏低；点检标准/周点检表.md#周点检项目（12 项）",
+      "latency_ms": 15.17,
+      "rewritten": "OL 绕组绝缘电阻偏低，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-007",
+      "question": "A.810 星三角启动切换瞬间跳闸是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8333
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 67,
+      "retrieved": [
+        "anchor-50个故障案例库-0009",
+        "anchor-50个故障案例库-0009",
+        "anchor-50个故障案例库-0016"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“A.810 星三角启动切换瞬间跳闸是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 07｜星三角启动切换瞬间跳闸：### 案例 07｜星三角启动切换瞬间跳闸\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **\n2. 参考《故障库/50个故障案例库.md》案例 07｜星三角启动切换瞬间跳闸：### 案例 07｜星三角启动切换瞬间跳闸\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **\n3. 参考《故障库/50个故障案例库.md》案例 14｜PLC 掉电后数据丢失：### 案例 14｜PLC 掉电后数据丢失\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 07｜星三角启动切换瞬间跳闸；故障库/50个故障案例库.md#案例 07｜星三角启动切换瞬间跳闸；故障库/50个故障案例库.md#案例 14｜PLC 掉电后数据丢失",
+      "latency_ms": 13.23,
+      "rewritten": "A.810 星三角启动切换瞬间跳闸是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-008",
+      "question": "PROFIBUS 设备出现“变频驱动电机半年内两次轴承损坏”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.9333
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.6667
+      },
+      "standard_evidence_size": 71,
+      "retrieved": [
+        "anchor-50个故障案例库-0010",
+        "anchor-MTTR与MTB-0004",
+        "anchor-设备台账示例.m-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PROFIBUS 设备出现“变频驱动电机半年内两次轴承损坏”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 08｜变频电机轴承频繁损坏（电蚀）：### 案例 08｜变频电机轴承频繁损坏（电蚀）\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板\n2. 参考《台账与票样/MTTR与MTBF月度统计示例.md》二、示例月度统计表（2025 年 8 月，示例）：| 工单号 | 日期 | 设备 | 对应故障库案例 | 故障现象与处理 | 修复历时(h) |\n|---|---|--\n3. 参考《台账与票样/设备台账示例.md》前言：# 设备台账（示例）\n\n> **用途**：演示《电气设备管理制度汇编》第一章第四条台账字段的填写口径，配套《设备台账管理\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 08｜变频电机轴承频繁损坏（电蚀）；台账与票样/MTTR与MTBF月度统计示例.md#二、示例月度统计表（2025 年 8 月，示例）；台账与票样/设备台账示例.md#前言",
+      "latency_ms": 12.69,
+      "rewritten": "PROFIBUS 设备出现“变频驱动电机半年内两次轴承损坏”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-009",
+      "question": "PROFINET 电机接线盒端子烧黑，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8889
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 70,
+      "retrieved": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0034",
+        "anchor-50个故障案例库-0011"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PROFINET 电机接线盒端子烧黑，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n2. 参考《故障库/50个故障案例库.md》案例 32｜PROFINET 通讯中断：### 案例 32｜PROFINET 通讯中断\n- **现象**：报 PROFINET 通讯中断（RT/设备掉站），设备\n3. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑；故障库/50个故障案例库.md#案例 32｜PROFINET 通讯中断；故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑",
+      "latency_ms": 15.08,
+      "rewritten": "PROFINET 电机接线盒端子烧黑，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-010",
+      "question": "Modbus 绕线式电机集电环冒火花是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8333
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 68,
+      "retrieved": [
+        "anchor-50个故障案例库-0012",
+        "anchor-50个故障案例库-0012",
+        "anchor-50个故障案例库-0008"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“Modbus 绕线式电机集电环冒火花是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 10｜绕线式电机集电环冒火花：### 案例 10｜绕线式电机集电环冒火花\n- **现象**：绕线式电机集电环表面冒火花，碳刷磨损快，刷握发热。\n- *\n2. 参考《故障库/50个故障案例库.md》案例 10｜绕线式电机集电环冒火花：### 案例 10｜绕线式电机集电环冒火花\n- **现象**：绕线式电机集电环表面冒火花，碳刷磨损快，刷握发热。\n- *\n3. 参考《故障库/50个故障案例库.md》案例 06｜绕组绝缘电阻偏低：### 案例 06｜绕组绝缘电阻偏低\n- **现象**：周检摇测绝缘电阻 <0.5MΩ（500V 兆欧表），电机外观有凝\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 10｜绕线式电机集电环冒火花；故障库/50个故障案例库.md#案例 10｜绕线式电机集电环冒火花；故障库/50个故障案例库.md#案例 06｜绕组绝缘电阻偏低",
+      "latency_ms": 13.84,
+      "rewritten": "Modbus 绕线式电机绕线式电机碳刷压力不均/集电环烧蚀是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-011",
+      "question": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "hit_at_3": 0,
+      "scores": {
+        "context_recall": 0.0411,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 73,
+      "retrieved": [
+        "anchor-50个故障案例库-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 11｜CPU 报 SF/ERR 红灯停机：### 案例 11｜CPU 报 SF/ERR 红灯停机\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设\n2. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n3. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 11｜CPU 报 SF/ERR 红灯停机；点检标准/日点检表.md#三、PLC 控制柜；备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）",
+      "latency_ms": 16.14,
+      "rewritten": "PT100 设备出现“PLC CPU 面板 SF/ERR 红灯亮”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-012",
+      "question": "S7-300 PLC 数字量输出点不动作，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 74,
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0016",
+        "anchor-50个故障案例库-0014"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“S7-300 PLC 数字量输出点不动作，需要更换什么备件？”：\n1. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n2. 参考《故障库/50个故障案例库.md》案例 14｜PLC 掉电后数据丢失：### 案例 14｜PLC 掉电后数据丢失\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n3. 参考《故障库/50个故障案例库.md》案例 12｜PLC 数字量输出点不动作：### 案例 12｜PLC 数字量输出点不动作\n- **现象**：程序中输出线圈已置位，但现场接触器不吸合。\n- **排\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#三、PLC 控制柜；故障库/50个故障案例库.md#案例 14｜PLC 掉电后数据丢失；故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作",
+      "latency_ms": 13.55,
+      "rewritten": "S7-300 PLC 数字量输出点不动作，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-013",
+      "question": "S7-1200 PLC 数字量输入信号丢失是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.9
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 70,
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0015",
+        "anchor-50个故障案例库-0014"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“S7-1200 PLC 数字量输入信号丢失是怎么回事？现场如何排查？”：\n1. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n2. 参考《故障库/50个故障案例库.md》案例 13｜PLC 数字量输入信号丢失：### 案例 13｜PLC 数字量输入信号丢失\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序\n3. 参考《故障库/50个故障案例库.md》案例 12｜PLC 数字量输出点不动作：### 案例 12｜PLC 数字量输出点不动作\n- **现象**：程序中输出线圈已置位，但现场接触器不吸合。\n- **排\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#三、PLC 控制柜；故障库/50个故障案例库.md#案例 13｜PLC 数字量输入信号丢失；故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作",
+      "latency_ms": 14.44,
+      "rewritten": "S7-1200 PLC 数字量输入信号丢失是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-014",
+      "question": "485 设备出现“车间停电再来电”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8571
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 73,
+      "retrieved": [
+        "anchor-50个故障案例库-0016",
+        "anchor-50个故障案例库-0035",
+        "anchor-50个故障案例库-0016"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“485 设备出现“车间停电再来电”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 14｜PLC 掉电后数据丢失：### 案例 14｜PLC 掉电后数据丢失\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n2. 参考《故障库/50个故障案例库.md》案例 33｜Modbus RTU 通讯超时：### 案例 33｜Modbus RTU 通讯超时\n- **现象**：上位机循环读取仪表数据，频繁报\"超时\"，时好时坏。\n3. 参考《故障库/50个故障案例库.md》案例 14｜PLC 掉电后数据丢失：### 案例 14｜PLC 掉电后数据丢失\n- **现象**：车间停电再来电，PLC 保持型数据（配方、计件数）清零。\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 14｜PLC 掉电后数据丢失；故障库/50个故障案例库.md#案例 33｜Modbus RTU 通讯超时；故障库/50个故障案例库.md#案例 14｜PLC 掉电后数据丢失",
+      "latency_ms": 15.09,
+      "rewritten": "485 设备出现“车间停电再来电”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-015",
+      "question": "模拟量输入漂移跳变，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 71,
+      "retrieved": [
+        "anchor-50个故障案例库-0017",
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0015"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“模拟量输入漂移跳变，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 15｜模拟量输入漂移跳变：### 案例 15｜模拟量输入漂移跳变\n- **现象**：AI 通道读数无规律跳变（如 4～20mA 信号在 30%～9\n2. 参考《故障库/50个故障案例库.md》案例 35｜总线传输模拟量偶发跳满量程：### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n-\n3. 参考《故障库/50个故障案例库.md》案例 13｜PLC 数字量输入信号丢失：### 案例 13｜PLC 数字量输入信号丢失\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 15｜模拟量输入漂移跳变；故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程；故障库/50个故障案例库.md#案例 13｜PLC 数字量输入信号丢失",
+      "latency_ms": 13.21,
+      "rewritten": "模拟量输入漂移跳变，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-016",
+      "question": "PLC 扫描周期过长是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8571
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 78,
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0018",
+        "anchor-演练复盘报告样例-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PLC 扫描周期过长是怎么回事？现场如何排查？”：\n1. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n2. 参考《故障库/50个故障案例库.md》案例 16｜PLC 扫描周期过长：### 案例 16｜PLC 扫描周期过长\n- **现象**：设备动作迟缓、急停响应慢，偶发看门狗超时错误。\n- **排查\n3. 参考《应急演练/演练复盘报告样例2-PLC掉站.md》前言：# 演练复盘报告样例 2：PLC 掉站应急演练（现场实战）\n\n> **样例说明**：本报告为**样例模板**，文中日期、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#三、PLC 控制柜；故障库/50个故障案例库.md#案例 16｜PLC 扫描周期过长；应急演练/演练复盘报告样例2-PLC掉站.md#前言",
+      "latency_ms": 13.11,
+      "rewritten": "PLC 扫描周期过长是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-017",
+      "question": "设备出现“上电后 CPU 报 I/O 访问错误”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 72,
+      "retrieved": [
+        "anchor-50个故障案例库-0019",
+        "anchor-50个故障案例库-0013",
+        "anchor-50个故障案例库-0019"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“上电后 CPU 报 I/O 访问错误”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 17｜扩展模块无法识别：### 案例 17｜扩展模块无法识别\n- **现象**：上电后 CPU 报 I/O 访问错误，一排扩展模块全部无响应。\n2. 参考《故障库/50个故障案例库.md》案例 11｜CPU 报 SF/ERR 红灯停机：### 案例 11｜CPU 报 SF/ERR 红灯停机\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设\n3. 参考《故障库/50个故障案例库.md》案例 17｜扩展模块无法识别：### 案例 17｜扩展模块无法识别\n- **现象**：上电后 CPU 报 I/O 访问错误，一排扩展模块全部无响应。\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 17｜扩展模块无法识别；故障库/50个故障案例库.md#案例 11｜CPU 报 SF/ERR 红灯停机；故障库/50个故障案例库.md#案例 17｜扩展模块无法识别",
+      "latency_ms": 11.67,
+      "rewritten": "设备出现“上电后 CPU 报 I/O 访问错误”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-018",
+      "question": "输出公共端熔丝熔断整排失效，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 77,
+      "retrieved": [
+        "anchor-50个故障案例库-0020",
+        "anchor-50个故障案例库-0014",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“输出公共端熔丝熔断整排失效，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 18｜输出公共端熔丝熔断整排失效：### 案例 18｜输出公共端熔丝熔断整排失效\n- **现象**：一组 DO 通道指示灯正常但外部执行元件全部不动作。\n2. 参考《故障库/50个故障案例库.md》案例 12｜PLC 数字量输出点不动作：### 案例 12｜PLC 数字量输出点不动作\n- **现象**：程序中输出线圈已置位，但现场接触器不吸合。\n- **排\n3. 参考《应急演练/电气设备应急预案.md》四、现场处置程序（分情景）：## 四、现场处置程序（分情景）\n\n### 4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 18｜输出公共端熔丝熔断整排失效；故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作；应急演练/电气设备应急预案.md#四、现场处置程序（分情景）",
+      "latency_ms": 12.0,
+      "rewritten": "输出公共端熔丝熔断整排失效，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-019",
+      "question": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.1757,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.0
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 74,
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-演练复盘报告样例-0000",
+        "anchor-50个故障案例库-0015"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PLC 柜高温频繁重启是怎么回事？现场如何排查？”：\n1. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n2. 参考《应急演练/演练复盘报告样例2-PLC掉站.md》前言：# 演练复盘报告样例 2：PLC 掉站应急演练（现场实战）\n\n> **样例说明**：本报告为**样例模板**，文中日期、\n3. 参考《故障库/50个故障案例库.md》案例 13｜PLC 数字量输入信号丢失：### 案例 13｜PLC 数字量输入信号丢失\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#三、PLC 控制柜；应急演练/演练复盘报告样例2-PLC掉站.md#前言；故障库/50个故障案例库.md#案例 13｜PLC 数字量输入信号丢失",
+      "latency_ms": 12.48,
+      "rewritten": "PLC 柜高温频繁重启是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-020",
+      "question": "设备出现“变频器一启动”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0022",
+        "anchor-50个故障案例库-0022",
+        "anchor-电气设备应急预案-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“变频器一启动”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 20｜变频器运行时 PLC 输入误动作：### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数\n2. 参考《故障库/50个故障案例库.md》案例 20｜变频器运行时 PLC 输入误动作：### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数\n3. 参考《应急演练/电气设备应急预案.md》七、附则：## 七、附则\n\n1. 本预案与《电气设备管理制度汇编》配套执行，预案条款低于制度汇编标准的按制度汇编执行；\n2. 每次\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作；故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作；应急演练/电气设备应急预案.md#七、附则",
+      "latency_ms": 12.68,
+      "rewritten": "设备出现“变频器一启动”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-021",
+      "question": "伺服使能即报过流，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 68,
+      "retrieved": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0028"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“伺服使能即报过流，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 21｜伺服使能即报过流：### 案例 21｜伺服使能即报过流\n- **现象**：伺服驱动器一使能就跳过流报警（如 OC / F30001 / A\n2. 参考《故障库/50个故障案例库.md》案例 30｜使能即报过载且电机不转：### 案例 30｜使能即报过载且电机不转\n- **现象**：伺服一使能即报过载/过转矩，电机纹丝不动。\n- **排查步\n3. 参考《故障库/50个故障案例库.md》案例 26｜伺服飞车：### 案例 26｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 21｜伺服使能即报过流；故障库/50个故障案例库.md#案例 30｜使能即报过载且电机不转；故障库/50个故障案例库.md#案例 26｜伺服飞车",
+      "latency_ms": 25.53,
+      "rewritten": "伺服使能即报过流，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-022",
+      "question": "减速时直流母线过压是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 67,
+      "retrieved": [
+        "anchor-50个故障案例库-0024",
+        "anchor-50个故障案例库-0028",
+        "anchor-电机烧毁应急演练-0010"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“减速时直流母线过压是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 22｜减速时直流母线过压：### 案例 22｜减速时直流母线过压\n- **现象**：大惯量负载快速减速时报母线过压（OV / A.320 类）。\n2. 参考《故障库/50个故障案例库.md》案例 26｜伺服飞车：### 案例 26｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**\n3. 参考《应急演练/电机烧毁应急演练方案.md》七、安全注意事项（红线）：## 七、安全注意事项（红线）\n\n- 严禁约时停送电；严禁不验电就作业；**谁挂牌、谁摘牌**，一人一锁一钥匙；\n- 高\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 22｜减速时直流母线过压；故障库/50个故障案例库.md#案例 26｜伺服飞车；应急演练/电机烧毁应急演练方案.md#七、安全注意事项（红线）",
+      "latency_ms": 32.41,
+      "rewritten": "减速时直流母线过压是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-023",
+      "question": "设备出现“伺服运行中报欠压（UV / A.410 类）”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 75,
+      "retrieved": [
+        "anchor-50个故障案例库-0025",
+        "anchor-电气设备应急预案-0000",
+        "anchor-50个故障案例库-0026"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“伺服运行中报欠压（UV / A.410 类）”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 23｜伺服报欠压：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n2. 参考《应急演练/电气设备应急预案.md》前言：# 电气设备应急预案\n\n> **编制目的**：规范电气设备突发故障及人身触电、电气火灾、全厂失电等紧急事件的响应程序，明\n3. 参考《故障库/50个故障案例库.md》案例 24｜伺服过载/过热：### 案例 24｜伺服过载/过热\n- **现象**：运行中报电机过载/过热（OL / A.910 类），电机外壳烫手。\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 23｜伺服报欠压；应急演练/电气设备应急预案.md#前言；故障库/50个故障案例库.md#案例 24｜伺服过载/过热",
+      "latency_ms": 12.72,
+      "rewritten": "设备出现“伺服运行中报欠压（UV / A.410 类）”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-024",
+      "question": "伺服过载/过热，需要更换什么备件？",
+      "hit_at_3": 0,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 73,
+      "retrieved": [
+        "anchor-50个故障案例库-0026",
+        "anchor-50个故障案例库-0025",
+        "anchor-50个故障案例库-0023"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“伺服过载/过热，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 24｜伺服过载/过热：### 案例 24｜伺服过载/过热\n- **现象**：运行中报电机过载/过热（OL / A.910 类），电机外壳烫手。\n2. 参考《故障库/50个故障案例库.md》案例 23｜伺服报欠压：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n3. 参考《故障库/50个故障案例库.md》案例 21｜伺服使能即报过流：### 案例 21｜伺服使能即报过流\n- **现象**：伺服驱动器一使能就跳过流报警（如 OC / F30001 / A\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 24｜伺服过载/过热；故障库/50个故障案例库.md#案例 23｜伺服报欠压；故障库/50个故障案例库.md#案例 21｜伺服使能即报过流",
+      "latency_ms": 11.4,
+      "rewritten": "伺服过载/过热，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-025",
+      "question": "编码器报警是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.8
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.25
+      },
+      "standard_evidence_size": 67,
+      "retrieved": [
+        "anchor-50个故障案例库-0027",
+        "anchor-50个故障案例库-0045",
+        "anchor-50个故障案例库-0028"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“编码器报警是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 25｜编码器报警：### 案例 25｜编码器报警\n- **现象**：伺服报编码器断线/通讯错误（A.810 / 编码器类代码），时好时坏。\n2. 参考《故障库/50个故障案例库.md》案例 43｜增量编码器丢脉冲：### 案例 43｜增量编码器丢脉冲\n- **现象**：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n- **排\n3. 参考《故障库/50个故障案例库.md》案例 26｜伺服飞车：### 案例 26｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 25｜编码器报警；故障库/50个故障案例库.md#案例 43｜增量编码器丢脉冲；故障库/50个故障案例库.md#案例 26｜伺服飞车",
+      "latency_ms": 12.94,
+      "rewritten": "编码器信号异常是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-026",
+      "question": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.027,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.6
+      },
+      "standard_evidence_size": 74,
+      "retrieved": [
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0028"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“使能瞬间电机高速飞转”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 21｜伺服使能即报过流：### 案例 21｜伺服使能即报过流\n- **现象**：伺服驱动器一使能就跳过流报警（如 OC / F30001 / A\n2. 参考《故障库/50个故障案例库.md》案例 30｜使能即报过载且电机不转：### 案例 30｜使能即报过载且电机不转\n- **现象**：伺服一使能即报过载/过转矩，电机纹丝不动。\n- **排查步\n3. 参考《故障库/50个故障案例库.md》案例 26｜伺服飞车：### 案例 26｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 21｜伺服使能即报过流；故障库/50个故障案例库.md#案例 30｜使能即报过载且电机不转；故障库/50个故障案例库.md#案例 26｜伺服飞车",
+      "latency_ms": 11.48,
+      "rewritten": "设备出现“使能瞬间电机高速飞转”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-027",
+      "question": "定位精度超差，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 74,
+      "retrieved": [
+        "anchor-50个故障案例库-0029",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-50个故障案例库-0044"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“定位精度超差，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 27｜定位精度超差：### 案例 27｜定位精度超差\n- **现象**：机械手重复定位精度由 ±0.05mm 恶化到 ±0.3mm，产品尺寸\n2. 参考《应急演练/演练复盘报告样例2-PLC掉站.md》三、亮点（做得好的 3 条）：## 三、亮点（做得好的 3 条）\n\n1. 判故路径清晰：先读诊断缓冲区、再定位从站、后测电源输出，未走弯路；\n2. 更\n3. 参考《故障库/50个故障案例库.md》案例 42｜光电开关漏检：### 案例 42｜光电开关漏检\n- **现象**：工件通过但光电开关偶发无输出，造成漏计数/漏检测。\n- **排查步骤\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 27｜定位精度超差；应急演练/演练复盘报告样例2-PLC掉站.md#三、亮点（做得好的 3 条）；故障库/50个故障案例库.md#案例 42｜光电开关漏检",
+      "latency_ms": 15.06,
+      "rewritten": "定位精度超差，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-028",
+      "question": "伺服低速抖动异响是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.875
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 75,
+      "retrieved": [
+        "anchor-50个故障案例库-0030",
+        "anchor-50个故障案例库-0028",
+        "anchor-50个故障案例库-0025"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“伺服低速抖动异响是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 28｜伺服低速抖动异响：### 案例 28｜伺服低速抖动异响\n- **现象**：低速进给时电机抖动、有啸叫，加工表面出现振纹。\n- **排查步骤\n2. 参考《故障库/50个故障案例库.md》案例 26｜伺服飞车：### 案例 26｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**\n3. 参考《故障库/50个故障案例库.md》案例 23｜伺服报欠压：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 28｜伺服低速抖动异响；故障库/50个故障案例库.md#案例 26｜伺服飞车；故障库/50个故障案例库.md#案例 23｜伺服报欠压",
+      "latency_ms": 20.86,
+      "rewritten": "伺服低速抖动异响是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-029",
+      "question": "设备出现“再生（制动）电阻外壳变色、有焦味”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0031",
+        "anchor-50个故障案例库-0031",
+        "anchor-日点检表.md-0010"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“再生（制动）电阻外壳变色、有焦味”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 29｜再生电阻过热烧毁：### 案例 29｜再生电阻过热烧毁\n- **现象**：再生（制动）电阻外壳变色、有焦味，最终烧断开路。\n- **排查步\n2. 参考《故障库/50个故障案例库.md》案例 29｜再生电阻过热烧毁：### 案例 29｜再生电阻过热烧毁\n- **现象**：再生（制动）电阻外壳变色、有焦味，最终烧断开路。\n- **排查步\n3. 参考《点检标准/日点检表.md》四、伺服驱动器：| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\n|---|---|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 29｜再生电阻过热烧毁；故障库/50个故障案例库.md#案例 29｜再生电阻过热烧毁；点检标准/日点检表.md#四、伺服驱动器",
+      "latency_ms": 15.79,
+      "rewritten": "设备出现“再生（制动）电阻外壳变色、有焦味”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-030",
+      "question": "使能即报过载且电机不转，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 71,
+      "retrieved": [
+        "anchor-50个故障案例库-0032",
+        "anchor-50个故障案例库-0023",
+        "anchor-50个故障案例库-0010"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“使能即报过载且电机不转，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 30｜使能即报过载且电机不转：### 案例 30｜使能即报过载且电机不转\n- **现象**：伺服一使能即报过载/过转矩，电机纹丝不动。\n- **排查步\n2. 参考《故障库/50个故障案例库.md》案例 21｜伺服使能即报过流：### 案例 21｜伺服使能即报过流\n- **现象**：伺服驱动器一使能就跳过流报警（如 OC / F30001 / A\n3. 参考《故障库/50个故障案例库.md》案例 08｜变频电机轴承频繁损坏（电蚀）：### 案例 08｜变频电机轴承频繁损坏（电蚀）\n- **现象**：变频驱动电机半年内两次轴承损坏，解体检查滚道呈\"搓板\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 30｜使能即报过载且电机不转；故障库/50个故障案例库.md#案例 21｜伺服使能即报过流；故障库/50个故障案例库.md#案例 08｜变频电机轴承频繁损坏（电蚀）",
+      "latency_ms": 11.48,
+      "rewritten": "使能即报过载且电机不转，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-031",
+      "question": "PROFIBUS 从站周期性掉站是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.875
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 72,
+      "retrieved": [
+        "anchor-50个故障案例库-0033",
+        "anchor-50个故障案例库-0033",
+        "anchor-MTTR与MTB-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PROFIBUS 从站周期性掉站是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 31｜PROFIBUS 从站周期性掉站：### 案例 31｜PROFIBUS 从站周期性掉站\n- **现象**：某 DP 从站每天掉站 1～2 次，CPU 报\n2. 参考《故障库/50个故障案例库.md》案例 31｜PROFIBUS 从站周期性掉站：### 案例 31｜PROFIBUS 从站周期性掉站\n- **现象**：某 DP 从站每天掉站 1～2 次，CPU 报\n3. 参考《台账与票样/MTTR与MTBF月度统计示例.md》二、示例月度统计表（2025 年 8 月，示例）：| 工单号 | 日期 | 设备 | 对应故障库案例 | 故障现象与处理 | 修复历时(h) |\n|---|---|--\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 31｜PROFIBUS 从站周期性掉站；故障库/50个故障案例库.md#案例 31｜PROFIBUS 从站周期性掉站；台账与票样/MTTR与MTBF月度统计示例.md#二、示例月度统计表（2025 年 8 月，示例）",
+      "latency_ms": 13.64,
+      "rewritten": "PROFIBUS 从站周期性掉站是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-032",
+      "question": "设备出现“报 PROFINET 通讯中断（RT/设备掉站）”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.5
+      },
+      "standard_evidence_size": 64,
+      "retrieved": [
+        "anchor-50个故障案例库-0034",
+        "anchor-设备台账示例.m-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“报 PROFINET 通讯中断（RT/设备掉站）”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 32｜PROFINET 通讯中断：### 案例 32｜PROFINET 通讯中断\n- **现象**：报 PROFINET 通讯中断（RT/设备掉站），设备\n2. 参考《台账与票样/设备台账示例.md》前言：# 设备台账（示例）\n\n> **用途**：演示《电气设备管理制度汇编》第一章第四条台账字段的填写口径，配套《设备台账管理\n3. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 32｜PROFINET 通讯中断；台账与票样/设备台账示例.md#前言；故障库/50个故障案例库.md#案例 01｜电机启动即跳闸",
+      "latency_ms": 12.23,
+      "rewritten": "设备出现“报 PROFINET 通讯中断（RT/设备掉站）”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-033",
+      "question": "Modbus RTU 通讯超时，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 77,
+      "retrieved": [
+        "anchor-50个故障案例库-0035",
+        "anchor-50个故障案例库-0035",
+        "anchor-50个故障案例库-0018"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“Modbus RTU 通讯超时，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 33｜Modbus RTU 通讯超时：### 案例 33｜Modbus RTU 通讯超时\n- **现象**：上位机循环读取仪表数据，频繁报\"超时\"，时好时坏。\n2. 参考《故障库/50个故障案例库.md》案例 33｜Modbus RTU 通讯超时：### 案例 33｜Modbus RTU 通讯超时\n- **现象**：上位机循环读取仪表数据，频繁报\"超时\"，时好时坏。\n3. 参考《故障库/50个故障案例库.md》案例 16｜PLC 扫描周期过长：### 案例 16｜PLC 扫描周期过长\n- **现象**：设备动作迟缓、急停响应慢，偶发看门狗超时错误。\n- **排查\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 33｜Modbus RTU 通讯超时；故障库/50个故障案例库.md#案例 33｜Modbus RTU 通讯超时；故障库/50个故障案例库.md#案例 16｜PLC 扫描周期过长",
+      "latency_ms": 13.29,
+      "rewritten": "Modbus RTU 通讯超时，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-034",
+      "question": "上位机与 PLC 以太网丢包是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.9
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 77,
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-50个故障案例库-0036",
+        "anchor-演练复盘报告样例-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“上位机与 PLC 以太网丢包是怎么回事？现场如何排查？”：\n1. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n2. 参考《故障库/50个故障案例库.md》案例 34｜上位机与 PLC 以太网丢包：### 案例 34｜上位机与 PLC 以太网丢包\n- **现象**：HMI 数据刷新偶尔卡顿、偶发通讯超时，但设备不停机\n3. 参考《应急演练/演练复盘报告样例2-PLC掉站.md》前言：# 演练复盘报告样例 2：PLC 掉站应急演练（现场实战）\n\n> **样例说明**：本报告为**样例模板**，文中日期、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#三、PLC 控制柜；故障库/50个故障案例库.md#案例 34｜上位机与 PLC 以太网丢包；应急演练/演练复盘报告样例2-PLC掉站.md#前言",
+      "latency_ms": 13.15,
+      "rewritten": "上位机与 PLC 以太网丢包是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-035",
+      "question": "设备出现“经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.75
+      },
+      "standard_evidence_size": 71,
+      "retrieved": [
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0047"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 35｜总线传输模拟量偶发跳满量程：### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n-\n2. 参考《故障库/50个故障案例库.md》案例 35｜总线传输模拟量偶发跳满量程：### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n-\n3. 参考《故障库/50个故障案例库.md》案例 45｜温度显示异常：### 案例 45｜温度显示异常\n- **现象**：温度显示 -30℃、满量程或乱码跳变。\n- **排查步骤**：①区分\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程；故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程；故障库/50个故障案例库.md#案例 45｜温度显示异常",
+      "latency_ms": 12.06,
+      "rewritten": "设备出现“经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-036",
+      "question": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.1014,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0038",
+        "anchor-演练复盘报告样例-0005",
+        "anchor-MTTR与MTB-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“核心交换机故障整网瘫痪，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 36｜核心交换机故障整网瘫痪：### 案例 36｜核心交换机故障整网瘫痪\n- **现象**：车间整段网络瘫痪，所有 HMI 黑屏、MES 采集中断。\n2. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》三、亮点（做得好的 3 条）：## 三、亮点（做得好的 3 条）\n\n1. \"严禁盲目强送\"执行到位：先查保护动作与故障指示，判明电缆头击穿并隔离后，方\n3. 参考《台账与票样/MTTR与MTBF月度统计示例.md》三、KPI 复算（可加法验证）：| 指标 | 计算 | 结果 | 目标（README KPI） | 判定 |\n|---|---|---|---|---\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 36｜核心交换机故障整网瘫痪；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#三、亮点（做得好的 3 条）；台账与票样/MTTR与MTBF月度统计示例.md#三、KPI 复算（可加法验证）",
+      "latency_ms": 12.16,
+      "rewritten": "核心交换机故障整网瘫痪，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-037",
+      "question": "光纤链路告警时通时断是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.9
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 72,
+      "retrieved": [
+        "anchor-50个故障案例库-0039",
+        "anchor-50个故障案例库-0046",
+        "anchor-50个故障案例库-0028"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“光纤链路告警时通时断是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 37｜光纤链路告警时通时断：### 案例 37｜光纤链路告警时通时断\n- **现象**：跨车间光纤链路周期性告警，雨天加重。\n- **排查步骤**：\n2. 参考《故障库/50个故障案例库.md》案例 44｜绝对值编码器数据跳变：### 案例 44｜绝对值编码器数据跳变\n- **现象**：多圈绝对位置数据偶发跳变，报\"位置非法\"。\n- **排查步骤\n3. 参考《故障库/50个故障案例库.md》案例 26｜伺服飞车：### 案例 26｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 37｜光纤链路告警时通时断；故障库/50个故障案例库.md#案例 44｜绝对值编码器数据跳变；故障库/50个故障案例库.md#案例 26｜伺服飞车",
+      "latency_ms": 15.08,
+      "rewritten": "光纤链路告警时通时断是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-038",
+      "question": "设备出现“总线上远端 4 台仪表全部失联”现象，怎么处理？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.6
+      },
+      "standard_evidence_size": 68,
+      "retrieved": [
+        "anchor-50个故障案例库-0037",
+        "anchor-演练复盘报告样例-0008",
+        "anchor-50个故障案例库-0040"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“设备出现“总线上远端 4 台仪表全部失联”现象，怎么处理？”：\n1. 参考《故障库/50个故障案例库.md》案例 35｜总线传输模拟量偶发跳满量程：### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n-\n2. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》五、预案与资源改进：## 五、预案与资源改进\n\n- ☑ 预案条款修订：4.5 情景增补\"ATS 闭锁时手动切换操作卡\"（对应问题 1）；\n-\n3. 参考《故障库/50个故障案例库.md》案例 38｜RS485 中继器损坏远端失联：### 案例 38｜RS485 中继器损坏远端失联\n- **现象**：总线上远端 4 台仪表全部失联，近端从站通信正常。\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#五、预案与资源改进；故障库/50个故障案例库.md#案例 38｜RS485 中继器损坏远端失联",
+      "latency_ms": 12.69,
+      "rewritten": "设备出现“总线上远端 4 台仪表全部失联”现象，怎么处理？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-039",
+      "question": "网络广播风暴致采集中断，需要更换什么备件？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 73,
+      "retrieved": [
+        "anchor-50个故障案例库-0041",
+        "anchor-50个故障案例库-0038",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“网络广播风暴致采集中断，需要更换什么备件？”：\n1. 参考《故障库/50个故障案例库.md》案例 39｜网络广播风暴致采集中断：### 案例 39｜网络广播风暴致采集中断\n- **现象**：MES 数据采集中断，交换机所有端口灯齐闪，网络严重卡顿。\n2. 参考《故障库/50个故障案例库.md》案例 36｜核心交换机故障整网瘫痪：### 案例 36｜核心交换机故障整网瘫痪\n- **现象**：车间整段网络瘫痪，所有 HMI 黑屏、MES 采集中断。\n3. 参考《应急演练/电气设备应急预案.md》四、现场处置程序（分情景）：## 四、现场处置程序（分情景）\n\n### 4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 39｜网络广播风暴致采集中断；故障库/50个故障案例库.md#案例 36｜核心交换机故障整网瘫痪；应急演练/电气设备应急预案.md#四、现场处置程序（分情景）",
+      "latency_ms": 12.08,
+      "rewritten": "网络广播风暴致采集中断，需要更换什么备件？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-040",
+      "question": "新增远程 IO 站无法组态是怎么回事？现场如何排查？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.9
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0042",
+        "anchor-50个故障案例库-0042",
+        "anchor-50个故障案例库-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“新增远程 IO 站无法组态是怎么回事？现场如何排查？”：\n1. 参考《故障库/50个故障案例库.md》案例 40｜新增远程 IO 站无法组态：### 案例 40｜新增远程 IO 站无法组态\n- **现象**：新加装 ET200/远程 IO 站始终报\"找不到设备\"\n2. 参考《故障库/50个故障案例库.md》案例 40｜新增远程 IO 站无法组态：### 案例 40｜新增远程 IO 站无法组态\n- **现象**：新加装 ET200/远程 IO 站始终报\"找不到设备\"\n3. 参考《故障库/50个故障案例库.md》快速检索索引：| 现象关键词 | 候选案例号 |\n|---|---|\n| 启动/切换跳闸 | 01、07 |\n| 温度过高/过热/高\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 40｜新增远程 IO 站无法组态；故障库/50个故障案例库.md#案例 40｜新增远程 IO 站无法组态；故障库/50个故障案例库.md#快速检索索引",
+      "latency_ms": 15.48,
+      "rewritten": "新增远程 IO 站无法组态是怎么回事？现场如何排查？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-041",
+      "question": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5385
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1429
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？”：\n1. 参考《台账与票样/点检记录台账示例.md》二、周点检数据台账示例（节选：接地电阻与绝缘趋势）：## 二、周点检数据台账示例（节选：接地电阻与绝缘趋势）\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】台账与票样/点检记录台账示例.md#二、周点检数据台账示例（节选：接地电阻与绝缘趋势）；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#前言",
+      "latency_ms": 12.41,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-042",
+      "question": "电机接线盒端子烧黑处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.2222
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0011",
+        "anchor-备件安全库存表.-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电机接线盒端子烧黑处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n2. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n3. 参考《备件管理/备件安全库存表.md》二、库存管理规则：## 二、库存管理规则\n\n1. **触发补货**：任一备件出库后库存 < 安全库存线，库管员当日发起采购申请（PR），注\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#前言；故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑；备件管理/备件安全库存表.md#二、库存管理规则",
+      "latency_ms": 12.47,
+      "rewritten": "电机接线盒端子烧黑处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-043",
+      "question": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4615
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》周点检项目（12 项）：| 序号 | 点检项目 | 点检方法 | 标准值 / 判定标准 | 周期 | 实测值 | 判定 |\n|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#周点检项目（12 项）",
+      "latency_ms": 12.24,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-044",
+      "question": "CPU 报 SF/ERR 红灯停机处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4375
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.1667
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0002",
+        "anchor-50个故障案例库-0013",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“CPU 报 SF/ERR 红灯停机处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n2. 参考《故障库/50个故障案例库.md》案例 11｜CPU 报 SF/ERR 红灯停机：### 案例 11｜CPU 报 SF/ERR 红灯停机\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设\n3. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）；故障库/50个故障案例库.md#案例 11｜CPU 报 SF/ERR 红灯停机；备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）",
+      "latency_ms": 16.19,
+      "rewritten": "CPU 报 SF/ERR 红灯停机处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-045",
+      "question": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.2667
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《台账与票样/点检记录台账示例.md》前言：# 点检记录台账（示例）\n\n> **用途**：演示日点检记录填写，以及周点检表管理要求第 1 条所述《周点检数据台账》的\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#前言；点检标准/周点检表.md#前言；台账与票样/点检记录台账示例.md#前言",
+      "latency_ms": 11.83,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-046",
+      "question": "PLC 数字量输入信号丢失处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4444
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.1111
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-50个故障案例库-0015",
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0005"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PLC 数字量输入信号丢失处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？”：\n1. 参考《故障库/50个故障案例库.md》案例 13｜PLC 数字量输入信号丢失：### 案例 13｜PLC 数字量输入信号丢失\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序\n2. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n3. 参考《备件管理/备件安全库存表.md》三、常用备件消耗统计（示例，用于动态修订安全线）：| 备件 | 上年消耗 | 月均消耗 | 安全线修订建议 |\n|---|---|---|---|\n| 交流接触器 LC\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 13｜PLC 数字量输入信号丢失；点检标准/日点检表.md#三、PLC 控制柜；备件管理/备件安全库存表.md#三、常用备件消耗统计（示例，用于动态修订安全线）",
+      "latency_ms": 18.4,
+      "rewritten": "PLC 数字量输入信号丢失处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-047",
+      "question": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-日点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#前言；点检标准/日点检表.md#前言",
+      "latency_ms": 13.61,
+      "rewritten": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-048",
+      "question": "模拟量输入漂移跳变处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4571
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-50个故障案例库-0047",
+        "anchor-备件安全库存表.-0000",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“模拟量输入漂移跳变处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？”：\n1. 参考《故障库/50个故障案例库.md》案例 45｜温度显示异常：### 案例 45｜温度显示异常\n- **现象**：温度显示 -30℃、满量程或乱码跳变。\n- **排查步骤**：①区分\n2. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n3. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 45｜温度显示异常；备件管理/备件安全库存表.md#前言；备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）",
+      "latency_ms": 14.68,
+      "rewritten": "模拟量输入漂移跳变处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-049",
+      "question": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5385
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1429
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？”：\n1. 参考《台账与票样/点检记录台账示例.md》二、周点检数据台账示例（节选：接地电阻与绝缘趋势）：## 二、周点检数据台账示例（节选：接地电阻与绝缘趋势）\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】台账与票样/点检记录台账示例.md#二、周点检数据台账示例（节选：接地电阻与绝缘趋势）；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#前言",
+      "latency_ms": 12.09,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-050",
+      "question": "扩展模块无法识别处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.2222
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0019",
+        "anchor-电机烧毁应急演练-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“扩展模块无法识别处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n2. 参考《故障库/50个故障案例库.md》案例 17｜扩展模块无法识别：### 案例 17｜扩展模块无法识别\n- **现象**：上电后 CPU 报 I/O 访问错误，一排扩展模块全部无响应。\n3. 参考《应急演练/电机烧毁应急演练方案.md》六、备件调用流程：## 六、备件调用流程\n\n1. 抢修组判故确认需用备件后，立即开具《紧急领料单》→ 现场指挥签字确认（备件到位时间自判故\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#前言；故障库/50个故障案例库.md#案例 17｜扩展模块无法识别；应急演练/电机烧毁应急演练方案.md#六、备件调用流程",
+      "latency_ms": 12.53,
+      "rewritten": "扩展模块无法识别处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-051",
+      "question": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4615
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》周点检项目（12 项）：| 序号 | 点检项目 | 点检方法 | 标准值 / 判定标准 | 周期 | 实测值 | 判定 |\n|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#周点检项目（12 项）",
+      "latency_ms": 12.52,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-052",
+      "question": "PLC 柜高温频繁重启处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3939
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-日点检表.md-0007",
+        "anchor-备件安全库存表.-0005",
+        "anchor-备件安全库存表.-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PLC 柜高温频繁重启处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？”：\n1. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n2. 参考《备件管理/备件安全库存表.md》三、常用备件消耗统计（示例，用于动态修订安全线）：| 备件 | 上年消耗 | 月均消耗 | 安全线修订建议 |\n|---|---|---|---|\n| 交流接触器 LC\n3. 参考《备件管理/备件安全库存表.md》二、库存管理规则：## 二、库存管理规则\n\n1. **触发补货**：任一备件出库后库存 < 安全库存线，库管员当日发起采购申请（PR），注\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#三、PLC 控制柜；备件管理/备件安全库存表.md#三、常用备件消耗统计（示例，用于动态修订安全线）；备件管理/备件安全库存表.md#二、库存管理规则",
+      "latency_ms": 15.92,
+      "rewritten": "PLC 柜高温频繁重启处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-053",
+      "question": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.2667
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《台账与票样/点检记录台账示例.md》前言：# 点检记录台账（示例）\n\n> **用途**：演示日点检记录填写，以及周点检表管理要求第 1 条所述《周点检数据台账》的\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#前言；点检标准/周点检表.md#前言；台账与票样/点检记录台账示例.md#前言",
+      "latency_ms": 12.63,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-054",
+      "question": "伺服使能即报过流处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4545
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.125
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0002",
+        "anchor-备件安全库存表.-0000",
+        "anchor-设备台账示例.m-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“伺服使能即报过流处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n2. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n3. 参考《台账与票样/设备台账示例.md》一、静态信息表（示例节选 6 条）：| 设备编号 | 设备名称 | 型号规格 | 出厂编号 | 制造商 | 投运日期 | 安装地点 | 额定参数 | 防护\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）；备件管理/备件安全库存表.md#前言；台账与票样/设备台账示例.md#一、静态信息表（示例节选 6 条）",
+      "latency_ms": 13.0,
+      "rewritten": "伺服使能即报过流处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-055",
+      "question": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-日点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#前言；点检标准/日点检表.md#前言",
+      "latency_ms": 12.4,
+      "rewritten": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-056",
+      "question": "伺服报欠压处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5161
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.125
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-50个故障案例库-0025",
+        "anchor-备件安全库存表.-0000",
+        "anchor-备件安全库存表.-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“伺服报欠压处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？”：\n1. 参考《故障库/50个故障案例库.md》案例 23｜伺服报欠压：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n2. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n3. 参考《备件管理/备件安全库存表.md》二、库存管理规则：## 二、库存管理规则\n\n1. **触发补货**：任一备件出库后库存 < 安全库存线，库管员当日发起采购申请（PR），注\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 23｜伺服报欠压；备件管理/备件安全库存表.md#前言；备件管理/备件安全库存表.md#二、库存管理规则",
+      "latency_ms": 13.26,
+      "rewritten": "伺服驱动器欠压故障处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-057",
+      "question": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5385
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1429
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？”：\n1. 参考《台账与票样/点检记录台账示例.md》二、周点检数据台账示例（节选：接地电阻与绝缘趋势）：## 二、周点检数据台账示例（节选：接地电阻与绝缘趋势）\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】台账与票样/点检记录台账示例.md#二、周点检数据台账示例（节选：接地电阻与绝缘趋势）；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#前言",
+      "latency_ms": 13.76,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-058",
+      "question": "编码器报警处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5484
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2222
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-50个故障案例库-0047",
+        "anchor-备件安全库存表.-0000",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“编码器报警处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？”：\n1. 参考《故障库/50个故障案例库.md》案例 45｜温度显示异常：### 案例 45｜温度显示异常\n- **现象**：温度显示 -30℃、满量程或乱码跳变。\n- **排查步骤**：①区分\n2. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n3. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 45｜温度显示异常；备件管理/备件安全库存表.md#前言；备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）",
+      "latency_ms": 14.89,
+      "rewritten": "编码器信号异常处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-059",
+      "question": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4615
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》周点检项目（12 项）：| 序号 | 点检项目 | 点检方法 | 标准值 / 判定标准 | 周期 | 实测值 | 判定 |\n|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#周点检项目（12 项）",
+      "latency_ms": 11.9,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-060",
+      "question": "定位精度超差处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4062
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.125
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0029",
+        "anchor-电机烧毁应急演练-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“定位精度超差处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n2. 参考《故障库/50个故障案例库.md》案例 27｜定位精度超差：### 案例 27｜定位精度超差\n- **现象**：机械手重复定位精度由 ±0.05mm 恶化到 ±0.3mm，产品尺寸\n3. 参考《应急演练/电机烧毁应急演练方案.md》六、备件调用流程：## 六、备件调用流程\n\n1. 抢修组判故确认需用备件后，立即开具《紧急领料单》→ 现场指挥签字确认（备件到位时间自判故\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#前言；故障库/50个故障案例库.md#案例 27｜定位精度超差；应急演练/电机烧毁应急演练方案.md#六、备件调用流程",
+      "latency_ms": 15.61,
+      "rewritten": "定位精度超差处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-061",
+      "question": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.2667
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《台账与票样/点检记录台账示例.md》前言：# 点检记录台账（示例）\n\n> **用途**：演示日点检记录填写，以及周点检表管理要求第 1 条所述《周点检数据台账》的\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#前言；点检标准/周点检表.md#前言；台账与票样/点检记录台账示例.md#前言",
+      "latency_ms": 14.18,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-062",
+      "question": "再生电阻过热烧毁处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5152
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.2222
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-50个故障案例库-0031",
+        "anchor-备件安全库存表.-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“再生电阻过热烧毁处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n2. 参考《故障库/50个故障案例库.md》案例 29｜再生电阻过热烧毁：### 案例 29｜再生电阻过热烧毁\n- **现象**：再生（制动）电阻外壳变色、有焦味，最终烧断开路。\n- **排查步\n3. 参考《备件管理/备件安全库存表.md》二、库存管理规则：## 二、库存管理规则\n\n1. **触发补货**：任一备件出库后库存 < 安全库存线，库管员当日发起采购申请（PR），注\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#前言；故障库/50个故障案例库.md#案例 29｜再生电阻过热烧毁；备件管理/备件安全库存表.md#二、库存管理规则",
+      "latency_ms": 14.68,
+      "rewritten": "再生电阻过热烧毁处理时要更换备件，接近开关 E2E-X5ME1的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-063",
+      "question": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-日点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#前言；点检标准/日点检表.md#前言",
+      "latency_ms": 11.71,
+      "rewritten": "按周点检表要求，UPS 输出的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-064",
+      "question": "PROFIBUS 从站周期性掉站处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4062
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.1429
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0002",
+        "anchor-50个故障案例库-0013",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PROFIBUS 从站周期性掉站处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n2. 参考《故障库/50个故障案例库.md》案例 11｜CPU 报 SF/ERR 红灯停机：### 案例 11｜CPU 报 SF/ERR 红灯停机\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设\n3. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）；故障库/50个故障案例库.md#案例 11｜CPU 报 SF/ERR 红灯停机；备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）",
+      "latency_ms": 18.82,
+      "rewritten": "PROFIBUS 从站周期性掉站处理时要更换备件，CPU 锂电池 6ES7971-0BA00的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-065",
+      "question": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5385
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1429
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-点检记录台账示例-0004",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？”：\n1. 参考《台账与票样/点检记录台账示例.md》二、周点检数据台账示例（节选：接地电阻与绝缘趋势）：## 二、周点检数据台账示例（节选：接地电阻与绝缘趋势）\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】台账与票样/点检记录台账示例.md#二、周点检数据台账示例（节选：接地电阻与绝缘趋势）；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#前言",
+      "latency_ms": 12.53,
+      "rewritten": "按周点检表要求，接地电阻的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-066",
+      "question": "Modbus RTU 通讯超时处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4194
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1429
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0005",
+        "anchor-备件安全库存表.-0005",
+        "anchor-电机烧毁应急演练-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“Modbus RTU 通讯超时处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》三、常用备件消耗统计（示例，用于动态修订安全线）：| 备件 | 上年消耗 | 月均消耗 | 安全线修订建议 |\n|---|---|---|---|\n| 交流接触器 LC\n2. 参考《备件管理/备件安全库存表.md》三、常用备件消耗统计（示例，用于动态修订安全线）：| 备件 | 上年消耗 | 月均消耗 | 安全线修订建议 |\n|---|---|---|---|\n| 交流接触器 LC\n3. 参考《应急演练/电机烧毁应急演练方案.md》六、备件调用流程：## 六、备件调用流程\n\n1. 抢修组判故确认需用备件后，立即开具《紧急领料单》→ 现场指挥签字确认（备件到位时间自判故\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#三、常用备件消耗统计（示例，用于动态修订安全线）；备件管理/备件安全库存表.md#三、常用备件消耗统计（示例，用于动态修订安全线）；应急演练/电机烧毁应急演练方案.md#六、备件调用流程",
+      "latency_ms": 16.37,
+      "rewritten": "Modbus RTU 通讯超时处理时要更换备件，交流接触器 LC1D18M7的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-067",
+      "question": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4615
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-周点检表.md-0000",
+        "anchor-周点检表.md-0005",
+        "anchor-周点检表.md-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n2. 参考《点检标准/周点检表.md》周点检轮换说明：## 周点检轮换说明\n\n1. **接地电阻与绝缘测试**实行轮换覆盖制：将全厂设备分为 5 组，每周抽测 1 组，保证每\n3. 参考《点检标准/周点检表.md》周点检项目（12 项）：| 序号 | 点检项目 | 点检方法 | 标准值 / 判定标准 | 周期 | 实测值 | 判定 |\n|---|---|\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/周点检表.md#前言；点检标准/周点检表.md#周点检轮换说明；点检标准/周点检表.md#周点检项目（12 项）",
+      "latency_ms": 13.26,
+      "rewritten": "按周点检表要求，端子力矩的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-068",
+      "question": "总线传输模拟量偶发跳满量程处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.6923
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.3
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-50个故障案例库-0037",
+        "anchor-50个故障案例库-0047",
+        "anchor-备件安全库存表.-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“总线传输模拟量偶发跳满量程处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？”：\n1. 参考《故障库/50个故障案例库.md》案例 35｜总线传输模拟量偶发跳满量程：### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n-\n2. 参考《故障库/50个故障案例库.md》案例 45｜温度显示异常：### 案例 45｜温度显示异常\n- **现象**：温度显示 -30℃、满量程或乱码跳变。\n- **排查步骤**：①区分\n3. 参考《备件管理/备件安全库存表.md》一、备件安全库存总表（27 项）：| 序号 | 备件名称 | 型号规格 | 品牌 | 单位 | 当前库存 | 安全库存线 | 采购周期(天) | 主要供\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程；故障库/50个故障案例库.md#案例 45｜温度显示异常；备件管理/备件安全库存表.md#一、备件安全库存总表（27 项）",
+      "latency_ms": 12.01,
+      "rewritten": "总线传输模拟量偶发跳满量程处理时要更换备件，PT100 温度传感器的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-069",
+      "question": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.2667
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-日点检表.md-0000",
+        "anchor-周点检表.md-0000",
+        "anchor-点检记录台账示例-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？”：\n1. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n2. 参考《点检标准/周点检表.md》前言：# 电气设备周点检表\n\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\n> **点检频次**：每周\n3. 参考《台账与票样/点检记录台账示例.md》前言：# 点检记录台账（示例）\n\n> **用途**：演示日点检记录填写，以及周点检表管理要求第 1 条所述《周点检数据台账》的\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】点检标准/日点检表.md#前言；点检标准/周点检表.md#前言；台账与票样/点检记录台账示例.md#前言",
+      "latency_ms": 14.25,
+      "rewritten": "按周点检表要求，漏保动作试验的判定标准是什么？测量用什么工具？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-070",
+      "question": "光纤链路告警时通时断处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5
+      },
+      "legacy_scores": {
+        "context_recall": 1.0,
+        "answer_relevance": 0.1111
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-备件安全库存表.-0000",
+        "anchor-电机烧毁应急演练-0009",
+        "anchor-50个故障案例库-0039"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“光纤链路告警时通时断处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？”：\n1. 参考《备件管理/备件安全库存表.md》前言：# 备件安全库存表\n\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\"**低于安全库存线即触发补货*\n2. 参考《应急演练/电机烧毁应急演练方案.md》六、备件调用流程：## 六、备件调用流程\n\n1. 抢修组判故确认需用备件后，立即开具《紧急领料单》→ 现场指挥签字确认（备件到位时间自判故\n3. 参考《故障库/50个故障案例库.md》案例 37｜光纤链路告警时通时断：### 案例 37｜光纤链路告警时通时断\n- **现象**：跨车间光纤链路周期性告警，雨天加重。\n- **排查步骤**：\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】备件管理/备件安全库存表.md#前言；应急演练/电机烧毁应急演练方案.md#六、备件调用流程；故障库/50个故障案例库.md#案例 37｜光纤链路告警时通时断",
+      "latency_ms": 13.62,
+      "rewritten": "光纤链路告警时通时断处理时要更换备件，深沟球轴承 6208-2Z的安全库存线是多少？采购周期几天？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-071",
+      "question": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气安全红线十条-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“主变压器跳闸后能否立即强送电？依据哪条安全红线？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n3. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气安全红线十条.md#前言；故障库/50个故障案例库.md#案例 01｜电机启动即跳闸",
+      "latency_ms": 17.14,
+      "rewritten": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-072",
+      "question": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备应急预案-0007",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电恢复送电时，为什么严禁约时停送电？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《应急演练/电气设备应急预案.md》五、恢复送电与复产步骤（通用收尾）：## 五、恢复送电与复产步骤（通用收尾）\n\n1. 确认《检修作业票》已终结、工作班人员全部撤离；\n2. 拆除接地线（**\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；应急演练/电气设备应急预案.md#五、恢复送电与复产步骤（通用收尾）；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 12.99,
+      "rewritten": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-073",
+      "question": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.65
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0010",
+        "anchor-新员工电气安全培-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气设备管理制度汇编.md》第三条 作业票分类：## 第三条 作业票分类\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\n2. 二类票：低压配电柜停电\n3. 参考《培训材料/新员工电气安全培训大纲.md》第 3 课时：两票三制与停送电/检修作业（45 分钟）：| 页码 | PPT 要点 |\n|---|---|\n| P1 | 案例导入：某厂走错间隔带电挂地线事故——\"每一次违章\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气设备管理制度汇编.md#第三条 作业票分类；培训材料/新员工电气安全培训大纲.md#第 3 课时：两票三制与停送电/检修作业（45 分钟）",
+      "latency_ms": 18.5,
+      "rewritten": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-074",
+      "question": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4118
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0019",
+        "anchor-作业票与操作票票-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“接地线装设和拆除的顺序要求是什么？先接哪一端？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气设备管理制度汇编.md》第五条 停送电安全要点：## 第五条 停送电安全要点\n1. 停电顺序：先断断路器→再断负荷侧刀闸→后断电源侧刀闸；送电顺序相反。严禁带负荷拉合刀\n3. 参考《台账与票样/作业票与操作票票样.md》样式一：检修作业票（二类票，示例填写）：| 栏目 | 内容 |\n|---|---|\n| 票号 | JZ-2025-0418（示例） |\n| 票种分类 | □\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气设备管理制度汇编.md#第五条 停送电安全要点；台账与票样/作业票与操作票票样.md#样式一：检修作业票（二类票，示例填写）",
+      "latency_ms": 38.57,
+      "rewritten": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-075",
+      "question": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5789
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-日点检表.md-0000",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电气火灾未确认断电前能否用水扑救？应用什么灭火器？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n3. 参考《应急演练/电气设备应急预案.md》四、现场处置程序（分情景）：## 四、现场处置程序（分情景）\n\n### 4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；点检标准/日点检表.md#前言；应急演练/电气设备应急预案.md#四、现场处置程序（分情景）",
+      "latency_ms": 12.85,
+      "rewritten": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-076",
+      "question": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气设备管理制度-0010",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“高处电气作业需要办什么票、佩戴哪些防护用品？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n2. 参考《制度文件/电气设备管理制度汇编.md》第三条 作业票分类：## 第三条 作业票分类\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\n2. 二类票：低压配电柜停电\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气设备管理制度汇编.md#第三条 作业票分类；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 11.33,
+      "rewritten": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-077",
+      "question": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4211
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1667
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气安全红线十条-0001",
+        "anchor-作业票与操作票票-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“无检修作业票的情况下能否进行电气抢修？如何补录？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n2. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n3. 参考《台账与票样/作业票与操作票票样.md》前言：# 检修作业票 / 停送电操作票 票样\n\n> **用途**：配套《电气设备管理制度汇编》第二、三章使用，演示票面要素与填\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气安全红线十条.md#前言；台账与票样/作业票与操作票票样.md#前言",
+      "latency_ms": 12.42,
+      "rewritten": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-078",
+      "question": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气安全红线十条-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“主变压器跳闸后能否立即强送电？依据哪条安全红线？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n3. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气安全红线十条.md#前言；故障库/50个故障案例库.md#案例 01｜电机启动即跳闸",
+      "latency_ms": 11.62,
+      "rewritten": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-079",
+      "question": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备应急预案-0007",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电恢复送电时，为什么严禁约时停送电？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《应急演练/电气设备应急预案.md》五、恢复送电与复产步骤（通用收尾）：## 五、恢复送电与复产步骤（通用收尾）\n\n1. 确认《检修作业票》已终结、工作班人员全部撤离；\n2. 拆除接地线（**\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；应急演练/电气设备应急预案.md#五、恢复送电与复产步骤（通用收尾）；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 13.14,
+      "rewritten": "全厂失电恢复送电时，为什么严禁约时停送电？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-080",
+      "question": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.65
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0010",
+        "anchor-新员工电气安全培-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气设备管理制度汇编.md》第三条 作业票分类：## 第三条 作业票分类\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\n2. 二类票：低压配电柜停电\n3. 参考《培训材料/新员工电气安全培训大纲.md》第 3 课时：两票三制与停送电/检修作业（45 分钟）：| 页码 | PPT 要点 |\n|---|---|\n| P1 | 案例导入：某厂走错间隔带电挂地线事故——\"每一次违章\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气设备管理制度汇编.md#第三条 作业票分类；培训材料/新员工电气安全培训大纲.md#第 3 课时：两票三制与停送电/检修作业（45 分钟）",
+      "latency_ms": 11.9,
+      "rewritten": "高压柜检修，停电作业五步和一人一锁一钥匙怎么执行？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-081",
+      "question": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4118
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备管理制度-0019",
+        "anchor-作业票与操作票票-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“接地线装设和拆除的顺序要求是什么？先接哪一端？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气设备管理制度汇编.md》第五条 停送电安全要点：## 第五条 停送电安全要点\n1. 停电顺序：先断断路器→再断负荷侧刀闸→后断电源侧刀闸；送电顺序相反。严禁带负荷拉合刀\n3. 参考《台账与票样/作业票与操作票票样.md》样式一：检修作业票（二类票，示例填写）：| 栏目 | 内容 |\n|---|---|\n| 票号 | JZ-2025-0418（示例） |\n| 票种分类 | □\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气设备管理制度汇编.md#第五条 停送电安全要点；台账与票样/作业票与操作票票样.md#样式一：检修作业票（二类票，示例填写）",
+      "latency_ms": 12.04,
+      "rewritten": "接地线装设和拆除的顺序要求是什么？先接哪一端？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-082",
+      "question": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5789
+      },
+      "legacy_scores": {
+        "context_recall": 0.25,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-日点检表.md-0000",
+        "anchor-电气设备应急预案-0006"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电气火灾未确认断电前能否用水扑救？应用什么灭火器？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《点检标准/日点检表.md》前言：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传\n3. 参考《应急演练/电气设备应急预案.md》四、现场处置程序（分情景）：## 四、现场处置程序（分情景）\n\n### 4.1 电机冒烟/烧毁/跳闸（对应故障库案例 01/02/09，演练脚本见《\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；点检标准/日点检表.md#前言；应急演练/电气设备应急预案.md#四、现场处置程序（分情景）",
+      "latency_ms": 12.61,
+      "rewritten": "电气火灾未确认断电前能否用水扑救？应用什么灭火器？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-083",
+      "question": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气设备管理制度-0010",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“高处电气作业需要办什么票、佩戴哪些防护用品？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n2. 参考《制度文件/电气设备管理制度汇编.md》第三条 作业票分类：## 第三条 作业票分类\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\n2. 二类票：低压配电柜停电\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气设备管理制度汇编.md#第三条 作业票分类；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 16.69,
+      "rewritten": "高处电气作业需要办什么票、佩戴哪些防护用品？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-084",
+      "question": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4211
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.1667
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0000",
+        "anchor-电气安全红线十条-0001",
+        "anchor-作业票与操作票票-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“无检修作业票的情况下能否进行电气抢修？如何补录？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n2. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n3. 参考《台账与票样/作业票与操作票票样.md》前言：# 检修作业票 / 停送电操作票 票样\n\n> **用途**：配套《电气设备管理制度汇编》第二、三章使用，演示票面要素与填\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气安全红线十条.md#前言；台账与票样/作业票与操作票票样.md#前言",
+      "latency_ms": 11.55,
+      "rewritten": "无检修作业票的情况下能否进行电气抢修？如何补录？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-085",
+      "question": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3333
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.0
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气安全红线十条-0000",
+        "anchor-50个故障案例库-0003"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“主变压器跳闸后能否立即强送电？依据哪条安全红线？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《制度文件/电气安全红线十条.md》前言：# 电气安全红线十条（一页纸）\n\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\"电气十条\n3. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；制度文件/电气安全红线十条.md#前言；故障库/50个故障案例库.md#案例 01｜电机启动即跳闸",
+      "latency_ms": 12.88,
+      "rewritten": "主变压器跳闸后能否立即强送电？依据哪条安全红线？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-086",
+      "question": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5789
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备应急预案-0000",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电应急预案中的恢复送电程序是怎样规定的？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《应急演练/电气设备应急预案.md》前言：# 电气设备应急预案\n\n> **编制目的**：规范电气设备突发故障及人身触电、电气火灾、全厂失电等紧急事件的响应程序，明\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；应急演练/电气设备应急预案.md#前言；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 11.83,
+      "rewritten": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-087",
+      "question": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.625
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-电机烧毁应急演练-0008"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电机烧毁应急抢修步骤标准是什么？时间轴如何安排？”：\n1. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n2. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n3. 参考《应急演练/电机烧毁应急演练方案.md》五、抢修步骤标准（作业要点）：## 五、抢修步骤标准（作业要点）\n\n1. **停电隔离**：按操作票断开上一级电源（不能只断本柜），严格执行\"停电→验\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/电机烧毁应急演练方案.md#前言；应急演练/电机烧毁应急演练方案.md#前言；应急演练/电机烧毁应急演练方案.md#五、抢修步骤标准（作业要点）",
+      "latency_ms": 11.78,
+      "rewritten": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-088",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "hit_at_3": 0,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PLC 掉站演练复盘报告提出了哪些改进项？”：\n1. 参考《应急演练/电机烧毁应急演练方案.md》九、复盘报告模板：## 九、复盘报告模板\n\n```text\n============= 电机烧毁应急演练复盘报告 ============\n2. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n3. 参考《应急演练/电机烧毁应急演练方案.md》九、复盘报告模板：## 九、复盘报告模板\n\n```text\n============= 电机烧毁应急演练复盘报告 ============\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/电机烧毁应急演练方案.md#九、复盘报告模板；点检标准/日点检表.md#三、PLC 控制柜；应急演练/电机烧毁应急演练方案.md#九、复盘报告模板",
+      "latency_ms": 12.15,
+      "rewritten": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-089",
+      "question": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7895
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 70,
+      "retrieved": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“案例 09 电机接线盒端子烧黑的排查与处理方案是什么？”：\n1. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n2. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n3. 参考《故障库/50个故障案例库.md》案例 02｜电机缺相运行：### 案例 02｜电机缺相运行\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑；故障库/50个故障案例库.md#案例 01｜电机启动即跳闸；故障库/50个故障案例库.md#案例 02｜电机缺相运行",
+      "latency_ms": 12.02,
+      "rewritten": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-090",
+      "question": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“案例 01 电机启动即跳闸的完整排查步骤是什么？”：\n1. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n2. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n3. 参考《故障库/50个故障案例库.md》案例 07｜星三角启动切换瞬间跳闸：### 案例 07｜星三角启动切换瞬间跳闸\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 01｜电机启动即跳闸；故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑；故障库/50个故障案例库.md#案例 07｜星三角启动切换瞬间跳闸",
+      "latency_ms": 12.12,
+      "rewritten": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-091",
+      "question": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-演练复盘报告样例-0007",
+        "anchor-电机烧毁应急演练-0007",
+        "anchor-演练复盘报告样例-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电桌面推演的时间轴关键节点有哪些？”：\n1. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》四、问题与不足（对照评估表逐条）：| 序号 | 问题描述 | 原因分析 | 整改措施 | 责任人 | 完成期限 |\n|---|---|---|---|-\n2. 参考《应急演练/电机烧毁应急演练方案.md》四、演练脚本（时间轴）：| 时间 | 情景注入 | 处置动作（口令） | 责任人 |\n|---|---|---|---|\n| 14:00 |\n3. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》一、演练概况：| 项目 | 内容 |\n|---|---|\n| 演练形式 | 桌面推演（沙盘图板 + 角色扮演；倒闸正确性按操作票逐项\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/演练复盘报告样例3-全厂失电桌面推演.md#四、问题与不足（对照评估表逐条）；应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#一、演练概况",
+      "latency_ms": 11.32,
+      "rewritten": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-092",
+      "question": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.2941
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-演练复盘报告样例-0011",
+        "anchor-电机烧毁应急演练-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电机烧毁演练中的报警要求与监护人职责是什么？”：\n1. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n2. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）：## 附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）\n3. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/电机烧毁应急演练方案.md#前言；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）；应急演练/电机烧毁应急演练方案.md#前言",
+      "latency_ms": 11.6,
+      "rewritten": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-093",
+      "question": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5789
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备应急预案-0000",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电应急预案中的恢复送电程序是怎样规定的？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《应急演练/电气设备应急预案.md》前言：# 电气设备应急预案\n\n> **编制目的**：规范电气设备突发故障及人身触电、电气火灾、全厂失电等紧急事件的响应程序，明\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；应急演练/电气设备应急预案.md#前言；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 12.69,
+      "rewritten": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-094",
+      "question": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.625
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.3333
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-电机烧毁应急演练-0008"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电机烧毁应急抢修步骤标准是什么？时间轴如何安排？”：\n1. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n2. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n3. 参考《应急演练/电机烧毁应急演练方案.md》五、抢修步骤标准（作业要点）：## 五、抢修步骤标准（作业要点）\n\n1. **停电隔离**：按操作票断开上一级电源（不能只断本柜），严格执行\"停电→验\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/电机烧毁应急演练方案.md#前言；应急演练/电机烧毁应急演练方案.md#前言；应急演练/电机烧毁应急演练方案.md#五、抢修步骤标准（作业要点）",
+      "latency_ms": 11.62,
+      "rewritten": "电机烧毁应急抢修步骤标准是什么？时间轴如何安排？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-095",
+      "question": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "hit_at_3": 0,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.3571
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0013",
+        "anchor-日点检表.md-0007",
+        "anchor-电机烧毁应急演练-0013"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“PLC 掉站演练复盘报告提出了哪些改进项？”：\n1. 参考《应急演练/电机烧毁应急演练方案.md》九、复盘报告模板：## 九、复盘报告模板\n\n```text\n============= 电机烧毁应急演练复盘报告 ============\n2. 参考《点检标准/日点检表.md》三、PLC 控制柜：## 三、PLC 控制柜\n3. 参考《应急演练/电机烧毁应急演练方案.md》九、复盘报告模板：## 九、复盘报告模板\n\n```text\n============= 电机烧毁应急演练复盘报告 ============\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/电机烧毁应急演练方案.md#九、复盘报告模板；点检标准/日点检表.md#三、PLC 控制柜；应急演练/电机烧毁应急演练方案.md#九、复盘报告模板",
+      "latency_ms": 11.44,
+      "rewritten": "PLC 掉站演练复盘报告提出了哪些改进项？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-096",
+      "question": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 0.1449,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.7895
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 69,
+      "retrieved": [
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0004"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“案例 09 电机接线盒端子烧黑的排查与处理方案是什么？”：\n1. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n2. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n3. 参考《故障库/50个故障案例库.md》案例 02｜电机缺相运行：### 案例 02｜电机缺相运行\n- **现象**：电机\"嗡嗡\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑；故障库/50个故障案例库.md#案例 01｜电机启动即跳闸；故障库/50个故障案例库.md#案例 02｜电机缺相运行",
+      "latency_ms": 12.79,
+      "rewritten": "案例 09 电机接线盒端子烧黑的排查与处理方案是什么？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-097",
+      "question": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.75
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 70,
+      "retrieved": [
+        "anchor-50个故障案例库-0003",
+        "anchor-50个故障案例库-0011",
+        "anchor-50个故障案例库-0009"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“案例 01 电机启动即跳闸的完整排查步骤是什么？”：\n1. 参考《故障库/50个故障案例库.md》案例 01｜电机启动即跳闸：### 案例 01｜电机启动即跳闸\n- **现象**：按下启动按钮，主回路断路器立即跳闸，电机未转动或刚转动即停。\n-\n2. 参考《故障库/50个故障案例库.md》案例 09｜电机接线盒端子烧黑：### 案例 09｜电机接线盒端子烧黑\n- **现象**：日检闻到焦糊味，接线盒内一相端子绝缘碳化发黑，红外测温该点明显\n3. 参考《故障库/50个故障案例库.md》案例 07｜星三角启动切换瞬间跳闸：### 案例 07｜星三角启动切换瞬间跳闸\n- **现象**：星形降压启动正常，切换至三角运行瞬间断路器跳闸。\n- **\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】故障库/50个故障案例库.md#案例 01｜电机启动即跳闸；故障库/50个故障案例库.md#案例 09｜电机接线盒端子烧黑；故障库/50个故障案例库.md#案例 07｜星三角启动切换瞬间跳闸",
+      "latency_ms": 12.48,
+      "rewritten": "案例 01 电机启动即跳闸的完整排查步骤是什么？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-098",
+      "question": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.4
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-演练复盘报告样例-0007",
+        "anchor-电机烧毁应急演练-0007",
+        "anchor-演练复盘报告样例-0002"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电桌面推演的时间轴关键节点有哪些？”：\n1. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》四、问题与不足（对照评估表逐条）：| 序号 | 问题描述 | 原因分析 | 整改措施 | 责任人 | 完成期限 |\n|---|---|---|---|-\n2. 参考《应急演练/电机烧毁应急演练方案.md》四、演练脚本（时间轴）：| 时间 | 情景注入 | 处置动作（口令） | 责任人 |\n|---|---|---|---|\n| 14:00 |\n3. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》一、演练概况：| 项目 | 内容 |\n|---|---|\n| 演练形式 | 桌面推演（沙盘图板 + 角色扮演；倒闸正确性按操作票逐项\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/演练复盘报告样例3-全厂失电桌面推演.md#四、问题与不足（对照评估表逐条）；应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#一、演练概况",
+      "latency_ms": 17.11,
+      "rewritten": "全厂失电桌面推演的时间轴关键节点有哪些？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-099",
+      "question": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.2941
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电机烧毁应急演练-0000",
+        "anchor-演练复盘报告样例-0011",
+        "anchor-电机烧毁应急演练-0000"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“电机烧毁演练中的报警要求与监护人职责是什么？”：\n1. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n2. 参考《应急演练/演练复盘报告样例3-全厂失电桌面推演.md》附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）：## 附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）\n3. 参考《应急演练/电机烧毁应急演练方案.md》前言：# 电机烧毁应急演练方案\n\n> **演练名称**：车间主输送线驱动电机烧毁应急演练（实战型桌面+现场综合演练）\n> **\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】应急演练/电机烧毁应急演练方案.md#前言；应急演练/演练复盘报告样例3-全厂失电桌面推演.md#附：评估得分表（沿用《电机烧毁应急演练方案》第八节框架，\"抢修质量\"项替换为\"倒闸切换正确性\"）；应急演练/电机烧毁应急演练方案.md#前言",
+      "latency_ms": 12.62,
+      "rewritten": "电机烧毁演练中的报警要求与监护人职责是什么？",
+      "injection_flag": false
+    },
+    {
+      "test_id": "GOLDEN-TEST-100",
+      "question": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "hit_at_3": 1,
+      "scores": {
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5789
+      },
+      "legacy_scores": {
+        "context_recall": 0.0,
+        "answer_relevance": 0.2
+      },
+      "standard_evidence_size": 0,
+      "retrieved": [
+        "anchor-电气安全红线十条-0001",
+        "anchor-电气设备应急预案-0000",
+        "anchor-电气安全红线十条-0001"
+      ],
+      "answer": "根据知识库召回 3 个相关片段，针对“全厂失电应急预案中的恢复送电程序是怎样规定的？”：\n1. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n2. 参考《应急演练/电气设备应急预案.md》前言：# 电气设备应急预案\n\n> **编制目的**：规范电气设备突发故障及人身触电、电气火灾、全厂失电等紧急事件的响应程序，明\n3. 参考《制度文件/电气安全红线十条.md》前言：| 序号 | 红线 | 条款依据（库内文件） |\n|---|---|---|\n| 1 | 检修必须办票：无检修作业票、\n建议按上述文档排查步骤逐项检查，作业前确认已完成停电、验电、挂牌上锁。\n【来源】制度文件/电气安全红线十条.md#前言；应急演练/电气设备应急预案.md#前言；制度文件/电气安全红线十条.md#前言",
+      "latency_ms": 13.04,
+      "rewritten": "全厂失电应急预案中的恢复送电程序是怎样规定的？",
+      "injection_flag": false
+    }
+  ],
+  "latency": {
+    "p50_ms": 10.478,
+    "p95_ms": 16.043,
+    "count": 100
+  },
+  "proxy": "DETERMINISTIC_TEXT_METRIC_PROXY_FOR_RAGAS_TRULENS"
+}

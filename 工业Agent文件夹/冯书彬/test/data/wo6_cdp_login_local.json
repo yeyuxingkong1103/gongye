@@ -1,0 +1,39 @@
+{
+  "url": "http://127.0.0.1:8899/",
+  "tag": "local",
+  "account": "e2e_336ef7af",
+  "checks": {
+    "login_page_rendered": true,
+    "no_plain_demo_password": true,
+    "no_demo_fill_buttons": true,
+    "register_tab_clicked": true,
+    "register_submit_clicked": true,
+    "shell_rendered": true,
+    "engine_chip": true,
+    "monitor_rendered": true,
+    "monitor_data_loaded": true,
+    "legacy_login_rejected": true
+  },
+  "shots": [
+    {
+      "file": "56-local-登录页已移除公开演示账号.png",
+      "bytes": 288678
+    },
+    {
+      "file": "57-local-自助注册并登录成功.png",
+      "bytes": 59437
+    },
+    {
+      "file": "58-local-监控看板API正常.png",
+      "bytes": 72840
+    },
+    {
+      "file": "59-local-旧公开演示口令登录被拒.png",
+      "bytes": 299364
+    }
+  ],
+  "errors": [],
+  "engine": "LOCAL_RULE_PROXY_NO_LLM",
+  "role": "inspector",
+  "passed": true
+}

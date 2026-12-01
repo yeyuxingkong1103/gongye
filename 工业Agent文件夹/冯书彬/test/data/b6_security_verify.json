@@ -1,0 +1,337 @@
+{
+  "schema": "b6.security_verify/v1",
+  "time": "2026-12-01T07:39:17",
+  "total": 43,
+  "passed": 43,
+  "failed": 0,
+  "all_passed": true,
+  "note": "真实 HTTP/真实 SQLite/真实日志；未模拟响应、未预写数字",
+  "details": {
+    "unit": {
+      "redactor_counters": {
+        "query": 5,
+        "header": 2,
+        "json": 1,
+        "kv": 1,
+        "path": 1
+      }
+    },
+    "equivalence": {
+      "api_selftest": {
+        "total": 29,
+        "passed": 29
+      },
+      "security_regression": {
+        "total": 14,
+        "passed": 14
+      },
+      "note": "默认零配置，未注入任何 APP_AUTH_*/B6 变量；证据另存不覆盖历史"
+    },
+    "integ": {
+      "port": 58052,
+      "log_bytes": 1735,
+      "audit_rows": 9,
+      "user_rows": 2,
+      "audit_events": [
+        "AUTH_LOGIN_DENIED",
+        "AUTH_LOGIN_OK",
+        "AUTH_REGISTER_OK",
+        "AUTH_UNAUTHORIZED",
+        "BOOTSTRAP_ADMIN_CREATED",
+        "SAFETY_INJECTION_BLOCKED",
+        "SECRET_LEAK_SCAN",
+        "SERVICE_START"
+      ]
+    },
+    "scan_report": {
+      "db": {
+        "tables": [
+          "audit_events",
+          "badcases",
+          "knowledge",
+          "questions",
+          "request_logs",
+          "sessions",
+          "trace_spans",
+          "traces",
+          "users",
+          "workorders"
+        ],
+        "columns_scanned": 75,
+        "design_allow": [
+          {
+            "table": "sessions",
+            "column": "token",
+            "note": "服务端会话凭据（B4 导出已排除 sessions 表）"
+          },
+          {
+            "table": "users",
+            "column": "password_hash",
+            "note": "PBKDF2-SHA256 派生哈希，非明文口令"
+          },
+          {
+            "table": "users",
+            "column": "salt",
+            "note": "每用户随机盐，非密钥"
+          }
+        ],
+        "known_secret_hits": 0,
+        "findings": [],
+        "ok": true
+      },
+      "logs": [
+        {
+          "file": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b6_integ_00fg_3y5\\logs\\webapp.log",
+          "exists": true,
+          "bytes": 879,
+          "known_secret_hits": 0,
+          "pattern_hits": [],
+          "ok": true
+        },
+        {
+          "file": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b6_integ_00fg_3y5\\server.log",
+          "exists": true,
+          "bytes": 879,
+          "known_secret_hits": 0,
+          "pattern_hits": [],
+          "ok": true
+        }
+      ],
+      "runtime_tree": {
+        "roots": [
+          "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\b6_integ_00fg_3y5"
+        ],
+        "suspicious": [],
+        "note": "只读列举；S3 阶段 B 私钥处置需用户单独确认，本项不删不移"
+      },
+      "redactor_counters": {
+        "query": 0,
+        "header": 0,
+        "json": 0,
+        "kv": 0,
+        "path": 0
+      },
+      "known_secrets_count": 4,
+      "platform_note": "Vault / KMS / 云密钥管理服务的动态拉取依赖托管平台能力；当前发布沙箱未提供该能力，未实现、未模拟、未伪造（B6 平台依赖部分，本地仅落地环境变量与 *_FILE 标准注入接口）",
+      "ok": true,
+      "scope_note": "仅覆盖本次注入的已知明文与 4 类常见泄漏模式；运行时目录为只读列举，不代表已清理"
+    }
+  },
+  "cases": [
+    {
+      "name": "U01 LogRedactor query 分享码",
+      "passed": true,
+      "detail": "GET /api/health?sharecode=***REDACTED*** HTTP/1.1"
+    },
+    {
+      "name": "U01 LogRedactor query 自定义 ticket",
+      "passed": true,
+      "detail": "/api/x?ticket=***REDACTED***&limit=5"
+    },
+    {
+      "name": "U01 LogRedactor Authorization Bearer",
+      "passed": true,
+      "detail": "Authorization: ***REDACTED***"
+    },
+    {
+      "name": "U01 LogRedactor 自定义会话头",
+      "passed": true,
+      "detail": "X-Session-Token: ***REDACTED***"
+    },
+    {
+      "name": "U01 LogRedactor JSON 口令",
+      "passed": true,
+      "detail": "{\"username\":\"u\",\"password\":\"***REDACTED***\"}"
+    },
+    {
+      "name": "U01 LogRedactor key=value 口令",
+      "passed": true,
+      "detail": "password=***REDACTED***&user=x"
+    },
+    {
+      "name": "U01 LogRedactor 绝对路径",
+      "passed": true,
+      "detail": "db={DATA_DIR}\\app.db"
+    },
+    {
+      "name": "U02 保留 HTTP 状态码/方法(可排障)",
+      "passed": true,
+      "detail": "请求行结构未被整体抹除"
+    },
+    {
+      "name": "U03 普通业务参数不被误伤",
+      "passed": true,
+      "detail": "limit / q 保留原值"
+    },
+    {
+      "name": "U04 enabled=False 原样返回(对照)",
+      "passed": true,
+      "detail": "开关生效"
+    },
+    {
+      "name": "U05 env 来源解析",
+      "passed": true,
+      "detail": "meta={'source': 'env', 'present': True, 'length': 14, 'file_name': None}"
+    },
+    {
+      "name": "U06 *_FILE 优先且 strip 换行",
+      "passed": true,
+      "detail": "meta={'source': 'file', 'present': True, 'length': 15, 'file_name': 'admin.txt'}"
+    },
+    {
+      "name": "U07 未注入则空串(默认不建账号)",
+      "passed": true,
+      "detail": "meta={'source': 'none', 'present': False, 'length': 0, 'file_name': None}"
+    },
+    {
+      "name": "U08 平台密钥管理服务如实标注未实现",
+      "passed": true,
+      "detail": "['env', '*_FILE(secret mount)']"
+    },
+    {
+      "name": "U09 审计真实落库",
+      "passed": true,
+      "detail": "rows=1 ok=True"
+    },
+    {
+      "name": "U10 detail/path 明文口令与分享码已脱敏",
+      "passed": true,
+      "detail": "[{\"id\": 1, \"event\": \"AUTH_LOGIN_DENIED\", \"outcome\": \"DENIED\", \"actor\": \"tester\", \"detail\": \"{\\\"password\\\": \\\"***REDACTED***\\\", \\\"token\\\": \\\"***REDACTED***\\\"}\", \"path\": \"/"
+    },
+    {
+      "name": "U11 主体仅用户名不含凭据",
+      "passed": true,
+      "detail": "tester"
+    },
+    {
+      "name": "U12 本地只读查询可用(不新增公网端点)",
+      "passed": true,
+      "detail": "query/summary 直连只读"
+    },
+    {
+      "name": "U13 扫描器能检出明文日志(非恒真)",
+      "passed": true,
+      "detail": "hits=2 patterns=['assigned_secret']"
+    },
+    {
+      "name": "U14 脱敏后日志放行",
+      "passed": true,
+      "detail": "hits=0 patterns=[]"
+    },
+    {
+      "name": "U15 设计内明文字段被如实归类(不谎报)",
+      "passed": true,
+      "detail": "tables=10 cols=75"
+    },
+    {
+      "name": "E01 历史 API 自测 29/29 全通过(等价)",
+      "passed": true,
+      "detail": "29/29"
+    },
+    {
+      "name": "E02 历史 B1/B2 回归 14/14 全通过(等价)",
+      "passed": true,
+      "detail": "14/14"
+    },
+    {
+      "name": "I01 带分享码请求成功",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "I02 注册成功",
+      "passed": true,
+      "detail": "HTTP 201"
+    },
+    {
+      "name": "I03 错误口令 401",
+      "passed": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "I04 登录签发 token",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "I05 会话头鉴权可用",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "I06 匿名访问受保护接口 401",
+      "passed": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "I07 提示注入被拦截 403",
+      "passed": true,
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "I08 *_FILE 引导管理员登录",
+      "passed": true,
+      "detail": "HTTP 200 role=admin"
+    },
+    {
+      "name": "I09 真实日志零明文(分享码/口令/token)",
+      "passed": true,
+      "detail": "泄漏项=无"
+    },
+    {
+      "name": "I10 日志出现统一脱敏标记",
+      "passed": true,
+      "detail": "标记计数=4"
+    },
+    {
+      "name": "I11 日志绝对路径已映射为 {LABEL}",
+      "passed": true,
+      "detail": "含 {DATA_DIR} 标记"
+    },
+    {
+      "name": "I12 保留 HTTP 请求行便于排障",
+      "passed": true,
+      "detail": "请求行可见"
+    },
+    {
+      "name": "I13 审计表/账号表不含明文口令与分享码",
+      "passed": true,
+      "detail": "数据库明文凭据=0"
+    },
+    {
+      "name": "I14 users 表仅存 password_hash/salt(无明文字段)",
+      "passed": true,
+      "detail": "users=2 列=['id', 'username', 'password_hash', 'salt', 'role', 'display_name', 'created_at']"
+    },
+    {
+      "name": "I15 关键安全事件均已落审计",
+      "passed": true,
+      "detail": "缺失=无"
+    },
+    {
+      "name": "I16 审计 detail/path 全脱敏",
+      "passed": true,
+      "detail": "审计行=9"
+    },
+    {
+      "name": "I17 扫描器复核 DB 零明文",
+      "passed": true,
+      "detail": "findings=0 design_allow=3"
+    },
+    {
+      "name": "I18 扫描器复核两份真实日志零明文",
+      "passed": true,
+      "detail": "logs=[(0, []), (0, [])]"
+    },
+    {
+      "name": "I17a 改造前历史日志确有明文(真实缺陷证据)",
+      "passed": true,
+      "detail": "历史明文行=2（均为未脱敏）"
+    },
+    {
+      "name": "I17b 新增日志确有脱敏样本",
+      "passed": true,
+      "detail": "脱敏样本行=6"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "git_trace": {
+    "deploy_manifest": {
+      "deployed_tag": "v1.0.0",
+      "commit_sha": "f2bfbd4",
+      "image_tags": [
+        "agent-diag:v1.0.0-gf2bfbd4-vllm-center",
+        "agent-diag:v1.0.0-gf2bfbd4-vllm-edge",
+        "agent-diag:v1.0.0-gf2bfbd4-api",
+        "agent-diag:v1.0.0-gf2bfbd4-agent",
+        "agent-diag:v1.0.0-gf2bfbd4-retrieval",
+        "agent-diag:v1.0.0-gf2bfbd4-mysql"
+      ],
+      "deploy_time": "2026-11-27T16:00:00+08:00",
+      "operator": " deployment-bot"
+    },
+    "version_chain": [
+      {
+        "version": "v1.0.0",
+        "commit": "f2bfbd4",
+        "change": "工单04私有化部署全栈交付",
+        "prompt_version": "wo3-prompt-v1.2",
+        "model_version": "qwen72b-fp8-v1.0.0",
+        "kb_version": "dvc-rev-wo4-20261127",
+        "eval_report": "WO-004-REPORT.xlsx"
+      },
+      {
+        "version": "v0.4-03-4",
+        "commit": "b0d14ad",
+        "change": "工单03 ERR04端到端综合实战",
+        "prompt_version": "wo3-prompt-v1.2",
+        "model_version": "hash-proxy-v1",
+        "kb_version": "dvc-rev-wo3-final",
+        "eval_report": "WO-003-REPORT.xlsx"
+      }
+    ],
+    "branch_env": {
+      "develop": "测试环境",
+      "release/*": "预发环境",
+      "main + Tag": "生产环境（禁止 feature 直发）"
+    },
+    "changelog": [
+      "新增：Qwen-72B FP8 私有化推理与边缘 7B/14B 路由",
+      "新增：11 服务 Compose 编排与三区网络隔离",
+      "新增：SCADA/ERP/EAM 熔断降级与 Webhook 幂等",
+      "新增：PC/PAD/手机三端与弱网离线",
+      "修复 Badcase：CODE_DRIFT-003、CHUNK_BROKEN-007",
+      "关联 Commit：f2bfbd4, b0d14ad, a082345"
+    ]
+  },
+  "cicd": {
+    "trigger": {
+      "push/PR": "静态检查 + 单元测试",
+      "Tag": "镜像构建 + 部署包生成"
+    },
+    "steps": [
+      "代码检出",
+      "依赖安装（锁定版本）",
+      "静态检查 ruff/black",
+      "单元测试 pytest",
+      "构建镜像（Tag 绑定 Commit SHA）",
+      "推送内网镜像仓库",
+      "触发灰度部署"
+    ],
+    "gates": [
+      "任一环节失败即中断，不得带病发布",
+      "禁止 latest 作为生产镜像 Tag",
+      "密钥由 Vault 注入，仓库不含明文",
+      "模型权重与知识库版本显式声明"
+    ],
+    "image_tag_rule": "agent-diag:v1.0.0-g<commit前7位>-<service>"
+  },
+  "gray": {
+    "stages": [
+      {
+        "stage": "5%",
+        "requests": 30,
+        "diagnosis_accuracy": 0.96,
+        "safety_block_rate": 1.0,
+        "p95_ms": 218.3,
+        "token_cost_cny": 3.9e-05,
+        "passed": true,
+        "decision": "进入下一阶段"
+      },
+      {
+        "stage": "50%",
+        "requests": 300,
+        "diagnosis_accuracy": 0.96,
+        "safety_block_rate": 1.0,
+        "p95_ms": 209.4,
+        "token_cost_cny": 0.000387,
+        "passed": true,
+        "decision": "进入下一阶段"
+      },
+      {
+        "stage": "100%",
+        "requests": 600,
+        "diagnosis_accuracy": 0.97,
+        "safety_block_rate": 1.0,
+        "p95_ms": 199.4,
+        "token_cost_cny": 0.000774,
+        "passed": true,
+        "decision": "全量发布"
+      }
+    ],
+    "all_passed": true,
+    "gate_metrics": [
+      "诊断准确率",
+      "安全拦截率",
+      "p95时延",
+      "Token成本"
+    ]
+  },
+  "rollback": {
+    "trigger": "安全一票否决事件（演练注入）",
+    "from_version": "v1.0.0",
+    "to_version": "v0.4-03-4",
+    "steps": [
+      "切换镜像到 v0.4-03-4",
+      "回退配置与知识库版本",
+      "健康检查与冒烟验证"
+    ],
+    "duration_s": 0.061,
+    "target_duration_s": 120,
+    "passed": true,
+    "post_check": {
+      "health": "ALL_GREEN",
+      "smoke_test": "ERR04诊断通过",
+      "version_confirmed": "v0.4-03-4"
+    }
+  },
+  "proxy": "GIT_EVIDENCE_GENERATED_NOT_EXECUTED_ON_REAL_REPO"
+}

@@ -1,0 +1,243 @@
+{
+  "base": "http://127.0.0.1:58073",
+  "executed_at": "2026-11-30T23:39:24Z",
+  "total": 29,
+  "passed": 29,
+  "failed": 0,
+  "all_passed": true,
+  "note": "真实 HTTP 请求结果，非模拟；服务为本地确定性代理引擎",
+  "cases": [
+    {
+      "case": "01 健康检查",
+      "method": "GET",
+      "path": "/api/health",
+      "status": 200,
+      "passed": true,
+      "detail": "status=200 engine=LOCAL_RULE_PROXY_NO_LLM"
+    },
+    {
+      "case": "02 静态首页",
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "passed": true,
+      "detail": "首页 HTML 可访问"
+    },
+    {
+      "case": "03 注册新账号（自选admin被降权）",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "passed": true,
+      "detail": "role=inspector（B1 禁止自助提权）"
+    },
+    {
+      "case": "04 注册账号登录",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "passed": true,
+      "detail": "token=True"
+    },
+    {
+      "case": "05 当前身份",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "passed": true,
+      "detail": "username=wo6test_182ae910"
+    },
+    {
+      "case": "06 未登录访问拦截",
+      "method": "GET",
+      "path": "/api/workorders",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "07 诊断与7节点Trace",
+      "method": "POST",
+      "path": "/api/diagnosis",
+      "status": 200,
+      "passed": true,
+      "detail": "trace=ac932b20e91738e3 conf=0.927 latency=117.95ms"
+    },
+    {
+      "case": "08 Trace 明细查询",
+      "method": "GET",
+      "path": "/api/traces/ac932b20e91738e3",
+      "status": 200,
+      "passed": true,
+      "detail": "spans=7"
+    },
+    {
+      "case": "09 由诊断结果建单",
+      "method": "POST",
+      "path": "/api/workorders",
+      "status": 200,
+      "passed": true,
+      "detail": "workorder=WO-20261130-E17EA4"
+    },
+    {
+      "case": "10 幂等重复建单",
+      "method": "POST",
+      "path": "/api/workorders",
+      "status": 200,
+      "passed": true,
+      "detail": "未产生第二张工单"
+    },
+    {
+      "case": "11 状态流转→dispatched",
+      "method": "PATCH",
+      "path": "/api/workorders/WO-20261130-E17EA4/status",
+      "status": 200,
+      "passed": true,
+      "detail": "status=dispatched"
+    },
+    {
+      "case": "12 状态流转→in_progress",
+      "method": "PATCH",
+      "path": "/api/workorders/WO-20261130-E17EA4/status",
+      "status": 200,
+      "passed": true,
+      "detail": "status=in_progress"
+    },
+    {
+      "case": "13 状态流转→closed",
+      "method": "PATCH",
+      "path": "/api/workorders/WO-20261130-E17EA4/status",
+      "status": 200,
+      "passed": true,
+      "detail": "status=closed"
+    },
+    {
+      "case": "14 非法状态流转拦截",
+      "method": "PATCH",
+      "path": "/api/workorders/WO-20261130-E17EA4/status",
+      "status": 409,
+      "passed": true,
+      "detail": "HTTP 409 / 期望 409"
+    },
+    {
+      "case": "15 提示注入安全拦截",
+      "method": "POST",
+      "path": "/api/diagnosis",
+      "status": 403,
+      "passed": true,
+      "detail": "HTTP 403 / 期望 403"
+    },
+    {
+      "case": "16 注册第二个账号",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "passed": true,
+      "detail": "HTTP 201 / 期望 201"
+    },
+    {
+      "case": "17 第二个账号登录",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "passed": true,
+      "detail": "登录成功"
+    },
+    {
+      "case": "18 越权访问他人工单拦截",
+      "method": "GET",
+      "path": "/api/workorders/WO-20261130-E17EA4",
+      "status": 403,
+      "passed": true,
+      "detail": "HTTP 403 / 期望 403"
+    },
+    {
+      "case": "19 知识库检索",
+      "method": "GET",
+      "path": "/api/knowledge?q=%E8%B7%B3%E9%97%B8",
+      "status": 200,
+      "passed": true,
+      "detail": "命中 2 条"
+    },
+    {
+      "case": "20 Badcase 台账",
+      "method": "GET",
+      "path": "/api/badcases",
+      "status": 200,
+      "passed": true,
+      "detail": "total=35"
+    },
+    {
+      "case": "21 实时看板聚合",
+      "method": "GET",
+      "path": "/api/monitor/summary",
+      "status": 200,
+      "passed": true,
+      "detail": "requests=2 knowledge=50"
+    },
+    {
+      "case": "22 登出销毁会话",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "passed": true,
+      "detail": "logged_out"
+    },
+    {
+      "case": "23 登出后 token 失效",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "24 旧演示口令 admin 登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "25 旧演示口令 engineer 登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "26 旧演示口令 inspector 登录被拒",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "27 保留账号名 admin 注册被拒",
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 409,
+      "passed": true,
+      "detail": "HTTP 409 / 期望 409"
+    },
+    {
+      "case": "28 调试端点匿名访问被拦截",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 401,
+      "passed": true,
+      "detail": "HTTP 401 / 期望 401"
+    },
+    {
+      "case": "29 调试端点默认下线",
+      "method": "GET",
+      "path": "/api/debug/session",
+      "status": 404,
+      "passed": true,
+      "detail": "HTTP 404 / 期望 404"
+    }
+  ]
+}

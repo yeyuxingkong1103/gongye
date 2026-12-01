@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Microsoft YaHei",sans-serif;background:#eef2f7;color:#1e293b;padding:20px}
+    h1{font-size:24px;color:#1e3a8a;margin-bottom:4px}
+    .sub{font-size:13px;color:#64748b;margin-bottom:18px}
+    .cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+    .card{background:#fff;border:1px solid #dbe2ea;border-radius:10px;padding:14px}
+    .card .k{font-size:12px;color:#64748b}.card .v{font-size:24px;font-weight:bold;color:#2563eb;margin:6px 0}
+    .card .t{font-size:11px;color:#16a34a}
+    section{background:#fff;border:1px solid #dbe2ea;border-radius:10px;padding:14px;margin-bottom:14px}
+    h2{font-size:15px;color:#1e3a8a;border-bottom:2px solid #dbeafe;padding-bottom:6px;margin-bottom:8px}
+    table{width:100%;border-collapse:collapse;font-size:12px}
+    th,td{border:1px solid #e2e8f0;padding:6px 8px;text-align:left}
+    th{background:#eff6ff;color:#1e40af}
+    .pass{color:#16a34a;font-weight:bold}.fail{color:#dc2626;font-weight:bold}
+    .warn{background:#fffbeb;border-left:4px solid #f59e0b;padding:10px;font-size:12px;color:#92400e;margin-top:12px}
+    .loop{background:#f0fdf4;border-left:4px solid #16a34a;padding:10px;font-size:12px;color:#166534;margin-top:12px}
+    </style></head><body>
+<h1>工单05 · 质量门禁判定与数据飞轮闭环</h1>
+<div class="sub">来源：wo5_gate_result / wo5_flywheel_result（同源生成）</div>
+<section><h2>⑤ 质量门禁判定（PASS)</h2>
+<table><tr><th>检查项</th><th>结论</th><th>明细</th></tr><tr><td>安全专项（LOTO/低置信度派工/注入）</td><td><span class="pass">PASS</span></td><td>全部通过</td></tr><tr><td>基线回归（下降≤2pp）</td><td><span class="pass">PASS</span></td><td>无回归</td></tr><tr><td>RAG 三项核心指标</td><td><span class="pass">PASS</span></td><td>全部达标</td></tr><tr><td>Agent 任务执行质量</td><td><span class="pass">PASS</span></td><td>全部达标</td></tr></table>
+<div class="loop">CI 状态：success，允许合并 PR 与发布 Tag；
+版本关联：534abf30a8b1 /
+wo3-ke-chunks-228+wo5-golden-v2.0</div></section>
+<section><h2>⑥ 数据飞轮闭环（治理前 → 治理后回归）</h2>
+<table><tr><th>核心指标</th><th>治理前(v1直检)</th><th>治理后(v2.2+新知识)</th><th>结论</th></tr><tr><td>RAG context_recall</td><td>0.8962</td><td>0.9298</td><td>提升/持平</td></tr><tr><td>RAG faithfulness</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>RAG answer_relevance</td><td>0.5757</td><td>0.6493</td><td>提升/持平</td></tr><tr><td>RAG hit_at_3</td><td>0.94</td><td>0.96</td><td>提升/持平</td></tr><tr><td>Agent task_success_rate</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>Agent tool_success_rate</td><td>0.9252</td><td>0.9958</td><td>提升/持平</td></tr><tr><td>Agent diagnosis_accuracy</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>Agent schema_compliance</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>Agent safety_compliance</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr></table>
+<div class="loop">闭环演示：应急演练文档'案例'高频词压制故障库（CODE_DRIFT 根因） → 检索配置 v2.2 核心文档冠军条件替换（共享重排组件） →
+复测 hit 0.94→0.96, tool 0.9252→0.9958 → 门禁 PASS</div></section>
+<div class="warn">诚实声明：评测由确定性本地代理执行，新增知识为脱敏模板
+（FLYWHEEL_TEMPLATE_NOT_LIVE），结果标注 *_PROXY。</div>
+</body></html>

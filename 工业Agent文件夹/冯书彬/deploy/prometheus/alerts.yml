@@ -1,0 +1,39 @@
+# 工单04 告警规则：对应规格书 6 项核心监控指标。
+groups:
+  - name: wo4-production
+    rules:
+      - alert: HighP95Latency
+        expr: histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m])) > 1.5
+        for: 3m
+        labels: {severity: warning}
+        annotations: {summary: "p95 时延超过 1500ms"}
+
+      - alert: HighErrorRate
+        expr: rate(http_requests_total{status=~"5.."}[5m]) / rate(http_requests_total[5m]) > 0.02
+        for: 2m
+        labels: {severity: critical}
+        annotations: {summary: "5xx 错误率超过 2%"}
+
+      - alert: LowCacheHitRate
+        expr: wo4_cache_hit_rate < 0.30
+        for: 10m
+        labels: {severity: warning}
+        annotations: {summary: "缓存命中率低于 30%"}
+
+      - alert: SafetyBlockSpike
+        expr: increase(wo4_safety_blocks_total[5m]) > 20
+        for: 1m
+        labels: {severity: critical}
+        annotations: {summary: "安全拦截次数异常上升"}
+
+      - alert: LowConfidenceHighRatio
+        expr: wo4_low_confidence_ratio > 0.15
+        for: 10m
+        labels: {severity: warning}
+        annotations: {summary: "低置信度转人工比例超过 15%"}
+
+      - alert: ModelServiceDown
+        expr: up{job=~"vllm-center|vllm-edge|api|agent"} == 0
+        for: 1m
+        labels: {severity: critical}
+        annotations: {summary: "核心模型/业务服务不可用"}

@@ -1,0 +1,195 @@
+# 工单04 全栈私有化编排：镜像 Tag 绑定 Commit SHA，禁止使用 latest。
+# 三区网络：frontend(Agent服务区) / service(AI推理区) / data(数据区)。
+# 密钥通过 .env 注入，镜像与仓库中不含明文凭证。
+name: industrial-agent-wo4
+
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: wo4-nginx
+    ports:
+      - "443:443"
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+      - ./nginx/html:/usr/share/nginx/html:ro
+    networks: [frontend]
+    depends_on: [api]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost/healthz"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+
+  api:
+    build: ./docker/api
+    image: ${IMAGE_PREFIX:-agent-diag}:${BUILD_TAG:-v1.0.0-gf2bfbd4}-api
+    container_name: wo4-api
+    env_file: .env
+    expose: ["8000"]
+    networks: [frontend, service, data]
+    depends_on: [mysql, redis, agent]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/healthz')"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+
+  agent:
+    build: ./docker/agent
+    image: ${IMAGE_PREFIX:-agent-diag}:${BUILD_TAG:-v1.0.0-gf2bfbd4}-agent
+    container_name: wo4-agent
+    env_file: .env
+    expose: ["8100"]
+    networks: [frontend, service]
+    depends_on: [retrieval, vllm-edge]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8100/healthz')"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+
+  retrieval:
+    build: ./docker/retrieval
+    image: ${IMAGE_PREFIX:-agent-diag}:${BUILD_TAG:-v1.0.0-gf2bfbd4}-retrieval
+    container_name: wo4-retrieval
+    env_file: .env
+    expose: ["8200"]
+    volumes: [kb_assets:/app/kb:ro]
+    networks: [service, data]
+    depends_on: [milvus, neo4j]
+    restart: unless-stopped
+
+  vllm-center:
+    build: ./docker/vllm
+    image: ${IMAGE_PREFIX:-agent-diag}:${BUILD_TAG:-v1.0.0-gf2bfbd4}-vllm72
+    container_name: wo4-vllm-center
+    env_file: .env
+    command: >-
+      python -m vllm.entrypoints.openai.api_server
+      --model Qwen-72B-Instruct --quantization fp8
+      --max-model-len 32768 --max-num-seqs 64 --gpu-memory-utilization 0.90
+      --port 8000
+    shm_size: 16gb
+    expose: ["8000"]
+    volumes: [model_cache:/root/.cache/huggingface:rw]
+    networks: [service]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 4
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+  vllm-edge:
+    build: ./docker/vllm
+    image: ${IMAGE_PREFIX:-agent-diag}:${BUILD_TAG:-v1.0.0-gf2bfbd4}-vllm7
+    container_name: wo4-vllm-edge
+    env_file: .env
+    command: >-
+      python -m vllm.entrypoints.openai.api_server
+      --model Qwen2.5-7B-Instruct --quantization awq
+      --max-model-len 8192 --max-num-seqs 128 --port 8000
+    shm_size: 8gb
+    expose: ["8000"]
+    volumes: [model_cache:/root/.cache/huggingface:ro]
+    networks: [service]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8.0.32
+    container_name: wo4-mysql
+    env_file: .env
+    volumes: [mysql_data:/var/lib/mysql:rw]
+    networks: [data]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+
+  milvus:
+    image: milvusdb/milvus:v2.4.10
+    container_name: wo4-milvus
+    command: ["milvus", "run", "standalone"]
+    volumes: [milvus_data:/var/lib/milvus:rw]
+    networks: [data]
+    restart: unless-stopped
+
+  neo4j:
+    image: neo4j:5.20-community
+    container_name: wo4-neo4j
+    env_file: .env
+    volumes: [neo4j_data:/data:rw]
+    networks: [data]
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: wo4-redis
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    volumes: [redis_data:/data:rw]
+    networks: [data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    container_name: wo4-prometheus
+    ports: ["9090:9090"]
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - backup:/prometheus:rw
+    networks: [service]
+    restart: unless-stopped
+
+networks:
+  frontend:
+    driver: bridge
+    ipam:
+      config: [{subnet: 10.20.0.0/24}]
+  service:
+    driver: bridge
+    ipam:
+      config: [{subnet: 10.20.1.0/24}]
+  data:
+    driver: bridge
+    ipam:
+      config: [{subnet: 10.20.2.0/24}]
+
+volumes:
+  mysql_data:
+  milvus_data:
+  neo4j_data:
+  redis_data:
+  model_cache:
+  kb_assets:
+  backup:

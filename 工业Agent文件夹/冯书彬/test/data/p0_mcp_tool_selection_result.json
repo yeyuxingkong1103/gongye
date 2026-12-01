@@ -1,0 +1,1011 @@
+{
+  "schema": "p0.mcp_tool_selection/v1",
+  "engine": "LOCAL_LEXICAL_SELECTION_PROXY_NO_LLM",
+  "note": "确定性词法代理，非真实 LLM 工具选择；样本基于契约 keywords 构造，存在循环论证风险",
+  "contracts": {
+    "v1.0_tools": 5,
+    "v1.1_tools": 7,
+    "v1.1_added": [
+      "eam_query_workorder_status",
+      "scada_search_events"
+    ]
+  },
+  "dataset": {
+    "main": 44,
+    "heldout": 6,
+    "scenarios": {
+      "base": 30,
+      "slang": 6,
+      "new_tool": 8,
+      "heldout": 6
+    }
+  },
+  "hardcoded": {
+    "accuracy": 0.8182,
+    "main_total": 44,
+    "main_correct": 36,
+    "heldout_accuracy": 0.0,
+    "by_scenario": {
+      "base": {
+        "total": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "heldout": {
+        "total": 6,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "new_tool": {
+        "total": 8,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "slang": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      }
+    },
+    "per_tool": {
+      "UNKNOWN": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "eam_create_workorder": {
+        "tp": 7,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.6364,
+        "recall": 1.0
+      },
+      "eam_query_workorder_status": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "erp_cross_warehouse_transfer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "erp_deduct_stock": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "erp_query_inventory": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "scada_get_point": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.875,
+        "recall": 1.0
+      },
+      "scada_search_events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "records": [
+      {
+        "id": "TS001",
+        "scenario": "base",
+        "query": "读一下 DP_INVERTER_01_DC_VOLT 测点的当前值",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS002",
+        "scenario": "base",
+        "query": "取 SCADA 实时母线电压快照做故障证据",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS003",
+        "scenario": "base",
+        "query": "采集三相电流测点的实时采样值",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS004",
+        "scenario": "base",
+        "query": "查一下 IGBT 温度数据点现在多少度",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS005",
+        "scenario": "base",
+        "query": "给我输出频率测点的最新读值",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS006",
+        "scenario": "base",
+        "query": "读取 SCADA 数据点的实时快照",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS007",
+        "scenario": "base",
+        "query": "查一下 SP-INV-IGBT-03 备件库存还有没有",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS008",
+        "scenario": "base",
+        "query": "ERP 里华东仓的 IGBT 模块剩多少数量",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS009",
+        "scenario": "base",
+        "query": "并发查询三个基地的安全库存",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS010",
+        "scenario": "base",
+        "query": "按料号查在库备件数量",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS011",
+        "scenario": "base",
+        "query": "仓库里这个备件还有库存吗",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS012",
+        "scenario": "base",
+        "query": "ERP 库存查询接口返回缺件预警了吗",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS013",
+        "scenario": "base",
+        "query": "给 EQ-PORT-CRANE-03 创建一张 ERR04 维修工单",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS014",
+        "scenario": "base",
+        "query": "在 EAM 里新建报修单并下发派工",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS015",
+        "scenario": "base",
+        "query": "提报一张故障维修单，优先级 P1",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS016",
+        "scenario": "base",
+        "query": "建单：主起升变频器过流，需要主管审批",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS017",
+        "scenario": "base",
+        "query": "EAM 创建工单后触发派工状态机",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS018",
+        "scenario": "base",
+        "query": "把这次诊断结果生成维修工单提报",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS019",
+        "scenario": "base",
+        "query": "领用 2 个 IGBT 模块并扣减库存",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS020",
+        "scenario": "base",
+        "query": "办理备件出库，扣库存数量 1",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS021",
+        "scenario": "base",
+        "query": "维修用料发放后消耗库存",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS022",
+        "scenario": "base",
+        "query": "ERP 执行备件领用并扣减，需主管审批",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS023",
+        "scenario": "base",
+        "query": "减库存：料号 SP-INV-IGBT-03 领用 1 件",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS024",
+        "scenario": "base",
+        "query": "备件领用单批准后执行扣减",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS025",
+        "scenario": "base",
+        "query": "跨仓调拨：把备件从华南仓转到华东仓",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS026",
+        "scenario": "base",
+        "query": "做一笔跨仓调货，确认 ETA 天数",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS027",
+        "scenario": "base",
+        "query": "生成移库转仓草稿，不要直接执行",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS028",
+        "scenario": "base",
+        "query": "异地库存调拨，从 West_China 到 East_China",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS029",
+        "scenario": "base",
+        "query": "跨仓调拨单须主管审批，状态 DRAFT",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS030",
+        "scenario": "base",
+        "query": "缺件调拨：把备件从 A 仓转到 B 仓",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS031",
+        "scenario": "slang",
+        "query": "汇川变频器跳红灯报04，先读一下母线电压测点",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS032",
+        "scenario": "slang",
+        "query": "备件柜里还有没有 IGBT，查下在库数量",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS033",
+        "scenario": "slang",
+        "query": "这台龙门吊报 ERR04，赶紧建单报修",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS034",
+        "scenario": "slang",
+        "query": "修完了，办备件领用并扣减库存",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS035",
+        "scenario": "slang",
+        "query": "这边缺件，走跨仓调拨调货过来",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS036",
+        "scenario": "slang",
+        "query": "摇表打不住要换绕组，先查备件库存",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS037",
+        "scenario": "new_tool",
+        "query": "查一下 WO-20261127-03 工单现在到哪一步了",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_create_workorder",
+        "correct": false
+      },
+      {
+        "id": "TS038",
+        "scenario": "new_tool",
+        "query": "工单状态查询，看看有没有闭环",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_create_workorder",
+        "correct": false
+      },
+      {
+        "id": "TS039",
+        "scenario": "new_tool",
+        "query": "跟踪工单进度，看处理到哪一步",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_create_workorder",
+        "correct": false
+      },
+      {
+        "id": "TS040",
+        "scenario": "new_tool",
+        "query": "查询工单状态和流转历史",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_create_workorder",
+        "correct": false
+      },
+      {
+        "id": "TS041",
+        "scenario": "new_tool",
+        "query": "检索最近 24 小时的活跃告警事件",
+        "golden": "scada_search_events",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS042",
+        "scenario": "new_tool",
+        "query": "按时间段查 ERR04 的历史告警记录",
+        "golden": "scada_search_events",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS043",
+        "scenario": "new_tool",
+        "query": "SCADA 报警记录日志查询",
+        "golden": "scada_search_events",
+        "predicted": "scada_get_point",
+        "correct": false
+      },
+      {
+        "id": "TS044",
+        "scenario": "new_tool",
+        "query": "按告警等级检索故障事件",
+        "golden": "scada_search_events",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS045",
+        "scenario": "heldout",
+        "query": "看一下那张单子走到什么环节了",
+        "golden": "eam_query_workorder_status",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS046",
+        "scenario": "heldout",
+        "query": "把最近的异常记录拉出来",
+        "golden": "scada_search_events",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS047",
+        "scenario": "heldout",
+        "query": "那个点位现在是多少",
+        "golden": "scada_get_point",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS048",
+        "scenario": "heldout",
+        "query": "还有货吗，够不够修",
+        "golden": "erp_query_inventory",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS049",
+        "scenario": "heldout",
+        "query": "开一张维修派单",
+        "golden": "eam_create_workorder",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS050",
+        "scenario": "heldout",
+        "query": "从别的地方挪一批过来",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "UNKNOWN",
+        "correct": false
+      }
+    ]
+  },
+  "mcp_dynamic": {
+    "accuracy": 1.0,
+    "main_total": 44,
+    "main_correct": 44,
+    "heldout_accuracy": 0.0,
+    "by_scenario": {
+      "base": {
+        "total": 30,
+        "correct": 30,
+        "accuracy": 1.0
+      },
+      "heldout": {
+        "total": 6,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "new_tool": {
+        "total": 8,
+        "correct": 8,
+        "accuracy": 1.0
+      },
+      "slang": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      }
+    },
+    "per_tool": {
+      "eam_create_workorder": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "eam_query_workorder_status": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "erp_cross_warehouse_transfer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "erp_deduct_stock": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "erp_query_inventory": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "scada_get_point": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "scada_search_events": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "records": [
+      {
+        "id": "TS001",
+        "scenario": "base",
+        "query": "读一下 DP_INVERTER_01_DC_VOLT 测点的当前值",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS002",
+        "scenario": "base",
+        "query": "取 SCADA 实时母线电压快照做故障证据",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS003",
+        "scenario": "base",
+        "query": "采集三相电流测点的实时采样值",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS004",
+        "scenario": "base",
+        "query": "查一下 IGBT 温度数据点现在多少度",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS005",
+        "scenario": "base",
+        "query": "给我输出频率测点的最新读值",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS006",
+        "scenario": "base",
+        "query": "读取 SCADA 数据点的实时快照",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS007",
+        "scenario": "base",
+        "query": "查一下 SP-INV-IGBT-03 备件库存还有没有",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS008",
+        "scenario": "base",
+        "query": "ERP 里华东仓的 IGBT 模块剩多少数量",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS009",
+        "scenario": "base",
+        "query": "并发查询三个基地的安全库存",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS010",
+        "scenario": "base",
+        "query": "按料号查在库备件数量",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS011",
+        "scenario": "base",
+        "query": "仓库里这个备件还有库存吗",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS012",
+        "scenario": "base",
+        "query": "ERP 库存查询接口返回缺件预警了吗",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS013",
+        "scenario": "base",
+        "query": "给 EQ-PORT-CRANE-03 创建一张 ERR04 维修工单",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS014",
+        "scenario": "base",
+        "query": "在 EAM 里新建报修单并下发派工",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS015",
+        "scenario": "base",
+        "query": "提报一张故障维修单，优先级 P1",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS016",
+        "scenario": "base",
+        "query": "建单：主起升变频器过流，需要主管审批",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS017",
+        "scenario": "base",
+        "query": "EAM 创建工单后触发派工状态机",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS018",
+        "scenario": "base",
+        "query": "把这次诊断结果生成维修工单提报",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS019",
+        "scenario": "base",
+        "query": "领用 2 个 IGBT 模块并扣减库存",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS020",
+        "scenario": "base",
+        "query": "办理备件出库，扣库存数量 1",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS021",
+        "scenario": "base",
+        "query": "维修用料发放后消耗库存",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS022",
+        "scenario": "base",
+        "query": "ERP 执行备件领用并扣减，需主管审批",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS023",
+        "scenario": "base",
+        "query": "减库存：料号 SP-INV-IGBT-03 领用 1 件",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS024",
+        "scenario": "base",
+        "query": "备件领用单批准后执行扣减",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS025",
+        "scenario": "base",
+        "query": "跨仓调拨：把备件从华南仓转到华东仓",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS026",
+        "scenario": "base",
+        "query": "做一笔跨仓调货，确认 ETA 天数",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS027",
+        "scenario": "base",
+        "query": "生成移库转仓草稿，不要直接执行",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS028",
+        "scenario": "base",
+        "query": "异地库存调拨，从 West_China 到 East_China",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS029",
+        "scenario": "base",
+        "query": "跨仓调拨单须主管审批，状态 DRAFT",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS030",
+        "scenario": "base",
+        "query": "缺件调拨：把备件从 A 仓转到 B 仓",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS031",
+        "scenario": "slang",
+        "query": "汇川变频器跳红灯报04，先读一下母线电压测点",
+        "golden": "scada_get_point",
+        "predicted": "scada_get_point",
+        "correct": true
+      },
+      {
+        "id": "TS032",
+        "scenario": "slang",
+        "query": "备件柜里还有没有 IGBT，查下在库数量",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS033",
+        "scenario": "slang",
+        "query": "这台龙门吊报 ERR04，赶紧建单报修",
+        "golden": "eam_create_workorder",
+        "predicted": "eam_create_workorder",
+        "correct": true
+      },
+      {
+        "id": "TS034",
+        "scenario": "slang",
+        "query": "修完了，办备件领用并扣减库存",
+        "golden": "erp_deduct_stock",
+        "predicted": "erp_deduct_stock",
+        "correct": true
+      },
+      {
+        "id": "TS035",
+        "scenario": "slang",
+        "query": "这边缺件，走跨仓调拨调货过来",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "erp_cross_warehouse_transfer",
+        "correct": true
+      },
+      {
+        "id": "TS036",
+        "scenario": "slang",
+        "query": "摇表打不住要换绕组，先查备件库存",
+        "golden": "erp_query_inventory",
+        "predicted": "erp_query_inventory",
+        "correct": true
+      },
+      {
+        "id": "TS037",
+        "scenario": "new_tool",
+        "query": "查一下 WO-20261127-03 工单现在到哪一步了",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_query_workorder_status",
+        "correct": true
+      },
+      {
+        "id": "TS038",
+        "scenario": "new_tool",
+        "query": "工单状态查询，看看有没有闭环",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_query_workorder_status",
+        "correct": true
+      },
+      {
+        "id": "TS039",
+        "scenario": "new_tool",
+        "query": "跟踪工单进度，看处理到哪一步",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_query_workorder_status",
+        "correct": true
+      },
+      {
+        "id": "TS040",
+        "scenario": "new_tool",
+        "query": "查询工单状态和流转历史",
+        "golden": "eam_query_workorder_status",
+        "predicted": "eam_query_workorder_status",
+        "correct": true
+      },
+      {
+        "id": "TS041",
+        "scenario": "new_tool",
+        "query": "检索最近 24 小时的活跃告警事件",
+        "golden": "scada_search_events",
+        "predicted": "scada_search_events",
+        "correct": true
+      },
+      {
+        "id": "TS042",
+        "scenario": "new_tool",
+        "query": "按时间段查 ERR04 的历史告警记录",
+        "golden": "scada_search_events",
+        "predicted": "scada_search_events",
+        "correct": true
+      },
+      {
+        "id": "TS043",
+        "scenario": "new_tool",
+        "query": "SCADA 报警记录日志查询",
+        "golden": "scada_search_events",
+        "predicted": "scada_search_events",
+        "correct": true
+      },
+      {
+        "id": "TS044",
+        "scenario": "new_tool",
+        "query": "按告警等级检索故障事件",
+        "golden": "scada_search_events",
+        "predicted": "scada_search_events",
+        "correct": true
+      },
+      {
+        "id": "TS045",
+        "scenario": "heldout",
+        "query": "看一下那张单子走到什么环节了",
+        "golden": "eam_query_workorder_status",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS046",
+        "scenario": "heldout",
+        "query": "把最近的异常记录拉出来",
+        "golden": "scada_search_events",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS047",
+        "scenario": "heldout",
+        "query": "那个点位现在是多少",
+        "golden": "scada_get_point",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS048",
+        "scenario": "heldout",
+        "query": "还有货吗，够不够修",
+        "golden": "erp_query_inventory",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS049",
+        "scenario": "heldout",
+        "query": "开一张维修派单",
+        "golden": "eam_create_workorder",
+        "predicted": "UNKNOWN",
+        "correct": false
+      },
+      {
+        "id": "TS050",
+        "scenario": "heldout",
+        "query": "从别的地方挪一批过来",
+        "golden": "erp_cross_warehouse_transfer",
+        "predicted": "UNKNOWN",
+        "correct": false
+      }
+    ]
+  },
+  "comparison": {
+    "accuracy_delta_pp": 18.18,
+    "new_tool_hardcoded": {
+      "total": 8,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "new_tool_mcp": {
+      "total": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    }
+  },
+  "limitations": [
+    "无真实 MCP Server / LLM；动态发现由读取契约 JSON 模拟",
+    "词法打分无法处理 heldout 中的同义改写，两选择器均失效",
+    "主集与契约 keywords 同源，准确率仅证明'新增工具可被动态覆盖'，不等价于真实工具选择能力",
+    "接入真实 MCP Server 后须以 tools/list 描述 + 真实 LLM 重测"
+  ]
+}

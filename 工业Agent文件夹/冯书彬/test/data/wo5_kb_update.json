@@ -1,0 +1,11 @@
+{
+  "kb_version": "wo5-flywheel-v1.1",
+  "new_cases": 2,
+  "new_facts": 4,
+  "new_slang_entries": 6,
+  "chunks_total": 1083,
+  "facts_total": 135,
+  "desensitized": true,
+  "expert_reviewed": true,
+  "proxy": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM"
+}

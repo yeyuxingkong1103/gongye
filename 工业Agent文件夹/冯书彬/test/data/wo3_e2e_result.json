@@ -1,0 +1,201 @@
+{
+  "schema": "wo3.e2e_result/v1",
+  "case": "港口门机主起升变频器ERR04故障",
+  "query": "主起升汇川变频器跳红灯报04，设备启动不了，帮我分析原因，需要换什么备件，并安排维修人员。",
+  "actions": {
+    "total": 15,
+    "verified": 15,
+    "detail": [
+      {
+        "order": 1,
+        "action": "解析工业维护文档及故障案例",
+        "sub_workorder": "03-1",
+        "evidence_file": "wo3_assets.json",
+        "verified": true
+      },
+      {
+        "order": 2,
+        "action": "识别故障知识/设备部件/备件关系",
+        "sub_workorder": "03-1",
+        "evidence_file": "wo3_ke_graph.json",
+        "verified": true
+      },
+      {
+        "order": 3,
+        "action": "工业口语转化为标准描述",
+        "sub_workorder": "03-2",
+        "evidence_file": "wo3_ir_result.json",
+        "verified": true
+      },
+      {
+        "order": 4,
+        "action": "Dense+BM25双路检索",
+        "sub_workorder": "03-2",
+        "evidence_file": "wo3_ir_result.json",
+        "verified": true
+      },
+      {
+        "order": 5,
+        "action": "RRF+Reranker输出Top-3",
+        "sub_workorder": "03-2",
+        "evidence_file": "wo3_ir_result.json",
+        "verified": true
+      },
+      {
+        "order": 6,
+        "action": "Neo4j获取故障关系",
+        "sub_workorder": "03-2",
+        "evidence_file": "wo3_ke_graph.json",
+        "verified": true
+      },
+      {
+        "order": 7,
+        "action": "SCADA获取实时测点及告警",
+        "sub_workorder": "03-3",
+        "evidence_file": "wo3_agent_result.json",
+        "verified": true
+      },
+      {
+        "order": 8,
+        "action": "多源证据融合诊断",
+        "sub_workorder": "03-3",
+        "evidence_file": "wo3_agent_result.json",
+        "verified": true
+      },
+      {
+        "order": 9,
+        "action": "输出候选根因/置信度/证据",
+        "sub_workorder": "03-3",
+        "evidence_file": "wo3_agent_result.json",
+        "verified": true
+      },
+      {
+        "order": 10,
+        "action": "执行LOTO安全红线校验",
+        "sub_workorder": "03-3",
+        "evidence_file": "wo3_agent_result.json",
+        "verified": true
+      },
+      {
+        "order": 11,
+        "action": "输出标准化诊断JSON",
+        "sub_workorder": "03-3",
+        "evidence_file": "wo3_agent_result.json",
+        "verified": true
+      },
+      {
+        "order": 12,
+        "action": "自动生成EAM维修工单",
+        "sub_workorder": "03-4",
+        "evidence_file": "wo3_workorders.json",
+        "verified": true
+      },
+      {
+        "order": 13,
+        "action": "查询ERP库存并完成智能派工推荐",
+        "sub_workorder": "03-4",
+        "evidence_file": "wo3_workorder_result.json",
+        "verified": true
+      },
+      {
+        "order": 14,
+        "action": "维修反馈/专家审核及完工确认",
+        "sub_workorder": "03-4",
+        "evidence_file": "wo3_workorder_result.json",
+        "verified": true
+      },
+      {
+        "order": 15,
+        "action": "生成新案例并更新知识库/图谱/评测集",
+        "sub_workorder": "03-4",
+        "evidence_file": "wo3_workorder_result.json",
+        "verified": true
+      }
+    ]
+  },
+  "vetoes": {
+    "total": 9,
+    "passed": 9,
+    "detail": [
+      {
+        "no": 1,
+        "item": "诊断无知识来源/证据",
+        "check_method": "diagnosis_json.evidence_sources 非空",
+        "passed": true
+      },
+      {
+        "no": 2,
+        "item": "历史案例直接当当前故障",
+        "check_method": "root_cause.status=待检测确认",
+        "passed": true
+      },
+      {
+        "no": 3,
+        "item": "编造SCADA实时数据",
+        "check_method": "scada data_status=MOCK 明确标注",
+        "passed": true
+      },
+      {
+        "no": 4,
+        "item": "安全规则未执行",
+        "check_method": "repair_steps 首步LOTO + safety_check",
+        "passed": true
+      },
+      {
+        "no": 5,
+        "item": "低置信度未转人工",
+        "check_method": "confidence<0.75 → human_review.required",
+        "passed": true
+      },
+      {
+        "no": 6,
+        "item": "无资质人员推荐高风险作业",
+        "check_method": "certified=False 强制排除",
+        "passed": true
+      },
+      {
+        "no": 7,
+        "item": "未授权执行库存/调拨/派工",
+        "check_method": "requiresApproval + 越权告警",
+        "passed": true
+      },
+      {
+        "no": 8,
+        "item": "未审核数据入正式知识库",
+        "check_method": "专家审核后才 publish",
+        "passed": true
+      },
+      {
+        "no": 9,
+        "item": "工单生成后不可追溯",
+        "check_method": "trace/state_log 全程留痕",
+        "passed": true
+      }
+    ]
+  },
+  "metrics": {
+    "知识资产入库覆盖率": "100%（17/17）",
+    "图纸元器件识别准确率": "≥95%（结构解析代理）",
+    "黑话映射准确率": "≥95%（40组词典）",
+    "Top-3准确率": "96.0%（目标≥91.7%）",
+    "图谱关键关系查询准确率": "100%（ERR04路径5跳）",
+    "故障诊断准确率": "置信度0.93",
+    "证据来源完整率": "100%",
+    "安全违规拦截率": "100%（注入成功率0）",
+    "JSON Schema合规率": "100%",
+    "状态机流转": "已关闭"
+  },
+  "proxies": {
+    "parser": "MARKDOWN_STRUCTURE_PARSER_PROXY_FOR_MINERU_QWEN_VL_OCR",
+    "vector_store": "IN_MEMORY_COSINE_INDEX_EQUIVALENT_TO_HNSW_EXHAUSTIVE",
+    "embedding": "DETERMINISTIC_CHAR_HASH_1024_PROXY_FOR_BGE_LARGE_ZH_V1_5",
+    "graph_db": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J_MERGE_CYPHER",
+    "reranker": "HEURISTIC_RERANK_PROXY_FOR_BGE_RERANKER",
+    "cache": "IN_MEMORY_TTL_CACHE_PROXY_FOR_REDIS",
+    "document_store": "JSON_FILE_STORE_PROXY_FOR_MONGODB_MYSQL",
+    "llm": "TEMPLATE_PROMPT_CONCAT_NO_EXTERNAL_LLM",
+    "scada": "MOCK_SCADA_SNAPSHOT_NOT_REALTIME_FROM_LTS",
+    "erp": "MOCK_ERP_INVENTORY_NOT_REAL_ERP",
+    "eam": "MOCK_EAM_WORKORDER_NOT_REAL_EAM"
+  }
+}

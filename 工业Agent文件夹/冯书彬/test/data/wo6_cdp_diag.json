@@ -1,0 +1,71 @@
+{
+  "url": "https://industrial-fault-agent.app.workbuddy.host/?sharecode=NOFAOCCA4S",
+  "page": {
+    "href": "https://industrial-fault-agent.app.workbuddy.host/?sharecode=NOFAOCCA4S",
+    "search": "?sharecode=NOFAOCCA4S",
+    "referrer": "",
+    "cookie": "",
+    "stored_sharecode": "NOFAOCCA4S",
+    "stored_session": null
+  },
+  "probes": {
+    "health_no_code": {
+      "status": 200,
+      "body": "{\"ok\": true, \"data\": {\"status\": \"ok\", \"version\": \"1.2.0\", \"engine\": \"LOCAL_RULE_PROXY_NO_LLM\", \"port\": 3000, \"storage\": "
+    },
+    "health_with_code": {
+      "status": 200,
+      "body": "{\"ok\": true, \"data\": {\"status\": \"ok\", \"version\": \"1.2.0\", \"engine\": \"LOCAL_RULE_PROXY_NO_LLM\", \"port\": 3000, \"storage\": "
+    },
+    "login_no_code": {
+      "status": 200,
+      "body": "{\"ok\": true, \"data\": {\"token\": \"_CAUGJp-pi8k2o3hueLHHZYNR23J9hmimxW4W2z-82M\", \"expires_at\": \"2026-11-27T23:09:04Z\", \"user\": {\"id\": 1, \"username\": \"admin\", \"disp"
+    },
+    "login_with_code": {
+      "status": 200,
+      "ok": true,
+      "has_token": true
+    },
+    "me_real_client": {
+      "status": 401,
+      "body": "{\"ok\": false, \"error\": {\"code\": \"UNAUTHORIZED\", \"message\": \"登录已失效\"}}"
+    },
+    "me_plain_no_header": {
+      "status": 401,
+      "body": "{\"ok\": false, \"error\": {\"code\": \"UNAUTHORIZED\", \"message\": \"登录已失效\"}}"
+    },
+    "me_custom_header": {
+      "status": 200,
+      "body": "{\"ok\": true, \"data\": {\"user\": {\"id\": 1, \"username\": \"admin\", \"display_name\": \"系统管理员\", \"role\": \"admin\"}}}"
+    },
+    "me_auth_no_code": {
+      "status": 401,
+      "body": "{\"ok\": false, \"error\": {\"code\": \"UNAUTHORIZED\", \"message\": \"登录已失效\"}}"
+    },
+    "debug_session": {
+      "ok": true,
+      "data": {
+        "pid": 24936,
+        "db_path": "/workspace/data/app.db",
+        "sessions_count": 12,
+        "recent_token_prefixes": [
+          "_CAUGJp-",
+          "uHF6zUPK",
+          "QgSVeBoh",
+          "NKAcZlgD",
+          "nVG5ZR_j"
+        ],
+        "probe_prefix": "uHF6zUPK",
+        "probe_in_table": true,
+        "identified": true,
+        "header_prefix": "sit_IZBB"
+      }
+    }
+  },
+  "after_login": {
+    "shell": true,
+    "toast": "登录成功，欢迎 系统管理员",
+    "session": "{\"token\":\"sykTeyUu_XHgnSS6kbwZcrhXc_suEmWj_ayVk8EuKw8\",\"user\":{\"id\":1,\"username\":\"admin\",\"display_name\":\"系统管理员\",\"role\":\"admin\"}}",
+    "body_tail": "么处理？\nOC 三相电流不平衡，需要更换什么备件？\nOV 电机轴承温度过高是怎么回事？现场如何排查？\nUV 设备出现“电机机身振动速度 >4.5mm/s”现象，怎么处理？\nOL 绕组绝缘电阻偏低，需要更换什么备件？\nA.810 星三角启动切换瞬间跳闸是怎么回事？现场如何排查？\nPROFIBUS 设备出现“变频驱动电机半年内两次轴承损坏”现象，怎么处理？\n提交问题后，这里显示诊断结论、检索证据与 7 节点链路。\n登录成功，欢迎 系统管理员"
+  }
+}

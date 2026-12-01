@@ -1,0 +1,96 @@
+{
+  "schema": "s3.quarantine_verify/v1",
+  "time": "2026-11-30T19:17:13",
+  "target": "deploy/backups/db_data_20261130_191242",
+  "passed": 16,
+  "total": 16,
+  "conclusion": "PASS",
+  "system_sha256sum": {
+    "ok": 236,
+    "failed": 0,
+    "warnings": 0,
+    "rc": 0
+  },
+  "checks": [
+    {
+      "name": "01 原路径 deploy/db_data 已消失",
+      "passed": true,
+      "detail": "exists=False"
+    },
+    {
+      "name": "02 隔离副本目录存在",
+      "passed": true,
+      "detail": "C:\\Users\\Administrator\\Desktop\\工业\\deploy\\backups\\db_data_20261130_191242"
+    },
+    {
+      "name": "03 LATEST 指针指向本次隔离副本",
+      "passed": true,
+      "detail": "db_data_20261130_191242"
+    },
+    {
+      "name": "04 隔离副本文件数 = 237 + 3 证据",
+      "passed": true,
+      "detail": "actual=240 (原始237 + SHA256SUMS/RUNTIME_ASSETS/ROLLBACK)"
+    },
+    {
+      "name": "05 原始数据字节数一致",
+      "passed": true,
+      "detail": "total=213124282 (>= 213097057, 差额为3个小证据文件)"
+    },
+    {
+      "name": "06 SHA256SUMS 为 LF 且 236 条有效",
+      "passed": true,
+      "detail": "rows=236 CRLF=False"
+    },
+    {
+      "name": "07 Python 独立重算 236 个哈希全匹配",
+      "passed": true,
+      "detail": "mismatched=0 []"
+    },
+    {
+      "name": "08 系统 sha256sum -c 236 OK / 0 FAILED",
+      "passed": true,
+      "detail": "ok=236 failed=0 warnings=0 rc=0"
+    },
+    {
+      "name": "09 JSON 清单摘要与文件实际哈希一致",
+      "passed": true,
+      "detail": "54b206445344a22b..."
+    },
+    {
+      "name": "10 socket 特殊文件随整体保留",
+      "passed": true,
+      "detail": "special=['mysql.sock']"
+    },
+    {
+      "name": "11 4 个私钥仍在隔离副本（阶段A零删除）",
+      "passed": true,
+      "detail": "keys=['ca-key.pem', 'client-key.pem', 'private_key.pem', 'server-key.pem']"
+    },
+    {
+      "name": "12 scadalts 56 张表空间文件完整",
+      "passed": true,
+      "detail": "files=56 (唯一不可重建资产)"
+    },
+    {
+      "name": "13 证据 JSON 关键字段自洽",
+      "passed": true,
+      "detail": "deleted=0 checked=237 matched=237 all_ok=True"
+    },
+    {
+      "name": "14 隔离脚本幂等重跑不二次移动",
+      "passed": true,
+      "detail": "rc=0 status=already_quarantined"
+    },
+    {
+      "name": "15 design/manifest.json 历史快照未改写",
+      "passed": true,
+      "detail": "git status 干净"
+    },
+    {
+      "name": "16 compose 仍挂载 ./db_data（下次重建空库）",
+      "passed": true,
+      "detail": "挂载配置保持不变，未启动容器"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "s3.db_data_quarantine/v1",
+  "phase": "A",
+  "time": "2026-11-30T19:12:43",
+  "source": "deploy/db_data",
+  "target": "deploy/backups/db_data_20261130_191242",
+  "source_absent": true,
+  "deleted_files": 0,
+  "compressed": false,
+  "docker_mysql_state": "false",
+  "file_count": 237,
+  "total_bytes": 213097057,
+  "top_dirs": {
+    "<root>": {
+      "files": 22,
+      "bytes": 99061093
+    },
+    "#innodb_redo": {
+      "files": 32,
+      "bytes": 104857600
+    },
+    "#innodb_temp": {
+      "files": 10,
+      "bytes": 819200
+    },
+    "mysql": {
+      "files": 6,
+      "bytes": 18547
+    },
+    "performance_schema": {
+      "files": 110,
+      "bytes": 1477226
+    },
+    "scadalts": {
+      "files": 56,
+      "bytes": 6748703
+    },
+    "sys": {
+      "files": 1,
+      "bytes": 114688
+    }
+  },
+  "pem_files": [
+    "ca-key.pem",
+    "ca.pem",
+    "client-cert.pem",
+    "client-key.pem",
+    "private_key.pem",
+    "public_key.pem",
+    "server-cert.pem",
+    "server-key.pem"
+  ],
+  "private_keys": [
+    "ca-key.pem",
+    "client-key.pem",
+    "private_key.pem",
+    "server-key.pem"
+  ],
+  "special_files": [
+    {
+      "rel": "mysql.sock",
+      "size": 0,
+      "reason": "unix socket/不可字节读取"
+    }
+  ],
+  "sha256sums_file": "deploy/backups/db_data_20261130_191242/SHA256SUMS",
+  "sha256sums_sha256": "54b206445344a22b651db3b88bb917f10360f9fe16b14253e393d431bdcdc07f",
+  "verification": {
+    "checked": 237,
+    "found": 237,
+    "matched": 237,
+    "mismatched": 0,
+    "mismatch_samples": [],
+    "all_ok": true
+  },
+  "rollback": "mv deploy/backups/db_data_20261130_191242 deploy/db_data",
+  "decisions": {
+    "D1": "confirmed: 用户确认执行阶段 A",
+    "D2": "deploy/backups/db_data_<时间戳>/",
+    "D3": "阶段 A 零删除，私钥随整体隔离保留；销毁待阶段 B 二次确认",
+    "D4": "保留期建议 30 天，阶段 B 另行确认",
+    "D5": "本轮未打 tar（避免私钥二次扩散），待用户单独确认"
+  },
+  "manifest_json": "design/manifest.json 为 v0.1-03-1 历史快照，未改写",
+  "sha256sums_newline": "LF"
+}

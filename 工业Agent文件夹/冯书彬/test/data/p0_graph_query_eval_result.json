@@ -1,0 +1,3604 @@
+{
+  "schema": "p0.graph_query_eval/v1",
+  "engine": "IN_MEMORY_QUINTUPLE_GRAPH_PROXY_FOR_NEO4J",
+  "source": "test/data/wo3_ke_graph.json（131 facts / 183 entities）",
+  "relation_distribution": {
+    "HAS_ROOT_CAUSE": 50,
+    "PREVENT_BY": 31,
+    "REPAIR_BY": 50
+  },
+  "dataset": {
+    "main": 134,
+    "negative": 8,
+    "variant": 131,
+    "total": 273
+  },
+  "metrics": {
+    "main_accuracy": 1.0,
+    "main_correct": 134,
+    "main_total": 134,
+    "negative_reject_accuracy": 1.0,
+    "negative_hallucination_count": 0,
+    "variant_accuracy": 0.8702,
+    "by_group": {
+      "main": {
+        "main": {
+          "total": 134,
+          "correct": 134,
+          "accuracy": 1.0
+        }
+      },
+      "negative": {
+        "negative": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0
+        }
+      },
+      "variant": {
+        "variant": {
+          "total": 131,
+          "correct": 114,
+          "accuracy": 0.8702
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "GQ-M001",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "01",
+      "golden": [
+        "接线盒密封失效进水受潮，绕组相间短路。"
+      ],
+      "predicted": [
+        "接线盒密封失效进水受潮，绕组相间短路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V001",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 01 ",
+      "golden": [
+        "接线盒密封失效进水受潮，绕组相间短路。"
+      ],
+      "predicted": [
+        "接线盒密封失效进水受潮，绕组相间短路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M002",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "01",
+      "golden": [
+        "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+      ],
+      "predicted": [
+        "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V002",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例01",
+      "golden": [
+        "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+      ],
+      "predicted": [
+        "接线盒密封纳入日检；雨季前对室外/冲洗区电机专项摇绝缘。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M003",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "02",
+      "golden": [
+        "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。"
+      ],
+      "predicted": [
+        "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V003",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 02 ",
+      "golden": [
+        "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。"
+      ],
+      "predicted": [
+        "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M004",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "02",
+      "golden": [
+        "接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。"
+      ],
+      "predicted": [
+        "接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V004",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例02",
+      "golden": [
+        "接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。"
+      ],
+      "predicted": [
+        "接触器触点纳入周检；大功率电机回路加装断相与不平衡保护继电器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M005",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "03",
+      "golden": [
+        "电源电压本身不平衡，叠加端子松动发热氧化。"
+      ],
+      "predicted": [
+        "电源电压本身不平衡，叠加端子松动发热氧化。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V005",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 03 ",
+      "golden": [
+        "电源电压本身不平衡，叠加端子松动发热氧化。"
+      ],
+      "predicted": [
+        "电源电压本身不平衡，叠加端子松动发热氧化。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M006",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "03",
+      "golden": [
+        "端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。"
+      ],
+      "predicted": [
+        "端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V006",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例03",
+      "golden": [
+        "端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。"
+      ],
+      "predicted": [
+        "端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M007",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "04",
+      "golden": [
+        "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。"
+      ],
+      "predicted": [
+        "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V007",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 04 ",
+      "golden": [
+        "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。"
+      ],
+      "predicted": [
+        "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M008",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "04",
+      "golden": [
+        "按 2000h 定量补脂并做记录；年度保养做激光对中复校。"
+      ],
+      "predicted": [
+        "按 2000h 定量补脂并做记录；年度保养做激光对中复校。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V008",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例04",
+      "golden": [
+        "按 2000h 定量补脂并做记录；年度保养做激光对中复校。"
+      ],
+      "predicted": [
+        "按 2000h 定量补脂并做记录；年度保养做激光对中复校。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M009",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "05",
+      "golden": [
+        "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。"
+      ],
+      "predicted": [
+        "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V009",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 05 ",
+      "golden": [
+        "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。"
+      ],
+      "predicted": [
+        "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M010",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "05",
+      "golden": [
+        "振动纳入日检手感+月度数值测量，建立振动趋势台账。"
+      ],
+      "predicted": [
+        "振动纳入日检手感+月度数值测量，建立振动趋势台账。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V010",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例05",
+      "golden": [
+        "振动纳入日检手感+月度数值测量，建立振动趋势台账。"
+      ],
+      "predicted": [
+        "振动纳入日检手感+月度数值测量，建立振动趋势台账。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M011",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "06",
+      "golden": [
+        "车间湿热+电机停用一个月，绕组受潮凝露。"
+      ],
+      "predicted": [
+        "车间湿热+电机停用一个月，绕组受潮凝露。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V011",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 06 ",
+      "golden": [
+        "车间湿热+电机停用一个月，绕组受潮凝露。"
+      ],
+      "predicted": [
+        "车间湿热+电机停用一个月，绕组受潮凝露。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M012",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "06",
+      "golden": [
+        "停用电机每周空载运行 30min 驱潮；雨季前专项摇测。"
+      ],
+      "predicted": [
+        "停用电机每周空载运行 30min 驱潮；雨季前专项摇测。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V012",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例06",
+      "golden": [
+        "停用电机每周空载运行 30min 驱潮；雨季前专项摇测。"
+      ],
+      "predicted": [
+        "停用电机每周空载运行 30min 驱潮；雨季前专项摇测。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M013",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "07",
+      "golden": [
+        "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。"
+      ],
+      "predicted": [
+        "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V013",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 07 ",
+      "golden": [
+        "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。"
+      ],
+      "predicted": [
+        "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M014",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "07",
+      "golden": [
+        "时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。"
+      ],
+      "predicted": [
+        "时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V014",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例07",
+      "golden": [
+        "时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。"
+      ],
+      "predicted": [
+        "时间继电器整定值纳入调试档案；互锁触点纳入年检功能试验。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M015",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "08",
+      "golden": [
+        "变频器共模电压产生轴电流，放电电蚀轴承滚道。"
+      ],
+      "predicted": [
+        "变频器共模电压产生轴电流，放电电蚀轴承滚道。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V015",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 08 ",
+      "golden": [
+        "变频器共模电压产生轴电流，放电电蚀轴承滚道。"
+      ],
+      "predicted": [
+        "变频器共模电压产生轴电流，放电电蚀轴承滚道。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M016",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "08",
+      "golden": [
+        "变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。"
+      ],
+      "predicted": [
+        "变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V016",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例08",
+      "golden": [
+        "变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。"
+      ],
+      "predicted": [
+        "变频电机采购规范中明确\"绝缘轴承+接地碳刷\"；改造后测轴电压验证 <0.5V。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M017",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "09",
+      "golden": [
+        "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。"
+      ],
+      "predicted": [
+        "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V017",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 09 ",
+      "golden": [
+        "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。"
+      ],
+      "predicted": [
+        "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M018",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "09",
+      "golden": [
+        "端子红外测温纳入周检；检修后一律力矩紧固并做标记线。"
+      ],
+      "predicted": [
+        "端子红外测温纳入周检；检修后一律力矩紧固并做标记线。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V018",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例09",
+      "golden": [
+        "端子红外测温纳入周检；检修后一律力矩紧固并做标记线。"
+      ],
+      "predicted": [
+        "端子红外测温纳入周检；检修后一律力矩紧固并做标记线。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M019",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "10",
+      "golden": [
+        "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。"
+      ],
+      "predicted": [
+        "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V019",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 10 ",
+      "golden": [
+        "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。"
+      ],
+      "predicted": [
+        "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M020",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "10",
+      "golden": [
+        "月检碳刷长度与压力；保持集电环与刷握清洁无油污。"
+      ],
+      "predicted": [
+        "月检碳刷长度与压力；保持集电环与刷握清洁无油污。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V020",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例10",
+      "golden": [
+        "月检碳刷长度与压力；保持集电环与刷握清洁无油污。"
+      ],
+      "predicted": [
+        "月检碳刷长度与压力；保持集电环与刷握清洁无油污。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M021",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "11",
+      "golden": [
+        "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。"
+      ],
+      "predicted": [
+        "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V021",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 11 ",
+      "golden": [
+        "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。"
+      ],
+      "predicted": [
+        "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M022",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "12",
+      "golden": [
+        "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。"
+      ],
+      "predicted": [
+        "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V022",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例12",
+      "golden": [
+        "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。"
+      ],
+      "predicted": [
+        "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M023",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "13",
+      "golden": [
+        "拖链内电缆长期弯折疲劳断芯。"
+      ],
+      "predicted": [
+        "拖链内电缆长期弯折疲劳断芯。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V023",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 13 ",
+      "golden": [
+        "拖链内电缆长期弯折疲劳断芯。"
+      ],
+      "predicted": [
+        "拖链内电缆长期弯折疲劳断芯。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M024",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "14",
+      "golden": [
+        "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+      ],
+      "predicted": [
+        "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V024",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例14",
+      "golden": [
+        "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+      ],
+      "predicted": [
+        "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持数据丢失。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M025",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "15",
+      "golden": [
+        "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。"
+      ],
+      "predicted": [
+        "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V025",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 15 ",
+      "golden": [
+        "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。"
+      ],
+      "predicted": [
+        "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M026",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "16",
+      "golden": [
+        "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。"
+      ],
+      "predicted": [
+        "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V026",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例16",
+      "golden": [
+        "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。"
+      ],
+      "predicted": [
+        "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M027",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "16",
+      "golden": [
+        "程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。"
+      ],
+      "predicted": [
+        "程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V027",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 16 ",
+      "golden": [
+        "程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。"
+      ],
+      "predicted": [
+        "程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M028",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "17",
+      "golden": [
+        "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。"
+      ],
+      "predicted": [
+        "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V028",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例17",
+      "golden": [
+        "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。"
+      ],
+      "predicted": [
+        "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M029",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "17",
+      "golden": [
+        "控制柜防护等级（IP54）年检；柜顶严禁开孔走线。"
+      ],
+      "predicted": [
+        "控制柜防护等级（IP54）年检；柜顶严禁开孔走线。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V029",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 17 ",
+      "golden": [
+        "控制柜防护等级（IP54）年检；柜顶严禁开孔走线。"
+      ],
+      "predicted": [
+        "控制柜防护等级（IP54）年检；柜顶严禁开孔走线。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M030",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "18",
+      "golden": [
+        "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。"
+      ],
+      "predicted": [
+        "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V030",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例18",
+      "golden": [
+        "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。"
+      ],
+      "predicted": [
+        "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M031",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "19",
+      "golden": [
+        "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。"
+      ],
+      "predicted": [
+        "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V031",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 19 ",
+      "golden": [
+        "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。"
+      ],
+      "predicted": [
+        "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M032",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "19",
+      "golden": [
+        "柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防更换。"
+      ],
+      "predicted": [
+        "柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防更换。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V032",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例19",
+      "golden": [
+        "柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防更换。"
+      ],
+      "predicted": [
+        "柜温纳入日检（≤40℃）；滤网周清洗、风扇按 2 年周期预防更换。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M033",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "20",
+      "golden": [
+        "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。"
+      ],
+      "predicted": [
+        "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V033",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 20 ",
+      "golden": [
+        "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。"
+      ],
+      "predicted": [
+        "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M034",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "20",
+      "golden": [
+        "变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。"
+      ],
+      "predicted": [
+        "变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V034",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例20",
+      "golden": [
+        "变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。"
+      ],
+      "predicted": [
+        "变频器改造必须配套电抗器；接地电阻按周点检轮换覆盖制抽测（≤4Ω，每周抽测 20%、每月全覆盖）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M035",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "21",
+      "golden": [
+        "电机动力电缆被防护罩铁皮割破，对地短路。"
+      ],
+      "predicted": [
+        "电机动力电缆被防护罩铁皮割破，对地短路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V035",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 21 ",
+      "golden": [
+        "电机动力电缆被防护罩铁皮割破，对地短路。"
+      ],
+      "predicted": [
+        "电机动力电缆被防护罩铁皮割破，对地短路。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M036",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "21",
+      "golden": [
+        "电缆穿金属件处一律加护口；日检目视电缆外观。"
+      ],
+      "predicted": [
+        "电缆穿金属件处一律加护口；日检目视电缆外观。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V036",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例21",
+      "golden": [
+        "电缆穿金属件处一律加护口；日检目视电缆外观。"
+      ],
+      "predicted": [
+        "电缆穿金属件处一律加护口；日检目视电缆外观。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M037",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "22",
+      "golden": [
+        "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。"
+      ],
+      "predicted": [
+        "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V037",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 22 ",
+      "golden": [
+        "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。"
+      ],
+      "predicted": [
+        "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M038",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "22",
+      "golden": [
+        "母线电压纳入趋势监视；制动电阻温度纳入点检。"
+      ],
+      "predicted": [
+        "母线电压纳入趋势监视；制动电阻温度纳入点检。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V038",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例22",
+      "golden": [
+        "母线电压纳入趋势监视；制动电阻温度纳入点检。"
+      ],
+      "predicted": [
+        "母线电压纳入趋势监视；制动电阻温度纳入点检。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M039",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "23",
+      "golden": [
+        "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。"
+      ],
+      "predicted": [
+        "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V039",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 23 ",
+      "golden": [
+        "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。"
+      ],
+      "predicted": [
+        "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M040",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "23",
+      "golden": [
+        "熔断器年检测温+目视；驱动器 5 年返厂评估电容。"
+      ],
+      "predicted": [
+        "熔断器年检测温+目视；驱动器 5 年返厂评估电容。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V040",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例23",
+      "golden": [
+        "熔断器年检测温+目视；驱动器 5 年返厂评估电容。"
+      ],
+      "predicted": [
+        "熔断器年检测温+目视；驱动器 5 年返厂评估电容。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M041",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "24",
+      "golden": [
+        "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。"
+      ],
+      "predicted": [
+        "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V041",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 24 ",
+      "golden": [
+        "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。"
+      ],
+      "predicted": [
+        "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M042",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "24",
+      "golden": [
+        "负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁。"
+      ],
+      "predicted": [
+        "负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V042",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例24",
+      "golden": [
+        "负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁。"
+      ],
+      "predicted": [
+        "负载率纳入日检；按润滑图表保养；抱闸开启反馈进 PLC 互锁。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M043",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "25",
+      "golden": [
+        "编码器插头被切削液渗入腐蚀，针脚接触不良。"
+      ],
+      "predicted": [
+        "编码器插头被切削液渗入腐蚀，针脚接触不良。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V043",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 25 ",
+      "golden": [
+        "编码器插头被切削液渗入腐蚀，针脚接触不良。"
+      ],
+      "predicted": [
+        "编码器插头被切削液渗入腐蚀，针脚接触不良。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M044",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "25",
+      "golden": [
+        "插头密封纳入点检；编码器线独立金属管敷设。"
+      ],
+      "predicted": [
+        "插头密封纳入点检；编码器线独立金属管敷设。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V044",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例25",
+      "golden": [
+        "插头密封纳入点检；编码器线独立金属管敷设。"
+      ],
+      "predicted": [
+        "插头密封纳入点检；编码器线独立金属管敷设。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M045",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "26",
+      "golden": [
+        "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。"
+      ],
+      "predicted": [
+        "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V045",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 26 ",
+      "golden": [
+        "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。"
+      ],
+      "predicted": [
+        "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M046",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "27",
+      "golden": [
+        "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。"
+      ],
+      "predicted": [
+        "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V046",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例27",
+      "golden": [
+        "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。"
+      ],
+      "predicted": [
+        "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M047",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "27",
+      "golden": [
+        "关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。"
+      ],
+      "predicted": [
+        "关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V047",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 27 ",
+      "golden": [
+        "关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。"
+      ],
+      "predicted": [
+        "关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M048",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "28",
+      "golden": [
+        "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。"
+      ],
+      "predicted": [
+        "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V048",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例28",
+      "golden": [
+        "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。"
+      ],
+      "predicted": [
+        "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M049",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "29",
+      "golden": [
+        "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。"
+      ],
+      "predicted": [
+        "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V049",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 29 ",
+      "golden": [
+        "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。"
+      ],
+      "predicted": [
+        "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M050",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "29",
+      "golden": [
+        "工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。"
+      ],
+      "predicted": [
+        "工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V050",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例29",
+      "golden": [
+        "工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。"
+      ],
+      "predicted": [
+        "工艺节拍变更前核算制动能量；再生电阻温度纳入巡检。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M051",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "30",
+      "golden": [
+        "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。"
+      ],
+      "predicted": [
+        "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V051",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 30 ",
+      "golden": [
+        "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。"
+      ],
+      "predicted": [
+        "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M052",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "31",
+      "golden": [
+        "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。"
+      ],
+      "predicted": [
+        "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V052",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例31",
+      "golden": [
+        "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。"
+      ],
+      "predicted": [
+        "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M053",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "31",
+      "golden": [
+        "通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。"
+      ],
+      "predicted": [
+        "通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V053",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 31 ",
+      "golden": [
+        "通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。"
+      ],
+      "predicted": [
+        "通讯线施工规范培训；新增/改动 DP 头后做总线诊断测试。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M054",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "32",
+      "golden": [
+        "拖链内使用普通网线，弯折疲劳断股。"
+      ],
+      "predicted": [
+        "拖链内使用普通网线，弯折疲劳断股。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V054",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例32",
+      "golden": [
+        "拖链内使用普通网线，弯折疲劳断股。"
+      ],
+      "predicted": [
+        "拖链内使用普通网线，弯折疲劳断股。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M055",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "33",
+      "golden": [
+        "后期新增从站未接终端电阻且未做共地，总线信号反射。"
+      ],
+      "predicted": [
+        "后期新增从站未接终端电阻且未做共地，总线信号反射。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V055",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 33 ",
+      "golden": [
+        "后期新增从站未接终端电阻且未做共地，总线信号反射。"
+      ],
+      "predicted": [
+        "后期新增从站未接终端电阻且未做共地，总线信号反射。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M056",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "34",
+      "golden": [
+        "办公网电脑私接入生产交换机，广播流量挤占带宽。"
+      ],
+      "predicted": [
+        "办公网电脑私接入生产交换机，广播流量挤占带宽。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V056",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例34",
+      "golden": [
+        "办公网电脑私接入生产交换机，广播流量挤占带宽。"
+      ],
+      "predicted": [
+        "办公网电脑私接入生产交换机，广播流量挤占带宽。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M057",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "35",
+      "golden": [
+        "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。"
+      ],
+      "predicted": [
+        "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V057",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 35 ",
+      "golden": [
+        "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。"
+      ],
+      "predicted": [
+        "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M058",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "36",
+      "golden": [
+        "核心交换机电源模块电容老化宕机（已连续运行 6 年）。"
+      ],
+      "predicted": [
+        "核心交换机电源模块电容老化宕机（已连续运行 6 年）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V058",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例36",
+      "golden": [
+        "核心交换机电源模块电容老化宕机（已连续运行 6 年）。"
+      ],
+      "predicted": [
+        "核心交换机电源模块电容老化宕机（已连续运行 6 年）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M059",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "36",
+      "golden": [
+        "交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列入《年度保养计划》周期表第 16 项）。"
+      ],
+      "predicted": [
+        "交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列入《年度保养计划》周期表第 16 项）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V059",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 36 ",
+      "golden": [
+        "交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列入《年度保养计划》周期表第 16 项）。"
+      ],
+      "predicted": [
+        "交换机配置每月备份；关键网络设备 5～6 年预防性更换（已列入《年度保养计划》周期表第 16 项）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M060",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "37",
+      "golden": [
+        "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。"
+      ],
+      "predicted": [
+        "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V060",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例37",
+      "golden": [
+        "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。"
+      ],
+      "predicted": [
+        "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M061",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "37",
+      "golden": [
+        "光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。"
+      ],
+      "predicted": [
+        "光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V061",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 37 ",
+      "golden": [
+        "光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。"
+      ],
+      "predicted": [
+        "光功率半年检测并记录趋势；法兰盒加装防尘帽与干燥剂。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M062",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "38",
+      "golden": [
+        "室外架空线路感应雷击，浪涌损坏中继器。"
+      ],
+      "predicted": [
+        "室外架空线路感应雷击，浪涌损坏中继器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V062",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例38",
+      "golden": [
+        "室外架空线路感应雷击，浪涌损坏中继器。"
+      ],
+      "predicted": [
+        "室外架空线路感应雷击，浪涌损坏中继器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M063",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "38",
+      "golden": [
+        "室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。"
+      ],
+      "predicted": [
+        "室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V063",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 38 ",
+      "golden": [
+        "室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。"
+      ],
+      "predicted": [
+        "室外 485 线路必须装 SPD；每年雷雨季前检测接地电阻。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M064",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "39",
+      "golden": [
+        "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。"
+      ],
+      "predicted": [
+        "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V064",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例39",
+      "golden": [
+        "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。"
+      ],
+      "predicted": [
+        "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M065",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "40",
+      "golden": [
+        "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。"
+      ],
+      "predicted": [
+        "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V065",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 40 ",
+      "golden": [
+        "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。"
+      ],
+      "predicted": [
+        "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M066",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "40",
+      "golden": [
+        "建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一致性核对\"必检项。"
+      ],
+      "predicted": [
+        "建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一致性核对\"必检项。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V066",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例40",
+      "golden": [
+        "建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一致性核对\"必检项。"
+      ],
+      "predicted": [
+        "建立 IO 站命名规范（区域-产线-站号）；变更单含\"组态一致性核对\"必检项。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M067",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "41",
+      "golden": [
+        "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。"
+      ],
+      "predicted": [
+        "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V067",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 41 ",
+      "golden": [
+        "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。"
+      ],
+      "predicted": [
+        "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M068",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "41",
+      "golden": [
+        "机加工线传感器纳入周清洁；检测距离写入点检表。"
+      ],
+      "predicted": [
+        "机加工线传感器纳入周清洁；检测距离写入点检表。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V068",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例41",
+      "golden": [
+        "机加工线传感器纳入周清洁；检测距离写入点检表。"
+      ],
+      "predicted": [
+        "机加工线传感器纳入周清洁；检测距离写入点检表。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M069",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "42",
+      "golden": [
+        "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。"
+      ],
+      "predicted": [
+        "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V069",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 42 ",
+      "golden": [
+        "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。"
+      ],
+      "predicted": [
+        "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M070",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "42",
+      "golden": [
+        "透镜纳入日检清洁；换产品型号时重新标定光电参数。"
+      ],
+      "predicted": [
+        "透镜纳入日检清洁；换产品型号时重新标定光电参数。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V070",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例42",
+      "golden": [
+        "透镜纳入日检清洁；换产品型号时重新标定光电参数。"
+      ],
+      "predicted": [
+        "透镜纳入日检清洁；换产品型号时重新标定光电参数。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M071",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "43",
+      "golden": [
+        "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。"
+      ],
+      "predicted": [
+        "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V071",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 43 ",
+      "golden": [
+        "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。"
+      ],
+      "predicted": [
+        "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M072",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "44",
+      "golden": [
+        "编码器电池电压临界，掉电时多圈数据部分丢失。"
+      ],
+      "predicted": [
+        "编码器电池电压临界，掉电时多圈数据部分丢失。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V072",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例44",
+      "golden": [
+        "编码器电池电压临界，掉电时多圈数据部分丢失。"
+      ],
+      "predicted": [
+        "编码器电池电压临界，掉电时多圈数据部分丢失。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M073",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "45",
+      "golden": [
+        "三线制补偿线中一根端子松动，桥路失衡读数飘负。"
+      ],
+      "predicted": [
+        "三线制补偿线中一根端子松动，桥路失衡读数飘负。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V073",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 45 ",
+      "golden": [
+        "三线制补偿线中一根端子松动，桥路失衡读数飘负。"
+      ],
+      "predicted": [
+        "三线制补偿线中一根端子松动，桥路失衡读数飘负。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M074",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "45",
+      "golden": [
+        "端子紧固纳入周检；温度仪表年度校验。"
+      ],
+      "predicted": [
+        "端子紧固纳入周检；温度仪表年度校验。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V074",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例45",
+      "golden": [
+        "端子紧固纳入周检；温度仪表年度校验。"
+      ],
+      "predicted": [
+        "端子紧固纳入周检；温度仪表年度校验。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M075",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "46",
+      "golden": [
+        "膜片曾受水击超压冲击微量变形+取样管杂质。"
+      ],
+      "predicted": [
+        "膜片曾受水击超压冲击微量变形+取样管杂质。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V075",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 46 ",
+      "golden": [
+        "膜片曾受水击超压冲击微量变形+取样管杂质。"
+      ],
+      "predicted": [
+        "膜片曾受水击超压冲击微量变形+取样管杂质。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M076",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "47",
+      "golden": [
+        "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。"
+      ],
+      "predicted": [
+        "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V076",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例47",
+      "golden": [
+        "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。"
+      ],
+      "predicted": [
+        "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M077",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "47",
+      "golden": [
+        "液位开关季度检查清洗；水泵启停逻辑统一加延时。"
+      ],
+      "predicted": [
+        "液位开关季度检查清洗；水泵启停逻辑统一加延时。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V077",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": " 47 ",
+      "golden": [
+        "液位开关季度检查清洗；水泵启停逻辑统一加延时。"
+      ],
+      "predicted": [
+        "液位开关季度检查清洗；水泵启停逻辑统一加延时。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M078",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "48",
+      "golden": [
+        "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。"
+      ],
+      "predicted": [
+        "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V078",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例48",
+      "golden": [
+        "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。"
+      ],
+      "predicted": [
+        "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M079",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "49",
+      "golden": [
+        "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。"
+      ],
+      "predicted": [
+        "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V079",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 49 ",
+      "golden": [
+        "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。"
+      ],
+      "predicted": [
+        "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M080",
+      "group": "main",
+      "qtype": "PREVENT",
+      "arg": "49",
+      "golden": [
+        "称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入岗位规程。"
+      ],
+      "predicted": [
+        "称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入岗位规程。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V080",
+      "group": "variant",
+      "qtype": "PREVENT",
+      "arg": "案例49",
+      "golden": [
+        "称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入岗位规程。"
+      ],
+      "predicted": [
+        "称重系统每日砝码点检；接线盒干燥剂每季更换；秤台周边卫生纳入岗位规程。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M081",
+      "group": "main",
+      "qtype": "ROOT_CAUSE",
+      "arg": "50",
+      "golden": [
+        "摆杆转轴被切削液油泥粘死，动作后不复位。"
+      ],
+      "predicted": [
+        "摆杆转轴被切削液油泥粘死，动作后不复位。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V081",
+      "group": "variant",
+      "qtype": "ROOT_CAUSE",
+      "arg": " 50 ",
+      "golden": [
+        "摆杆转轴被切削液油泥粘死，动作后不复位。"
+      ],
+      "predicted": [
+        "摆杆转轴被切削液油泥粘死，动作后不复位。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M082",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持",
+      "golden": [
+        "在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。"
+      ],
+      "predicted": [
+        "在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V082",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "CPU 锂电池（S7-300 等带电池机型）到寿命（3 年）电压不足，停电后保持",
+      "golden": [
+        "在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。"
+      ],
+      "predicted": [
+        "在 CPU 通电状态下更换同型电池；从最近备份恢复配方数据。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M083",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。",
+      "golden": [
+        "重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。"
+      ],
+      "predicted": [
+        "重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V083",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。号案例",
+      "golden": [
+        "重做全部 DP 头（屏蔽 360° 可靠压接），总线移入独立桥架，远离动力电缆 ≥300mm。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M084",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。",
+      "golden": [
+        "更换电磁阀与同规格熔丝，逐路恢复验证。"
+      ],
+      "predicted": [
+        "更换电磁阀与同规格熔丝，逐路恢复验证。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V084",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。 ",
+      "golden": [
+        "更换电磁阀与同规格熔丝，逐路恢复验证。"
+      ],
+      "predicted": [
+        "更换电磁阀与同规格熔丝，逐路恢复验证。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M085",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "三线制补偿线中一根端子松动，桥路失衡读数飘负。",
+      "golden": [
+        "紧固端子；用标准电阻/校验仪对显示通道校验并记录。"
+      ],
+      "predicted": [
+        "紧固端子；用标准电阻/校验仪对显示通道校验并记录。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V085",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "三线制补偿线中一根端子松动，桥路失衡读数飘负",
+      "golden": [
+        "紧固端子；用标准电阻/校验仪对显示通道校验并记录。"
+      ],
+      "predicted": [
+        "紧固端子；用标准电阻/校验仪对显示通道校验并记录。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M086",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。",
+      "golden": [
+        "清洗丝杠导轨重新按油脂表润滑；抱闸间隙调整至 0.1～0.3mm 并验证开启电流。"
+      ],
+      "predicted": [
+        "清洗丝杠导轨重新按油脂表润滑；抱闸间隙调整至 0.1～0.3mm 并验证开启电流。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V086",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第丝杠润滑干涸摩擦力增大，且抱闸间隙偏小未全脱开。号案例",
+      "golden": [
+        "清洗丝杠导轨重新按油脂表润滑；抱闸间隙调整至 0.1～0.3mm 并验证开启电流。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M087",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "丝杠轴承座刚性不足，机械共振点落入速度环带宽内。",
+      "golden": [
+        "设置陷波滤波器避开共振频率；加固轴承座/提高联接刚性后重新整定增益。"
+      ],
+      "predicted": [
+        "设置陷波滤波器避开共振频率；加固轴承座/提高联接刚性后重新整定增益。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V087",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 丝杠轴承座刚性不足，机械共振点落入速度环带宽内。 ",
+      "golden": [
+        "设置陷波滤波器避开共振频率；加固轴承座/提高联接刚性后重新整定增益。"
+      ],
+      "predicted": [
+        "设置陷波滤波器避开共振频率；加固轴承座/提高联接刚性后重新整定增益。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M088",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大。",
+      "golden": [
+        "三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。"
+      ],
+      "predicted": [
+        "三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V088",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "主回路一相熔芯氧化\"半熔\"，接触电阻大压降大",
+      "golden": [
+        "三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。"
+      ],
+      "predicted": [
+        "三相熔芯同批次更换并力矩紧固；电容老化则返厂更换电容板。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M089",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。",
+      "golden": [
+        "重新压接匹配规格线鼻子，接触面涂导电膏，力矩扳手按规定力矩紧固；碳化严重的电缆截断重做。"
+      ],
+      "predicted": [
+        "重新压接匹配规格线鼻子，接触面涂导电膏，力矩扳手按规定力矩紧固；碳化严重的电缆截断重做。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V089",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第冷压端子与螺栓规格不匹配，压接不实，长期发热氧化恶性循环。号案例",
+      "golden": [
+        "重新压接匹配规格线鼻子，接触面涂导电膏，力矩扳手按规定力矩紧固；碳化严重的电缆截断重做。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M090",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短",
+      "golden": [
+        "重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。"
+      ],
+      "predicted": [
+        "重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V090",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 切换时间整定过短（3s），电机转速未建立，切换电流冲击大；互锁触点粘连引起相间短 ",
+      "golden": [
+        "重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。"
+      ],
+      "predicted": [
+        "重新整定切换时间，更换粘连的接触器，空载模拟切换 3 次验证。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M091",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压。",
+      "golden": [
+        "更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必要时更换更大功率制动电阻。"
+      ],
+      "predicted": [
+        "更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必要时更换更大功率制动电阻。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V091",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "制动单元回路接触器触点烧断，再生能量无处泄放，母线泵升过压",
+      "golden": [
+        "更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必要时更换更大功率制动电阻。"
+      ],
+      "predicted": [
+        "更换制动回路器件；减速时间由 0.2s 放宽至 0.5s；必要时更换更大功率制动电阻。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M092",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "办公网电脑私接入生产交换机，广播流量挤占带宽。",
+      "golden": [
+        "生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端口 shutdown。"
+      ],
+      "predicted": [
+        "生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端口 shutdown。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V092",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第办公网电脑私接入生产交换机，广播流量挤占带宽。号案例",
+      "golden": [
+        "生产/办公网 VLAN 隔离，交换机端口绑定 MAC、闲置端口 shutdown。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M093",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "变频器共模电压产生轴电流，放电电蚀轴承滚道。",
+      "golden": [
+        "非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。"
+      ],
+      "predicted": [
+        "非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V093",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 变频器共模电压产生轴电流，放电电蚀轴承滚道。 ",
+      "golden": [
+        "非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。"
+      ],
+      "predicted": [
+        "非驱动端更换绝缘轴承，驱动端加装轴接地碳刷；动力电缆屏蔽层 360° 环接两端接地；适当降低载波频率。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M094",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路。",
+      "golden": [
+        "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。"
+      ],
+      "predicted": [
+        "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V094",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "变频器未装进线电抗器，开关谐波经电源母线耦合进入 24V 系统与输入回路",
+      "golden": [
+        "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。"
+      ],
+      "predicted": [
+        "加装进线电抗器与 EMI 滤波器；24V 电源加装隔离型电源；双线传感器改三线制。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M095",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "后期新增从站未接终端电阻且未做共地，总线信号反射。",
+      "golden": [
+        "首末端加装终端电阻，做等电位联结，按从站数重新整定轮询周期与超时。"
+      ],
+      "predicted": [
+        "首末端加装终端电阻，做等电位联结，按从站数重新整定轮询周期与超时。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V095",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第后期新增从站未接终端电阻且未做共地，总线信号反射。号案例",
+      "golden": [
+        "首末端加装终端电阻，做等电位联结，按从站数重新整定轮询周期与超时。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M096",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。",
+      "golden": [
+        "紧固地脚螺栓并重新调平垫实；更换轴承并做转子动平衡校验。"
+      ],
+      "predicted": [
+        "紧固地脚螺栓并重新调平垫实；更换轴承并做转子动平衡校验。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V096",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 地脚螺栓松动叠加轴承磨损，引起 1 倍频与轴承特征频率振动。 ",
+      "golden": [
+        "紧固地脚螺栓并重新调平垫实；更换轴承并做转子动平衡校验。"
+      ],
+      "predicted": [
+        "紧固地脚螺栓并重新调平垫实；更换轴承并做转子动平衡校验。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M097",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充。",
+      "golden": [
+        "接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。"
+      ],
+      "predicted": [
+        "接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V097",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "大电感负载分断尖峰经耦合进入总线，个别报文出错被从站以极限值填充",
+      "golden": [
+        "接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。"
+      ],
+      "predicted": [
+        "接触器线圈加 RC 吸收回路、直流线圈加续流二极管；总线重新单端接地；上位程序增加跳变滤波（限速滤波）。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M098",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "室外架空线路感应雷击，浪涌损坏中继器。",
+      "golden": [
+        "更换中继器，室外线路两端加装信号 SPD 防雷器，做好等电位连接与接地。"
+      ],
+      "predicted": [
+        "更换中继器，室外线路两端加装信号 SPD 防雷器，做好等电位连接与接地。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V098",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第室外架空线路感应雷击，浪涌损坏中继器。号案例",
+      "golden": [
+        "更换中继器，室外线路两端加装信号 SPD 防雷器，做好等电位连接与接地。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M099",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。",
+      "golden": [
+        "无尘签+无水乙醇清洁端面，重新盘纤并固定弯曲半径，重测光功率留档。"
+      ],
+      "predicted": [
+        "无尘签+无水乙醇清洁端面，重新盘纤并固定弯曲半径，重测光功率留档。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V099",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 尾纤端面积尘+局部弯曲半径过小，附加衰耗逼近接收灵敏度。 ",
+      "golden": [
+        "无尘签+无水乙醇清洁端面，重新盘纤并固定弯曲半径，重测光功率留档。"
+      ],
+      "predicted": [
+        "无尘签+无水乙醇清洁端面，重新盘纤并固定弯曲半径，重测光功率留档。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M100",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。",
+      "golden": [
+        "屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。"
+      ],
+      "predicted": [
+        "屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V100",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰",
+      "golden": [
+        "屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。"
+      ],
+      "predicted": [
+        "屏蔽层改单端（柜侧）接地；信号电缆移出动力桥架，间距 ≥300mm。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M101",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。",
+      "golden": [
+        "更换更大功率外置制动电阻并独立风冷；按新工况重设制动参数。"
+      ],
+      "predicted": [
+        "更换更大功率外置制动电阻并独立风冷；按新工况重设制动参数。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V101",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第工艺改为高频往复动作后，回馈能量超出电阻 70% 占空比能力。号案例",
+      "golden": [
+        "更换更大功率外置制动电阻并独立风冷；按新工况重设制动参数。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M102",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "干扰毛刺被高速计数器计入，多计脉冲造成累计误差。",
+      "golden": [
+        "编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。"
+      ],
+      "predicted": [
+        "编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V102",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 干扰毛刺被高速计数器计入，多计脉冲造成累计误差。 ",
+      "golden": [
+        "编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。"
+      ],
+      "predicted": [
+        "编码器线改双绞屏蔽并单端接地，使能计数器硬件滤波，更换老化电缆。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M103",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上。",
+      "golden": [
+        "长任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。"
+      ],
+      "predicted": [
+        "长任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V103",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "技术改造新增程序整段放在主循环同步执行，单周期达 500ms 以上",
+      "golden": [
+        "长任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。"
+      ],
+      "predicted": [
+        "长任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M104",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。",
+      "golden": [
+        "更换抱闸整流器，实测抱闸完全开启后再使能；抱闸开启状态接入 PLC 监控。"
+      ],
+      "predicted": [
+        "更换抱闸整流器，实测抱闸完全开启后再使能；抱闸开启状态接入 PLC 监控。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V104",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第抱闸整流器损坏，抱闸未打开，电机带闸堵转报过载。号案例",
+      "golden": [
+        "更换抱闸整流器，实测抱闸完全开启后再使能；抱闸开启状态接入 PLC 监控。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M105",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "拖链内使用普通网线，弯折疲劳断股。",
+      "golden": [
+        "更换工业级 PUR 拖链网线，两端重新压接并做通断标记。"
+      ],
+      "predicted": [
+        "更换工业级 PUR 拖链网线，两端重新压接并做通断标记。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V105",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 拖链内使用普通网线，弯折疲劳断股。 ",
+      "golden": [
+        "更换工业级 PUR 拖链网线，两端重新压接并做通断标记。"
+      ],
+      "predicted": [
+        "更换工业级 PUR 拖链网线，两端重新压接并做通断标记。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M106",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "拖链内电缆长期弯折疲劳断芯。",
+      "golden": [
+        "更换高柔性拖链电缆并重新穿管固定；预留备用芯。"
+      ],
+      "predicted": [
+        "更换高柔性拖链电缆并重新穿管固定；预留备用芯。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V106",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "拖链内电缆长期弯折疲劳断芯",
+      "golden": [
+        "更换高柔性拖链电缆并重新穿管固定；预留备用芯。"
+      ],
+      "predicted": [
+        "更换高柔性拖链电缆并重新穿管固定；预留备用芯。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M107",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "接线盒密封失效进水受潮，绕组相间短路。",
+      "golden": [
+        "拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。"
+      ],
+      "predicted": [
+        "拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V107",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第接线盒密封失效进水受潮，绕组相间短路。号案例",
+      "golden": [
+        "拆除电机，绕组短路点修复并浸漆烘干，绝缘 ≥1MΩ 后回装；重做接线盒密封与电缆防水弯。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M108",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "接触器一相触点烧蚀氧化，接触电阻过大近乎断路。",
+      "golden": [
+        "更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。"
+      ],
+      "predicted": [
+        "更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V108",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 接触器一相触点烧蚀氧化，接触电阻过大近乎断路。 ",
+      "golden": [
+        "更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。"
+      ],
+      "predicted": [
+        "更换接触器；电机过热后冷却，摇测绝缘合格方可再投运；加装/校验缺相保护。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M109",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器。",
+      "golden": [
+        "干燥处理、更换损坏模块与总线连接器；柜顶加装防漏挡板并封堵穿线孔。"
+      ],
+      "predicted": [
+        "干燥处理、更换损坏模块与总线连接器；柜顶加装防漏挡板并封堵穿线孔。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V109",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "控制柜顶渗水滴入总线插槽，插槽短路烧蚀连接器",
+      "golden": [
+        "干燥处理、更换损坏模块与总线连接器；柜顶加装防漏挡板并封堵穿线孔。"
+      ],
+      "predicted": [
+        "干燥处理、更换损坏模块与总线连接器；柜顶加装防漏挡板并封堵穿线孔。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M110",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "摆杆转轴被切削液油泥粘死，动作后不复位。",
+      "golden": [
+        "清洗或整体更换限位开关，加装防护罩避免油泥直喷，重校动作位置。"
+      ],
+      "predicted": [
+        "清洗或整体更换限位开关，加装防护罩避免油泥直喷，重校动作位置。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V110",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第摆杆转轴被切削液油泥粘死，动作后不复位。号案例",
+      "golden": [
+        "清洗或整体更换限位开关，加装防护罩避免油泥直喷，重校动作位置。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M111",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。",
+      "golden": [
+        "拆除私接设备；全部交换机启用 STP + 广播风暴抑制（如 10%）；端口绑定。"
+      ],
+      "predicted": [
+        "拆除私接设备；全部交换机启用 STP + 广播风暴抑制（如 10%）；端口绑定。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V111",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 操作工私接小型交换机并将两根网线同时插入，形成物理环路引发广播风暴。 ",
+      "golden": [
+        "拆除私接设备；全部交换机启用 STP + 广播风暴抑制（如 10%）；端口绑定。"
+      ],
+      "predicted": [
+        "拆除私接设备；全部交换机启用 STP + 广播风暴抑制（如 10%）；端口绑定。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M112",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "机加工切削屑吸附感应面，且安装距离过近处于临界检测区。",
+      "golden": [
+        "清理感应面，重调检测距离至 0.7Sn 以内，改用齐平式/防焊型接近开关。"
+      ],
+      "predicted": [
+        "清理感应面，重调检测距离至 0.7Sn 以内，改用齐平式/防焊型接近开关。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V112",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "机加工切削屑吸附感应面，且安装距离过近处于临界检测区",
+      "golden": [
+        "清理感应面，重调检测距离至 0.7Sn 以内，改用齐平式/防焊型接近开关。"
+      ],
+      "predicted": [
+        "清理感应面，重调检测距离至 0.7Sn 以内，改用齐平式/防焊型接近开关。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M113",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。",
+      "golden": [
+        "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。"
+      ],
+      "predicted": [
+        "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V113",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第某 ET200 远程站 24V 电源失电，CPU 报总线访问错误触发停机。号案例",
+      "golden": [
+        "恢复远程站供电（更换其开关电源），CPU 清除故障复位；远程站电源改由 UPS 供电。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M114",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "核心交换机电源模块电容老化宕机（已连续运行 6 年）。",
+      "golden": [
+        "更换电源模块，恢复最新配置备份；网络改造为环形冗余（MRP/STP），核心层双电源。"
+      ],
+      "predicted": [
+        "更换电源模块，恢复最新配置备份；网络改造为环形冗余（MRP/STP），核心层双电源。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V114",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 核心交换机电源模块电容老化宕机（已连续运行 6 年）。 ",
+      "golden": [
+        "更换电源模块，恢复最新配置备份；网络改造为环形冗余（MRP/STP），核心层双电源。"
+      ],
+      "predicted": [
+        "更换电源模块，恢复最新配置备份；网络改造为环形冗余（MRP/STP），核心层双电源。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M115",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水。",
+      "golden": [
+        "清洗除垢浮球、重做电缆密封；控制逻辑加 5s 防抖延时；关键水池改双开关冗余。"
+      ],
+      "predicted": [
+        "清洗除垢浮球、重做电缆密封；控制逻辑加 5s 防抖延时；关键水池改双开关冗余。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V115",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "浮球被水垢油泥粘滞卡在低位+电缆入口密封失效进水",
+      "golden": [
+        "清洗除垢浮球、重做电缆密封；控制逻辑加 5s 防抖延时；关键水池改双开关冗余。"
+      ],
+      "predicted": [
+        "清洗除垢浮球、重做电缆密封；控制逻辑加 5s 防抖延时；关键水池改双开关冗余。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M116",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。",
+      "golden": [
+        "更换风扇、清洗滤网、加装柜用工业空调，柜温告警（>45℃）上传 MES。"
+      ],
+      "predicted": [
+        "更换风扇、清洗滤网、加装柜用工业空调，柜温告警（>45℃）上传 MES。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V116",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第滤网堵塞+一只风扇烧毁，柜内温度 >55℃ 触发 CPU 过温复位。号案例",
+      "golden": [
+        "更换风扇、清洗滤网、加装柜用工业空调，柜温告警（>45℃）上传 MES。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M117",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。",
+      "golden": [
+        "调整光幕角度避开反射路径、加装遮光板，重新对光并做遮挡试验验证。"
+      ],
+      "predicted": [
+        "调整光幕角度避开反射路径、加装遮光板，重新对光并做遮挡试验验证。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V117",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 现场新装不锈钢防溅护罩形成强反射，光束串扰误判遮挡。 ",
+      "golden": [
+        "调整光幕角度避开反射路径、加装遮光板，重新对光并做遮挡试验验证。"
+      ],
+      "predicted": [
+        "调整光幕角度避开反射路径、加装遮光板，重新对光并做遮挡试验验证。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M118",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件。",
+      "golden": [
+        "用调试工具对设备赋名，更新 GSDML 后重新组态下载并保存归档。"
+      ],
+      "predicted": [
+        "用调试工具对设备赋名，更新 GSDML 后重新组态下载并保存归档。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V118",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "现场设备未赋名（出厂默认名）且工程 GSD 版本旧于设备固件",
+      "golden": [
+        "用调试工具对设备赋名，更新 GSDML 后重新组态下载并保存归档。"
+      ],
+      "predicted": [
+        "用调试工具对设备赋名，更新 GSDML 后重新组态下载并保存归档。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M119",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "电机与丝杠间胀套联轴器松动打滑，丢转累积误差。",
+      "golden": [
+        "按规定力矩重新紧固胀套（并做防松标记），重新校零点、刷新螺距补偿表。"
+      ],
+      "predicted": [
+        "按规定力矩重新紧固胀套（并做防松标记），重新校零点、刷新螺距补偿表。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V119",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第电机与丝杠间胀套联轴器松动打滑，丢转累积误差。号案例",
+      "golden": [
+        "按规定力矩重新紧固胀套（并做防松标记），重新校零点、刷新螺距补偿表。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M120",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "电机动力电缆被防护罩铁皮割破，对地短路。",
+      "golden": [
+        "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。"
+      ],
+      "predicted": [
+        "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V120",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 电机动力电缆被防护罩铁皮割破，对地短路。 ",
+      "golden": [
+        "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。"
+      ],
+      "predicted": [
+        "更换动力电缆并加装护套/护口，重新设置增益与惯量比后试机。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M121",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "电源电压本身不平衡，叠加端子松动发热氧化。",
+      "golden": [
+        "紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电部门/检查变压器分接头。"
+      ],
+      "predicted": [
+        "紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电部门/检查变压器分接头。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V121",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "电源电压本身不平衡，叠加端子松动发热氧化",
+      "golden": [
+        "紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电部门/检查变压器分接头。"
+      ],
+      "predicted": [
+        "紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电部门/检查变压器分接头。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M122",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。",
+      "golden": [
+        "上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整各刷压力均匀。"
+      ],
+      "predicted": [
+        "上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整各刷压力均匀。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V122",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第碳刷压力不均导致各刷电流分布不均，个别碳刷过流起弧烧蚀集电环。号案例",
+      "golden": [
+        "上车床光刀集电环表面（Ra1.6），更换同牌号整套碳刷，调整各刷压力均匀。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M123",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。",
+      "golden": [
+        "调整限位间隙 0.2～0.3mm，更换受潮传感器，重做接头密封与热缩，重新标定。"
+      ],
+      "predicted": [
+        "调整限位间隙 0.2～0.3mm，更换受潮传感器，重做接头密封与热缩，重新标定。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V123",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 秤台限位螺栓被物料顶死+一只传感器电缆破损受潮。 ",
+      "golden": [
+        "调整限位间隙 0.2～0.3mm，更换受潮传感器，重做接头密封与热缩，重新标定。"
+      ],
+      "predicted": [
+        "调整限位间隙 0.2～0.3mm，更换受潮传感器，重做接头密封与热缩，重新标定。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M124",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换。",
+      "golden": [
+        "清洁透镜并重新标定灵敏度（动作边界的 1.5 倍），加装防尘罩与压缩空气吹扫。"
+      ],
+      "predicted": [
+        "清洁透镜并重新标定灵敏度（动作边界的 1.5 倍），加装防尘罩与压缩空气吹扫。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V124",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "粉尘糊住透镜+灵敏度处于临界值，浅色反光工件时偶发不切换",
+      "golden": [
+        "清洁透镜并重新标定灵敏度（动作边界的 1.5 倍），加装防尘罩与压缩空气吹扫。"
+      ],
+      "predicted": [
+        "清洁透镜并重新标定灵敏度（动作边界的 1.5 倍），加装防尘罩与压缩空气吹扫。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M125",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。",
+      "golden": [
+        "重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。"
+      ],
+      "predicted": [
+        "重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V125",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第绝对值编码器电池掉电+反馈插头虚焊，速度反馈瞬间丢失导致失控。号案例",
+      "golden": [
+        "重焊反馈线、更换电池、重新回零并核对软限位；先低速 JOG 验证方向与反馈后再投自动。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M126",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。",
+      "golden": [
+        "更换输出模块（或备用通道改点并修改地址映射）；高动作频率回路改\"晶体管输出+中间继电器\"隔离。"
+      ],
+      "predicted": [
+        "更换输出模块（或备用通道改点并修改地址映射）；高动作频率回路改\"晶体管输出+中间继电器\"隔离。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V126",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 继电器输出板该点触点经长期动作后烧蚀粘连-烧断，失效。 ",
+      "golden": [
+        "更换输出模块（或备用通道改点并修改地址映射）；高动作频率回路改\"晶体管输出+中间继电器\"隔离。"
+      ],
+      "predicted": [
+        "更换输出模块（或备用通道改点并修改地址映射）；高动作频率回路改\"晶体管输出+中间继电器\"隔离。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M127",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "编码器插头被切削液渗入腐蚀，针脚接触不良。",
+      "golden": [
+        "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。"
+      ],
+      "predicted": [
+        "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V127",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "编码器插头被切削液渗入腐蚀，针脚接触不良",
+      "golden": [
+        "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。"
+      ],
+      "predicted": [
+        "更换编码器电缆与插头，螺纹处密封胶+护套，走线独立穿管远离动力线。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M128",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "编码器电池电压临界，掉电时多圈数据部分丢失。",
+      "golden": [
+        "更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。"
+      ],
+      "predicted": [
+        "更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V128",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第编码器电池电压临界，掉电时多圈数据部分丢失。号案例",
+      "golden": [
+        "更换电池、重新校零点与圈数；建立全厂绝对值编码器电池台账。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-M129",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "膜片曾受水击超压冲击微量变形+取样管杂质。",
+      "golden": [
+        "更换变送器并送检调校；取样管定期排污，泵出口加装缓冲器。"
+      ],
+      "predicted": [
+        "更换变送器并送检调校；取样管定期排污，泵出口加装缓冲器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V129",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": " 膜片曾受水击超压冲击微量变形+取样管杂质。 ",
+      "golden": [
+        "更换变送器并送检调校；取样管定期排污，泵出口加装缓冲器。"
+      ],
+      "predicted": [
+        "更换变送器并送检调校；取样管定期排污，泵出口加装缓冲器。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M130",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "补脂过量（超过轴承腔 2/3）+ 联轴器不对中。",
+      "golden": [
+        "清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～"
+      ],
+      "predicted": [
+        "清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V130",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "补脂过量（超过轴承腔 2/3）+ 联轴器不对中",
+      "golden": [
+        "清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～"
+      ],
+      "predicted": [
+        "清洗轴承室更换润滑脂（**换脂初次填充**按《年度保养计划》周期表第 1 项注①口径：轴承及轴承室自由空间的 1/2～2/3；此后运行中补脂按自由空间 1/3～"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-M131",
+      "group": "main",
+      "qtype": "REPAIR",
+      "arg": "车间湿热+电机停用一个月，绕组受潮凝露。",
+      "golden": [
+        "热风（或碘钨灯，控温 ≤80℃）烘干至绝缘 ≥1MΩ 再投运；更换接线盒干燥剂。"
+      ],
+      "predicted": [
+        "热风（或碘钨灯，控温 ≤80℃）烘干至绝缘 ≥1MΩ 再投运；更换接线盒干燥剂。"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-V131",
+      "group": "variant",
+      "qtype": "REPAIR",
+      "arg": "第车间湿热+电机停用一个月，绕组受潮凝露。号案例",
+      "golden": [
+        "热风（或碘钨灯，控温 ≤80℃）烘干至绝缘 ≥1MΩ 再投运；更换接线盒干燥剂。"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": false
+    },
+    {
+      "id": "GQ-C001",
+      "group": "main",
+      "qtype": "COUNT",
+      "arg": "HAS_ROOT_CAUSE",
+      "golden": [
+        "50"
+      ],
+      "predicted": [
+        "50"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-C002",
+      "group": "main",
+      "qtype": "COUNT",
+      "arg": "PREVENT_BY",
+      "golden": [
+        "31"
+      ],
+      "predicted": [
+        "31"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-C003",
+      "group": "main",
+      "qtype": "COUNT",
+      "arg": "REPAIR_BY",
+      "golden": [
+        "50"
+      ],
+      "predicted": [
+        "50"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N001",
+      "group": "negative",
+      "qtype": "PREVENT",
+      "arg": "案例91",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N002",
+      "group": "negative",
+      "qtype": "REPAIR",
+      "arg": "案例92",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N003",
+      "group": "negative",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例93",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N004",
+      "group": "negative",
+      "qtype": "PREVENT",
+      "arg": "案例94",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N005",
+      "group": "negative",
+      "qtype": "REPAIR",
+      "arg": "案例95",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N006",
+      "group": "negative",
+      "qtype": "ROOT_CAUSE",
+      "arg": "案例96",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N007",
+      "group": "negative",
+      "qtype": "PREVENT",
+      "arg": "案例97",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    },
+    {
+      "id": "GQ-N008",
+      "group": "negative",
+      "qtype": "REPAIR",
+      "arg": "案例98",
+      "golden": [
+        "NOT_FOUND"
+      ],
+      "predicted": [
+        "NOT_FOUND"
+      ],
+      "correct": true
+    }
+  ],
+  "limitations": [
+    "无真实 Neo4j / Cypher；查询为内存倒排代理",
+    "主集由 facts 自身生成，用于检验查询链路正确性与不编造，不代表真实自然语言问答",
+    "variant 组含刻意不可规范化的表述，用于暴露边界，不计入主结论",
+    "工单03-0「图纸识别≥95%」「诊断准确率≥90%」不在本评测范围，列 P1"
+  ]
+}

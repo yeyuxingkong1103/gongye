@@ -1,0 +1,12 @@
+{
+  "schema": "wo5.ci_status/v1",
+  "commit": "534abf30a8b1",
+  "state": "success",
+  "conclusion": "PASS",
+  "allowed_merge_pr": true,
+  "allowed_release_tag": true,
+  "blockers": [
+    "所有质量指标达标，允许进入发布流程"
+  ],
+  "time": "2026-11-27T17:27:30"
+}

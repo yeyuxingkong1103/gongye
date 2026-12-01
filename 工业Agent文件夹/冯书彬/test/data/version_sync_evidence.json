@@ -1,0 +1,24 @@
+{
+  "schema": "version.sync/v1",
+  "server_ready": true,
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "version": "1.2.9",
+      "server_header": "IndustrialAgent/1.2.9 Python/3.13.14"
+    },
+    {
+      "path": "/api/meta",
+      "status": 200,
+      "version": "1.2.9",
+      "server_header": "IndustrialAgent/1.2.9 Python/3.13.14"
+    },
+    {
+      "path": "/js/views-auth.js",
+      "contains_v129": true,
+      "contains_v125": false
+    }
+  ],
+  "all_version_129": true
+}

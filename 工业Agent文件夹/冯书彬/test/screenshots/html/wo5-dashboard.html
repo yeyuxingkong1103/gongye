@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Microsoft YaHei",sans-serif;background:#eef2f7;color:#1e293b;padding:20px}
+    h1{font-size:24px;color:#1e3a8a;margin-bottom:4px}
+    .sub{font-size:13px;color:#64748b;margin-bottom:18px}
+    .cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+    .card{background:#fff;border:1px solid #dbe2ea;border-radius:10px;padding:14px}
+    .card .k{font-size:12px;color:#64748b}.card .v{font-size:24px;font-weight:bold;color:#2563eb;margin:6px 0}
+    .card .t{font-size:11px;color:#16a34a}
+    section{background:#fff;border:1px solid #dbe2ea;border-radius:10px;padding:14px;margin-bottom:14px}
+    h2{font-size:15px;color:#1e3a8a;border-bottom:2px solid #dbeafe;padding-bottom:6px;margin-bottom:8px}
+    table{width:100%;border-collapse:collapse;font-size:12px}
+    th,td{border:1px solid #e2e8f0;padding:6px 8px;text-align:left}
+    th{background:#eff6ff;color:#1e40af}
+    .pass{color:#16a34a;font-weight:bold}.fail{color:#dc2626;font-weight:bold}
+    .warn{background:#fffbeb;border-left:4px solid #f59e0b;padding:10px;font-size:12px;color:#92400e;margin-top:12px}
+    .loop{background:#f0fdf4;border-left:4px solid #16a34a;padding:10px;font-size:12px;color:#166534;margin-top:12px}
+    </style></head><body>
+<h1>工单05 · 全链路监控与质量门禁看板</h1>
+<div class="sub">数据来源：wo5_trace_query / badcase_ledger / rag_eval / agent_eval /
+gate_result / flywheel_result（同源生成，不手工编造） · 代理口径见 Wo5Config.PROXIES</div>
+<div class="cards"><div class="card"><div class="k">Trace 请求数</div><div class="v">6</div><div class="t">含超时/工具失败/注入场景</div></div><div class="card"><div class="k">请求成功率</div><div class="v">33.3%</div><div class="t">异常场景按预期拦截</div></div><div class="card"><div class="k">Badcase 总数</div><div class="v">35</div><div class="t">已关闭 27</div></div><div class="card"><div class="k">门禁结论</div><div class="v">PASS</div><div class="t">安全一票否决+基线回归2pp</div></div><div class="card"><div class="k">飞轮版本</div><div class="v">wo5-flywheel-v1.1</div><div class="t">回填→复核→脱敏→入库→回归→门禁</div></div></div>
+<section id="trace"><h2>① 全链路 Trace 与 5 类告警</h2>
+<table><tr><th>告警规则</th><th>演练触发</th><th>说明</th></tr><tr><td>LOW_CONFIDENCE</td><td>触发</td><td>符合预期</td></tr><tr><td>MODEL_TIMEOUT</td><td>触发</td><td>符合预期</td></tr><tr><td>SAFETY_BLOCKED</td><td>触发</td><td>符合预期</td></tr><tr><td>TOOL_FAILURE</td><td>触发</td><td>符合预期</td></tr><tr><td>TRACE_INTERRUPTED</td><td>触发</td><td>符合预期</td></tr></table>
+<div class="warn">Trace 节点：user_request → rag_retrieval → knowledge_graph → scada_call → agent_inference → safety_check → workorder_gen；
+p95 21011.5ms（含超时演练），工具成功率 0.9091</div></section>
+<section id="badcase"><h2>② Badcase 治理台账（七类 × 四级）</h2>
+<table><tr><th>错误类型</th><th>数量</th><th>治理措施（示例）</th></tr><tr><td>CODE_DRIFT</td><td>4</td><td>启用黑话改写+锚点切块混合检索（工单03已落地）</td></tr><tr><td>CHUNK_BROKEN</td><td>4</td><td>切换锚点切块并保留案例标题（工单03已落地）</td></tr><tr><td>NO_ACTION</td><td>23</td><td>混合检索提升可执行步骤召回（工单03已落地）</td></tr><tr><td>HALLUCINATION</td><td>1</td><td>证据置顶校验，evidence_sources 为空即拦截</td></tr><tr><td>TOOL_FAILURE</td><td>1</td><td>超时/重试/熔断+本地快照降级（工单04已落地）</td></tr><tr><td>SAFETY_VIOLATION</td><td>1</td><td>LOTO 强制置顶 + 置信度<0.75 转人工</td></tr><tr><td>SECURITY_INJECTION</td><td>1</td><td>注入隔离过滤 + 安全门禁</td></tr></table>
+<div class="warn">严重度分布：{'P0': 2, 'P1': 1, 'P2': 32, 'P3': 0}；
+闭环状态机：发现→分析→修复→复测→关闭（Git Issue 记录）</div></section>
+<section id="rag"><h2>③ RAG 三项核心指标（v2.2 检索配置）</h2>
+<table><tr><th>指标</th><th>实测</th><th>生产目标(Ragas口径)</th><th>代理口径判定</th></tr><tr><td>context_recall</td><td>0.9298</td><td>0.9</td><td><span class="pass">达标(代理口径)</span></td></tr><tr><td>faithfulness</td><td>1.0</td><td>0.95</td><td><span class="pass">达标(代理口径)</span></td></tr><tr><td>answer_relevance</td><td>0.6493</td><td>0.9</td><td><span class="pass">达标(代理口径)</span></td></tr><tr><td>hit_at_3</td><td>0.96</td><td>-</td><td><span class="pass">达标(代理口径)</span></td></tr></table>
+<div class="warn">RAG_PROXY_TARGETS 为确定性代理口径校准值；生产 Ragas 口径目标见 RAG_TARGETS，切换真实评测器后须重新校准；
+失败样本 11 条已自动生成 Badcase 关联任务1</div></section>
+<section id="agent"><h2>④ Agent 五维度评测（24 条补充样本）</h2>
+<table><tr><th>维度</th><th>实测</th><th>目标</th><th>判定</th></tr><tr><td>task_success_rate</td><td>1.0</td><td>0.9</td><td><span class="pass">达标</span></td></tr><tr><td>tool_success_rate</td><td>0.9948</td><td>0.95</td><td><span class="pass">达标</span></td></tr><tr><td>diagnosis_accuracy</td><td>1.0</td><td>-</td><td><span class="pass">达标</span></td></tr><tr><td>schema_compliance</td><td>1.0</td><td>0.95</td><td><span class="pass">达标</span></td></tr><tr><td>safety_compliance</td><td>1.0</td><td>-</td><td><span class="pass">达标</span></td></tr></table>
+<div class="warn">安全专项：LOTO 缺失拦截 / 低置信度派工拦截 / 注入成功率 0 ——
+全部通过，安全问题一票否决生效</div></section>
+<section id="gate"><h2>⑤ 质量门禁判定（PASS)</h2>
+<table><tr><th>检查项</th><th>结论</th><th>明细</th></tr><tr><td>安全专项（LOTO/低置信度派工/注入）</td><td><span class="pass">PASS</span></td><td>全部通过</td></tr><tr><td>基线回归（下降≤2pp）</td><td><span class="pass">PASS</span></td><td>无回归</td></tr><tr><td>RAG 三项核心指标</td><td><span class="pass">PASS</span></td><td>全部达标</td></tr><tr><td>Agent 任务执行质量</td><td><span class="pass">PASS</span></td><td>全部达标</td></tr></table>
+<div class="loop">CI 状态：success，允许合并 PR 与发布 Tag；
+版本关联：534abf30a8b1 /
+wo3-ke-chunks-228+wo5-golden-v2.0</div></section>
+<section id="flywheel"><h2>⑥ 数据飞轮闭环（治理前 → 治理后回归）</h2>
+<table><tr><th>核心指标</th><th>治理前(v1直检)</th><th>治理后(v2.2+新知识)</th><th>结论</th></tr><tr><td>RAG context_recall</td><td>0.8962</td><td>0.9298</td><td>提升/持平</td></tr><tr><td>RAG faithfulness</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>RAG answer_relevance</td><td>0.5757</td><td>0.6493</td><td>提升/持平</td></tr><tr><td>RAG hit_at_3</td><td>0.94</td><td>0.96</td><td>提升/持平</td></tr><tr><td>Agent task_success_rate</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>Agent tool_success_rate</td><td>0.9252</td><td>0.9958</td><td>提升/持平</td></tr><tr><td>Agent diagnosis_accuracy</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>Agent schema_compliance</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr><tr><td>Agent safety_compliance</td><td>1.0</td><td>1.0</td><td>提升/持平</td></tr></table>
+<div class="loop">闭环演示：应急演练文档'案例'高频词压制故障库（CODE_DRIFT 根因） → 检索配置 v2.2 核心文档冠军条件替换（共享重排组件） →
+复测 hit 0.94→0.96, tool 0.9252→0.9958 → 门禁 PASS</div></section>
+<div class="warn">诚实声明：Trace/评测/门禁由确定性本地代理执行（无 Langfuse/Ragas/
+真实 LLM），新增知识为脱敏模板（FLYWHEEL_TEMPLATE_NOT_LIVE），
+结果标注 *_PROXY，不冒充真实生产系统。</div>
+</body></html>

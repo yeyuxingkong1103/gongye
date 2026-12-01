@@ -1,0 +1,19 @@
+{
+  "schema": "s3.screenshots/v1",
+  "time": "2026-11-30 19:18:53",
+  "verify": "16/16 PASS",
+  "shots": [
+    {
+      "file": "72-S3阶段A隔离总览.png",
+      "bytes": 78351
+    },
+    {
+      "file": "73-S3清单与系统级校验.png",
+      "bytes": 57574
+    },
+    {
+      "file": "74-S3回滚与阶段B待确认.png",
+      "bytes": 73588
+    }
+  ]
+}

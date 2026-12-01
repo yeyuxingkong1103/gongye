@@ -1,0 +1,211 @@
+{
+  "schema": "b5.auth_verify/v1",
+  "time": "2026-12-01T07:39:34",
+  "total": 37,
+  "passed": 37,
+  "failed": 0,
+  "all_passed": true,
+  "note": "三种 profile 各起独立服务，真实 HTTP 请求；未模拟响应",
+  "details": {
+    "platform_history": {
+      "api_selftest": {
+        "total": 29,
+        "passed": 29
+      },
+      "security_regression": {
+        "total": 14,
+        "passed": 14
+      }
+    },
+    "platform_port": 58073,
+    "standard_port": 62554,
+    "custom_port": 62579
+  },
+  "cases": [
+    {
+      "name": "platform · 历史 API 自测 29 例全通过",
+      "passed": true,
+      "detail": "29/29"
+    },
+    {
+      "name": "platform · 历史 B1/B2 回归 14 例全通过",
+      "passed": true,
+      "detail": "14/14"
+    },
+    {
+      "name": "platform · config 预设逐字等价",
+      "passed": true,
+      "detail": "{\"profile\": \"platform\", \"share_param\": \"sharecode\", \"session_header\": \"X-Session-Token\", \"token_scheme\": \"raw\", \"auth_hint\": \"分享链接鉴权未通过（HTTP {status}），请用完整的分享链接重新打开页面\"}"
+    },
+    {
+      "name": "platform · CORS 逐字等价",
+      "passed": true,
+      "detail": "实测=Content-Type, Authorization, X-Session-Token"
+    },
+    {
+      "name": "platform · 首页已注入 platform 配置",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "platform · X-Session-Token 裸值可用",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "platform · Bearer 回退可用",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "platform · 自定义头优先",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "standard · config.profile",
+      "passed": true,
+      "detail": "实测=standard 期望=standard"
+    },
+    {
+      "name": "standard · config.share_param",
+      "passed": true,
+      "detail": "实测= 期望="
+    },
+    {
+      "name": "standard · config.session_header",
+      "passed": true,
+      "detail": "实测=Authorization 期望=Authorization"
+    },
+    {
+      "name": "standard · config.token_scheme",
+      "passed": true,
+      "detail": "实测=Bearer 期望=Bearer"
+    },
+    {
+      "name": "standard · 配置端点 200",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "standard · 首页内联注入配置",
+      "passed": true,
+      "detail": "script=True profile=standard"
+    },
+    {
+      "name": "standard · 占位符已被替换",
+      "passed": true,
+      "detail": "残留=False"
+    },
+    {
+      "name": "standard · CORS 允许头",
+      "passed": true,
+      "detail": "实测=Content-Type, Authorization"
+    },
+    {
+      "name": "standard · 注册成功",
+      "passed": true,
+      "detail": "HTTP 201"
+    },
+    {
+      "name": "standard · 登录签发 token",
+      "passed": true,
+      "detail": "HTTP 200 token=True"
+    },
+    {
+      "name": "standard · 正确会话头可鉴权",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "standard · 业务接口可用",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "standard · 旧自定义头不再被接受",
+      "passed": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "standard · 裸值 Authorization 被拒",
+      "passed": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "standard · 无分享参数亦正常",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "custom · config.profile",
+      "passed": true,
+      "detail": "实测=custom 期望=custom"
+    },
+    {
+      "name": "custom · config.share_param",
+      "passed": true,
+      "detail": "实测=ticket 期望=ticket"
+    },
+    {
+      "name": "custom · config.session_header",
+      "passed": true,
+      "detail": "实测=X-Api-Token 期望=X-Api-Token"
+    },
+    {
+      "name": "custom · config.token_scheme",
+      "passed": true,
+      "detail": "实测=raw 期望=raw"
+    },
+    {
+      "name": "custom · 配置端点 200",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "custom · 首页内联注入配置",
+      "passed": true,
+      "detail": "script=True profile=custom"
+    },
+    {
+      "name": "custom · 占位符已被替换",
+      "passed": true,
+      "detail": "残留=False"
+    },
+    {
+      "name": "custom · CORS 允许头",
+      "passed": true,
+      "detail": "实测=Content-Type, X-Api-Token"
+    },
+    {
+      "name": "custom · 注册成功",
+      "passed": true,
+      "detail": "HTTP 201"
+    },
+    {
+      "name": "custom · 登录签发 token",
+      "passed": true,
+      "detail": "HTTP 200 token=True"
+    },
+    {
+      "name": "custom · 正确会话头可鉴权",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "custom · 业务接口可用",
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "custom · 标准 Bearer 被拒（回退已关闭）",
+      "passed": true,
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "custom · 旧平台头被拒",
+      "passed": true,
+      "detail": "HTTP 401"
+    }
+  ]
+}
