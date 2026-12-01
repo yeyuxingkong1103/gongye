@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ERP 备件库存与跨仓调拨查询 GET /api/erp/v1/spare/stock",
+  "description": "入参：part_no（如 SP-INV-FUSE-01）+ site_id（East_China/South_China/Southwest）；红线：local_stock <= 0 且 is_shortage == true → 工单标记预警并生成跨仓调拨草稿",
+  "type": "object",
+  "required": [
+    "part_no",
+    "name",
+    "local_stock",
+    "safety_stock",
+    "is_shortage",
+    "bin_location",
+    "cross_warehouse"
+  ],
+  "properties": {
+    "part_no": {
+      "type": "string",
+      "pattern": "^SP-[A-Z]+-[A-Z]+-\\d{2}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string",
+      "description": "原始型号（双主键之一，便于与现场核对）"
+    },
+    "site_id": {
+      "type": "string",
+      "enum": [
+        "East_China",
+        "South_China",
+        "Southwest"
+      ]
+    },
+    "local_stock": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "本地基地可用库存"
+    },
+    "safety_stock": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "安全库存下限"
+    },
+    "is_shortage": {
+      "type": "boolean",
+      "description": "是否缺件"
+    },
+    "bin_location": {
+      "type": "string",
+      "description": "库位"
+    },
+    "lead_time_days": {
+      "type": "integer"
+    },
+    "cross_warehouse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "site",
+          "stock",
+          "eta_days"
+        ],
+        "properties": {
+          "site": {
+            "type": "string"
+          },
+          "stock": {
+            "type": "integer"
+          },
+          "eta_days": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}

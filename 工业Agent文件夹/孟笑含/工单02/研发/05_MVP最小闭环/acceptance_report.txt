@@ -1,0 +1,49 @@
+PASS | 建库产物存在: 研发/00_代码/app/artifacts/source_manifest.json
+PASS | 建库产物存在: 研发/00_代码/app/artifacts/chunks.jsonl
+PASS | 建库产物存在: 研发/00_代码/app/artifacts/embeddings.npz
+PASS | 建库产物存在: 研发/00_代码/app/artifacts/milvus_lite_mock.db
+PASS | 建库产物存在: 研发/00_代码/app/artifacts/chunking_log.jsonl
+PASS | 源资产挂载 17 篇（实际 17）
+PASS | 覆盖 8 大目录（实际 8）
+PASS | 每篇文档均有 sha1 指纹（可追溯）
+PASS | 向量库元信息可读
+PASS | 索引类型 HNSW（实际 HNSW）
+PASS | 距离度量 COSINE（实际 COSINE）
+PASS | 向量维度 1024（实际 1024）
+PASS | 切块参数 chunk_size=500 / overlap=50（实际 500/50）
+PASS | 集合实体数 185（>100）
+PASS | HNSW 图边数 2960（已建图）
+INFO | Embedding 后端：jieba-word-ngram-1024d（离线降级，非 bge 真实权重）
+INFO | HNSW：M=16 efC=200 efS=64 / 实体 185 / 边 2960
+PASS | 返回 Top-3 召回（实际 3）
+PASS | 输出自然语言排查建议（1383 字）
+PASS | 端到端时延 579.2ms <= 8000ms
+PASS | Top-1 卡片含白盒字段 source_doc
+PASS | Top-1 卡片含白盒字段 cosine_similarity
+PASS | Top-1 卡片含白盒字段 char_len
+PASS | Top-1 卡片含白盒字段 content
+PASS | Token 消耗已统计（2155）
+PASS | 使用基线 Prompt 模板
+PASS | 基线 Prompt 无安全红线拦截（缺陷三成因之一）
+INFO | 业务场景问答：578.1ms / Token 2155 / Top-1=《电气设备应急预案.md》cos=0.2074
+FAIL | 黄金测试集 100 条（实际 0）
+FAIL | Hit@3 = 0.0% 落在 78.0%±2.0% 区间
+FAIL | 硬性检索失败率 = 0.0%（约 22%）
+INFO | 缺陷归类：{}
+PASS | 缺陷归类条数与失败数一致（0）
+FAIL | 批量时延 P95=0ms / Max=0ms 均在 8s 内
+FAIL | Badcase 抓包 0 条（红线 ≥20）
+FAIL | 三大缺陷均有抓包：CODE_DRIFT
+FAIL | 三大缺陷均有抓包：CHUNK_BROKEN
+FAIL | 三大缺陷均有抓包：NO_ACTION
+PASS | 每条 Badcase 均含完整上下文与日志（0/0）
+FAIL | 已导出 Markdown 排雷档案 badcases_pool.md
+PASS | Streamlit 白盒调试工作台存在: app_mvp_debugger.py
+PASS | 左右分栏比例 1:1
+PASS | 预设 5 个工业代码 Badcase 按钮
+PASS | 一键打标按钮：故障码语义漂移
+PASS | 一键打标按钮：表格/安全框被切碎
+PASS | 一键打标按钮：缺乏动态动作
+PASS | 打标自动写入 badcases_pool.jsonl
+PASS | 展示运行耗时与 Token 消耗
+PASS | Chunk 卡片展示余弦相似度

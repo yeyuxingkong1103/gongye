@@ -1,0 +1,33 @@
+{
+  "request": {
+    "acknowledged": false,
+    "alarmLevel": "CRITICAL",
+    "xid": "DP_INVERTER_01_TEMP"
+  },
+  "total": 2,
+  "events": [
+    {
+      "eventId": 88213,
+      "xid": "DP_INVERTER_01_TEMP",
+      "alarmLevel": "CRITICAL",
+      "message": "ERR04: Hardware Overcurrent",
+      "fault_code": "ERR04",
+      "activeTime": "2026-11-27T09:19:42+08:00",
+      "acknowledged": false,
+      "jargon_rewrite": "变频器加速运行过电流故障",
+      "graph_anchor": "50个故障案例库.md#案例14 → IGBT 模块 FF450R12KE4"
+    },
+    {
+      "eventId": 88214,
+      "xid": "DP_MOTOR_01_UNBALANCE",
+      "alarmLevel": "CRITICAL",
+      "message": "ALM: 3-phase current unbalance > 10%",
+      "fault_code": "UNBALANCE-10",
+      "activeTime": "2026-11-27T09:19:45+08:00",
+      "acknowledged": false,
+      "jargon_rewrite": "三相异步电动机缺相运行",
+      "graph_anchor": "50个故障案例库.md#案例02 → KM1 主触头"
+    }
+  ],
+  "agent_logic": "取到活跃告警码后自动执行：①黑话转写 ②图谱快速锚定 ③把 alarmLevel=CRITICAL 作为 P0/P1 等级判定的强证据"
+}

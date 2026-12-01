@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Scada-LTS 活跃告警检索（工单约定 GET /api/events/search?acknowledged=false&alarmLevel={level}）",
+  "description": "契约差异说明（须在 PRD 显式写明）：Scada-LTS 实际提供 /api/events/list/{type}.json、/api/events/search 及 /api/alarms/list/ALARM_LEVEL_{level}.json 等分组接口；工单要求的 acknowledged / alarmLevel 查询签名由网关适配层（Adapter）统一暴露，联调时须用真实返回体校准字段名，禁止在 Agent 侧直接硬编码前端接口字段。",
+  "type": "object",
+  "required": [
+    "request",
+    "total",
+    "events"
+  ],
+  "properties": {
+    "request": {
+      "type": "object",
+      "properties": {
+        "acknowledged": {
+          "type": "boolean"
+        },
+        "alarmLevel": {
+          "type": "string",
+          "enum": [
+            "CRITICAL",
+            "MAJOR",
+            "MINOR",
+            "WARNING",
+            "INFO"
+          ]
+        },
+        "xid": {
+          "type": "string",
+          "description": "可选：限定设备/测点"
+        }
+      }
+    },
+    "total": {
+      "type": "integer"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "eventId",
+          "xid",
+          "alarmLevel",
+          "message",
+          "activeTime",
+          "acknowledged"
+        ],
+        "properties": {
+          "eventId": {
+            "type": "integer"
+          },
+          "xid": {
+            "type": "string"
+          },
+          "alarmLevel": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string",
+            "description": "硬编码事件文本，如 ERR04: Hardware Overcurrent"
+          },
+          "fault_code": {
+            "type": "string",
+            "description": "由正则从 message 提取，如 ERR04"
+          },
+          "activeTime": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "acknowledged": {
+            "type": "boolean"
+          },
+          "jargon_rewrite": {
+            "type": "string",
+            "description": "命中黑话词典后的规范术语（模块二输出）"
+          },
+          "graph_anchor": {
+            "type": "string",
+            "description": "知识图谱锚定到的案例/部件节点"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "fault_classification": {
+    "device_id": "EQ-PORT-CRANE-03",
+    "fault_type": "主起升变频器过流故障",
+    "fault_code": "ERR04",
+    "root_cause": "逆变侧 IGBT 模块过热击穿或输出电缆对地绝缘破损"
+  },
+  "confidence_score": 0.92,
+  "evidence_sources": [
+    {
+      "source": "50个故障案例库.md",
+      "section": "案例 14",
+      "match_rate": 0.94
+    },
+    {
+      "source": "Scada-LTS",
+      "metric": "DP_INVERTER_01_TEMP",
+      "value": "88°C (超标)"
+    }
+  ],
+  "repair_steps_with_safety": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "warning_source": "电气安全红线十条.md 第3条",
+      "action": "【强制高压 LOTO】切断进线电源刀闸，悬挂'有人工作，严禁合闸'牌，验电并挂接地线。等待电容放电 15 分钟（母线电压 < 36V 方可触碰）",
+      "expected_result": "验电无压、接地线已装设、挂牌上锁完成",
+      "est_minutes": 20
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "使用摇表测量电机电缆相间及对地绝缘阻值是否低于 5MΩ",
+      "expected_result": "绝缘 ≥ 5MΩ",
+      "est_minutes": 15
+    }
+  ],
+  "required_spares": [
+    {
+      "part_no": "SP-DRV-VFD-05",
+      "part_name": "变频器 SINAMICS G120 PM240-2 5.5kW",
+      "quantity": 1,
+      "bin_location": "A-06-05",
+      "stock_status": "INSTOCK"
+    }
+  ],
+  "estimated_hours_and_level": {
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "assignee_skill_required": "高压电工持证"
+  }
+}

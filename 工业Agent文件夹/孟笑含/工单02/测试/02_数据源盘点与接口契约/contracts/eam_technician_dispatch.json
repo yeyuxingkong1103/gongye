@@ -1,0 +1,53 @@
+{
+  "site_id": "East_China",
+  "request": {
+    "skill": "高压电工持证",
+    "device_id": "EQ-PORT-CRANE-03"
+  },
+  "candidates": [
+    {
+      "tech_id": "T-EC-0142",
+      "name": "王工",
+      "skills": [
+        "高压电工持证",
+        "变频器调试",
+        "PLC"
+      ],
+      "on_shift": true,
+      "open_workorders": 1,
+      "capacity": 4,
+      "distance_km": 0.3,
+      "score": 0.94
+    },
+    {
+      "tech_id": "T-EC-0087",
+      "name": "李工",
+      "skills": [
+        "高压电工持证",
+        "电机检修"
+      ],
+      "on_shift": true,
+      "open_workorders": 3,
+      "capacity": 4,
+      "distance_km": 1.2,
+      "score": 0.71
+    },
+    {
+      "tech_id": "T-EC-0203",
+      "name": "赵工",
+      "skills": [
+        "低压电工",
+        "传感器"
+      ],
+      "on_shift": true,
+      "open_workorders": 0,
+      "capacity": 4,
+      "distance_km": 0.5,
+      "score": 0.42
+    }
+  ],
+  "routing": {
+    "selected": "T-EC-0142",
+    "reason": "唯一满足“高压电工持证+变频器调试”且负荷余量>=2 的技师"
+  }
+}
