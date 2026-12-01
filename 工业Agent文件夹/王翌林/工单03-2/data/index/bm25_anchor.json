@@ -1,0 +1,21 @@
+{
+  "strategy": "anchor",
+  "documents": 203,
+  "vocabulary": 10581,
+  "avg_doc_len": 269.21,
+  "fault_code_index": {
+    "A.410": 1,
+    "A.810": 1,
+    "A.910": 1,
+    "ERR04": 2,
+    "OB86": 2,
+    "OC": 2,
+    "OV": 1,
+    "SF": 4
+  },
+  "component_index_size": 66,
+  "spare_index_size": 9,
+  "k1": 1.5,
+  "b": 0.75,
+  "code_boost": 2.5
+}

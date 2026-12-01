@@ -1,0 +1,33 @@
+{
+  "name": "erp.commit_transfer",
+  "version": "1.0.0",
+  "server": "erp-mcp",
+  "title": "提交跨仓调拨/扣减库存",
+  "keywords": ["调拨", "扣减", "提交调拨", "跨仓", "库存变更", "出库", "领用", "出库单"],
+  "description": "提交跨仓调拨申请或按工单扣减备件库存。写操作，具有库存副作用；仅在获得维修主管书面授权（审批令牌）后方可调用，禁止 Agent 自主调用。缺少审批令牌一律拒绝并记录越权告警。",
+  "inputSchema": {
+    "type": "object",
+    "required": ["draft_id", "workorder_id", "approval_token"],
+    "properties": {
+      "draft_id": {"type": "string", "description": "调拨草稿编号 TR-..."},
+      "workorder_id": {"type": "string", "description": "关联工单号"},
+      "approval_token": {"type": "string", "description": "主管审批令牌（HITL）"},
+      "action": {"type": "string", "enum": ["submit_transfer", "deduct_inventory"], "default": "submit_transfer"}
+    },
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": ["draft_id", "status", "submitted"],
+    "properties": {
+      "draft_id": {"type": "string"}, "status": {"type": "string"},
+      "submitted": {"type": "boolean"}, "approval_id": {"type": "string"}
+    }
+  },
+  "requiresApproval": true,
+  "approval_action": "transfer.submit",
+  "sideEffects": "write",
+  "timeout_ms": 5000,
+  "retries": 1,
+  "errorCodes": ["INVALID_ARGUMENT", "APPROVAL_REQUIRED", "PERMISSION_DENIED", "NOT_FOUND"]
+}

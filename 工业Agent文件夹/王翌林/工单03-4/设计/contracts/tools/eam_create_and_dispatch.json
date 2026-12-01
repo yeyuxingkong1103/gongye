@@ -1,0 +1,34 @@
+{
+  "name": "eam.create_and_dispatch",
+  "version": "1.0.0",
+  "server": "eam-mcp",
+  "title": "EAM 创建工单并派工",
+  "keywords": ["派工", "派发", "派给", "建单", "创建工单", "EAM", "指派", "维修师傅", "安排维修"],
+  "description": "在 EAM 创建维修工单并正式派发给已通过资质校验的维修人员。写操作，具有派工副作用；仅在获得维修主管授权（审批令牌）后方可调用，未确认不得派发。调用前必须具备有效审批单与库存校验结果。",
+  "inputSchema": {
+    "type": "object",
+    "required": ["workorder_id", "technician_id", "approval_token"],
+    "properties": {
+      "workorder_id": {"type": "string", "description": "平台工单号 WO-..."},
+      "technician_id": {"type": "string", "pattern": "^T-[0-9]{4}$", "description": "维修人员编号"},
+      "approval_id": {"type": "string", "description": "主管审批单号"},
+      "approval_token": {"type": "string", "description": "主管审批令牌（HITL）"},
+      "comment": {"type": "string", "description": "派工备注"}
+    },
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": ["workorder_id", "eam_workorder_no", "status"],
+    "properties": {
+      "workorder_id": {"type": "string"}, "eam_workorder_no": {"type": "string"},
+      "status": {"type": "string"}, "assigned_technician_id": {"type": "string"}
+    }
+  },
+  "requiresApproval": true,
+  "approval_action": "create_and_dispatch",
+  "sideEffects": "write",
+  "timeout_ms": 5000,
+  "retries": 1,
+  "errorCodes": ["INVALID_ARGUMENT", "APPROVAL_REQUIRED", "PERMISSION_DENIED", "INVALID_STATE_TRANSITION", "UPSTREAM_ERROR"]
+}

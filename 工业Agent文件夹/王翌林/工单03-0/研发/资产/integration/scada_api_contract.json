@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "system": "Scada-LTS",
+    "version": "v2.7.8.1",
+    "base_url": "http://localhost:8080/Scada-LTS",
+    "verified_environment": "Tomcat 9.0.105 + JDK 11 + MySQL 8.0（WSL），2026-11-27 实测",
+    "auth": "表单登录 POST /login.htm（username/password），成功后使用 JSESSIONID；2.7.8 未启用 Basic Auth",
+    "content_type": "application/json",
+    "source": "https://github.com/SCADA-LTS/Scada-LTS",
+    "note": "接口路径、方法、字段均以 v2.7.8.1 实测返回为准；与工单原始约定不一致处以本文件说明为准"
+  },
+  "auth_contract": {
+    "login": {
+      "method": "POST",
+      "path": "/login.htm",
+      "content_type": "application/x-www-form-urlencoded",
+      "request": {"username": "admin", "password": "admin"},
+      "response": {"status": 302, "location": "/Scada-LTS/watch_list.shtm", "cookie": "JSESSIONID=..."},
+      "error_codes": {"200": "停留在登录页，账号或密码错误"}
+    },
+    "session": {
+      "header": "Cookie: JSESSIONID=...",
+      "expires": "随 Tomcat 会话，默认 30 分钟"
+    }
+  },
+  "endpoints": [
+    {
+      "name": "getPointValue",
+      "method": "GET",
+      "path": "/api/point_value/getValue/{xid}",
+      "description": "按测点 xid 获取实时值与时间戳（实测可用）",
+      "path_params": {"xid": "string，例如 DP_INVERTER_01_DC_VOLT"},
+      "request_example": "GET /Scada-LTS/api/point_value/getValue/DP_INVERTER_01_DC_VOLT",
+      "response_schema": {
+        "id": "integer",
+        "value": "string|number|null",
+        "formattedValue": "string|null",
+        "ts": "integer（毫秒时间戳）|null",
+        "name": "string",
+        "xid": "string",
+        "type": "string（NumericValue 等）|null",
+        "enabled": "boolean"
+      },
+      "response_example": {
+        "id": 1,
+        "value": "540.0",
+        "formattedValue": "540.0",
+        "ts": 1795761891858,
+        "name": "1#变频器直流母线电压",
+        "xid": "DP_INVERTER_01_DC_VOLT",
+        "type": "NumericValue",
+        "enabled": true
+      },
+      "quality_derivation": "enabled=true 且 value!=null → GOOD；enabled=false → BAD；value=null 且 enabled=true → UNCERTAIN",
+      "error_codes": {"400": "xid 不存在或未启用", "401/302": "未登录", "500": "测点运行时异常"}
+    },
+    {
+      "name": "getLatestValues",
+      "method": "GET",
+      "path": "/api/point_value/getLatestValues",
+      "description": "工单约定的批量接口；Scada-LTS 2.7.8.1 实测未暴露该端点（404），工程实现回退为逐点 getValue",
+      "query_params": {"xids": "逗号分隔的 xid 列表"},
+      "compatibility_strategy": "捕获 404 后循环调用 getPointValue，返回结构与单点一致；上层无感知",
+      "request_example": "GET /Scada-LTS/api/point_value/getLatestValues?xids=DP_INVERTER_01_DC_VOLT,DP_INVERTER_01_TEMP",
+      "response_schema": {"items": "array<PointValue>"},
+      "error_codes": {"404": "当前版本未实现，回退逐点查询", "401/302": "未登录"}
+    },
+    {
+      "name": "searchActiveEvents",
+      "method": "POST",
+      "path": "/api/events/search/",
+      "description": "检索告警/事件（实测必须 POST + JsonEventSearch 请求体）",
+      "request_body": {
+        "startDate": "yyyy-MM-dd",
+        "endDate": "yyyy-MM-dd",
+        "startTime": "HH:mm",
+        "endTime": "HH:mm",
+        "alarmLevel": "0=全部，1=信息，2=紧急，3=严重，4=生命安全",
+        "keywords": "string",
+        "status": "ACTIVE|ACKNOWLEDGED",
+        "eventSourceType": "integer，0=全部",
+        "datapoint": "string",
+        "limit": "integer",
+        "offset": "integer",
+        "sortBy": "array<string>",
+        "sortDesc": "array<boolean>"
+      },
+      "request_example": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "startTime": "00:00",
+        "endTime": "23:59",
+        "alarmLevel": 0,
+        "status": "ACTIVE",
+        "limit": 20,
+        "offset": 0,
+        "sortBy": ["eventId"],
+        "sortDesc": [true]
+      },
+      "response_schema": {
+        "rows": "array<Event>",
+        "total": "integer",
+        "Event": {
+          "id": "integer",
+          "typeId": "integer",
+          "activeTs": "integer（毫秒）",
+          "alarmLevel": "integer",
+          "message": "string",
+          "ackTs": "integer",
+          "silenced": "boolean"
+        }
+      },
+      "response_example": {
+        "rows": [
+          {"id": 13, "typeId": 8, "activeTs": 1795761891832, "alarmLevel": 1,
+           "message": "User \"Unknown\" changed Data source with id 1: Enabled: \"False\" to \"True\"",
+           "ackTs": 0, "silenced": false}
+        ],
+        "total": 1
+      },
+      "error_codes": {"500": "查询参数不完整或日期格式错误", "401/302": "未登录"}
+    }
+  ],
+  "agent_linkage": [
+    {"trigger": "知识库判定可能为过欠压", "tool": "getPointValue", "xid": "DP_INVERTER_01_DC_VOLT", "rule": "超出 486~594V 阈值则将置信度拉升到 0.90+"},
+    {"trigger": "获取到活跃告警码", "tool": "searchActiveEvents", "rule": "执行黑话转写并快速锚定知识图谱案例"},
+    {"trigger": "IGBT温度>85°C", "tool": "getPointValue", "xid": "DP_INVERTER_01_TEMP", "rule": "作为证据写入 evidence_sources，并触发降级/停机建议"}
+  ],
+  "error_model": {
+    "code": "int",
+    "message": "string",
+    "trace_id": "string",
+    "examples": [
+      {"code": 302, "message": "Redirect to login.htm"},
+      {"code": 400, "message": "Point not found or disabled"},
+      {"code": 500, "message": "Event search query invalid"}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "url": "http://127.0.0.1:8030/api/v1/diagnose",
+  "concurrency": 5,
+  "duration_s": 20.07,
+  "requests": 1351,
+  "errors": 0,
+  "qps": 67.327,
+  "error_rate": 0.0,
+  "p50_ms": 68.67,
+  "p95_ms": 78.14,
+  "avg_ms": 75.95,
+  "max_ms": 1979.96
+}

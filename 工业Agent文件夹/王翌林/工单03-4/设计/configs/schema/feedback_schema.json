@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "维修结果反馈 Schema",
+  "type": "object",
+  "required": ["workorder_id", "actual_fault", "repair_record", "technician_feedback", "expert_review"],
+  "properties": {
+    "workorder_id": {"type": "string", "minLength": 8},
+    "actual_fault": {
+      "type": "object",
+      "required": ["fault_type", "confirmed_root_cause"],
+      "properties": {
+        "fault_type": {"type": "string", "minLength": 2},
+        "confirmed_root_cause": {"type": "string", "minLength": 2}
+      }
+    },
+    "repair_record": {
+      "type": "object",
+      "required": ["actual_steps", "actual_spares", "actual_hours"],
+      "properties": {
+        "actual_steps": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 4}},
+        "actual_spares": {"type": "array", "items": {"type": "object"}},
+        "actual_hours": {"type": "number", "exclusiveMinimum": 0, "maximum": 72}
+      }
+    },
+    "photos": {"type": "array", "items": {"type": "string"}},
+    "report_files": {"type": "array", "items": {"type": "string"}},
+    "trial_run_result": {"type": "string"},
+    "technician_feedback": {"type": "string", "minLength": 2},
+    "expert_review": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {"type": "string", "enum": ["PENDING", "APPROVED", "RETURNED", "SUPPLEMENT", "REJECTED"]},
+        "reviewer": {"type": ["string", "null"]},
+        "comment": {"type": "string"},
+        "reviewed_at": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

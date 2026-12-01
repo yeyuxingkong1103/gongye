@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-11-30T09:36:05+08:00",
+  "base_url": "http://127.0.0.1:8034",
+  "concurrency": 20,
+  "requests": 200,
+  "success": 200,
+  "failures": 0,
+  "elapsed_s": 0.385,
+  "qps": 519.01,
+  "p50_ms": 30.14,
+  "p95_ms": 71.3,
+  "p99_ms": 83.72,
+  "avg_ms": 34.43,
+  "error_samples": []
+}

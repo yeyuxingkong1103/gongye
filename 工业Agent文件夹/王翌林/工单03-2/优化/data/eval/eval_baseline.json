@@ -1,0 +1,4139 @@
+{
+  "config": "baseline",
+  "cold": {
+    "name": "baseline",
+    "total": 105,
+    "hits": 80,
+    "hit3": 0.7619,
+    "recall3_entity": 0.7476,
+    "mrr": 0.6508,
+    "p50_ms": 86.08,
+    "p95_ms": 102.62,
+    "tokens_total": 3583,
+    "cost_cny": 0,
+    "reranker_status": {
+      "disabled": 105
+    },
+    "channel_latency": {},
+    "by_group": [
+      {
+        "group": "多表多参数联合核验",
+        "total": 25,
+        "hits": 13,
+        "hit3": 0.52
+      },
+      {
+        "group": "精确短码/元器件",
+        "total": 50,
+        "hits": 46,
+        "hit3": 0.92
+      },
+      {
+        "group": "高危停机及应急",
+        "total": 30,
+        "hits": 21,
+        "hit3": 0.7
+      }
+    ],
+    "failures": [
+      {
+        "test_id": "GOLDEN-006",
+        "query": "绝缘电阻0.3MΩ",
+        "category_group": "精确短码/元器件",
+        "top3_docs": [
+          "台账与票样/点检记录台账示例.md",
+          "台账与票样/IGBT模块参数表_跨页样本.md",
+          "台账与票样/点检记录台账示例.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-029",
+        "query": "再生电阻烧毁",
+        "category_group": "精确短码/元器件",
+        "top3_docs": [
+          "应急演练/演练复盘报告样例1-电机烧毁.md",
+          "应急演练/演练复盘报告样例1-电机烧毁.md",
+          "应急演练/演练复盘报告样例1-电机烧毁.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-044",
+        "query": "AVM58N 数据跳变",
+        "category_group": "精确短码/元器件",
+        "top3_docs": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "备件管理/备件安全库存表.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-045",
+        "query": "WZP-230 显示异常",
+        "category_group": "精确短码/元器件",
+        "top3_docs": [
+          "故障库/50个故障案例库.md",
+          "台账与票样/点检记录台账示例.md",
+          "台账与票样/点检记录台账示例.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-051",
+        "query": "按周点检表，保护接地电阻的标准是多少？怎么测？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "台账与票样/点检记录台账示例.md",
+          "点检标准/周点检表.md",
+          "台账与票样/点检记录台账示例.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-053",
+        "query": "周点检里主回路 M10 螺栓的紧固力矩是多少？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "台账与票样/点检记录台账示例.md",
+          "台账与票样/点检记录台账示例.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-055",
+        "query": "电机外壳和轴承座温度上限分别是多少？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "台账与票样/点检记录台账示例.md",
+          "故障库/50个故障案例库.md",
+          "台账与票样/点检记录台账示例.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-056",
+        "query": "电机振动速度有效值的允许上限是多少？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "台账与票样/点检记录台账示例.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-057",
+        "query": "PLC 24V 开关电源输出电压允许范围？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "备件管理/备件安全库存表.md",
+          "台账与票样/设备台账示例.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-060",
+        "query": "S7-300 CPU 电池电压低于多少必须更换？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "故障库/50个故障案例库.md",
+          "备件管理/备件安全库存表.md",
+          "台账与票样/设备台账示例.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-065",
+        "query": "三相异步电机 YE3-132M-4 的功率和库存是多少？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "台账与票样/设备台账示例.md",
+          "应急演练/电机烧毁应急演练方案.md",
+          "台账与票样/MTTR与MTBF月度统计示例.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-067",
+        "query": "接触器 LC1D18M7 缺货时，周点检该怎么判定接触器状态？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "点检标准/日点检表.md",
+          "故障库/50个故障案例库.md",
+          "点检标准/周点检表.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-070",
+        "query": "压力变送器零点漂移，备件型号和日点检压力判据是什么？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "故障库/50个故障案例库.md",
+          "台账与票样/点检记录台账示例.md",
+          "点检标准/日点检表.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-071",
+        "query": "全厂失电恢复时，应急照明和关键工艺负荷顺序怎么排？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-073",
+        "query": "安全光幕误触发，备件型号和安全红线高处作业要求？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "制度文件/电气安全红线十条.md",
+          "备件管理/备件安全库存表.md",
+          "点检标准/日点检表.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-075",
+        "query": "绝缘手套耐压试验周期和检修作业票办理要求？",
+        "category_group": "多表多参数联合核验",
+        "top3_docs": [
+          "制度文件/电气设备管理制度汇编.md",
+          "台账与票样/作业票与操作票票样.md",
+          "培训材料/新员工电气安全培训大纲.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-077",
+        "query": "电机烧毁抢修，停电隔离的五步顺序是什么？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "应急演练/演练复盘报告样例1-电机烧毁.md",
+          "应急演练/电气设备应急预案.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-079",
+        "query": "全厂失电了能不能直接强送？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-080",
+        "query": "全厂失电后怎么分批恢复负荷？顺序是什么？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-081",
+        "query": "10kV 进线电缆头击穿接地、ATS 闭锁怎么处理？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-083",
+        "query": "配电柜起火了能用消防水灭吗？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "制度文件/电气安全红线十条.md",
+          "点检标准/日点检表.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-084",
+        "query": "PLC 联锁停机、SF/ERR 红灯，应急怎么处理？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "故障库/50个故障案例库.md",
+          "应急演练/演练复盘报告样例2-PLC掉站.md",
+          "应急演练/电机烧毁应急演练方案.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-085",
+        "query": "车间网络瘫痪、HMI 全黑怎么应急？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md",
+          "故障库/50个故障案例库.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-100",
+        "query": "应急演练一年至少几次？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "应急演练/电机烧毁应急演练方案.md",
+          "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+          "应急演练/电机烧毁应急演练方案.md"
+        ]
+      },
+      {
+        "test_id": "GOLDEN-104",
+        "query": "电气火灾烟气环境怎么进入？",
+        "category_group": "高危停机及应急",
+        "top3_docs": [
+          "应急演练/电机烧毁应急演练方案.md",
+          "应急演练/电气设备应急预案.md",
+          "制度文件/电气安全红线十条.md"
+        ]
+      }
+    ],
+    "config_version": "wo032-v1.0-baseline-fixed",
+    "commit_sha": "c5e1d05",
+    "evaluated_at": "2026-11-29T20:33:58",
+    "details": [
+      {
+        "test_id": "GOLDEN-001",
+        "query": "电机启动就跳闸",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "接线盒",
+          "进水受潮",
+          "绕组"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 68.17,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0002",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.662027
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0000",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.589183
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0006",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.583002
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-002",
+        "query": "电机缺相嗡嗡响",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "缺相",
+          "接触器",
+          "嗡嗡"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 68.83,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0003",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.624875
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0007",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.573573
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0008",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.546504
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-003",
+        "query": "三相电流不平衡",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "三相电流",
+          "不平衡",
+          "端子"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 68.46,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0003",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.538436
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0004",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.483763
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.458064
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-004",
+        "query": "轴承温度80℃",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "轴承",
+          "润滑脂",
+          "80℃"
+        ],
+        "entity_recall": 1.0,
+        "rank": 3,
+        "latency_ms": 65.78,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0001",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.537351
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0003",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.44542
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0004",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.430764
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-005",
+        "query": "电机振动4.5mm/s",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "振动",
+          "地脚螺栓",
+          "轴承"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 65.16,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0005",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.489561
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0006",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.454632
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0003",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.450477
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-006",
+        "query": "绝缘电阻0.3MΩ",
+        "category_group": "精确短码/元器件",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 67.13,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0003",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.449463
+          },
+          {
+            "chunk_id": "DOC-EBD01BB9A2-F0001",
+            "source": "台账与票样/IGBT模块参数表_跨页样本.md",
+            "section": "（未识别章节）",
+            "score": 0.444228
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0002",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.404438
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-007",
+        "query": "星三角切换跳闸",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "星三角",
+          "切换",
+          "时间继电器"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 66.21,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0006",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.412446
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0003",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.35309
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0000",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.351776
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-008",
+        "query": "变频电机轴电流电蚀",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "电蚀",
+          "轴电流",
+          "绝缘轴承"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 71.33,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0007",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.59279
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0008",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.508035
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0003",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.486417
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-009",
+        "query": "接线盒端子发黑",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "接线盒",
+          "端子",
+          "烧黑"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 77.3,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0008",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.499733
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0028",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.440208
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0014",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.43133
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-010",
+        "query": "集电环碳刷火花",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "集电环",
+          "碳刷",
+          "火花"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 75.97,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0008",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.407934
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.344496
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0003",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.314095
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-011",
+        "query": "SF/ERR 红灯",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "SF/ERR",
+          "ET200",
+          "诊断缓冲区"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 82.86,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.399329
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0000",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.384589
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0003",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.283811
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-012",
+        "query": "PLC DO点不动作",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "输出",
+          "继电器"
+        ],
+        "entity_recall": 0.6667,
+        "rank": 1,
+        "latency_ms": 80.5,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0011",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.531883
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0031",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.531519
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.519033
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-013",
+        "query": "PLC DI信号丢失",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "输入",
+          "拖链",
+          "断芯"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 86.61,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0011",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.587151
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.551588
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0016",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.531598
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-014",
+        "query": "PLC 掉电数据丢失",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "电池",
+          "保持",
+          "数据丢失"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 83.38,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0011",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.663617
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.590465
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0000",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.587831
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-015",
+        "query": "AI 通道跳变",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "模拟量",
+          "屏蔽",
+          "跳变"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 79.46,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.356639
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0000",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.335702
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0013",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.330506
+          }
+        ],
+        "tokens": {
+          "embedding": 26
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-016",
+        "query": "PLC 扫描周期过长",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "扫描",
+          "看门狗",
+          "周期"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 80.57,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0013",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.584896
+          },
+          {
+            "chunk_id": "DOC-ED1FF88117-F0001",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "section": "（未识别章节）",
+            "score": 0.500472
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.491136
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-017",
+        "query": "扩展模块识别不到",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "扩展模块",
+          "总线连接器",
+          "背板"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 90.19,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0014",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.439103
+          },
+          {
+            "chunk_id": "DOC-EBD01BB9A2-F0000",
+            "source": "台账与票样/IGBT模块参数表_跨页样本.md",
+            "section": "（未识别章节）",
+            "score": 0.384482
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0013",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.3827
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-018",
+        "query": "DO 公共端熔丝熔断",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "熔丝",
+          "公共端",
+          "电磁阀"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 83.27,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0014",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.345584
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0005",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.336967
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0024",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.33485
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-019",
+        "query": "PLC 柜高温重启",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "柜内温度",
+          "风扇",
+          "滤网"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 82.77,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0015",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.671181
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0014",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.581416
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0001",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.579476
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-020",
+        "query": "变频器干扰 PLC 输入",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "变频器",
+          "电抗器"
+        ],
+        "entity_recall": 0.6667,
+        "rank": 1,
+        "latency_ms": 85.97,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0016",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.546215
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0015",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.506694
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0003",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.499723
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-021",
+        "query": "OC/F30001 伺服过流",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "伺服",
+          "过流",
+          "动力电缆"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 93.23,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0017",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.490433
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0000",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.458786
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0005",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.45019
+          }
+        ],
+        "tokens": {
+          "embedding": 31
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-022",
+        "query": "OV/A.320 母线过压",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "母线",
+          "过压",
+          "制动电阻"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 84.82,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0017",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.542219
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0018",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.468155
+          },
+          {
+            "chunk_id": "DOC-900C2CEE30-F0003",
+            "source": "故障库/变频器ERR04故障专题.md",
+            "section": "（未识别章节）",
+            "score": 0.463093
+          }
+        ],
+        "tokens": {
+          "embedding": 31
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-023",
+        "query": "UV/A.410 伺服欠压",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "欠压",
+          "熔断器",
+          "电容"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 85.61,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0018",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.474322
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0017",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.442838
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0019",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.411839
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-024",
+        "query": "OL/A.910 伺服过载",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "过载",
+          "抱闸",
+          "丝杠"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 76.79,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0019",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.479897
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0017",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.454948
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0018",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.451709
+          }
+        ],
+        "tokens": {
+          "embedding": 31
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-025",
+        "query": "A.810 编码器报警",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "编码器",
+          "插头",
+          "腐蚀"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 77.26,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0020",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.448477
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0033",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.436253
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0019",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.406687
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-026",
+        "query": "伺服飞车",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "飞车",
+          "编码器电池",
+          "反馈"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 71.3,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0020",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.410507
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0021",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.356206
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0019",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.329163
+          }
+        ],
+        "tokens": {
+          "embedding": 25
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-027",
+        "query": "定位精度超差",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "定位",
+          "胀套",
+          "精度"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 81.82,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0032",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.465529
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0021",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.449258
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0013",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.436825
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-028",
+        "query": "伺服低速抖动",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "抖动",
+          "增益",
+          "共振"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 81.01,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0021",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.52848
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0018",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.436072
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0020",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.434566
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-029",
+        "query": "再生电阻烧毁",
+        "category_group": "精确短码/元器件",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 79.81,
+        "top3": [
+          {
+            "chunk_id": "DOC-390B3C6956-F0001",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.422339
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0004",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.396578
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0000",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.395904
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-030",
+        "query": "使能报过载电机不转",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "抱闸",
+          "整流器",
+          "过载"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 87.29,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0017",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.595929
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0022",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.580823
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0007",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.565287
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-031",
+        "query": "OB86 从站掉站",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "PROFIBUS",
+          "OB86",
+          "DP头"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 76.43,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0023",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.462898
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0000",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.393305
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0010",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.375377
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-032",
+        "query": "PROFINET 中断",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "PROFINET",
+          "拖链",
+          "网线"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 87.21,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0024",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.556381
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0029",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.482987
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0027",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.424845
+          }
+        ],
+        "tokens": {
+          "embedding": 26
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-033",
+        "query": "Modbus RTU 超时",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "Modbus",
+          "终端电阻",
+          "485"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 84.89,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0025",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.463854
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0013",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.455355
+          },
+          {
+            "chunk_id": "DOC-ED1FF88117-F0007",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "section": "（未识别章节）",
+            "score": 0.426797
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-034",
+        "query": "以太网丢包",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "丢包",
+          "交换机",
+          "广播"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 85.55,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0026",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.463615
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0025",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.452218
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0029",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.426151
+          }
+        ],
+        "tokens": {
+          "embedding": 26
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-035",
+        "query": "总线模拟量跳满量程",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "模拟量",
+          "跳变",
+          "接触器"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 87.36,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0026",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.54784
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0033",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.45664
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.445215
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-036",
+        "query": "核心交换机瘫痪",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "交换机",
+          "电源模块",
+          "瘫痪"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 86.73,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0027",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.600354
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0029",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.491712
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0024",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.457357
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-037",
+        "query": "光纤链路时断时续",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "光纤",
+          "光功率",
+          "端面"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 81.48,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0028",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.589043
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0024",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.541832
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0029",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.527625
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-038",
+        "query": "RS485 中继器远端失联",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "中继器",
+          "远端",
+          "485"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 84.48,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0028",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.550507
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0010",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.495661
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0024",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.466433
+          }
+        ],
+        "tokens": {
+          "embedding": 31
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-039",
+        "query": "网络广播风暴",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "广播风暴",
+          "环路",
+          "STP"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 77.55,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0029",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.344221
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0027",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.23473
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0001",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.23467
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-040",
+        "query": "ET200 无法组态",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "GSDML",
+          "设备名称",
+          "组态"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 72.61,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0010",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.458391
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0030",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.438243
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.38917
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-041",
+        "query": "E2E-X5ME1 误动作",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "接近开关",
+          "切削屑",
+          "检测距离"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 76.13,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0031",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.347052
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0035",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.340169
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0010",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.339967
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-042",
+        "query": "E3Z-D62 漏检",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "光电",
+          "透镜",
+          "灵敏度"
+        ],
+        "entity_recall": 1.0,
+        "rank": 3,
+        "latency_ms": 77.49,
+        "top3": [
+          {
+            "chunk_id": "DOC-8752FBF634-F0003",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.400045
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0003",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.389959
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0031",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.385306
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-043",
+        "query": "E6B2-CWZ6C 丢脉冲",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "编码器",
+          "脉冲",
+          "屏蔽"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 82.88,
+        "top3": [
+          {
+            "chunk_id": "DOC-8752FBF634-F0003",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.372777
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0032",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.366771
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0023",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.359274
+          }
+        ],
+        "tokens": {
+          "embedding": 33
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-044",
+        "query": "AVM58N 数据跳变",
+        "category_group": "精确短码/元器件",
+        "hit": false,
+        "matched_entities": [
+          "电池"
+        ],
+        "entity_recall": 0.3333,
+        "rank": 0,
+        "latency_ms": 77.0,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.367869
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0013",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.361181
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0005",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.359194
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-045",
+        "query": "WZP-230 显示异常",
+        "category_group": "精确短码/元器件",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0.0,
+        "rank": 0,
+        "latency_ms": 86.08,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0032",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.425202
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0002",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.424224
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0001",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.420285
+          }
+        ],
+        "tokens": {
+          "embedding": 30
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-046",
+        "query": "MPM480 零点漂移",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "压力变送器",
+          "零点",
+          "4.00mA"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 83.61,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0034",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.349793
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.28765
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0004",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.278705
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-047",
+        "query": "液位开关误报",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "液位",
+          "浮球",
+          "延时"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 79.58,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0035",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.497431
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0037",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.451815
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0031",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.439841
+          }
+        ],
+        "tokens": {
+          "embedding": 27
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-048",
+        "query": "GL-06 光幕误触发",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "光幕",
+          "反射",
+          "串扰"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 83.96,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0035",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.399105
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0031",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.385893
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.360109
+          }
+        ],
+        "tokens": {
+          "embedding": 29
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-049",
+        "query": "称重传感器漂移",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "称重",
+          "限位螺栓",
+          "漂移"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 81.56,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0036",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.504842
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0034",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.420101
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0033",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.39996
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-050",
+        "query": "限位开关不复位",
+        "category_group": "精确短码/元器件",
+        "hit": true,
+        "matched_entities": [
+          "限位开关",
+          "摆杆",
+          "油泥"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 85.71,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0037",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.674244
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0002",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.536154
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0036",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.510407
+          }
+        ],
+        "tokens": {
+          "embedding": 28
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-051",
+        "query": "按周点检表，保护接地电阻的标准是多少？怎么测？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0.0,
+        "rank": 0,
+        "latency_ms": 100.58,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0003",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.613658
+          },
+          {
+            "chunk_id": "DOC-3CB849D509-F0000",
+            "source": "点检标准/周点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.60064
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0002",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.589048
+          }
+        ],
+        "tokens": {
+          "embedding": 44
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-052",
+        "query": "电机绕组绝缘电阻运行中最低多少算合格？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "绝缘电阻",
+          "0.5MΩ"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 91.23,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0003",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.667464
+          },
+          {
+            "chunk_id": "DOC-3CB849D509-F0001",
+            "source": "点检标准/周点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.585617
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0002",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.564446
+          }
+        ],
+        "tokens": {
+          "embedding": 40
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-053",
+        "query": "周点检里主回路 M10 螺栓的紧固力矩是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0.0,
+        "rank": 0,
+        "latency_ms": 93.46,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0000",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.500492
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0002",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.494577
+          },
+          {
+            "chunk_id": "DOC-3CB849D509-F0000",
+            "source": "点检标准/周点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.485085
+          }
+        ],
+        "tokens": {
+          "embedding": 41
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-054",
+        "query": "配电柜柜内温度日点检正常范围是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "柜内",
+          "40℃"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 91.8,
+        "top3": [
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0000",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.62213
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0001",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.617498
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0002",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.615271
+          }
+        ],
+        "tokens": {
+          "embedding": 39
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-055",
+        "query": "电机外壳和轴承座温度上限分别是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 92.78,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0001",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.531517
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0004",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.495729
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0000",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.470798
+          }
+        ],
+        "tokens": {
+          "embedding": 39
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-056",
+        "query": "电机振动速度有效值的允许上限是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 92.42,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0003",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.43407
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0005",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.405802
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0005",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.403912
+          }
+        ],
+        "tokens": {
+          "embedding": 39
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-057",
+        "query": "PLC 24V 开关电源输出电压允许范围？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 92.4,
+        "top3": [
+          {
+            "chunk_id": "DOC-8A64F0D825-F0002",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.553763
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0002",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.547671
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0004",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.537715
+          }
+        ],
+        "tokens": {
+          "embedding": 37
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-058",
+        "query": "伺服驱动器稳态负载率应控制在多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "60%",
+          "80%"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 88.48,
+        "top3": [
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0005",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.498737
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0018",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.472165
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0019",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.468222
+          }
+        ],
+        "tokens": {
+          "embedding": 38
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-059",
+        "query": "再生制动电阻表面温度点检判据是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "150℃"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 91.36,
+        "top3": [
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0002",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.483868
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0006",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.474543
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0000",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.458135
+          }
+        ],
+        "tokens": {
+          "embedding": 39
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-060",
+        "query": "S7-300 CPU 电池电压低于多少必须更换？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 98.02,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.557977
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0005",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.503045
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0003",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.502183
+          }
+        ],
+        "tokens": {
+          "embedding": 38
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-061",
+        "query": "交流接触器 LC1D18M7 的安全库存线和采购周期是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "安全库存",
+          "采购周期"
+        ],
+        "entity_recall": 0.6667,
+        "rank": 1,
+        "latency_ms": 99.57,
+        "top3": [
+          {
+            "chunk_id": "DOC-8A64F0D825-F0007",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.505681
+          },
+          {
+            "chunk_id": "DOC-ED1FF88117-F0006",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "section": "（未识别章节）",
+            "score": 0.457201
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0006",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.456646
+          }
+        ],
+        "tokens": {
+          "embedding": 47
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-062",
+        "query": "深沟球轴承 6208-2Z 对应什么机座电机、库存多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "6208-2Z",
+          "132"
+        ],
+        "entity_recall": 0.6667,
+        "rank": 1,
+        "latency_ms": 100.51,
+        "top3": [
+          {
+            "chunk_id": "DOC-8A64F0D825-F0004",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.493429
+          },
+          {
+            "chunk_id": "DOC-ED1FF88117-F0005",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "section": "（未识别章节）",
+            "score": 0.492019
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0003",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.478008
+          }
+        ],
+        "tokens": {
+          "embedding": 45
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-063",
+        "query": "多圈绝对值编码器该选哪个系列？为什么？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "AVM58N",
+          "多圈"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 92.87,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0033",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.499771
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0005",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.492458
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0003",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.438498
+          }
+        ],
+        "tokens": {
+          "embedding": 40
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-064",
+        "query": "S7-1200 有没有用户可更换的后备电池？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "S7-1200",
+          "无用户可更换"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 91.61,
+        "top3": [
+          {
+            "chunk_id": "DOC-8A64F0D825-F0006",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.45004
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0005",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.42643
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0012",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.418986
+          }
+        ],
+        "tokens": {
+          "embedding": 38
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-065",
+        "query": "三相异步电机 YE3-132M-4 的功率和库存是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 101.49,
+        "top3": [
+          {
+            "chunk_id": "DOC-8752FBF634-F0001",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.527149
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0004",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.466883
+          },
+          {
+            "chunk_id": "DOC-ED1FF88117-F0005",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "section": "（未识别章节）",
+            "score": 0.420902
+          }
+        ],
+        "tokens": {
+          "embedding": 45
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-066",
+        "query": "7.5kW 电机按保养计划该补多少润滑脂、备件用哪种轴承？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "1/3～1/2"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 104.6,
+        "top3": [
+          {
+            "chunk_id": "DOC-77A0BB986F-F0007",
+            "source": "保养计划/年度保养计划.md",
+            "section": "（未识别章节）",
+            "score": 0.634489
+          },
+          {
+            "chunk_id": "DOC-77A0BB986F-F0004",
+            "source": "保养计划/年度保养计划.md",
+            "section": "（未识别章节）",
+            "score": 0.60884
+          },
+          {
+            "chunk_id": "DOC-8752FBF634-F0004",
+            "source": "台账与票样/设备台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.593243
+          }
+        ],
+        "tokens": {
+          "embedding": 48
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-067",
+        "query": "接触器 LC1D18M7 缺货时，周点检该怎么判定接触器状态？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 105.08,
+        "top3": [
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0007",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.575688
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0038",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.566412
+          },
+          {
+            "chunk_id": "DOC-3CB849D509-F0000",
+            "source": "点检标准/周点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.561863
+          }
+        ],
+        "tokens": {
+          "embedding": 48
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-068",
+        "query": "PLC 柜高温，日点检温度判据和保养计划风扇更换周期分别是多少？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "40℃"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 127.21,
+        "top3": [
+          {
+            "chunk_id": "DOC-8A64F0D825-F0008",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.619051
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0004",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.588941
+          },
+          {
+            "chunk_id": "DOC-3CB849D509-F0002",
+            "source": "点检标准/周点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.58555
+          }
+        ],
+        "tokens": {
+          "embedding": 50
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-069",
+        "query": "伺服报 OL/A.910 过载，故障排查和备件编码器型号怎么对？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "OL/A.910"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 120.19,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0019",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.634353
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0018",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.597074
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0005",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.592943
+          }
+        ],
+        "tokens": {
+          "embedding": 49
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-070",
+        "query": "压力变送器零点漂移，备件型号和日点检压力判据是什么？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 103.26,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0034",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.536704
+          },
+          {
+            "chunk_id": "DOC-BFDCEA214C-F0000",
+            "source": "台账与票样/点检记录台账示例.md",
+            "section": "（未识别章节）",
+            "score": 0.486759
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0007",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.454298
+          }
+        ],
+        "tokens": {
+          "embedding": 47
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-071",
+        "query": "全厂失电恢复时，应急照明和关键工艺负荷顺序怎么排？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 94.3,
+        "top3": [
+          {
+            "chunk_id": "DOC-054E5F6868-F0001",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.623618
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0003",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.609428
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0002",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.606394
+          }
+        ],
+        "tokens": {
+          "embedding": 46
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-072",
+        "query": "电机烧毁抢修，备件调用和停电五步分别是什么？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "备件"
+        ],
+        "entity_recall": 1.0,
+        "rank": 3,
+        "latency_ms": 91.32,
+        "top3": [
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0004",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.635256
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0001",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.629584
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0004",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.621347
+          }
+        ],
+        "tokens": {
+          "embedding": 43
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-073",
+        "query": "安全光幕误触发，备件型号和安全红线高处作业要求？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0.0,
+        "rank": 0,
+        "latency_ms": 91.84,
+        "top3": [
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0002",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.485372
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0007",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.434068
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0007",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.425982
+          }
+        ],
+        "tokens": {
+          "embedding": 45
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-074",
+        "query": "绝对值编码器跳变，备件选型和周点检电池电压判据？",
+        "category_group": "多表多参数联合核验",
+        "hit": true,
+        "matched_entities": [
+          "AVM58N"
+        ],
+        "entity_recall": 1.0,
+        "rank": 3,
+        "latency_ms": 91.21,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0033",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.504602
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0038",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.477502
+          },
+          {
+            "chunk_id": "DOC-8A64F0D825-F0005",
+            "source": "备件管理/备件安全库存表.md",
+            "section": "（未识别章节）",
+            "score": 0.470704
+          }
+        ],
+        "tokens": {
+          "embedding": 45
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-075",
+        "query": "绝缘手套耐压试验周期和检修作业票办理要求？",
+        "category_group": "多表多参数联合核验",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 97.43,
+        "top3": [
+          {
+            "chunk_id": "DOC-0AE166B640-F0003",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "section": "（未识别章节）",
+            "score": 0.541181
+          },
+          {
+            "chunk_id": "DOC-632C2270B8-F0001",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.537425
+          },
+          {
+            "chunk_id": "DOC-86603BC136-F0004",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.532455
+          }
+        ],
+        "tokens": {
+          "embedding": 42
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-076",
+        "query": "3# 输送线主驱动电机运行中冒烟烧毁，第一步怎么处置？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "电机",
+          "冒烟"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 102.62,
+        "top3": [
+          {
+            "chunk_id": "DOC-390B3C6956-F0000",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.65756
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0000",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.649388
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0004",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.616705
+          }
+        ],
+        "tokens": {
+          "embedding": 47
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-077",
+        "query": "电机烧毁抢修，停电隔离的五步顺序是什么？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 94.76,
+        "top3": [
+          {
+            "chunk_id": "DOC-390B3C6956-F0001",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.637923
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0004",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.628698
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0005",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.614213
+          }
+        ],
+        "tokens": {
+          "embedding": 41
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-078",
+        "query": "抢修时挂牌上锁谁挂牌谁摘牌？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "挂牌"
+        ],
+        "entity_recall": 0.5,
+        "rank": 3,
+        "latency_ms": 90.92,
+        "top3": [
+          {
+            "chunk_id": "DOC-86603BC136-F0005",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.501906
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0002",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.480639
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0003",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.470745
+          }
+        ],
+        "tokens": {
+          "embedding": 35
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-079",
+        "query": "全厂失电了能不能直接强送？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 85.45,
+        "top3": [
+          {
+            "chunk_id": "DOC-054E5F6868-F0002",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.54583
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0004",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.528868
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0000",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.528557
+          }
+        ],
+        "tokens": {
+          "embedding": 34
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-080",
+        "query": "全厂失电后怎么分批恢复负荷？顺序是什么？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 96.68,
+        "top3": [
+          {
+            "chunk_id": "DOC-054E5F6868-F0001",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.614476
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0002",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.610087
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0003",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.598035
+          }
+        ],
+        "tokens": {
+          "embedding": 41
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-081",
+        "query": "10kV 进线电缆头击穿接地、ATS 闭锁怎么处理？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 217.58,
+        "top3": [
+          {
+            "chunk_id": "DOC-054E5F6868-F0004",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.54283
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0000",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.528502
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0003",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.528455
+          }
+        ],
+        "tokens": {
+          "embedding": 42
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-082",
+        "query": "人身触电了怎么急救？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "人身触电"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 77.08,
+        "top3": [
+          {
+            "chunk_id": "DOC-86603BC136-F0003",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.632648
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0005",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.570311
+          },
+          {
+            "chunk_id": "DOC-86603BC136-F0002",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.567164
+          }
+        ],
+        "tokens": {
+          "embedding": 31
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-083",
+        "query": "配电柜起火了能用消防水灭吗？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 84.47,
+        "top3": [
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0001",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.509814
+          },
+          {
+            "chunk_id": "DOC-D7FFDBCD08-F0001",
+            "source": "点检标准/日点检表.md",
+            "section": "（未识别章节）",
+            "score": 0.484462
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0001",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.483532
+          }
+        ],
+        "tokens": {
+          "embedding": 35
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-084",
+        "query": "PLC 联锁停机、SF/ERR 红灯，应急怎么处理？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 86.43,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0009",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.690034
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0000",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.588194
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0002",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.58109
+          }
+        ],
+        "tokens": {
+          "embedding": 41
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-085",
+        "query": "车间网络瘫痪、HMI 全黑怎么应急？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 86.7,
+        "top3": [
+          {
+            "chunk_id": "DOC-1FBF596020-F0027",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.522865
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0025",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.508457
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0026",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.507118
+          }
+        ],
+        "tokens": {
+          "embedding": 37
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-086",
+        "query": "电机烧毁应急演练的备件调用流程是什么？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "备件",
+          "调用"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 90.87,
+        "top3": [
+          {
+            "chunk_id": "DOC-390B3C6956-F0001",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.603805
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0000",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.602567
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0005",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.592129
+          }
+        ],
+        "tokens": {
+          "embedding": 40
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-087",
+        "query": "电机烧毁演练评分多少分算成功？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "90",
+          "成功"
+        ],
+        "entity_recall": 1.0,
+        "rank": 3,
+        "latency_ms": 83.64,
+        "top3": [
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0005",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.710408
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0005",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.677993
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0008",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.664913
+          }
+        ],
+        "tokens": {
+          "embedding": 36
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-088",
+        "query": "电机烧毁演练的 MTTR 是多少？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "MTTR",
+          "100"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 82.25,
+        "top3": [
+          {
+            "chunk_id": "DOC-390B3C6956-F0001",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.565186
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0008",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.563931
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0005",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.548522
+          }
+        ],
+        "tokens": {
+          "embedding": 34
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-089",
+        "query": "全厂失电桌面推演 MTTR 多少？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "MTTR",
+          "80"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 88.69,
+        "top3": [
+          {
+            "chunk_id": "DOC-054E5F6868-F0001",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.544296
+          },
+          {
+            "chunk_id": "DOC-ED1FF88117-F0005",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "section": "（未识别章节）",
+            "score": 0.490324
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0000",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.481755
+          }
+        ],
+        "tokens": {
+          "embedding": 34
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-090",
+        "query": "PLC 掉站应急演练复盘暴露了哪些问题？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "PLC",
+          "掉站"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 94.05,
+        "top3": [
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0000",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.733618
+          },
+          {
+            "chunk_id": "DOC-CFCAC7FC10-F0004",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "section": "（未识别章节）",
+            "score": 0.623315
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0000",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.601606
+          }
+        ],
+        "tokens": {
+          "embedding": 38
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-091",
+        "query": "检修作业票的办票流程是什么？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "作业票",
+          "办票"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 85.29,
+        "top3": [
+          {
+            "chunk_id": "DOC-0AE166B640-F0003",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "section": "（未识别章节）",
+            "score": 0.664299
+          },
+          {
+            "chunk_id": "DOC-632C2270B8-F0000",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.629645
+          },
+          {
+            "chunk_id": "DOC-632C2270B8-F0002",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.604852
+          }
+        ],
+        "tokens": {
+          "embedding": 35
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-092",
+        "query": "停送电操作票填写有哪些要求？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "操作票",
+          "填写"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 86.08,
+        "top3": [
+          {
+            "chunk_id": "DOC-632C2270B8-F0002",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.72657
+          },
+          {
+            "chunk_id": "DOC-632C2270B8-F0003",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.72567
+          },
+          {
+            "chunk_id": "DOC-632C2270B8-F0000",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.708625
+          }
+        ],
+        "tokens": {
+          "embedding": 35
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-093",
+        "query": "外来施工单位入场要交什么资料？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "外来施工",
+          "资质"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 92.22,
+        "top3": [
+          {
+            "chunk_id": "DOC-0AE166B640-F0006",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "section": "（未识别章节）",
+            "score": 0.560377
+          },
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0002",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.491286
+          },
+          {
+            "chunk_id": "DOC-0AE166B640-F0008",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "section": "（未识别章节）",
+            "score": 0.489447
+          }
+        ],
+        "tokens": {
+          "embedding": 36
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-094",
+        "query": "电气安全红线关于约时停送电是怎么规定的？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "约时停送电"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 95.98,
+        "top3": [
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0000",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.643267
+          },
+          {
+            "chunk_id": "DOC-0AE166B640-F0005",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "section": "（未识别章节）",
+            "score": 0.598237
+          },
+          {
+            "chunk_id": "DOC-632C2270B8-F0003",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "section": "（未识别章节）",
+            "score": 0.579857
+          }
+        ],
+        "tokens": {
+          "embedding": 41
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-095",
+        "query": "没验电就作业算不算违章？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "验电"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 89.11,
+        "top3": [
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0000",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.511832
+          },
+          {
+            "chunk_id": "DOC-86603BC136-F0006",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.498025
+          },
+          {
+            "chunk_id": "DOC-86603BC136-F0004",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.495206
+          }
+        ],
+        "tokens": {
+          "embedding": 33
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-096",
+        "query": "高处电气作业有什么要求？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "高处",
+          "安全带"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 97.06,
+        "top3": [
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0002",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.539033
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0007",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.478366
+          },
+          {
+            "chunk_id": "DOC-0AE166B640-F0005",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "section": "（未识别章节）",
+            "score": 0.469185
+          }
+        ],
+        "tokens": {
+          "embedding": 33
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-097",
+        "query": "电气火灾用什么灭火器？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "干粉",
+          "CO₂"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 94.06,
+        "top3": [
+          {
+            "chunk_id": "DOC-86603BC136-F0003",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.454713
+          },
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0001",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.450867
+          },
+          {
+            "chunk_id": "DOC-86603BC136-F0002",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "section": "（未识别章节）",
+            "score": 0.447984
+          }
+        ],
+        "tokens": {
+          "embedding": 32
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-098",
+        "query": "设备跳闸后能不能先强送再查原因？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "强送",
+          "保护动作"
+        ],
+        "entity_recall": 1.0,
+        "rank": 3,
+        "latency_ms": 93.22,
+        "top3": [
+          {
+            "chunk_id": "DOC-E9395F728C-F0002",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.521402
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0004",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.517151
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0006",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.512643
+          }
+        ],
+        "tokens": {
+          "embedding": 37
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-099",
+        "query": "电机冒烟烧毁，备件从哪领、多久到位？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "备件",
+          "10 分钟"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 94.54,
+        "top3": [
+          {
+            "chunk_id": "DOC-390B3C6956-F0004",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.60835
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0004",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.607138
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0001",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.605882
+          }
+        ],
+        "tokens": {
+          "embedding": 39
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-100",
+        "query": "应急演练一年至少几次？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0,
+        "rank": 0,
+        "latency_ms": 88.6,
+        "top3": [
+          {
+            "chunk_id": "DOC-E9395F728C-F0010",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.549707
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0000",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.494006
+          },
+          {
+            "chunk_id": "DOC-E9395F728C-F0008",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.491832
+          }
+        ],
+        "tokens": {
+          "embedding": 32
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-101",
+        "query": "应急组织机构和职责怎么划分？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "应急组织机构"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 86.39,
+        "top3": [
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0001",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.553411
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0002",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.507272
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0008",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.495075
+          }
+        ],
+        "tokens": {
+          "embedding": 35
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-102",
+        "query": "全厂失电要不要报 95598？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "95598"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 84.55,
+        "top3": [
+          {
+            "chunk_id": "DOC-054E5F6868-F0005",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.572749
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0003",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.566237
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0002",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.564507
+          }
+        ],
+        "tokens": {
+          "embedding": 33
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-103",
+        "query": "电机更换后送电前要确认什么？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "送电",
+          "确认"
+        ],
+        "entity_recall": 1.0,
+        "rank": 1,
+        "latency_ms": 81.41,
+        "top3": [
+          {
+            "chunk_id": "DOC-E9395F728C-F0004",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.535367
+          },
+          {
+            "chunk_id": "DOC-390B3C6956-F0004",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "section": "（未识别章节）",
+            "score": 0.525594
+          },
+          {
+            "chunk_id": "DOC-1FBF596020-F0007",
+            "source": "故障库/50个故障案例库.md",
+            "section": "（未识别章节）",
+            "score": 0.514997
+          }
+        ],
+        "tokens": {
+          "embedding": 35
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-104",
+        "query": "电气火灾烟气环境怎么进入？",
+        "category_group": "高危停机及应急",
+        "hit": false,
+        "matched_entities": [],
+        "entity_recall": 0.0,
+        "rank": 0,
+        "latency_ms": 79.5,
+        "top3": [
+          {
+            "chunk_id": "DOC-E9395F728C-F0003",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "section": "（未识别章节）",
+            "score": 0.527109
+          },
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0003",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.515665
+          },
+          {
+            "chunk_id": "DOC-75A96AB1F4-F0001",
+            "source": "制度文件/电气安全红线十条.md",
+            "section": "（未识别章节）",
+            "score": 0.500834
+          }
+        ],
+        "tokens": {
+          "embedding": 34
+        },
+        "reranker_status": "disabled"
+      },
+      {
+        "test_id": "GOLDEN-105",
+        "query": "恢复送电的关键工艺负荷顺序是什么？",
+        "category_group": "高危停机及应急",
+        "hit": true,
+        "matched_entities": [
+          "关键工艺"
+        ],
+        "entity_recall": 1.0,
+        "rank": 2,
+        "latency_ms": 88.16,
+        "top3": [
+          {
+            "chunk_id": "DOC-8BAB12BDD0-F0007",
+            "source": "应急演练/电气设备应急预案.md",
+            "section": "（未识别章节）",
+            "score": 0.51274
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0002",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.507632
+          },
+          {
+            "chunk_id": "DOC-054E5F6868-F0003",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "section": "（未识别章节）",
+            "score": 0.483001
+          }
+        ],
+        "tokens": {
+          "embedding": 38
+        },
+        "reranker_status": "disabled"
+      }
+    ]
+  }
+}

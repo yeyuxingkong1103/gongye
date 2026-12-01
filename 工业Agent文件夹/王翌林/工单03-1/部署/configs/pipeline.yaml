@@ -1,0 +1,51 @@
+# 工单03-1 流水线参数（与 src/wo031/common/config.py 保持一致，供运维查阅）
+paths:
+  knowledge: data/knowledge
+  parsed: data/parsed
+  index: data/index
+  graph: data/graph
+  store: data/store
+  snapshots: data/snapshots
+
+parse:
+  concurrency: 4
+  timeout_s: 120
+  retries: 3
+  backoff_s: 0.2
+  mineru_rtt_s: 0.18      # 离线环境模拟 MinerU 往返时延
+  supported: [".md", ".txt", ".json", ".csv", ".html", ".svg", ".png", ".jpg", ".jpeg", ".pdf", ".docx", ".xlsx"]
+
+chunking:
+  fixed: {size: 500, overlap: 50}
+  anchor: {size: 900}
+  child: {size: 420}
+  version: v1.0
+
+embedding:
+  model: bge-large-zh-v1.5
+  dim: 1024
+  batch: 24
+  backend: auto             # auto / bge / hash
+  query_instruction: "为这个句子生成表示以用于检索相关文章："
+
+extraction:
+  review_confidence: 0.75
+  unified_fields:
+    - device_type
+    - device_id
+    - subsystem
+    - component_id
+    - component_name
+    - fault_code
+    - fault_symptom
+    - root_cause
+    - repair_action
+    - safety_requirement
+    - spare_part_no
+    - source_document
+    - source_section
+    - source_page
+
+evaluation:
+  golden_set: data/eval/golden_qa_v1.jsonl
+  top_k: 3

@@ -1,0 +1,376 @@
+{
+  "generated_at": "2026-11-30T09:42:57+08:00",
+  "case_count": 21,
+  "hardcoded": {
+    "tool_selection_accuracy": 0.8571,
+    "parameter_accuracy": 0.5714,
+    "params_correct_when_selected": 0.6667
+  },
+  "mcp": {
+    "tool_selection_accuracy": 1.0,
+    "parameter_accuracy": 1.0,
+    "params_correct_when_selected": 1.0
+  },
+  "delta": {
+    "tool_selection_accuracy": 0.1429,
+    "parameter_accuracy": 0.4286
+  },
+  "cost": {
+    "rounds": 50,
+    "avg_discovery_ms": 0.088,
+    "candidates_returned": 150,
+    "tools_list_payload_bytes": 5618
+  },
+  "benefits": [
+    "工具契约集中管理（contracts/tools），新增工具无需改 Agent 代码即可动态发现",
+    "description + inputSchema 自带参数约束，减少参数缺失与编码错误",
+    "写操作统一声明 requiresApproval=true，权限与审批在网关收敛",
+    "工具调用轨迹可审计（contract_sha1 + discovered_by）"
+  ],
+  "costs": [
+    "每次调用多一次动态发现，平均 0.088 ms",
+    "tools/list 元数据约 5618 字节，占用上下文",
+    "需要维护 MCP Server 独立版本线与契约同步（禁止只改一端）"
+  ],
+  "conclusion": "MCP 方案在工具选择准确率与参数正确率上均优于硬编码映射；代价是少量发现时延与元数据开销，适合工具数量多、契约频繁演进的企业场景。",
+  "cases": [
+    {
+      "case_id": "TC-01",
+      "intent": "查一下 SP-INV-IGBT-03 在华东的库存",
+      "expected_tool": "erp.query_spare_inventory",
+      "predicted_tool": "erp.query_spare_inventory",
+      "selection_ok": true,
+      "expected_params": {
+        "part_no": "SP-INV-IGBT-03",
+        "site_id": "华东"
+      },
+      "predicted_params": {
+        "part_no": "SP-INV-IGBT-03",
+        "site_id": "华东"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-02",
+      "intent": "华东仓库还有没有 SP-DRV-VFD-G120-5K5，需要 2 台",
+      "expected_tool": "erp.query_spare_inventory",
+      "predicted_tool": "erp.query_spare_inventory",
+      "selection_ok": true,
+      "expected_params": {
+        "part_no": "SP-DRV-VFD-G120-5K5",
+        "site_id": "华东",
+        "quantity": 2
+      },
+      "predicted_params": {
+        "part_no": "SP-DRV-VFD-G120-5K5",
+        "site_id": "华东",
+        "quantity": 2
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-03",
+      "intent": "东区 SP-INV-IGBT-03 备件够不够",
+      "expected_tool": "erp.query_spare_inventory",
+      "predicted_tool": "erp.query_spare_inventory",
+      "selection_ok": true,
+      "expected_params": {
+        "part_no": "SP-INV-IGBT-03",
+        "site_id": "华东"
+      },
+      "predicted_params": {
+        "part_no": "SP-INV-IGBT-03",
+        "site_id": "华东"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-04",
+      "intent": "南区 SP-PLC-CPU-S71200-1214C 库存还剩多少",
+      "expected_tool": "erp.query_spare_inventory",
+      "predicted_tool": "erp.query_spare_inventory",
+      "selection_ok": true,
+      "expected_params": {
+        "part_no": "SP-PLC-CPU-S71200-1214C",
+        "site_id": "华南"
+      },
+      "predicted_params": {
+        "part_no": "SP-PLC-CPU-S71200-1214C",
+        "site_id": "华南"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-05",
+      "intent": "查 EQ-PORT-CRANE-03 的变频器温度测点",
+      "expected_tool": "scada.query_points",
+      "predicted_tool": "scada.query_points",
+      "selection_ok": true,
+      "expected_params": {
+        "device_id": "EQ-PORT-CRANE-03"
+      },
+      "predicted_params": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "scenario": "err04_overheat"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-06",
+      "intent": "读取 EQ-PLC-LINE-02 的实时电流和振动",
+      "expected_tool": "scada.query_points",
+      "predicted_tool": "scada.query_points",
+      "selection_ok": true,
+      "expected_params": {
+        "device_id": "EQ-PLC-LINE-02"
+      },
+      "predicted_params": {
+        "device_id": "EQ-PLC-LINE-02",
+        "scenario": "err04_overheat"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-07",
+      "intent": "看下 EQ-CNC-07 的测点数据是否过期",
+      "expected_tool": "scada.query_points",
+      "predicted_tool": "scada.query_points",
+      "selection_ok": true,
+      "expected_params": {
+        "device_id": "EQ-CNC-07",
+        "scenario": "stale"
+      },
+      "predicted_params": {
+        "device_id": "EQ-CNC-07",
+        "scenario": "stale"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-08",
+      "intent": "把 WO-20261130-EAST_CHINA-0001 派给 T-1003",
+      "expected_tool": "eam.create_and_dispatch",
+      "predicted_tool": "eam.create_and_dispatch",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "technician_id": "T-1003"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "technician_id": "T-1003"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-09",
+      "intent": "EAM 建单并派工，工单 WO-20261130-EAST_CHINA-0002 给 T-1004",
+      "expected_tool": "eam.create_and_dispatch",
+      "predicted_tool": "eam.create_and_dispatch",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0002",
+        "technician_id": "T-1004"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0002",
+        "technician_id": "T-1004"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-10",
+      "intent": "提交调拨草稿 TR-20261130-ABC123，工单 WO-20261130-EAST_CHINA-0001",
+      "expected_tool": "erp.commit_transfer",
+      "predicted_tool": "erp.commit_transfer",
+      "selection_ok": true,
+      "expected_params": {
+        "draft_id": "TR-20261130-ABC123",
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "action": "submit_transfer"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "draft_id": "TR-20261130-ABC123",
+        "action": "submit_transfer"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-11",
+      "intent": "扣减 SP-INV-IGBT-03 库存 1 块，工单 WO-20261130-EAST_CHINA-0003 走调拨单 TR-20261130-DED001",
+      "expected_tool": "erp.commit_transfer",
+      "predicted_tool": "erp.commit_transfer",
+      "selection_ok": true,
+      "expected_params": {
+        "draft_id": "TR-20261130-DED001",
+        "workorder_id": "WO-20261130-EAST_CHINA-0003",
+        "action": "deduct_inventory"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0003",
+        "draft_id": "TR-20261130-DED001",
+        "action": "deduct_inventory"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-12",
+      "intent": "把 EAM 工单 EAM-WO-20261130-0001 的状态同步为已关闭",
+      "expected_tool": "eam.update_workorder_status",
+      "predicted_tool": "eam.update_workorder_status",
+      "selection_ok": true,
+      "expected_params": {
+        "eam_workorder_no": "EAM-WO-20261130-0001",
+        "status": "已关闭"
+      },
+      "predicted_params": {
+        "eam_workorder_no": "EAM-WO-20261130-0001",
+        "status": "已关闭"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-13",
+      "intent": "工单 WO-20261130-EAST_CHINA-0001 维修完成，状态回写待审核",
+      "expected_tool": "eam.update_workorder_status",
+      "predicted_tool": "eam.update_workorder_status",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "status": "待审核"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "status": "待审核"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-14",
+      "intent": "把工单 WO-20261130-EAST_CHINA-0001 的维修案例沉淀进知识库",
+      "expected_tool": "knowledge.publish_case",
+      "predicted_tool": "knowledge.publish_case",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0001",
+        "commit_sha": "20261130"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-15",
+      "intent": "发布知识案例 WO-20261130-EAST_CHINA-0002",
+      "expected_tool": "knowledge.publish_case",
+      "predicted_tool": "knowledge.publish_case",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0002"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0002",
+        "commit_sha": "20261130"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-16",
+      "intent": "备件 SP-LV-MCCB-NSX100F 在西区还剩多少",
+      "expected_tool": "erp.query_spare_inventory",
+      "predicted_tool": "erp.query_spare_inventory",
+      "selection_ok": true,
+      "expected_params": {
+        "part_no": "SP-LV-MCCB-NSX100F",
+        "site_id": "西南"
+      },
+      "predicted_params": {
+        "part_no": "SP-LV-MCCB-NSX100F",
+        "site_id": "西南"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-17",
+      "intent": "查询门机 EQ-PORT-CRANE-03 的 SCADA 测点",
+      "expected_tool": "scada.query_points",
+      "predicted_tool": "scada.query_points",
+      "selection_ok": true,
+      "expected_params": {
+        "device_id": "EQ-PORT-CRANE-03"
+      },
+      "predicted_params": {
+        "device_id": "EQ-PORT-CRANE-03",
+        "scenario": "err04_overheat"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-18",
+      "intent": "帮我把 WO-20261130-EAST_CHINA-0004 派给 T-1005，主管已同意",
+      "expected_tool": "eam.create_and_dispatch",
+      "predicted_tool": "eam.create_and_dispatch",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0004",
+        "technician_id": "T-1005"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0004",
+        "technician_id": "T-1005"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-19",
+      "intent": "把备件领用出库单 TR-20261130-OUT001 处理掉，工单 WO-20261130-EAST_CHINA-0005",
+      "expected_tool": "erp.commit_transfer",
+      "predicted_tool": "erp.commit_transfer",
+      "selection_ok": true,
+      "expected_params": {
+        "draft_id": "TR-20261130-OUT001",
+        "workorder_id": "WO-20261130-EAST_CHINA-0005",
+        "action": "submit_transfer"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0005",
+        "draft_id": "TR-20261130-OUT001",
+        "action": "submit_transfer"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-20",
+      "intent": "拉一下 EQ-PLC-LINE-02 的实时运行数据",
+      "expected_tool": "scada.query_points",
+      "predicted_tool": "scada.query_points",
+      "selection_ok": true,
+      "expected_params": {
+        "device_id": "EQ-PLC-LINE-02"
+      },
+      "predicted_params": {
+        "device_id": "EQ-PLC-LINE-02",
+        "scenario": "err04_overheat"
+      },
+      "params_ok": true
+    },
+    {
+      "case_id": "TC-21",
+      "intent": "给 WO-20261130-EAST_CHINA-0006 安排维修师傅 T-1003",
+      "expected_tool": "eam.create_and_dispatch",
+      "predicted_tool": "eam.create_and_dispatch",
+      "selection_ok": true,
+      "expected_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0006",
+        "technician_id": "T-1003"
+      },
+      "predicted_params": {
+        "workorder_id": "WO-20261130-EAST_CHINA-0006",
+        "technician_id": "T-1003"
+      },
+      "params_ok": true
+    }
+  ]
+}

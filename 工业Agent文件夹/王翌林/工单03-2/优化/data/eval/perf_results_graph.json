@@ -1,0 +1,16 @@
+{
+  "url": "http://127.0.0.1:8032/api/v1/graph/fault/ERR04",
+  "method": "GET",
+  "concurrency": 20,
+  "duration_s": 15.03,
+  "requests": 4998,
+  "success": 4998,
+  "errors": 0,
+  "error_samples": [],
+  "qps": 332.58,
+  "p50_ms": 35.31,
+  "p95_ms": 189.81,
+  "p99_ms": 310.21,
+  "mean_ms": 59.94,
+  "generated_at": "2026-11-29T20:28:19"
+}

@@ -1,0 +1,16 @@
+flowchart LR
+    Q[Query 实体] --> C{含故障码?}
+    C -->|是| F[FAULT:code 节点]
+    C -->|否| CM[按部件反查 OCCURS_ON]
+    CM --> F
+    F --> C1[CAUSED_BY 根因]
+    C1 --> M1[FIXED_BY 维修措施]
+    M1 --> S1[REQUIRES_PART 备件]
+    F --> R1[GOVERNED_BY 安全规程]
+    C1 --> P[路径: 故障→根因→措施]
+    M1 --> P
+    S1 --> P
+    R1 --> P
+    P --> B[证据短语切分]
+    B --> W[切片文本重合度加权 graph_bonus]
+    W --> T[Top-3 重排 + 证据保留]

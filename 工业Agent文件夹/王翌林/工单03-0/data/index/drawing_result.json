@@ -1,0 +1,1052 @@
+{
+  "drawing": "port_crane_main_hoist.svg",
+  "component_count": 40,
+  "components": [
+    {
+      "tag": "QS1",
+      "type": "隔离开关",
+      "name": "主回路隔离开关",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "downstream": [
+        "QF1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#QS1"
+    },
+    {
+      "tag": "QF1",
+      "type": "断路器",
+      "name": "主回路塑壳断路器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "QS1"
+      ],
+      "downstream": [
+        "KM1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#QF1"
+    },
+    {
+      "tag": "QF2",
+      "type": "断路器",
+      "name": "控制回路断路器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "TC1"
+      ],
+      "downstream": [
+        "PS1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#QF2"
+    },
+    {
+      "tag": "QF3",
+      "type": "断路器",
+      "name": "制动回路断路器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "L1",
+        "L2"
+      ],
+      "downstream": [
+        "R1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#QF3"
+    },
+    {
+      "tag": "FU1",
+      "type": "熔断器",
+      "name": "主回路快速熔断器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KM1"
+      ],
+      "downstream": [
+        "U1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#FU1"
+    },
+    {
+      "tag": "FU2",
+      "type": "熔断器",
+      "name": "控制回路熔断器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#FU2"
+    },
+    {
+      "tag": "FU3",
+      "type": "熔断器",
+      "name": "照明回路熔断器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "TC1"
+      ],
+      "downstream": [
+        "HL3"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#FU3"
+    },
+    {
+      "tag": "KM1",
+      "type": "接触器",
+      "name": "主接触器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "QF1"
+      ],
+      "downstream": [
+        "FR1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KM1"
+    },
+    {
+      "tag": "KM2",
+      "type": "接触器",
+      "name": "正转接触器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "FR1"
+      ],
+      "downstream": [
+        "U1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KM2"
+    },
+    {
+      "tag": "KM3",
+      "type": "接触器",
+      "name": "反转接触器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "FR1"
+      ],
+      "downstream": [
+        "U1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KM3"
+    },
+    {
+      "tag": "KM4",
+      "type": "接触器",
+      "name": "制动接触器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "QF3"
+      ],
+      "downstream": [
+        "R1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KM4"
+    },
+    {
+      "tag": "FR1",
+      "type": "热继电器",
+      "name": "主电机热继电器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KM1"
+      ],
+      "downstream": [
+        "M1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#FR1"
+    },
+    {
+      "tag": "FR2",
+      "type": "热继电器",
+      "name": "液压泵热继电器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KM2"
+      ],
+      "downstream": [
+        "M2"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#FR2"
+    },
+    {
+      "tag": "U1",
+      "type": "变频器",
+      "name": "主起升汇川变频器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KM2",
+        "KM3"
+      ],
+      "downstream": [
+        "M1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#U1"
+    },
+    {
+      "tag": "U2",
+      "type": "变频器",
+      "name": "小车行走变频器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "QF1"
+      ],
+      "downstream": [
+        "M2"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#U2"
+    },
+    {
+      "tag": "M1",
+      "type": "电机",
+      "name": "主起升三相异步电机",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "U1"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#M1"
+    },
+    {
+      "tag": "M2",
+      "type": "电机",
+      "name": "液压泵电机",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "U2"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#M2"
+    },
+    {
+      "tag": "M3",
+      "type": "电机",
+      "name": "回转电机",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KM4"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#M3"
+    },
+    {
+      "tag": "R1",
+      "type": "制动电阻",
+      "name": "能耗制动电阻",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KM4"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#R1"
+    },
+    {
+      "tag": "TC1",
+      "type": "控制变压器",
+      "name": "380V/220V控制变压器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "L1",
+        "L2"
+      ],
+      "downstream": [
+        "QF2"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#TC1"
+    },
+    {
+      "tag": "PS1",
+      "type": "开关电源",
+      "name": "DC24V开关电源",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "QF2"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#PS1"
+    },
+    {
+      "tag": "PLC1",
+      "type": "PLC",
+      "name": "主控PLC S7-1200",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "KA1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#PLC1"
+    },
+    {
+      "tag": "HMI1",
+      "type": "触摸屏",
+      "name": "司机室触摸屏",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#HMI1"
+    },
+    {
+      "tag": "SB1",
+      "type": "按钮",
+      "name": "启动按钮",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#SB1"
+    },
+    {
+      "tag": "SB2",
+      "type": "按钮",
+      "name": "停止按钮",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#SB2"
+    },
+    {
+      "tag": "SB3",
+      "type": "按钮",
+      "name": "急停按钮",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#SB3"
+    },
+    {
+      "tag": "SA1",
+      "type": "转换开关",
+      "name": "本地/远程转换开关",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#SA1"
+    },
+    {
+      "tag": "KA1",
+      "type": "中间继电器",
+      "name": "主接触器控制继电器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PLC1"
+      ],
+      "downstream": [
+        "KM1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KA1"
+    },
+    {
+      "tag": "KA2",
+      "type": "中间继电器",
+      "name": "制动控制继电器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PLC1"
+      ],
+      "downstream": [
+        "KM4"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KA2"
+    },
+    {
+      "tag": "KA3",
+      "type": "中间继电器",
+      "name": "报警输出继电器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PLC1"
+      ],
+      "downstream": [
+        "HL2"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KA3"
+    },
+    {
+      "tag": "KT1",
+      "type": "时间继电器",
+      "name": "星三角延时继电器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PLC1"
+      ],
+      "downstream": [
+        "KM3"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#KT1"
+    },
+    {
+      "tag": "HL1",
+      "type": "指示灯",
+      "name": "电源指示灯",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#HL1"
+    },
+    {
+      "tag": "HL2",
+      "type": "指示灯",
+      "name": "故障指示灯",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "KA3"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#HL2"
+    },
+    {
+      "tag": "HL3",
+      "type": "指示灯",
+      "name": "照明指示灯",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "FU3"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#HL3"
+    },
+    {
+      "tag": "SQ1",
+      "type": "限位开关",
+      "name": "起升上限位",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#SQ1"
+    },
+    {
+      "tag": "SQ2",
+      "type": "限位开关",
+      "name": "起升下限位",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#SQ2"
+    },
+    {
+      "tag": "B1",
+      "type": "编码器",
+      "name": "起升编码器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#B1"
+    },
+    {
+      "tag": "PT1",
+      "type": "温度传感器",
+      "name": "IGBT散热温度PT100",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "PS1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#PT1"
+    },
+    {
+      "tag": "CT1",
+      "type": "电流互感器",
+      "name": "主回路电流互感器",
+      "confidence": 0.99,
+      "needs_review": false,
+      "upstream": [
+        "U1"
+      ],
+      "downstream": [
+        "PLC1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#CT1"
+    },
+    {
+      "tag": "Z1",
+      "type": "UNKNOWN",
+      "name": "控制回路浪涌保护器",
+      "confidence": 0.25,
+      "needs_review": true,
+      "upstream": [
+        "QF2"
+      ],
+      "downstream": [
+        "PE1"
+      ],
+      "source_evidence": "port_crane_main_hoist.svg#Z1"
+    }
+  ],
+  "connections": [
+    {
+      "from": "L1",
+      "to": "QS1",
+      "evidence": "port_crane_main_hoist.svg#QS1"
+    },
+    {
+      "from": "L2",
+      "to": "QS1",
+      "evidence": "port_crane_main_hoist.svg#QS1"
+    },
+    {
+      "from": "L3",
+      "to": "QS1",
+      "evidence": "port_crane_main_hoist.svg#QS1"
+    },
+    {
+      "from": "QS1",
+      "to": "QF1",
+      "evidence": "port_crane_main_hoist.svg#QF1"
+    },
+    {
+      "from": "TC1",
+      "to": "QF2",
+      "evidence": "port_crane_main_hoist.svg#QF2"
+    },
+    {
+      "from": "L1",
+      "to": "QF3",
+      "evidence": "port_crane_main_hoist.svg#QF3"
+    },
+    {
+      "from": "L2",
+      "to": "QF3",
+      "evidence": "port_crane_main_hoist.svg#QF3"
+    },
+    {
+      "from": "KM1",
+      "to": "FU1",
+      "evidence": "port_crane_main_hoist.svg#FU1"
+    },
+    {
+      "from": "PS1",
+      "to": "FU2",
+      "evidence": "port_crane_main_hoist.svg#FU2"
+    },
+    {
+      "from": "TC1",
+      "to": "FU3",
+      "evidence": "port_crane_main_hoist.svg#FU3"
+    },
+    {
+      "from": "QF1",
+      "to": "KM1",
+      "evidence": "port_crane_main_hoist.svg#KM1"
+    },
+    {
+      "from": "FR1",
+      "to": "KM2",
+      "evidence": "port_crane_main_hoist.svg#KM2"
+    },
+    {
+      "from": "FR1",
+      "to": "KM3",
+      "evidence": "port_crane_main_hoist.svg#KM3"
+    },
+    {
+      "from": "QF3",
+      "to": "KM4",
+      "evidence": "port_crane_main_hoist.svg#KM4"
+    },
+    {
+      "from": "KM1",
+      "to": "FR1",
+      "evidence": "port_crane_main_hoist.svg#FR1"
+    },
+    {
+      "from": "KM2",
+      "to": "FR2",
+      "evidence": "port_crane_main_hoist.svg#FR2"
+    },
+    {
+      "from": "KM2",
+      "to": "U1",
+      "evidence": "port_crane_main_hoist.svg#U1"
+    },
+    {
+      "from": "KM3",
+      "to": "U1",
+      "evidence": "port_crane_main_hoist.svg#U1"
+    },
+    {
+      "from": "QF1",
+      "to": "U2",
+      "evidence": "port_crane_main_hoist.svg#U2"
+    },
+    {
+      "from": "U1",
+      "to": "M1",
+      "evidence": "port_crane_main_hoist.svg#M1"
+    },
+    {
+      "from": "U2",
+      "to": "M2",
+      "evidence": "port_crane_main_hoist.svg#M2"
+    },
+    {
+      "from": "KM4",
+      "to": "M3",
+      "evidence": "port_crane_main_hoist.svg#M3"
+    },
+    {
+      "from": "KM4",
+      "to": "R1",
+      "evidence": "port_crane_main_hoist.svg#R1"
+    },
+    {
+      "from": "L1",
+      "to": "TC1",
+      "evidence": "port_crane_main_hoist.svg#TC1"
+    },
+    {
+      "from": "L2",
+      "to": "TC1",
+      "evidence": "port_crane_main_hoist.svg#TC1"
+    },
+    {
+      "from": "QF2",
+      "to": "PS1",
+      "evidence": "port_crane_main_hoist.svg#PS1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1",
+      "evidence": "port_crane_main_hoist.svg#PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "HMI1",
+      "evidence": "port_crane_main_hoist.svg#HMI1"
+    },
+    {
+      "from": "PS1",
+      "to": "SB1",
+      "evidence": "port_crane_main_hoist.svg#SB1"
+    },
+    {
+      "from": "PS1",
+      "to": "SB2",
+      "evidence": "port_crane_main_hoist.svg#SB2"
+    },
+    {
+      "from": "PS1",
+      "to": "SB3",
+      "evidence": "port_crane_main_hoist.svg#SB3"
+    },
+    {
+      "from": "PS1",
+      "to": "SA1",
+      "evidence": "port_crane_main_hoist.svg#SA1"
+    },
+    {
+      "from": "PLC1",
+      "to": "KA1",
+      "evidence": "port_crane_main_hoist.svg#KA1"
+    },
+    {
+      "from": "PLC1",
+      "to": "KA2",
+      "evidence": "port_crane_main_hoist.svg#KA2"
+    },
+    {
+      "from": "PLC1",
+      "to": "KA3",
+      "evidence": "port_crane_main_hoist.svg#KA3"
+    },
+    {
+      "from": "PLC1",
+      "to": "KT1",
+      "evidence": "port_crane_main_hoist.svg#KT1"
+    },
+    {
+      "from": "PS1",
+      "to": "HL1",
+      "evidence": "port_crane_main_hoist.svg#HL1"
+    },
+    {
+      "from": "KA3",
+      "to": "HL2",
+      "evidence": "port_crane_main_hoist.svg#HL2"
+    },
+    {
+      "from": "FU3",
+      "to": "HL3",
+      "evidence": "port_crane_main_hoist.svg#HL3"
+    },
+    {
+      "from": "PS1",
+      "to": "SQ1",
+      "evidence": "port_crane_main_hoist.svg#SQ1"
+    },
+    {
+      "from": "PS1",
+      "to": "SQ2",
+      "evidence": "port_crane_main_hoist.svg#SQ2"
+    },
+    {
+      "from": "PS1",
+      "to": "B1",
+      "evidence": "port_crane_main_hoist.svg#B1"
+    },
+    {
+      "from": "PS1",
+      "to": "PT1",
+      "evidence": "port_crane_main_hoist.svg#PT1"
+    },
+    {
+      "from": "U1",
+      "to": "CT1",
+      "evidence": "port_crane_main_hoist.svg#CT1"
+    },
+    {
+      "from": "QF2",
+      "to": "Z1",
+      "evidence": "port_crane_main_hoist.svg#Z1"
+    }
+  ],
+  "review_queue": [
+    "Z1"
+  ],
+  "summary": "电气图纸 port_crane_main_hoist.svg 共识别 40 个元器件。 隔离开关：QS1。 断路器：QF1, QF2, QF3。 熔断器：FU1, FU2, FU3。 接触器：KM1, KM2, KM3, KM4。 热继电器：FR1, FR2。 变频器：U1, U2。 电机：M1, M2, M3。 制动电阻：R1。 控制变压器：TC1。 开关电源：PS1。 PLC：PLC1。 触摸屏：HMI1。 按钮：SB1, SB2, SB3。 转换开关：SA1。 中间继电器：KA1, KA2, KA3。 时间继电器：KT1。 指示灯：HL1, HL2, HL3。 限位开关：SQ1, SQ2。 编码器：B1。 温度传感器：PT1。 电流互感器：CT1。 UNKNOWN：Z1。",
+  "recognizer": "svg-symbol-rule-v1（生产可替换为 Qwen-VL）",
+  "evaluation": {
+    "total": 40,
+    "correct": 39,
+    "accuracy": 0.975,
+    "target": 0.95,
+    "passed": true,
+    "details": [
+      {
+        "tag": "QS1",
+        "expected": "隔离开关",
+        "predicted": "隔离开关",
+        "correct": true
+      },
+      {
+        "tag": "QF1",
+        "expected": "断路器",
+        "predicted": "断路器",
+        "correct": true
+      },
+      {
+        "tag": "QF2",
+        "expected": "断路器",
+        "predicted": "断路器",
+        "correct": true
+      },
+      {
+        "tag": "QF3",
+        "expected": "断路器",
+        "predicted": "断路器",
+        "correct": true
+      },
+      {
+        "tag": "FU1",
+        "expected": "熔断器",
+        "predicted": "熔断器",
+        "correct": true
+      },
+      {
+        "tag": "FU2",
+        "expected": "熔断器",
+        "predicted": "熔断器",
+        "correct": true
+      },
+      {
+        "tag": "FU3",
+        "expected": "熔断器",
+        "predicted": "熔断器",
+        "correct": true
+      },
+      {
+        "tag": "KM1",
+        "expected": "接触器",
+        "predicted": "接触器",
+        "correct": true
+      },
+      {
+        "tag": "KM2",
+        "expected": "接触器",
+        "predicted": "接触器",
+        "correct": true
+      },
+      {
+        "tag": "KM3",
+        "expected": "接触器",
+        "predicted": "接触器",
+        "correct": true
+      },
+      {
+        "tag": "KM4",
+        "expected": "接触器",
+        "predicted": "接触器",
+        "correct": true
+      },
+      {
+        "tag": "FR1",
+        "expected": "热继电器",
+        "predicted": "热继电器",
+        "correct": true
+      },
+      {
+        "tag": "FR2",
+        "expected": "热继电器",
+        "predicted": "热继电器",
+        "correct": true
+      },
+      {
+        "tag": "U1",
+        "expected": "变频器",
+        "predicted": "变频器",
+        "correct": true
+      },
+      {
+        "tag": "U2",
+        "expected": "变频器",
+        "predicted": "变频器",
+        "correct": true
+      },
+      {
+        "tag": "M1",
+        "expected": "电机",
+        "predicted": "电机",
+        "correct": true
+      },
+      {
+        "tag": "M2",
+        "expected": "电机",
+        "predicted": "电机",
+        "correct": true
+      },
+      {
+        "tag": "M3",
+        "expected": "电机",
+        "predicted": "电机",
+        "correct": true
+      },
+      {
+        "tag": "R1",
+        "expected": "制动电阻",
+        "predicted": "制动电阻",
+        "correct": true
+      },
+      {
+        "tag": "TC1",
+        "expected": "控制变压器",
+        "predicted": "控制变压器",
+        "correct": true
+      },
+      {
+        "tag": "PS1",
+        "expected": "开关电源",
+        "predicted": "开关电源",
+        "correct": true
+      },
+      {
+        "tag": "PLC1",
+        "expected": "PLC",
+        "predicted": "PLC",
+        "correct": true
+      },
+      {
+        "tag": "HMI1",
+        "expected": "触摸屏",
+        "predicted": "触摸屏",
+        "correct": true
+      },
+      {
+        "tag": "SB1",
+        "expected": "按钮",
+        "predicted": "按钮",
+        "correct": true
+      },
+      {
+        "tag": "SB2",
+        "expected": "按钮",
+        "predicted": "按钮",
+        "correct": true
+      },
+      {
+        "tag": "SB3",
+        "expected": "按钮",
+        "predicted": "按钮",
+        "correct": true
+      },
+      {
+        "tag": "SA1",
+        "expected": "转换开关",
+        "predicted": "转换开关",
+        "correct": true
+      },
+      {
+        "tag": "KA1",
+        "expected": "中间继电器",
+        "predicted": "中间继电器",
+        "correct": true
+      },
+      {
+        "tag": "KA2",
+        "expected": "中间继电器",
+        "predicted": "中间继电器",
+        "correct": true
+      },
+      {
+        "tag": "KA3",
+        "expected": "中间继电器",
+        "predicted": "中间继电器",
+        "correct": true
+      },
+      {
+        "tag": "KT1",
+        "expected": "时间继电器",
+        "predicted": "时间继电器",
+        "correct": true
+      },
+      {
+        "tag": "HL1",
+        "expected": "指示灯",
+        "predicted": "指示灯",
+        "correct": true
+      },
+      {
+        "tag": "HL2",
+        "expected": "指示灯",
+        "predicted": "指示灯",
+        "correct": true
+      },
+      {
+        "tag": "HL3",
+        "expected": "指示灯",
+        "predicted": "指示灯",
+        "correct": true
+      },
+      {
+        "tag": "SQ1",
+        "expected": "限位开关",
+        "predicted": "限位开关",
+        "correct": true
+      },
+      {
+        "tag": "SQ2",
+        "expected": "限位开关",
+        "predicted": "限位开关",
+        "correct": true
+      },
+      {
+        "tag": "B1",
+        "expected": "编码器",
+        "predicted": "编码器",
+        "correct": true
+      },
+      {
+        "tag": "PT1",
+        "expected": "温度传感器",
+        "predicted": "温度传感器",
+        "correct": true
+      },
+      {
+        "tag": "CT1",
+        "expected": "电流互感器",
+        "predicted": "电流互感器",
+        "correct": true
+      },
+      {
+        "tag": "Z1",
+        "expected": "浪涌保护器",
+        "predicted": "UNKNOWN",
+        "correct": false
+      }
+    ]
+  }
+}

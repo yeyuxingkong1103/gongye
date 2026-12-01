@@ -1,0 +1,8 @@
+{
+  "backend": "bge-large-zh-v1.5",
+  "dim": 1024,
+  "count": 18,
+  "updated_at": "2026-11-30T19:47:43+08:00",
+  "base": "工单03-1 向量库同构（bge-large-zh-v1.5 / 1024 维）",
+  "file": "vector_memory.npz"
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-11-30T08:52:17+08:00",
+  "groups": {
+    "none": {
+      "accuracy": 0.7429,
+      "avg_latency_ms": 2339.22,
+      "avg_cost_cny": 0.02544619,
+      "avg_tokens": 5515.5,
+      "cache_hit_rate": 0.0,
+      "schema_compliance": 1.0,
+      "safety_loto_rate": 1.0
+    },
+    "compress": {
+      "accuracy": 0.7429,
+      "avg_latency_ms": 41.59,
+      "avg_cost_cny": 0.01979011,
+      "avg_tokens": 3944.74,
+      "cache_hit_rate": 0.0,
+      "schema_compliance": 1.0,
+      "safety_loto_rate": 1.0
+    },
+    "compress_cache": {
+      "accuracy": 0.7429,
+      "avg_latency_ms": 40.48,
+      "avg_cost_cny": 0.01979011,
+      "avg_tokens": 3944.74,
+      "cache_hit_rate": 0.0,
+      "schema_compliance": 1.0,
+      "safety_loto_rate": 1.0
+    }
+  },
+  "cache_stats": {
+    "prefix": {
+      "hits": 134,
+      "misses": 1,
+      "hit_rate": 0.9926,
+      "saved_tokens": 116178,
+      "entries": 1
+    },
+    "semantic": {
+      "hits": 0,
+      "misses": 135,
+      "hit_rate": 0.0,
+      "saved_tokens": 0,
+      "entries": 0,
+      "backend": "memory-ttl",
+      "threshold": 0.93,
+      "ttl_s": 3600
+    }
+  },
+  "conclusion": "压缩+缓存在准确率不下降的前提下降低 Token 与平均时延"
+}

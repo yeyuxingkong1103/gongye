@@ -1,0 +1,15 @@
+{
+  "endpoint": "http://127.0.0.1:8031/api/v1/graph/fault/ERR04",
+  "concurrency": 50,
+  "duration_s": 10.02,
+  "requests": 15774,
+  "success": 15774,
+  "errors": 0,
+  "error_rate": 0.0,
+  "qps": 1574.92,
+  "p50_ms": 27.73,
+  "p95_ms": 66.84,
+  "p99_ms": 90.14,
+  "mean_ms": 31.4,
+  "max_ms": 157.74
+}

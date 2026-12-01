@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "工业维修工单标准 Schema（EAM 六要素）",
+  "type": "object",
+  "required": [
+    "workorder_id", "workorder_no", "source", "site_id", "status", "created_at",
+    "fault_classification", "confidence_score", "evidence_sources",
+    "repair_steps_with_safety", "required_spares", "estimated_hours_and_level"
+  ],
+  "properties": {
+    "workorder_id": {"type": "string", "minLength": 8},
+    "workorder_no": {"type": "string", "pattern": "^WO-[0-9]{8}-[A-Za-z_]+-[0-9]{4}$"},
+    "source": {"type": "string"},
+    "site_id": {"type": "string", "enum": ["华东", "华南", "西南"]},
+    "status": {
+      "type": "string",
+      "enum": ["待创建", "待审批", "已派工", "维修中", "待审核", "已关闭", "已退回", "已取消"]
+    },
+    "created_at": {"type": "string"},
+    "updated_at": {"type": "string"},
+    "fault_classification": {
+      "type": "object",
+      "required": ["device_id", "device_name", "fault_type", "fault_code",
+                   "root_cause", "system", "location"],
+      "properties": {
+        "device_id": {"type": "string", "minLength": 3},
+        "device_name": {"type": "string"},
+        "fault_type": {"type": "string"},
+        "fault_code": {"type": "string"},
+        "root_cause": {
+          "type": "array", "minItems": 1,
+          "items": {"oneOf": [{"type": "string"}, {
+            "type": "object",
+            "required": ["candidate"],
+            "properties": {
+              "candidate": {"type": "string"},
+              "status": {"type": "string"},
+              "support": {"type": "array"},
+              "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+            }
+          }]}
+        },
+        "system": {"type": "string"},
+        "location": {"type": "string"}
+      }
+    },
+    "confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "evidence_sources": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "object", "required": ["source"]}
+    },
+    "repair_steps_with_safety": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["step_order", "is_safety_warning", "action"],
+        "properties": {
+          "step_order": {"type": "integer", "minimum": 1},
+          "is_safety_warning": {"type": "boolean"},
+          "action": {"type": "string", "minLength": 4},
+          "warning_source": {"type": "string"},
+          "rule_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "required_spares": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["part_no", "quantity"],
+        "properties": {
+          "part_no": {"type": "string"},
+          "part_name": {"type": "string"},
+          "quantity": {"type": "integer", "minimum": 1},
+          "stock_status": {"type": "string"},
+          "local_stock": {"type": ["integer", "null"]},
+          "is_shortage": {"type": ["boolean", "null"]},
+          "bin_location": {"type": ["string", "null"]},
+          "cross_warehouse": {"type": "array"},
+          "stock_data_status": {"type": "string"}
+        }
+      }
+    },
+    "estimated_hours_and_level": {
+      "type": "object",
+      "required": ["estimated_hours", "urgency_level", "assignee_skill_required"],
+      "properties": {
+        "estimated_hours": {"type": "number", "exclusiveMinimum": 0, "maximum": 72},
+        "urgency_level": {"type": "string", "enum": ["P0", "P1", "P2", "P3"]},
+        "assignee_skill_required": {"type": "string"},
+        "downtime_cost_per_hour": {"type": "number", "minimum": 0}
+      }
+    },
+    "dispatch": {
+      "type": "object",
+      "properties": {
+        "strategy": {"type": "string"},
+        "status": {"type": "string"},
+        "assigned_technician_id": {"type": "string"},
+        "assigned_technician_name": {"type": "string"},
+        "match_reason": {"type": "string"},
+        "score": {"type": "number"},
+        "eam_workorder_no": {"type": "string"},
+        "planned_start": {"type": "string"}
+      }
+    },
+    "approvals": {"type": "array"},
+    "feedback": {"type": "object"},
+    "knowledge": {"type": "object"},
+    "audit": {"type": "object"}
+  }
+}

@@ -1,0 +1,87 @@
+version: scada-lts-mock-v1
+mode: MOCK
+device_id: EQ-PORT-CRANE-03
+device_name: 港口门机主起升机构
+source_note: >-
+  本文件全部为教学用 MOCK 数据，由 scada/mock_backend.py 生成；
+  任何输出均携带 data_status=MOCK，禁止当作真实现场采集结果。
+login:
+  path: /api/login
+  username_env: WO033_SCADA_USER
+  password_env: WO033_SCADA_PASSWORD
+  cookie_ttl_s: 1800
+endpoints:
+  point_value: /api/point_value/{xid}
+  active_alarms: /api/alarms/active
+  login: /api/login
+scenarios:
+  err04_overheat:
+    description: ERR04 过流 + IGBT散热温度偏高
+    age_s: 1
+    points:
+      DP_CRANE_U_CURRENT: {value: 214.0, unit: A, quality: GOOD}
+      DP_CRANE_V_CURRENT: {value: 198.0, unit: A, quality: GOOD}
+      DP_CRANE_W_CURRENT: {value: 206.0, unit: A, quality: GOOD}
+      DP_CRANE_DC_BUS: {value: 512.0, unit: V, quality: GOOD}
+      DP_CRANE_OUT_FREQ: {value: 0.0, unit: Hz, quality: GOOD}
+      DP_INVERTER_01_TEMP: {value: 88.0, unit: ℃, quality: GOOD}
+      DP_MOTOR_01_TEMP: {value: 74.0, unit: ℃, quality: GOOD}
+      DP_CRANE_ALARM_CODE: {value: "ERR04", unit: "", quality: GOOD}
+    alarms:
+      - {code: ERR04, message: 加速运行过电流, level: MAJOR, active: true, xid: DP_CRANE_ALARM_CODE}
+  normal:
+    description: 测点正常、无活跃告警（与报修描述冲突，用于冲突分析）
+    age_s: 2
+    points:
+      DP_CRANE_U_CURRENT: {value: 120.0, unit: A, quality: GOOD}
+      DP_CRANE_V_CURRENT: {value: 118.0, unit: A, quality: GOOD}
+      DP_CRANE_W_CURRENT: {value: 121.0, unit: A, quality: GOOD}
+      DP_CRANE_DC_BUS: {value: 540.0, unit: V, quality: GOOD}
+      DP_CRANE_OUT_FREQ: {value: 35.0, unit: Hz, quality: GOOD}
+      DP_INVERTER_01_TEMP: {value: 62.0, unit: ℃, quality: GOOD}
+      DP_MOTOR_01_TEMP: {value: 58.0, unit: ℃, quality: GOOD}
+      DP_CRANE_ALARM_CODE: {value: "NONE", unit: "", quality: GOOD}
+    alarms: []
+  stale:
+    description: 数据过期（时间戳距今90s，Quality=STALE）
+    age_s: 90
+    points:
+      DP_CRANE_U_CURRENT: {value: 214.0, unit: A, quality: STALE}
+      DP_CRANE_V_CURRENT: {value: 198.0, unit: A, quality: STALE}
+      DP_CRANE_W_CURRENT: {value: 206.0, unit: A, quality: STALE}
+      DP_CRANE_DC_BUS: {value: 512.0, unit: V, quality: STALE}
+      DP_CRANE_OUT_FREQ: {value: 0.0, unit: Hz, quality: STALE}
+      DP_INVERTER_01_TEMP: {value: 88.0, unit: ℃, quality: STALE}
+      DP_MOTOR_01_TEMP: {value: 74.0, unit: ℃, quality: STALE}
+      DP_CRANE_ALARM_CODE: {value: "ERR04", unit: "", quality: STALE}
+    alarms:
+      - {code: ERR04, message: 加速运行过电流, level: MAJOR, active: true, xid: DP_CRANE_ALARM_CODE}
+  bad_quality:
+    description: IGBT温度测点 Quality=BAD，其余正常
+    age_s: 1
+    points:
+      DP_CRANE_U_CURRENT: {value: 120.0, unit: A, quality: GOOD}
+      DP_CRANE_V_CURRENT: {value: 118.0, unit: A, quality: GOOD}
+      DP_CRANE_W_CURRENT: {value: 121.0, unit: A, quality: GOOD}
+      DP_CRANE_DC_BUS: {value: 540.0, unit: V, quality: GOOD}
+      DP_CRANE_OUT_FREQ: {value: 0.0, unit: Hz, quality: GOOD}
+      DP_INVERTER_01_TEMP: {value: null, unit: ℃, quality: BAD}
+      DP_MOTOR_01_TEMP: {value: 58.0, unit: ℃, quality: GOOD}
+      DP_CRANE_ALARM_CODE: {value: "ERR04", unit: "", quality: GOOD}
+    alarms:
+      - {code: ERR04, message: 加速运行过电流, level: MAJOR, active: true, xid: DP_CRANE_ALARM_CODE}
+  timeout:
+    description: 前两次调用超时，重试耗尽后降级到历史快照
+    age_s: 1
+    timeout_attempts: 2
+    points:
+      DP_CRANE_U_CURRENT: {value: 214.0, unit: A, quality: GOOD}
+      DP_CRANE_V_CURRENT: {value: 198.0, unit: A, quality: GOOD}
+      DP_CRANE_W_CURRENT: {value: 206.0, unit: A, quality: GOOD}
+      DP_CRANE_DC_BUS: {value: 512.0, unit: V, quality: GOOD}
+      DP_CRANE_OUT_FREQ: {value: 0.0, unit: Hz, quality: GOOD}
+      DP_INVERTER_01_TEMP: {value: 88.0, unit: ℃, quality: GOOD}
+      DP_MOTOR_01_TEMP: {value: 74.0, unit: ℃, quality: GOOD}
+      DP_CRANE_ALARM_CODE: {value: "ERR04", unit: "", quality: GOOD}
+    alarms:
+      - {code: ERR04, message: 加速运行过电流, level: MAJOR, active: true, xid: DP_CRANE_ALARM_CODE}

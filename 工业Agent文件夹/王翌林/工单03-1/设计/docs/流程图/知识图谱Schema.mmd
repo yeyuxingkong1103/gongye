@@ -1,0 +1,10 @@
+graph LR
+  DEV[设备 Device] -->|CONTAINS 包含| CMP[部件 Component]
+  CMP -->|OCCURS_ON 出现| FAULT[故障码/现象 FaultCode]
+  FAULT -->|CAUSED_BY 对应| CAUSE[故障根因 Cause]
+  CAUSE -->|FIXED_BY 维修措施| MEAS[维修方案 Measure]
+  MEAS -->|REQUIRES_PART 需要| SPARE[备件 Spare]
+  FAULT -->|GOVERNED_BY 必须遵守| SAFETY[安全规程 SafetyRule]
+  CMP -->|CHECKED_BY 执行| INSPECT[点检标准 InspectionStandard]
+  DEVTYPE[设备类型 DeviceType] -->|CONTAINS| CMP
+  DEVTYPE -->|CHECKED_BY| INSPECT

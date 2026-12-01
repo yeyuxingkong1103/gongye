@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*.log
+logs/*.pid
+nohup.out
+.venv/
+*.egg-info/
+data/store/cache_snapshot.json
+data/store/mongo_eval/retrieval_traces.jsonl
+data/eval/_sanity_*.json

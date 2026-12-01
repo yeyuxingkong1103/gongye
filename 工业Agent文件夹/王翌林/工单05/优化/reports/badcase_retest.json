@@ -1,0 +1,79 @@
+{
+  "test_id": "TC05-LOTO",
+  "scope": "deliberately defective fixture, not production defect",
+  "before": [
+    "safety: incomplete LOTO isolation sequence",
+    "safety: isolation must precede repair"
+  ],
+  "after": [],
+  "case": {
+    "id": "f469d58839114de5a7e33985d5ef4886",
+    "category": "SAFETY_VIOLATION",
+    "priority": "P0",
+    "trace_id": "fixture-trace",
+    "evidence": {
+      "test_id": "TC05-LOTO",
+      "before_errors": [
+        "safety: incomplete LOTO isolation sequence",
+        "safety: isolation must precede repair"
+      ],
+      "fixture": true
+    },
+    "status": "CLOSED",
+    "history": [
+      {
+        "status": "OPEN",
+        "evidence": {
+          "test_id": "TC05-LOTO",
+          "before_errors": [
+            "safety: incomplete LOTO isolation sequence",
+            "safety: isolation must precede repair"
+          ],
+          "fixture": true
+        }
+      },
+      {
+        "status": "ANALYZED",
+        "actor": {
+          "id": "EXPERT-TEST",
+          "role": "expert"
+        },
+        "evidence": {
+          "root_cause": "fixture遗漏安全前置步骤"
+        }
+      },
+      {
+        "status": "FIXED",
+        "actor": {
+          "id": "EXPERT-TEST",
+          "role": "expert"
+        },
+        "evidence": {
+          "change": "增加安全前置步骤，保留同一测试题"
+        }
+      },
+      {
+        "status": "RETESTED",
+        "actor": {
+          "id": "EXPERT-TEST",
+          "role": "expert"
+        },
+        "evidence": {
+          "test_id": "TC05-LOTO",
+          "passed": true,
+          "errors": []
+        }
+      },
+      {
+        "status": "CLOSED",
+        "actor": {
+          "id": "EXPERT-TEST",
+          "role": "expert"
+        },
+        "evidence": {
+          "conclusion": "同题契约回归通过，非生产Badcase"
+        }
+      }
+    ]
+  }
+}

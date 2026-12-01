@@ -1,0 +1,36 @@
+{
+  "nodes": 177,
+  "edges": 190,
+  "node_labels": {
+    "SafetyRule": 1,
+    "Device": 7,
+    "DeviceType": 10,
+    "Spare": 33,
+    "InspectionStandard": 30,
+    "Component": 68,
+    "FaultCode": 8,
+    "Cause": 12,
+    "Measure": 8
+  },
+  "relations": {
+    "HAS_DEVICE": 6,
+    "CONTAINS": 102,
+    "CHECKED_BY": 6,
+    "HAS_FAULT": 9,
+    "OCCURS_ON": 27,
+    "GOVERNED_BY": 8,
+    "CAUSED_BY": 12,
+    "FIXED_BY": 12,
+    "REQUIRES_PART": 8
+  },
+  "fault_codes": [
+    "A.410",
+    "A.810",
+    "A.910",
+    "ERR04",
+    "OB86",
+    "OC",
+    "OV",
+    "SF"
+  ]
+}

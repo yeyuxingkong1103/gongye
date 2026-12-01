@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 密钥与模型权重
+.env
+.env.*
+*.safetensors
+*.bin
+*.gguf
+models/
+
+# 日志
+logs/*.log
+logs/*.pid
+
+# 中间解析产物 / 向量库 / 数据库目录
+data/parsed/
+data/index/
+data/store/
+data/snapshots/
+data/graph/graph.json
+*.npz
+*.db
+*.sqlite
+*.sqlite3
+
+# 原始大文件（用 manifest 代替实体）
+data/raw/*.pdf
+data/raw/*.zip
+data/knowledge/**/*.pdf
+data/knowledge/**/*.docx
+data/knowledge/**/*.xlsx
+
+# 大文件与系统文件
+*.zip
+.DS_Store
+Thumbs.db

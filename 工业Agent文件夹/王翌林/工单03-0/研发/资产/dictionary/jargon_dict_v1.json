@@ -1,0 +1,1302 @@
+{
+  "meta": {
+    "name": "工业黑话与规范术语映射词典",
+    "version": "V1.0",
+    "source": "《50个故障案例库.md》《电气安全红线十条.md》《作业票与操作票票样.md》及一线提报习惯",
+    "entry_count": 63,
+    "mapping_rule": "口语/黑话 → 规范电气工程术语 → 故障码/元器件 → 故障案例或制度依据",
+    "usage": "Agent 输入归一化层先做最长匹配与关键词打分，命中后回填标准术语与候选案例，再进入混合检索",
+    "note": "案例编号为教学数据口径；正式落地需由设备工程师按本厂术语复核"
+  },
+  "entries": [
+    {
+      "id": "JY-001",
+      "colloquial": "汇川变频器跳红灯报04",
+      "variants": [
+        "变频器报04",
+        "变频器跳OC",
+        "变频器过流"
+      ],
+      "standard_term": "变频器加速运行过电流故障",
+      "fault_code": "ERR04 / OC",
+      "component": "IGBT模块、逆变单元、输出电缆",
+      "system": "变频/驱动",
+      "case_reference": "案例21、案例22",
+      "keywords": [
+        "跳红灯",
+        "04",
+        "过流",
+        "OC"
+      ],
+      "confidence": 0.95,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-002",
+      "colloquial": "接触器打火吸不上",
+      "variants": [
+        "接触器啪啪响",
+        "接触器嗡嗡响不吸",
+        "接触器线圈烧了"
+      ],
+      "standard_term": "交流接触器主触头烧蚀或线圈欠压",
+      "fault_code": "—",
+      "component": "KM1交流接触器、辅助触点、线圈",
+      "system": "低压配电",
+      "case_reference": "案例02",
+      "keywords": [
+        "打火",
+        "吸不上",
+        "嗡嗡",
+        "触点"
+      ],
+      "confidence": 0.92,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-003",
+      "colloquial": "电机哼哼不转且发烫",
+      "variants": [
+        "电机嗡嗡响不转",
+        "电机闷车",
+        "电机缺相"
+      ],
+      "standard_term": "三相异步电动机缺相运行",
+      "fault_code": "—",
+      "component": "熔断器、接触器触点、热继电器",
+      "system": "电机",
+      "case_reference": "案例02",
+      "keywords": [
+        "哼哼",
+        "不转",
+        "发烫",
+        "缺相"
+      ],
+      "confidence": 0.95,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-004",
+      "colloquial": "PLC从站红灯闪烁掉线",
+      "variants": [
+        "PLC掉站",
+        "从站BF灯闪",
+        "总线红灯"
+      ],
+      "standard_term": "PROFINET现场总线通信中断",
+      "fault_code": "BF红灯 / OB86",
+      "component": "交换机、RJ45水晶头、拖链网线",
+      "system": "工业通讯",
+      "case_reference": "案例32、案例11",
+      "keywords": [
+        "掉线",
+        "BF",
+        "红灯",
+        "从站"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-005",
+      "colloquial": "电机一启动就跳闸",
+      "variants": [
+        "送电就跳",
+        "空开合不上",
+        "启动跳空开"
+      ],
+      "standard_term": "电机启动即跳闸（绕组相间短路/回路短路）",
+      "fault_code": "—",
+      "component": "断路器、绕组、接线盒",
+      "system": "电机",
+      "case_reference": "案例01",
+      "keywords": [
+        "启动",
+        "跳闸",
+        "短路"
+      ],
+      "confidence": 0.93,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-006",
+      "colloquial": "电机声音发闷、转速往下掉",
+      "variants": [
+        "电机没劲",
+        "电机转速慢",
+        "电机声音不对"
+      ],
+      "standard_term": "三相异步电动机缺相运行",
+      "fault_code": "—",
+      "component": "接触器、熔断器、电缆接头",
+      "system": "电机",
+      "case_reference": "案例02",
+      "keywords": [
+        "发闷",
+        "转速下降",
+        "没劲"
+      ],
+      "confidence": 0.9,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-007",
+      "colloquial": "三根电流不一样",
+      "variants": [
+        "电流不平衡",
+        "一相电流低",
+        "三相电流差得多"
+      ],
+      "standard_term": "三相电流不平衡度超限",
+      "fault_code": "—",
+      "component": "电源电压、端子、绕组",
+      "system": "电机",
+      "case_reference": "案例03",
+      "keywords": [
+        "电流不平衡",
+        "三相"
+      ],
+      "confidence": 0.94,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-008",
+      "colloquial": "轴承烫手、沙沙响",
+      "variants": [
+        "轴承温度高",
+        "轴承有异音",
+        "轴承吱吱响"
+      ],
+      "standard_term": "电机轴承温度过高（润滑/对中异常）",
+      "fault_code": "—",
+      "component": "轴承、润滑脂、联轴器",
+      "system": "电机",
+      "case_reference": "案例04",
+      "keywords": [
+        "轴承",
+        "烫",
+        "沙沙",
+        "异音"
+      ],
+      "confidence": 0.95,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-009",
+      "colloquial": "电机抖得厉害",
+      "variants": [
+        "电机振动大",
+        "地脚抖动",
+        "电机晃"
+      ],
+      "standard_term": "电机振动超标",
+      "fault_code": "—",
+      "component": "地脚螺栓、轴承、联轴器",
+      "system": "电机",
+      "case_reference": "案例05",
+      "keywords": [
+        "抖动",
+        "振动",
+        "地脚"
+      ],
+      "confidence": 0.93,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-010",
+      "colloquial": "摇表一摇绝缘为零",
+      "variants": [
+        "绝缘低",
+        "电机受潮",
+        "摇绝缘不合格"
+      ],
+      "standard_term": "绕组绝缘电阻偏低（受潮/老化）",
+      "fault_code": "—",
+      "component": "绕组、接线盒、干燥剂",
+      "system": "电机",
+      "case_reference": "案例06",
+      "keywords": [
+        "摇表",
+        "绝缘",
+        "受潮"
+      ],
+      "confidence": 0.96,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-011",
+      "colloquial": "星三角切换瞬间炸",
+      "variants": [
+        "星角切换跳闸",
+        "切换就跳"
+      ],
+      "standard_term": "星三角启动切换瞬间跳闸",
+      "fault_code": "—",
+      "component": "时间继电器、星点接触器、互锁触点",
+      "system": "电机",
+      "case_reference": "案例07",
+      "keywords": [
+        "星三角",
+        "切换",
+        "跳闸"
+      ],
+      "confidence": 0.92,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-012",
+      "colloquial": "变频电机轴承老坏、滚道有搓板纹",
+      "variants": [
+        "轴承电蚀",
+        "轴电流打轴承"
+      ],
+      "standard_term": "变频电机轴电流电蚀轴承",
+      "fault_code": "—",
+      "component": "绝缘轴承、轴接地碳刷、屏蔽层",
+      "system": "电机",
+      "case_reference": "案例08",
+      "keywords": [
+        "搓板纹",
+        "电蚀",
+        "轴电流"
+      ],
+      "confidence": 0.94,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-013",
+      "colloquial": "接线盒端子烧黑",
+      "variants": [
+        "端子发热",
+        "线鼻子烧了",
+        "接线端子焦了"
+      ],
+      "standard_term": "接线端子接触电阻过大发热碳化",
+      "fault_code": "—",
+      "component": "冷压端子、线鼻子、螺栓",
+      "system": "低压配电",
+      "case_reference": "案例09",
+      "keywords": [
+        "端子",
+        "烧黑",
+        "焦糊"
+      ],
+      "confidence": 0.95,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-014",
+      "colloquial": "集电环打火",
+      "variants": [
+        "碳刷打火",
+        "滑环冒火花"
+      ],
+      "standard_term": "绕线式电机集电环冒火花（碳刷压力不均）",
+      "fault_code": "—",
+      "component": "碳刷、刷握、集电环",
+      "system": "电机",
+      "case_reference": "案例10",
+      "keywords": [
+        "集电环",
+        "碳刷",
+        "打火"
+      ],
+      "confidence": 0.93,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-015",
+      "colloquial": "PLC亮SF/ERR红灯",
+      "variants": [
+        "PLC报错停机",
+        "CPU红灯",
+        "PLC故障灯"
+      ],
+      "standard_term": "PLC CPU 报 SF/ERR 红灯停机",
+      "fault_code": "SF / ERR",
+      "component": "CPU、远程站、24V电源、存储卡",
+      "system": "PLC",
+      "case_reference": "案例11",
+      "keywords": [
+        "SF",
+        "ERR",
+        "红灯",
+        "停机"
+      ],
+      "confidence": 0.96,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-016",
+      "colloquial": "程序有输出、现场不动",
+      "variants": [
+        "输出点不动作",
+        "DO没输出",
+        "继电器不吸"
+      ],
+      "standard_term": "PLC数字量输出点失效",
+      "fault_code": "—",
+      "component": "输出模块、COM端、组熔丝",
+      "system": "PLC",
+      "case_reference": "案例12",
+      "keywords": [
+        "输出",
+        "不动作",
+        "DO"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-017",
+      "colloquial": "限位到了PLC没反应",
+      "variants": [
+        "输入点丢了",
+        "信号进不去",
+        "DI不亮"
+      ],
+      "standard_term": "PLC数字量输入信号丢失",
+      "fault_code": "—",
+      "component": "输入模块、拖链电缆、传感器",
+      "system": "PLC",
+      "case_reference": "案例13",
+      "keywords": [
+        "输入",
+        "丢失",
+        "DI"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-018",
+      "colloquial": "停电后配方没了",
+      "variants": [
+        "掉电数据丢失",
+        "计件数清零",
+        "保持数据没了"
+      ],
+      "standard_term": "PLC掉电保持数据丢失（CPU电池失效）",
+      "fault_code": "—",
+      "component": "CPU锂电池、保持性存储器",
+      "system": "PLC",
+      "case_reference": "案例14",
+      "keywords": [
+        "数据丢失",
+        "电池",
+        "掉电"
+      ],
+      "confidence": 0.96,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-019",
+      "colloquial": "模拟量乱跳",
+      "variants": [
+        "AI漂移",
+        "温度值乱跳",
+        "4-20mA不稳"
+      ],
+      "standard_term": "模拟量输入通道漂移/干扰",
+      "fault_code": "—",
+      "component": "AI模块、屏蔽层、变送器",
+      "system": "PLC",
+      "case_reference": "案例15",
+      "keywords": [
+        "模拟量",
+        "漂移",
+        "跳变"
+      ],
+      "confidence": 0.92,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-020",
+      "colloquial": "设备动作慢半拍",
+      "variants": [
+        "PLC扫描慢",
+        "急停响应慢",
+        "看门狗超时"
+      ],
+      "standard_term": "PLC扫描周期过长",
+      "fault_code": "看门狗超时",
+      "component": "CPU、程序块、通讯任务",
+      "system": "PLC",
+      "case_reference": "案例16",
+      "keywords": [
+        "扫描周期",
+        "慢",
+        "看门狗"
+      ],
+      "confidence": 0.91,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-021",
+      "colloquial": "一排模块都不认",
+      "variants": [
+        "扩展模块无响应",
+        "背板总线故障"
+      ],
+      "standard_term": "PLC扩展模块无法识别",
+      "fault_code": "I/O访问错误",
+      "component": "总线连接器、背板、扩展模块",
+      "system": "PLC",
+      "case_reference": "案例17",
+      "keywords": [
+        "扩展模块",
+        "识别",
+        "总线"
+      ],
+      "confidence": 0.92,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-022",
+      "colloquial": "一组输出全没电",
+      "variants": [
+        "公共端熔丝断",
+        "一组DO失效"
+      ],
+      "standard_term": "PLC输出公共端熔丝熔断",
+      "fault_code": "—",
+      "component": "输出组熔丝、电磁阀线圈",
+      "system": "PLC",
+      "case_reference": "案例18",
+      "keywords": [
+        "公共端",
+        "熔丝",
+        "一组"
+      ],
+      "confidence": 0.93,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-023",
+      "colloquial": "PLC柜热得重启",
+      "variants": [
+        "柜温高",
+        "CPU过温",
+        "夏天PLC重启"
+      ],
+      "standard_term": "PLC控制柜高温导致CPU重启",
+      "fault_code": "—",
+      "component": "柜顶风扇、滤网、工业空调",
+      "system": "PLC",
+      "case_reference": "案例19",
+      "keywords": [
+        "柜温",
+        "高温",
+        "重启"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-024",
+      "colloquial": "变频器一开PLC就乱",
+      "variants": [
+        "变频干扰",
+        "变频启动输入误动"
+      ],
+      "standard_term": "变频器谐波干扰PLC输入回路",
+      "fault_code": "—",
+      "component": "进线电抗器、EMI滤波器、接地",
+      "system": "PLC",
+      "case_reference": "案例20",
+      "keywords": [
+        "变频器",
+        "干扰",
+        "误动作"
+      ],
+      "confidence": 0.9,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-025",
+      "colloquial": "伺服一使能就过流",
+      "variants": [
+        "伺服报OC",
+        "使能跳过流",
+        "驱动器过流"
+      ],
+      "standard_term": "伺服驱动器使能过流（动力电缆对地短路）",
+      "fault_code": "OC / F30001 / A.400",
+      "component": "动力电缆、IGBT、电机绝缘",
+      "system": "伺服",
+      "case_reference": "案例21",
+      "keywords": [
+        "使能",
+        "过流",
+        "OC"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-026",
+      "colloquial": "刹车时母线过压",
+      "variants": [
+        "伺服报OV",
+        "减速过压",
+        "母线泵升"
+      ],
+      "standard_term": "减速时直流母线过压（制动单元故障）",
+      "fault_code": "OV / A.320",
+      "component": "制动电阻、制动单元、接触器",
+      "system": "伺服",
+      "case_reference": "案例22",
+      "keywords": [
+        "母线",
+        "过压",
+        "OV",
+        "刹车"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-027",
+      "colloquial": "伺服报欠压",
+      "variants": [
+        "伺服UV",
+        "驱动器欠压"
+      ],
+      "standard_term": "伺服驱动器欠压（熔芯半熔/电容老化）",
+      "fault_code": "UV / A.410",
+      "component": "主回路熔断器、电解电容",
+      "system": "伺服",
+      "case_reference": "案例23",
+      "keywords": [
+        "欠压",
+        "UV"
+      ],
+      "confidence": 0.93,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-028",
+      "colloquial": "伺服过载、电机烫",
+      "variants": [
+        "伺服OL",
+        "过载报警",
+        "电机过热"
+      ],
+      "standard_term": "伺服过载/过热（抱闸未开或机械卡滞）",
+      "fault_code": "OL / A.910",
+      "component": "抱闸、丝杠、导轨、散热风扇",
+      "system": "伺服",
+      "case_reference": "案例24",
+      "keywords": [
+        "过载",
+        "过热",
+        "OL"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-029",
+      "colloquial": "编码器报警、时好时坏",
+      "variants": [
+        "编码器断线",
+        "编码器通讯错误"
+      ],
+      "standard_term": "编码器断线/通讯错误（插头腐蚀）",
+      "fault_code": "A.810",
+      "component": "编码器电缆、插头、屏蔽",
+      "system": "伺服",
+      "case_reference": "案例25",
+      "keywords": [
+        "编码器",
+        "报警",
+        "断线"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-030",
+      "colloquial": "伺服飞车",
+      "variants": [
+        "电机飞车",
+        "使能就高速转"
+      ],
+      "standard_term": "伺服飞车（反馈丢失/编码器电池失效）",
+      "fault_code": "—",
+      "component": "编码器电池、反馈线、软限位",
+      "system": "伺服",
+      "case_reference": "案例26",
+      "keywords": [
+        "飞车",
+        "失控",
+        "编码器"
+      ],
+      "confidence": 0.98,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-031",
+      "colloquial": "定位越走越偏",
+      "variants": [
+        "重复定位精度差",
+        "丢转",
+        "尺寸波动"
+      ],
+      "standard_term": "定位精度超差（联轴器打滑/背隙）",
+      "fault_code": "—",
+      "component": "胀套联轴器、丝杠、编码器",
+      "system": "伺服",
+      "case_reference": "案例27",
+      "keywords": [
+        "定位",
+        "精度",
+        "打滑"
+      ],
+      "confidence": 0.93,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-032",
+      "colloquial": "低速抖动、有啸叫",
+      "variants": [
+        "伺服抖动",
+        "低速爬行",
+        "加工振纹"
+      ],
+      "standard_term": "伺服低速抖动（机械共振/增益不当）",
+      "fault_code": "—",
+      "component": "轴承座、联轴器、陷波滤波器",
+      "system": "伺服",
+      "case_reference": "案例28",
+      "keywords": [
+        "低速",
+        "抖动",
+        "啸叫"
+      ],
+      "confidence": 0.92,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-033",
+      "colloquial": "刹车电阻烧了",
+      "variants": [
+        "再生电阻过热",
+        "制动电阻烧断"
+      ],
+      "standard_term": "再生制动电阻过热烧毁",
+      "fault_code": "—",
+      "component": "制动电阻、占空比参数、风冷",
+      "system": "伺服",
+      "case_reference": "案例29",
+      "keywords": [
+        "制动电阻",
+        "烧毁",
+        "再生"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-034",
+      "colloquial": "一使能就过载、电机不转",
+      "variants": [
+        "抱闸没打开",
+        "带闸堵转"
+      ],
+      "standard_term": "抱闸未打开导致电机堵转过载",
+      "fault_code": "OL",
+      "component": "抱闸整流器、抱闸线圈",
+      "system": "伺服",
+      "case_reference": "案例30",
+      "keywords": [
+        "抱闸",
+        "过载",
+        "不转"
+      ],
+      "confidence": 0.96,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-035",
+      "colloquial": "DP站老掉线",
+      "variants": [
+        "DP从站周期性掉站",
+        "PROFIBUS掉站"
+      ],
+      "standard_term": "PROFIBUS从站周期性掉站",
+      "fault_code": "OB86",
+      "component": "DP头、终端电阻、屏蔽层",
+      "system": "工业通讯",
+      "case_reference": "案例31",
+      "keywords": [
+        "DP",
+        "掉站",
+        "OB86"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-036",
+      "colloquial": "网线口灯不亮、设备掉站",
+      "variants": [
+        "PROFINET中断",
+        "网口灯灭"
+      ],
+      "standard_term": "PROFINET通讯中断（网线疲劳断股）",
+      "fault_code": "—",
+      "component": "PUR拖链网线、RJ45水晶头",
+      "system": "工业通讯",
+      "case_reference": "案例32",
+      "keywords": [
+        "网口",
+        "灯灭",
+        "PROFINET"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-037",
+      "colloquial": "485老超时",
+      "variants": [
+        "Modbus超时",
+        "仪表读不上来"
+      ],
+      "standard_term": "Modbus RTU通讯超时",
+      "fault_code": "—",
+      "component": "485总线、120Ω终端电阻、共地",
+      "system": "工业通讯",
+      "case_reference": "案例33",
+      "keywords": [
+        "485",
+        "超时",
+        "Modbus"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-038",
+      "colloquial": "上位机卡顿丢包",
+      "variants": [
+        "HMI刷新慢",
+        "以太网丢包"
+      ],
+      "standard_term": "上位机与PLC以太网丢包",
+      "fault_code": "CRC/FCS错误",
+      "component": "交换机、VLAN、网线",
+      "system": "工业通讯",
+      "case_reference": "案例34",
+      "keywords": [
+        "丢包",
+        "卡顿",
+        "以太网"
+      ],
+      "confidence": 0.92,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-039",
+      "colloquial": "温度压力偶尔满量程",
+      "variants": [
+        "模拟量跳满",
+        "总线数据跳变"
+      ],
+      "standard_term": "总线传输模拟量偶发跳变",
+      "fault_code": "CRC校验错误",
+      "component": "总线屏蔽、接触器浪涌吸收",
+      "system": "工业通讯",
+      "case_reference": "案例35",
+      "keywords": [
+        "满量程",
+        "跳变",
+        "总线"
+      ],
+      "confidence": 0.9,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-040",
+      "colloquial": "整个车间网络瘫了",
+      "variants": [
+        "核心交换机宕机",
+        "全厂网络断"
+      ],
+      "standard_term": "核心交换机故障导致整网瘫痪",
+      "fault_code": "—",
+      "component": "核心交换机、电源模块、UPS",
+      "system": "工业通讯",
+      "case_reference": "案例36",
+      "keywords": [
+        "网络瘫痪",
+        "交换机",
+        "全厂"
+      ],
+      "confidence": 0.97,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-041",
+      "colloquial": "光纤时通时断",
+      "variants": [
+        "光纤链路告警",
+        "雨天断网"
+      ],
+      "standard_term": "光纤链路衰耗过大/端面污染",
+      "fault_code": "—",
+      "component": "尾纤、法兰、熔接盒",
+      "system": "工业通讯",
+      "case_reference": "案例37",
+      "keywords": [
+        "光纤",
+        "时通时断",
+        "衰耗"
+      ],
+      "confidence": 0.93,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-042",
+      "colloquial": "远端仪表全失联",
+      "variants": [
+        "485远端掉线",
+        "中继器坏了"
+      ],
+      "standard_term": "RS485中继器损坏导致远端失联",
+      "fault_code": "—",
+      "component": "485中继器、信号SPD",
+      "system": "工业通讯",
+      "case_reference": "案例38",
+      "keywords": [
+        "远端",
+        "失联",
+        "中继器"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-043",
+      "colloquial": "网口灯齐闪、网络卡死",
+      "variants": [
+        "广播风暴",
+        "网络环路"
+      ],
+      "standard_term": "网络广播风暴致采集中断",
+      "fault_code": "—",
+      "component": "交换机STP、私接交换机",
+      "system": "工业通讯",
+      "case_reference": "案例39",
+      "keywords": [
+        "广播风暴",
+        "环路",
+        "灯齐闪"
+      ],
+      "confidence": 0.96,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-044",
+      "colloquial": "新站搜不到",
+      "variants": [
+        "远程IO找不到",
+        "新站无法组态"
+      ],
+      "standard_term": "新增远程IO站无法组态（未赋名/GSD版本不符）",
+      "fault_code": "—",
+      "component": "ET200、GSDML、设备名称",
+      "system": "工业通讯",
+      "case_reference": "案例40",
+      "keywords": [
+        "远程IO",
+        "组态",
+        "找不到"
+      ],
+      "confidence": 0.92,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-045",
+      "colloquial": "接近开关乱亮",
+      "variants": [
+        "接近开关误动作",
+        "感应面粘铁屑"
+      ],
+      "standard_term": "接近开关误动作",
+      "fault_code": "—",
+      "component": "接近开关、感应面、检测距离",
+      "system": "传感器",
+      "case_reference": "案例41",
+      "keywords": [
+        "接近开关",
+        "误动作",
+        "铁屑"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-046",
+      "colloquial": "光电开关漏检",
+      "variants": [
+        "光电不动作",
+        "透镜脏了"
+      ],
+      "standard_term": "光电开关漏检（透镜污染/灵敏度临界）",
+      "fault_code": "—",
+      "component": "光电开关、透镜、灵敏度电位器",
+      "system": "传感器",
+      "case_reference": "案例42",
+      "keywords": [
+        "光电",
+        "漏检",
+        "透镜"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-047",
+      "colloquial": "编码器丢脉冲、越走越偏",
+      "variants": [
+        "增量编码器丢步",
+        "计数不准"
+      ],
+      "standard_term": "增量编码器丢脉冲（干扰/联轴器打滑）",
+      "fault_code": "—",
+      "component": "编码器、屏蔽层、高速计数器",
+      "system": "传感器",
+      "case_reference": "案例43",
+      "keywords": [
+        "丢脉冲",
+        "偏差",
+        "编码器"
+      ],
+      "confidence": 0.93,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-048",
+      "colloquial": "绝对值编码器位置乱跳",
+      "variants": [
+        "绝对位置跳变",
+        "位置非法"
+      ],
+      "standard_term": "绝对值编码器数据跳变（电池临界）",
+      "fault_code": "位置非法",
+      "component": "编码器电池、多圈数据",
+      "system": "传感器",
+      "case_reference": "案例44",
+      "keywords": [
+        "绝对值",
+        "跳变",
+        "电池"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-049",
+      "colloquial": "温度显示-30℃或满量程",
+      "variants": [
+        "PT100显示异常",
+        "温度乱码"
+      ],
+      "standard_term": "温度显示异常（PT100断线/端子松动）",
+      "fault_code": "—",
+      "component": "PT100、三线制补偿线、AI模块",
+      "system": "传感器",
+      "case_reference": "案例45",
+      "keywords": [
+        "温度",
+        "-30",
+        "满量程",
+        "PT100"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-050",
+      "colloquial": "压力不回零",
+      "variants": [
+        "压力变送器漂移",
+        "空罐还有压力"
+      ],
+      "standard_term": "压力变送器零点漂移",
+      "fault_code": "—",
+      "component": "压力变送器、膜片、取样管",
+      "system": "传感器",
+      "case_reference": "案例46",
+      "keywords": [
+        "压力",
+        "不回零",
+        "漂移"
+      ],
+      "confidence": 0.93,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-051",
+      "colloquial": "液位老报低、水泵频繁启停",
+      "variants": [
+        "液位开关误报",
+        "浮球卡住"
+      ],
+      "standard_term": "液位开关误报（浮球卡滞/电缆进水）",
+      "fault_code": "—",
+      "component": "浮球开关、液位计、延时参数",
+      "system": "传感器",
+      "case_reference": "案例47",
+      "keywords": [
+        "液位",
+        "误报",
+        "水泵"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-052",
+      "colloquial": "安全光幕老停机",
+      "variants": [
+        "光幕误触发",
+        "安全光幕报警"
+      ],
+      "standard_term": "安全光幕误触发（反光串扰/污染）",
+      "fault_code": "—",
+      "component": "安全光幕、反光护罩、对准",
+      "system": "传感器",
+      "case_reference": "案例48",
+      "keywords": [
+        "光幕",
+        "停机",
+        "误触发"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-053",
+      "colloquial": "秤台空载漂移",
+      "variants": [
+        "称重不准",
+        "空秤有数"
+      ],
+      "standard_term": "称重传感器读数漂移（限位顶死/受潮）",
+      "fault_code": "—",
+      "component": "称重传感器、限位螺栓、接线盒",
+      "system": "传感器",
+      "case_reference": "案例49",
+      "keywords": [
+        "秤台",
+        "漂移",
+        "称重"
+      ],
+      "confidence": 0.94,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-054",
+      "colloquial": "原点开关不回位",
+      "variants": [
+        "限位开关不复位",
+        "回原点失败"
+      ],
+      "standard_term": "限位开关不复位（油泥卡死/触点熔焊）",
+      "fault_code": "—",
+      "component": "限位开关、摆杆、防水圈",
+      "system": "传感器",
+      "case_reference": "案例50",
+      "keywords": [
+        "原点",
+        "限位",
+        "不复位"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-055",
+      "colloquial": "接触器嗡嗡响",
+      "variants": [
+        "接触器异响",
+        "接触器抖动"
+      ],
+      "standard_term": "交流接触器线圈欠压/铁芯短路环断裂",
+      "fault_code": "—",
+      "component": "接触器线圈、短路环、控制电压",
+      "system": "低压配电",
+      "case_reference": "案例02",
+      "keywords": [
+        "嗡嗡",
+        "异响",
+        "接触器"
+      ],
+      "confidence": 0.9,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-056",
+      "colloquial": "热继电器老跳",
+      "variants": [
+        "热继跳闸",
+        "过载保护跳"
+      ],
+      "standard_term": "热继电器整定值偏小或电机过载",
+      "fault_code": "—",
+      "component": "热继电器、电机负载",
+      "system": "低压配电",
+      "case_reference": "案例24",
+      "keywords": [
+        "热继电器",
+        "跳闸",
+        "过载"
+      ],
+      "confidence": 0.9,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-057",
+      "colloquial": "零线带电",
+      "variants": [
+        "N线带电",
+        "外壳麻手"
+      ],
+      "standard_term": "三相不平衡或N线断线导致零线带电",
+      "fault_code": "—",
+      "component": "N线、端子、三相负载",
+      "system": "低压配电",
+      "case_reference": "案例03",
+      "keywords": [
+        "零线",
+        "带电",
+        "麻手"
+      ],
+      "confidence": 0.92,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-058",
+      "colloquial": "地线带电",
+      "variants": [
+        "外壳带电",
+        "设备漏电"
+      ],
+      "standard_term": "保护接地不良或设备漏电",
+      "fault_code": "—",
+      "component": "PE线、接地电阻、绝缘",
+      "system": "安全",
+      "case_reference": "电气安全红线十条",
+      "keywords": [
+        "地线",
+        "带电",
+        "漏电"
+      ],
+      "confidence": 0.96,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-059",
+      "colloquial": "抱闸打不开",
+      "variants": [
+        "抱闸不松",
+        "电机带闸"
+      ],
+      "standard_term": "抱闸整流器故障/抱闸间隙过小",
+      "fault_code": "—",
+      "component": "抱闸整流器、抱闸线圈、间隙",
+      "system": "伺服",
+      "case_reference": "案例30",
+      "keywords": [
+        "抱闸",
+        "打不开",
+        "带闸"
+      ],
+      "confidence": 0.95,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-060",
+      "colloquial": "编码器电池没电",
+      "variants": [
+        "编码器电池报警",
+        "绝对位置丢失"
+      ],
+      "standard_term": "绝对值编码器电池失效",
+      "fault_code": "—",
+      "component": "编码器电池、多圈数据",
+      "system": "传感器",
+      "case_reference": "案例44",
+      "keywords": [
+        "编码器",
+        "电池",
+        "位置"
+      ],
+      "confidence": 0.96,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-061",
+      "colloquial": "电机扫膛",
+      "variants": [
+        "转子蹭定子",
+        "电机擦铁"
+      ],
+      "standard_term": "电机扫膛（轴承磨损/气隙不均）",
+      "fault_code": "—",
+      "component": "轴承、转子、定子",
+      "system": "电机",
+      "case_reference": "案例05",
+      "keywords": [
+        "扫膛",
+        "擦铁",
+        "轴承"
+      ],
+      "confidence": 0.93,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    },
+    {
+      "id": "JY-062",
+      "colloquial": "触摸屏黑屏",
+      "variants": [
+        "HMI黑屏",
+        "触摸屏不亮"
+      ],
+      "standard_term": "HMI供电或通讯中断",
+      "fault_code": "—",
+      "component": "HMI电源、通讯线、交换机",
+      "system": "工业通讯",
+      "case_reference": "案例34",
+      "keywords": [
+        "触摸屏",
+        "黑屏",
+        "HMI"
+      ],
+      "confidence": 0.9,
+      "safety_note": "按两票三制办理作业票，禁止约时停送电"
+    },
+    {
+      "id": "JY-063",
+      "colloquial": "急停按了没反应",
+      "variants": [
+        "急停失效",
+        "急停不断电"
+      ],
+      "standard_term": "急停回路/安全继电器失效",
+      "fault_code": "—",
+      "component": "急停按钮、安全继电器、回路",
+      "system": "安全",
+      "case_reference": "电气安全红线十条",
+      "keywords": [
+        "急停",
+        "失效",
+        "安全"
+      ],
+      "confidence": 0.97,
+      "safety_note": "涉及停电检修时必须执行 LOTO：停电→验电→放电→挂接地线→挂牌上锁"
+    }
+  ]
+}

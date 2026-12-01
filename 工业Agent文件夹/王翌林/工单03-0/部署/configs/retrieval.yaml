@@ -1,0 +1,24 @@
+# 检索与切块实验配置（与结果文件通过 Commit SHA 绑定）
+retrieval:
+  strategy: anchor            # fixed / anchor / parent_child
+  dense_top_k: 20
+  bm25_top_k: 20
+  rrf_k: 60
+  final_top_k: 3
+  bm25_code_boost: 3.0
+  rerank_timeout_s: 3.0
+  rerank_retry: 2
+  config_version: ret-v1.0
+  cache_ttl_s: 3600
+
+chunking:
+  fixed_size: 500
+  fixed_overlap: 50
+  anchor_max_len: 900
+  child_max_len: 420
+  version: v1.0
+
+evaluation:
+  golden_set: data/eval/golden_qa_v1.jsonl
+  target_hit3: 0.917
+  baseline_hit3: 0.781

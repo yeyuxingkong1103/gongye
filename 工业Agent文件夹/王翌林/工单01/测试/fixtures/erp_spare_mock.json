@@ -1,0 +1,690 @@
+{
+  "meta": {
+    "system": "ERP 备件库存（Mock）",
+    "aligned_source": "备件管理/备件安全库存表.md（27 项）",
+    "sites": [
+      "华东",
+      "华南",
+      "西南"
+    ],
+    "shortage_rule": "local_stock <= 0 且 is_shortage == true 时，工单标记备件缺失预警并生成跨仓调拨申请草稿",
+    "note": "库位、跨仓库存与到货时效为教学 Mock 数据"
+  },
+  "items": [
+    {
+      "part_no": "SP-LV-MCCB-NSX100F",
+      "name": "塑壳断路器",
+      "model": "NSX100F TMD100 3P3D",
+      "brand": "施耐德",
+      "unit": "台",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-01-01",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-MCB-IC65N-C16",
+      "name": "小型断路器",
+      "model": "iC65N C16 3P",
+      "brand": "施耐德",
+      "unit": "个",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "is_shortage": false,
+      "bin_location": "A-01-02",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-CONT-LC1D18M7",
+      "name": "交流接触器",
+      "model": "LC1D18M7（AC220V 线圈）",
+      "brand": "施耐德",
+      "unit": "台",
+      "local_stock": 8,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-01-03",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-THERM-LRD16",
+      "name": "热继电器",
+      "model": "LRD16（10~13A）",
+      "brand": "施耐德",
+      "unit": "个",
+      "local_stock": 6,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-01-04",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-DRV-VFD-G120-5K5",
+      "name": "变频器",
+      "model": "SINAMICS G120 PM240-2 5.5kW",
+      "brand": "西门子",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-02-01",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-DRV-SERVO-MRJE40A",
+      "name": "伺服驱动器",
+      "model": "MR-JE-40A",
+      "brand": "三菱",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-02-02",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-MOT-SERVO-HGKN43J",
+      "name": "伺服电机",
+      "model": "HG-KN43J-S100（含编码器）",
+      "brand": "三菱",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-02-03",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-PLC-CPU-S71200-1214C",
+      "name": "PLC CPU",
+      "model": "S7-1200 CPU1214C DC/DC/DC",
+      "brand": "西门子",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-02-04",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-PLC-AI-SM1231",
+      "name": "PLC 扩展模块",
+      "model": "SM1231 AI4×13bit",
+      "brand": "西门子",
+      "unit": "块",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-02-05",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-PWR-DR120-24",
+      "name": "开关电源",
+      "model": "DR-120-24（24V/5A）",
+      "brand": "明纬",
+      "unit": "台",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-03-01",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-RELAY-MY2NJ",
+      "name": "中间继电器",
+      "model": "MY2NJ DC24V + PYF08A 底座",
+      "brand": "欧姆龙",
+      "unit": "套",
+      "local_stock": 10,
+      "safety_stock": 4,
+      "is_shortage": false,
+      "bin_location": "A-03-02",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-PROX-E2E-X5ME1",
+      "name": "接近开关",
+      "model": "E2E-X5ME1（M18 电感式）",
+      "brand": "欧姆龙",
+      "unit": "个",
+      "local_stock": 8,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-03-03",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-PHOTO-E3Z-D62",
+      "name": "光电开关",
+      "model": "E3Z-D62（漫反射）",
+      "brand": "欧姆龙",
+      "unit": "个",
+      "local_stock": 6,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-03-04",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-ENC-E6B2-CWZ6C",
+      "name": "增量编码器",
+      "model": "E6B2-CWZ6C 1024P/R NPN",
+      "brand": "欧姆龙",
+      "unit": "个",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-03-05",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-ENC-AVM58N",
+      "name": "多圈绝对值编码器",
+      "model": "AVM58N 系列（含电池组件）",
+      "brand": "倍加福 P+F",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-03-06",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-PT-MPM480",
+      "name": "压力变送器",
+      "model": "MPM480 0~1.6MPa 4~20mA",
+      "brand": "麦克传感",
+      "unit": "台",
+      "local_stock": 2,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-04-01",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SEN-TEMP-PT100-WZP230",
+      "name": "PT100 温度传感器",
+      "model": "WZP-230 三线制 螺纹 M12×1",
+      "brand": "国标",
+      "unit": "支",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-04-02",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-SAF-LIGHT-GL06",
+      "name": "安全光幕",
+      "model": "GL-06 4 光轴 + 控制器",
+      "brand": "基恩士",
+      "unit": "套",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-04-03",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-MECH-BEARING-6208",
+      "name": "深沟球轴承",
+      "model": "6208-2Z（对应 132 机座电机）",
+      "brand": "SKF",
+      "unit": "套",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-04-04",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-MOT-YE3-132M4",
+      "name": "三相异步电机",
+      "model": "YE3-132M-4 7.5kW B35",
+      "brand": "皖南电机",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-04-05",
+      "abc_class": "A",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-CAB-FAN-120",
+      "name": "柜顶轴流风扇",
+      "model": "380V Φ120 带滤网整套",
+      "brand": "通用",
+      "unit": "套",
+      "local_stock": 6,
+      "safety_stock": 3,
+      "is_shortage": false,
+      "bin_location": "A-05-01",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-LV-FUSE-RT16-32",
+      "name": "熔断器+熔芯",
+      "model": "RT16-32A 底座 + 32A 熔芯",
+      "brand": "国标",
+      "unit": "套",
+      "local_stock": 0,
+      "safety_stock": 4,
+      "is_shortage": true,
+      "bin_location": "A-05-02",
+      "abc_class": "C",
+      "stock_status": "OUT",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 6,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-NET-DP-6ES7972",
+      "name": "PROFIBUS 总线接头",
+      "model": "6ES7 972-0BB41-0XA0 带编程口",
+      "brand": "西门子",
+      "unit": "个",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "is_shortage": false,
+      "bin_location": "A-05-03",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-NET-SW-XB008",
+      "name": "工业交换机",
+      "model": "SCALANCE XB008（8 口）",
+      "brand": "西门子",
+      "unit": "台",
+      "local_stock": 1,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-05-04",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-CAB-DRAG-4G25",
+      "name": "拖链动力电缆",
+      "model": "4G2.5 PUR 高柔性",
+      "brand": "通用",
+      "unit": "米",
+      "local_stock": 100,
+      "safety_stock": 50,
+      "is_shortage": false,
+      "bin_location": "A-06-01",
+      "abc_class": "B",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-CAB-SHLD-RVVP2X075",
+      "name": "屏蔽控制电缆",
+      "model": "RVVP 2×0.75",
+      "brand": "通用",
+      "unit": "米",
+      "local_stock": 200,
+      "safety_stock": 100,
+      "is_shortage": false,
+      "bin_location": "A-06-02",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    },
+    {
+      "part_no": "SP-PLC-BATT-6ES7971",
+      "name": "CPU 锂电池（S7-300 用）",
+      "model": "6ES7971-0BA00",
+      "brand": "西门子",
+      "unit": "只",
+      "local_stock": 3,
+      "safety_stock": 1,
+      "is_shortage": false,
+      "bin_location": "A-06-03",
+      "abc_class": "C",
+      "stock_status": "INSTOCK",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 4,
+          "eta_days": 1.5
+        },
+        {
+          "site": "Southwest_China",
+          "stock": 2,
+          "eta_days": 2.0
+        }
+      ]
+    }
+  ]
+}

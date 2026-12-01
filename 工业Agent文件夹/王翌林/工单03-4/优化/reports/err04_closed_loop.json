@@ -1,0 +1,53 @@
+{
+  "commit_sha": "02aaf70",
+  "success": {
+    "final_status": "已关闭",
+    "closed": true,
+    "steps": [
+      {
+        "step": "create_workorder",
+        "status": "OK"
+      },
+      {
+        "step": "erp_inventory",
+        "status": "OK"
+      },
+      {
+        "step": "dispatch_recommend",
+        "status": "OK"
+      },
+      {
+        "step": "eam_dispatch",
+        "status": "OK"
+      },
+      {
+        "step": "start_repair",
+        "status": "维修中"
+      },
+      {
+        "step": "feedback",
+        "status": "待审核"
+      },
+      {
+        "step": "expert_review",
+        "status": "已关闭"
+      },
+      {
+        "step": "knowledge_ingest",
+        "status": "PUBLISHED"
+      }
+    ],
+    "knowledge_version": "v0.1.1",
+    "case_id": "KC-73D4709B7EF2",
+    "regression_hit_at_3": 1.0,
+    "events": 12,
+    "elapsed_ms": 438.95
+  },
+  "shortage": {
+    "blocked": true,
+    "drafts": [
+      "TR-20261130-B1A8B5"
+    ],
+    "final_status": "待创建"
+  }
+}

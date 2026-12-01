@@ -1,0 +1,10 @@
+{
+  "collection": "wo031_anchor",
+  "backend": "numpy-local（可替换 Qdrant/Milvus）",
+  "dim": 1024,
+  "count": 203,
+  "memory_type": "long_term",
+  "config_version": "wo031-v1.0-v1.0-e1024",
+  "commit_sha": "1a14eab",
+  "built_at": "2026-11-29T18:35:37"
+}

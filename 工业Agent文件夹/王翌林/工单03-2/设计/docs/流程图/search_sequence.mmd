@@ -1,0 +1,37 @@
+sequenceDiagram
+    participant U as 用户/前端
+    participant A as FastAPI
+    participant R as QueryRewriter
+    participant C as Redis
+    participant H as HybridRetriever
+    participant E as bge-large-zh
+    participant B as BM25
+    participant K as Reranker
+    participant G as GraphEnhancer
+    participant M as MongoDB
+    U->>A: POST /api/v1/search {query}
+    A->>R: rewrite(query)
+    R->>C: GET rewrite(version+q)
+    alt 缓存未命中
+        R->>R: 注入剥离 + 黑话标准化 + 实体抽取
+        R->>C: SET rewrite TTL=3600
+    end
+    R-->>A: normalized_query + entities
+    A->>H: retrieve(normalized)
+    par 双路并发
+        H->>E: encode(query)
+        E-->>H: 1024 维向量
+        H->>H: Dense Top-20
+    and
+        H->>B: BM25 Top-30（短码加权）
+    end
+    H->>H: RRF 融合（k=60，去重）
+    H->>K: rerank(top-12, 3s/重试2)
+    K-->>H: Top-3 或 fallback
+    opt 启用图谱
+        H->>G: facts_for_query(entities)
+        G-->>H: 五元组 + 路径
+    end
+    H-->>A: hits + graph + timings + tokens
+    A->>M: insert retrieval_traces
+    A-->>U: code=0 / hits / answer / cost / version / commit

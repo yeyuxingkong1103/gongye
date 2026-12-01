@@ -1,0 +1,12 @@
+{
+  "strategy": "fixed",
+  "documents": 161,
+  "vocabulary": 10784,
+  "avg_doc_len": 237.3,
+  "fault_code_index": {},
+  "component_index_size": 0,
+  "spare_index_size": 0,
+  "k1": 1.5,
+  "b": 0.75,
+  "code_boost": 1.0
+}

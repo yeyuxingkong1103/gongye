@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "system": "EAM 工单与派工（Mock）",
+    "endpoint": "POST /api/eam/v1/workorder/create_and_dispatch",
+    "aligned_source": "台账与票样/作业票与操作票票样.md",
+    "required_elements": [
+      "fault_classification",
+      "confidence_score",
+      "evidence_sources",
+      "repair_steps_with_safety",
+      "required_spares",
+      "estimated_hours_and_level"
+    ]
+  },
+  "workorder": {
+    "workorder_no": "WO-2026-1127-0001",
+    "source": "AI-Diagnosis-Agent",
+    "site_id": "华东",
+    "created_at": "2026-11-27T13:31:00+08:00",
+    "fault_classification": {
+      "device_id": "EQ-PORT-CRANE-03",
+      "device_name": "港口3#门式起重机主起升机构",
+      "fault_type": "主起升变频器过流故障",
+      "fault_code": "ERR04",
+      "root_cause": "逆变侧 IGBT 模块过热击穿或输出电缆对地绝缘破损",
+      "system": "电气控制系统",
+      "location": "主起升变频柜 / 逆变单元"
+    },
+    "confidence_score": 0.92,
+    "evidence_sources": [
+      {
+        "source": "50个故障案例库.md",
+        "section": "案例 21",
+        "match_rate": 0.94
+      },
+      {
+        "source": "日点检表.md",
+        "section": "伺服驱动器-负载率",
+        "match_rate": 0.88
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_TEMP",
+        "value": "88°C（>85°C 预警阈值）"
+      },
+      {
+        "source": "Scada-LTS",
+        "metric": "DP_INVERTER_01_DC_VOLT",
+        "value": "612.4V（正常范围 486~594V，超上限）"
+      }
+    ],
+    "repair_steps_with_safety": [
+      {
+        "step_order": 1,
+        "is_safety_warning": true,
+        "warning_source": "电气安全红线十条.md 第3条",
+        "action": "【强制高压 LOTO】切断进线电源刀闸，悬挂“有人工作，严禁合闸”牌，逐相验电并挂接地线。等待电容放电 15 分钟（母线电压 <36V 方可触碰）"
+      },
+      {
+        "step_order": 2,
+        "is_safety_warning": false,
+        "action": "使用 500V 兆欧表测量电机电缆相间及对地绝缘阻值，应 ≥5MΩ"
+      },
+      {
+        "step_order": 3,
+        "is_safety_warning": false,
+        "action": "拆检逆变侧 IGBT 模块，测量模块导通压降与门极电阻，确认是否击穿"
+      },
+      {
+        "step_order": 4,
+        "is_safety_warning": true,
+        "warning_source": "电气安全红线十条.md 第5条",
+        "action": "更换 IGBT 模块前执行“谁挂牌、谁摘牌、一人一锁一钥匙”，禁止他人代摘牌"
+      },
+      {
+        "step_order": 5,
+        "is_safety_warning": false,
+        "action": "更换后空载试运行 5 分钟，带载 15 分钟，每 5 分钟记录电流、母线电压与 IGBT 温度"
+      }
+    ],
+    "required_spares": [
+      {
+        "part_no": "SP-DRV-VFD-G120-5K5",
+        "part_name": "变频器 SINAMICS G120 5.5kW",
+        "quantity": 1,
+        "bin_location": "A-02-01",
+        "stock_status": "INSTOCK",
+        "local_stock": 1,
+        "is_shortage": false
+      }
+    ],
+    "estimated_hours_and_level": {
+      "estimated_hours": 2.5,
+      "urgency_level": "P1",
+      "assignee_skill_required": "高压电工持证",
+      "downtime_cost_per_hour": 15000
+    },
+    "dispatch": {
+      "strategy": "auto",
+      "rule": "confidence_score >= 0.75 且无备件缺失 → 自动派工；否则转人工专家审核",
+      "assigned_technician_id": "T-1003",
+      "assigned_technician_name": "王工（示例）",
+      "match_reason": "技能匹配：高压电工持证 + 变频器维修；当前负荷 1 单；距设备 0.8km",
+      "planned_start": "2026-11-27T14:00:00+08:00",
+      "status": "ASSIGNED"
+    }
+  }
+}

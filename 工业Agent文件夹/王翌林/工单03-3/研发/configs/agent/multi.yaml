@@ -1,0 +1,29 @@
+version: multi-v1
+description: Supervisor + 诊断/备件/派工 三专业 Agent
+max_handoffs: 8
+max_steps: 20
+max_tool_calls: 15
+confidence_threshold: 0.75
+supervisor:
+  max_rounds: 4
+  delegate_order: [diagnosis_agent, spare_agent, dispatch_agent]
+  arbitration: "证据优先：安全校验 > 现场数据 > 图谱 > 检索相似案例；备件结论不得覆盖安全结论"
+agents:
+  diagnosis_agent:
+    role: 根因推理与安全维修步骤
+    tools: [rag_search, graph_query, scada_query]
+  spare_agent:
+    role: 备件查询与调拨建议（对接 03-4 ERP，当前为 MOCK 适配器）
+    tools: [erp_stock_query, erp_transfer_query]
+    mock: true
+  dispatch_agent:
+    role: 工单派工与人员资质匹配（对接 03-4 EAM，当前为 MOCK 适配器）
+    tools: [eam_workorder_create, eam_technician_match]
+    mock: true
+handoff:
+  require_context: true
+  context_fields: [diagnosis, evidence_chain, safety, confidence, session_id, device_id]
+  max_payload_tokens: 1200
+prompts:
+  version: v1
+  path: 研发/configs/prompts/diagnosis_v1.md

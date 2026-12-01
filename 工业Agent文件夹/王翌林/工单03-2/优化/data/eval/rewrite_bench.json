@@ -1,0 +1,48 @@
+{
+  "queries": 20,
+  "serial_cold": {
+    "wall_ms": 1228.06,
+    "avg_ms": 0.22
+  },
+  "concurrent_cold": {
+    "wall_ms": 183.38,
+    "avg_ms": 0.1,
+    "p50_ms": 0.09,
+    "p95_ms": 0.2,
+    "concurrency": 8,
+    "serial_estimate_ms": 1200.0,
+    "speedup": 6.54,
+    "llm_tokens_used": 2247
+  },
+  "concurrent_warm": {
+    "wall_ms": 2.8,
+    "avg_ms": 0.03,
+    "p50_ms": 0.02,
+    "p95_ms": 0.04,
+    "serial_estimate_ms": 0.52,
+    "speedup": 0.19,
+    "cache_hit_rate": 1.0,
+    "llm_tokens_used": 0
+  },
+  "cache": {
+    "backend": "memory",
+    "namespace": "rewrite",
+    "ttl_s": 3600,
+    "hits": 20,
+    "misses": 20,
+    "total": 40,
+    "hit_rate": 0.5,
+    "saved_tokens": 0,
+    "memory_keys": 20
+  },
+  "dictionary_entries": 46,
+  "dictionary_check": {
+    "entries": 46,
+    "reverse_entries": 38,
+    "missing_reverse": [],
+    "passed": true
+  },
+  "speedup_serial_vs_concurrent": 6.7,
+  "warm_vs_cold_ratio": 0.015,
+  "token_saved_by_cache": 2247
+}

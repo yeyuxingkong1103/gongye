@@ -1,0 +1,25 @@
+flowchart TD
+    A[原始 Query] --> B{InjectionGuard 注入检测}
+    B -->|含注入片段| B1[剥离片段并写入 injection_records]
+    B --> B2[清洗后 Query]
+    B1 --> B2
+    B2 --> C[IndustrialNormalizer 黑话改写/实体抽取]
+    C --> D{Redis 改写缓存}
+    D -->|命中| E[标准化 Query]
+    D -->|未命中| C1[规则引擎/LLM 改写并回填 TTL]
+    C1 --> E
+    E --> F1[Dense 召回 Top-20]
+    E --> F2[BM25 召回 Top-30]
+    F1 --> G[RRF 融合 k=60 / chunk_id 去重]
+    F2 --> G
+    G --> H{启用精排?}
+    H -->|是| I[bge-reranker-v2-m3 候选12 截断128]
+    I -->|超时/异常| I1[重试2次后 fallback RRF]
+    I --> J[文档路由补位 + 同源惩罚 + 短码保护]
+    I1 --> J
+    H -->|否| J
+    J --> K{启用图谱?}
+    K -->|是| L[故障五元组：根因/措施/备件/安全]
+    L --> M[graph_bonus 加权并保留路径]
+    K -->|否| M
+    M --> N[Top-3 + 证据链 + Trace 入库]

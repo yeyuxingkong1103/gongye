@@ -1,0 +1,46 @@
+name: hybrid
+description: "混合检索：Query 改写 + Dense/BM25 双路召回 + RRF 融合 + BGE Reranker 精排"
+chunk_strategy: anchor
+dense_top_k: 20
+bm25_top_k: 30
+bm25:
+  k1: 1.5
+  b: 0.75
+  code_boost: 2.5
+  hard_boost: 6.0
+routing:
+  enabled: true
+  boost: 4.0
+  rules:
+    - name: inspection
+      keywords: ["点检", "判据", "正常范围", "上限", "下限", "多少算", "绝缘手套", "耐压试验"]
+      sources: ["点检标准/"]
+    - name: spare
+      keywords: ["备件", "型号", "料号", "编码", "库存", "缺货"]
+      sources: ["备件管理/"]
+    - name: drill
+      keywords: ["演练", "应急", "几次", "频次"]
+      sources: ["应急演练/"]
+    - name: maintenance
+      keywords: ["保养", "润滑脂", "更换周期", "一年", "每年"]
+      sources: ["保养计划/"]
+    - name: safety
+      keywords: ["红线", "安全规程", "灭火器", "挂牌上锁", "LOTO", "约时停送电"]
+      sources: ["制度文件/"]
+rrf_k: 60
+rrf_weights:
+  dense: 1.0
+  bm25: 1.0
+rerank:
+  enabled: true
+  backend: auto
+  top_n: 3
+  entity_protection: true
+  timeout_s: 3.0
+  retry: 2
+  max_candidates: 8
+  max_length: 192
+graph:
+  enabled: false
+  weight: 0.0
+  max_facts: 6

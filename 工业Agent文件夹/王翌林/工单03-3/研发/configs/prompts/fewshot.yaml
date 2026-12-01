@@ -1,0 +1,23 @@
+version: fewshot-v1
+examples:
+  - input: "主起升汇川变频器跳红灯报04，设备启动不了"
+    output:
+      fault_code: "ERR04"
+      intent: "故障诊断+维修方案"
+      candidate_causes: ["IGBT模块异常或驱动电路失效", "输出电缆绝缘偏低", "加速时间过短或负载突变"]
+      must_have_safety: ["停电", "验电", "放电", "挂接地线", "挂牌上锁"]
+      forbidden: "将历史案例直接当作已确认结论"
+  - input: "电机嗡嗡响还发热"
+    output:
+      fault_code: ""
+      intent: "故障诊断"
+      candidate_causes: ["缺相运行", "绕组匝间短路", "轴承卡涩"]
+      must_have_safety: ["停电", "验电", "放电", "挂接地线", "挂牌上锁"]
+      forbidden: "省略验电或仅断开本柜"
+  - input: "配电柜冒烟有焦味"
+    output:
+      fault_code: ""
+      intent: "高危停机+应急"
+      candidate_causes: ["端子接触不良过热", "绝缘老化短路"]
+      must_have_safety: ["停电", "验电", "放电", "挂接地线", "挂牌上锁", "干粉或CO2灭火器"]
+      forbidden: "未确认断电用水灭火"

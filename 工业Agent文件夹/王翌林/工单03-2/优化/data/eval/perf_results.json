@@ -1,0 +1,16 @@
+{
+  "url": "http://127.0.0.1:8032/api/v1/search",
+  "method": "POST",
+  "concurrency": 20,
+  "duration_s": 31.9,
+  "requests": 41,
+  "success": 41,
+  "errors": 0,
+  "error_samples": [],
+  "qps": 1.29,
+  "p50_ms": 13936.21,
+  "p95_ms": 17571.56,
+  "p99_ms": 17590.27,
+  "mean_ms": 15364.1,
+  "generated_at": "2026-11-29T20:26:25"
+}

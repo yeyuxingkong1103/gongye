@@ -1,0 +1,34 @@
+graph LR
+    subgraph 接入层
+        API1[/POST /api/v1/rewrite/]
+        API2[/POST /api/v1/search/]
+        API3[/POST /api/v1/diagnose/]
+        API4[/GET /api/v1/graph/fault/code/]
+    end
+    subgraph 服务层
+        S1[InjectionGuard]
+        S2[QueryRewriter + Redis]
+        S3[HybridRetriever<br/>Dense + BM25 并发]
+        S4[RRF Fusion]
+        S5[RerankService<br/>3s/重试2/fallback]
+        S6[GraphEnhancer]
+        S7[RAGService 编排]
+    end
+    subgraph 存储/模型层
+        D1[(Redis TTL 缓存)]
+        D2[(MongoDB retrieval_traces)]
+        D3[(Neo4j / NetworkX 快照)]
+        D4[(向量库 NumPy/Qdrant)]
+        M1[bge-large-zh-v1.5]
+        M2[bge-reranker-v2-m3]
+    end
+    API1 --> S1 --> S2 --> D1
+    API2 --> S7
+    API3 --> S7
+    S7 --> S2 & S3 & S4 & S5 & S6
+    S3 --> D4
+    S3 --> M1
+    S5 --> M2
+    S6 --> D3
+    S7 --> D2
+    API4 --> S6

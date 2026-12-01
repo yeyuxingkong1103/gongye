@@ -1,0 +1,39 @@
+{
+  "name": "erp.query_spare_inventory",
+  "version": "1.0.0",
+  "server": "erp-mcp",
+  "title": "查询备件库存及跨仓",
+  "keywords": ["库存", "备件", "缺件", "仓库", "物料", "ETA", "还剩", "够不够"],
+  "description": "查询指定基地的备件本地库存、安全库存、库位、跨仓库存与预计到货时间（ETA）。只读工具，Agent 可自主调用；本工具不得扣减库存、不得提交调拨。ERP 异常时返回库存未知并阻止派工，禁止假定库存充足。",
+  "inputSchema": {
+    "type": "object",
+    "required": ["part_no", "site_id"],
+    "properties": {
+      "part_no": {"type": "string", "pattern": "^SP-[A-Z0-9\\-]+$", "description": "备件物料编码"},
+      "site_id": {"type": "string", "enum": ["华东", "华南", "西南", "East_China", "South_China", "Southwest_China"], "description": "基地"},
+      "quantity": {"type": "integer", "minimum": 1, "default": 1, "description": "需求数量"},
+      "workorder_id": {"type": "string", "description": "关联工单号（可选，用于回填与审计）"}
+    },
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": ["part_no", "local_stock", "is_shortage", "stock_data_status", "source", "timestamp"],
+    "properties": {
+      "part_no": {"type": "string"}, "local_stock": {"type": ["integer", "null"]},
+      "safety_stock": {"type": ["integer", "null"]},
+      "is_shortage": {"type": ["boolean", "null"]},
+      "bin_location": {"type": ["string", "null"]},
+      "cross_warehouse": {"type": "array"},
+      "stock_data_status": {"type": "string"},
+      "allow_dispatch": {"type": "boolean"},
+      "source": {"type": "string"}, "timestamp": {"type": "string"},
+      "contract_version": {"type": "string"}
+    }
+  },
+  "requiresApproval": false,
+  "sideEffects": "read",
+  "timeout_ms": 4000,
+  "retries": 2,
+  "errorCodes": ["INVALID_ARGUMENT", "TIMEOUT", "UPSTREAM_ERROR", "NOT_FOUND"]
+}

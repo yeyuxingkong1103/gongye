@@ -1,0 +1,22 @@
+name: baseline
+description: "工单02 复测基线：固定字符切块 + Dense-only Top-3（无 BM25 / 无精排 / 无图谱）"
+chunk_strategy: fixed
+dense_top_k: 3
+bm25_top_k: 0
+bm25:
+  k1: 1.5
+  b: 0.75
+  code_boost: 1.0
+rrf_k: 60
+rrf_weights:
+  dense: 1.0
+  bm25: 0.0
+rerank:
+  enabled: false
+  backend: none
+  top_n: 3
+  entity_protection: false
+graph:
+  enabled: false
+  weight: 0.0
+  max_facts: 6

@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-30T08:52:19+08:00",
+  "rows": [
+    {
+      "concurrency": 1,
+      "requests": 10,
+      "wall_ms": 417.98,
+      "throughput_rps": 23.925,
+      "avg_latency_ms": 41.73,
+      "p50_latency_ms": 40.4,
+      "p95_latency_ms": 48.51,
+      "max_latency_ms": 48.51,
+      "avg_steps": 13.0,
+      "avg_tool_calls": 3.0,
+      "errors": 0
+    },
+    {
+      "concurrency": 5,
+      "requests": 10,
+      "wall_ms": 387.86,
+      "throughput_rps": 25.782,
+      "avg_latency_ms": 186.79,
+      "p50_latency_ms": 177.41,
+      "p95_latency_ms": 250.51,
+      "max_latency_ms": 250.51,
+      "avg_steps": 13.0,
+      "avg_tool_calls": 3.0,
+      "errors": 0
+    },
+    {
+      "concurrency": 10,
+      "requests": 10,
+      "wall_ms": 350.31,
+      "throughput_rps": 28.546,
+      "avg_latency_ms": 331.99,
+      "p50_latency_ms": 337.48,
+      "p95_latency_ms": 346.24,
+      "max_latency_ms": 346.24,
+      "avg_steps": 13.0,
+      "avg_tool_calls": 3.0,
+      "errors": 0
+    }
+  ],
+  "cache": {
+    "cold_ms": 40.45,
+    "hot_ms": 40.07,
+    "speedup": 1.01,
+    "cache_hit": false,
+    "stats": {
+      "prefix": {
+        "hits": 136,
+        "misses": 1,
+        "hit_rate": 0.9927,
+        "saved_tokens": 117912,
+        "entries": 1
+      },
+      "semantic": {
+        "hits": 0,
+        "misses": 137,
+        "hit_rate": 0.0,
+        "saved_tokens": 0,
+        "entries": 0,
+        "backend": "memory-ttl",
+        "threshold": 0.93,
+        "ttl_s": 3600
+      }
+    }
+  }
+}

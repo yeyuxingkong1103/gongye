@@ -1,0 +1,18 @@
+{
+  "mysql": {
+    "configured": false,
+    "backend": "sqlite",
+    "fallback": "SQLite（同表结构，迁移脚本见 migrations/）"
+  },
+  "redis": {
+    "configured": false,
+    "backend": "memory-ttl",
+    "fallback": "进程内 TTL + 队列"
+  },
+  "mongodb": {
+    "configured": false,
+    "backend": "jsonl-collection",
+    "fallback": "JSONL 集合"
+  },
+  "mock_policy": "MOCK 数据在响应字段、库存来源与知识案例中显式标注，不冒充真实系统"
+}

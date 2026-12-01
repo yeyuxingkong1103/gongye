@@ -1,0 +1,32 @@
+# 存储后端配置：未部署真实服务时自动降级，降级事实写入 data/store/storage_meta.json
+mysql:
+  dsn_env: WO31_MYSQL_DSN
+  default_backend: sqlite
+  table: documents
+
+mongodb:
+  uri_env: WO31_MONGO_URI
+  database: wo031_knowledge
+  default_backend: file
+  collections:
+    - asset_catalog
+    - parsed_docs
+    - knowledge_items
+  indexes:
+    knowledge_items: [device_model, fault_code, component_id, doc_id, source_document]
+
+redis:
+  url_env: WO31_REDIS_URL
+  ttl_s: 3600
+  default_backend: memory
+  snapshot: data/store/redis_snapshot.json
+
+vector:
+  preferred: [qdrant, milvus]
+  default_backend: numpy-local
+  export: data/index/points_anchor.jsonl
+
+graph:
+  preferred: neo4j
+  default_backend: networkx
+  export_cypher: data/graph/graph.cypher

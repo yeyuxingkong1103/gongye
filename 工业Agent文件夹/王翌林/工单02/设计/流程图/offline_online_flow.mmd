@@ -1,0 +1,11 @@
+flowchart TD
+    A["① 加载 EEMS<br/>17 份 Markdown"] --> B["② 固定字符切块<br/>500 / 50"]
+    B --> C["③ bge 向量化<br/>1024 维"]
+    C --> D["④ 写入 Qdrant<br/>HNSW + Cosine"]
+    D --> E["⑤ 技师提问<br/>自然语言 / 短码"]
+    E --> F["⑥ 查询向量化<br/>Top-3 稠密检索"]
+    F --> G["⑦ 简单 Prompt 拼接<br/>生成自然语言建议"]
+    G --> H{"⑧ 是否标记 Badcase"}
+    H -->|是| I["写入 badcases_pool.jsonl"]
+    H -->|否| J["结束并留存日志"]
+    I --> J

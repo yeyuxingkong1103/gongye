@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "system": "ERP 备件库存（Mock）",
+    "aligned_source": "工单01/02_数据源与接口/erp_spare_mock.json",
+    "contract_version": "erp-spare-contract-1.0.0",
+    "sites": ["East_China", "South_China", "Southwest_China"],
+    "shortage_rule": "local_stock <= 0 且 is_shortage=true（或需求数 > 本地库存）时，工单标记备件缺失预警并生成跨仓调拨申请草稿",
+    "note": "库位、跨仓库存与到货时效为教学 Mock 数据；所有响应标注 stock_data_status=MOCK"
+  },
+  "items": [
+    {
+      "part_no": "SP-INV-IGBT-03",
+      "name": "IGBT 模块",
+      "model": "FF300R12ME4（1200V/300A）",
+      "brand": "英飞凌",
+      "unit": "块",
+      "safety_stock": 2,
+      "abc_class": "A",
+      "warehouses": {
+        "East_China": {"local_stock": 0, "bin_location": null},
+        "South_China": {"local_stock": 12, "bin_location": "B-02-03"},
+        "Southwest_China": {"local_stock": 3, "bin_location": "C-01-05"}
+      },
+      "cross_warehouse": [
+        {"site": "South_China", "stock": 12, "eta_days": 1.5},
+        {"site": "Southwest_China", "stock": 3, "eta_days": 2.0}
+      ]
+    },
+    {
+      "part_no": "SP-DRV-VFD-G120-5K5",
+      "name": "变频器",
+      "model": "SINAMICS G120 PM240-2 5.5kW",
+      "brand": "西门子",
+      "unit": "台",
+      "safety_stock": 1,
+      "abc_class": "A",
+      "warehouses": {
+        "East_China": {"local_stock": 1, "bin_location": "A-02-01"},
+        "South_China": {"local_stock": 4, "bin_location": "B-02-01"},
+        "Southwest_China": {"local_stock": 2, "bin_location": "C-02-01"}
+      },
+      "cross_warehouse": [
+        {"site": "South_China", "stock": 4, "eta_days": 1.5},
+        {"site": "Southwest_China", "stock": 2, "eta_days": 2.0}
+      ]
+    },
+    {
+      "part_no": "SP-LV-MCCB-NSX100F",
+      "name": "塑壳断路器",
+      "model": "NSX100F TMD100 3P3D",
+      "brand": "施耐德",
+      "unit": "台",
+      "safety_stock": 1,
+      "abc_class": "B",
+      "warehouses": {
+        "East_China": {"local_stock": 2, "bin_location": "A-01-01"},
+        "South_China": {"local_stock": 4, "bin_location": "B-01-01"},
+        "Southwest_China": {"local_stock": 2, "bin_location": "C-03-02"}
+      },
+      "cross_warehouse": [
+        {"site": "South_China", "stock": 4, "eta_days": 1.5},
+        {"site": "Southwest_China", "stock": 2, "eta_days": 2.0}
+      ]
+    },
+    {
+      "part_no": "SP-PLC-CPU-S71200-1214C",
+      "name": "PLC CPU",
+      "model": "S7-1200 CPU1214C DC/DC/DC",
+      "brand": "西门子",
+      "unit": "台",
+      "safety_stock": 1,
+      "abc_class": "A",
+      "warehouses": {
+        "East_China": {"local_stock": 1, "bin_location": "A-02-04"},
+        "South_China": {"local_stock": 2, "bin_location": "B-02-04"},
+        "Southwest_China": {"local_stock": 0, "bin_location": null}
+      },
+      "cross_warehouse": [
+        {"site": "South_China", "stock": 2, "eta_days": 1.5},
+        {"site": "Southwest_China", "stock": 0, "eta_days": 3.0}
+      ]
+    },
+    {
+      "part_no": "SP-PWR-DR120-24",
+      "name": "开关电源",
+      "model": "DR-120-24（24V/5A）",
+      "brand": "明纬",
+      "unit": "台",
+      "safety_stock": 2,
+      "abc_class": "B",
+      "warehouses": {
+        "East_China": {"local_stock": 4, "bin_location": "A-03-01"},
+        "South_China": {"local_stock": 6, "bin_location": "B-03-01"},
+        "Southwest_China": {"local_stock": 2, "bin_location": "C-03-01"}
+      },
+      "cross_warehouse": [
+        {"site": "South_China", "stock": 6, "eta_days": 1.5},
+        {"site": "Southwest_China", "stock": 2, "eta_days": 2.0}
+      ]
+    }
+  ]
+}

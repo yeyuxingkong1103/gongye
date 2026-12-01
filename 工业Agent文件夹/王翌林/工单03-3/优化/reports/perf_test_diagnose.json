@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-11-30T08:58:51+0800",
+  "base_url": "http://127.0.0.1:8033",
+  "endpoint": "diagnose",
+  "threads": 10,
+  "duration_s": 30,
+  "wall_s": 31.47,
+  "requests": 60,
+  "success": 60,
+  "error_rate": 0.0,
+  "qps": 1.91,
+  "latency_ms": {
+    "avg": 5536.25,
+    "p50": 5044.87,
+    "p95": 6835.9,
+    "p99": 6911.45,
+    "max": 7356.8
+  },
+  "http_status": {
+    "200": 60
+  },
+  "engine": "asyncio-httpx（JMeter 等价压测）"
+}

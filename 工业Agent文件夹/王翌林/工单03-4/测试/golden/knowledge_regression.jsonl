@@ -1,0 +1,3 @@
+{"sample_id": "GS-BASE-001", "query": "EQ-PORT-CRANE-03 ERR04 主起升变频器过流故障 IGBT 温度高 击穿", "expected_case_id": "KC-BASE-001", "source": "baseline"}
+{"sample_id": "GS-BASE-002", "query": "EQ-CNC-07 ERR02 伺服编码器报警 定位漂移 屏蔽层破损", "expected_case_id": "KC-BASE-002", "source": "baseline"}
+{"sample_id": "GS-BASE-003", "query": "EQ-PLC-LINE-02 ERR11 PLC 通讯中断 Profinet 丢包 交换机端口", "expected_case_id": "KC-BASE-003", "source": "baseline"}

@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "system": "EAM 技师资源池与排班（Mock）",
+    "aligned_source": "工单01/02_数据源与接口/eam_technicians_mock.json",
+    "note": "技能/资质/排班/负荷/距离均为教学 Mock 数据，接口响应标注 data_status=MOCK",
+    "query_endpoint": "GET /api/eam/v1/technicians?site_id=East_China&require_cert=高压电工证"
+  },
+  "technicians": [
+    {
+      "technician_id": "T-1001",
+      "name": "张工（示例）",
+      "site": "华东",
+      "skills": ["低压电工", "电机维修"],
+      "certificates": ["低压电工证"],
+      "repair_experience": 46,
+      "completed_orders": 38,
+      "current_load": 2,
+      "max_load": 4,
+      "shift": "早班",
+      "on_duty": true,
+      "distance_km": 1.2
+    },
+    {
+      "technician_id": "T-1002",
+      "name": "李工（示例）",
+      "site": "华东",
+      "skills": ["PLC", "工业通讯"],
+      "certificates": ["低压电工证"],
+      "repair_experience": 33,
+      "completed_orders": 25,
+      "current_load": 1,
+      "max_load": 4,
+      "shift": "早班",
+      "on_duty": true,
+      "distance_km": 2.0
+    },
+    {
+      "technician_id": "T-1003",
+      "name": "王工（示例）",
+      "site": "华东",
+      "skills": ["高压电工", "变频器维修", "IGBT 模块更换"],
+      "certificates": ["高压电工证", "高处作业证"],
+      "repair_experience": 82,
+      "completed_orders": 71,
+      "current_load": 1,
+      "max_load": 3,
+      "shift": "早班",
+      "on_duty": true,
+      "distance_km": 0.8
+    },
+    {
+      "technician_id": "T-1004",
+      "name": "周工（示例）",
+      "site": "华东",
+      "skills": ["高压电工", "配电柜检修"],
+      "certificates": ["高压电工证"],
+      "repair_experience": 24,
+      "completed_orders": 18,
+      "current_load": 3,
+      "max_load": 4,
+      "shift": "中班",
+      "on_duty": true,
+      "distance_km": 4.2
+    },
+    {
+      "technician_id": "T-1005",
+      "name": "吴工（示例）",
+      "site": "华东",
+      "skills": ["高压电工", "变频器维修"],
+      "certificates": ["高压电工证"],
+      "repair_experience": 60,
+      "completed_orders": 52,
+      "current_load": 0,
+      "max_load": 4,
+      "shift": "早班",
+      "on_duty": false,
+      "distance_km": 1.6
+    },
+    {
+      "technician_id": "T-2001",
+      "name": "赵工（示例）",
+      "site": "华南",
+      "skills": ["伺服调试", "机械维修"],
+      "certificates": ["低压电工证"],
+      "repair_experience": 40,
+      "completed_orders": 31,
+      "current_load": 3,
+      "max_load": 4,
+      "shift": "中班",
+      "on_duty": true,
+      "distance_km": 3.5
+    },
+    {
+      "technician_id": "T-3001",
+      "name": "陈工（示例）",
+      "site": "西南",
+      "skills": ["低压电工", "传感器"],
+      "certificates": ["低压电工证"],
+      "repair_experience": 28,
+      "completed_orders": 20,
+      "current_load": 0,
+      "max_load": 4,
+      "shift": "早班",
+      "on_duty": true,
+      "distance_km": 5.0
+    }
+  ]
+}

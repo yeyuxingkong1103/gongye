@@ -1,0 +1,68 @@
+{
+  "nodes": 177,
+  "edges": 190,
+  "fault_codes": 8,
+  "five_tuple_passed": 8,
+  "five_tuple_coverage": 1.0,
+  "duplicate_nodes": 0,
+  "issues": [],
+  "issue_count": 0,
+  "coverage_details": [
+    {
+      "fault_code": "A.410",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "A.810",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "A.910",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "ERR04",
+      "causes": 5,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "OB86",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "OC",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "OV",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    },
+    {
+      "fault_code": "SF",
+      "causes": 1,
+      "measures": 1,
+      "spares": 1,
+      "passed": true
+    }
+  ]
+}

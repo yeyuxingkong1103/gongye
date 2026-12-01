@@ -1,0 +1,36 @@
+version: single-v1
+description: 单体诊断 Agent（LangGraph StateGraph）
+max_steps: 20
+max_tool_calls: 15
+confidence_threshold: 0.75
+max_regenerate: 1
+node_retry:
+  attempts: 2
+  backoff_ms: 150
+prompts:
+  version: v1
+  path: 研发/configs/prompts/diagnosis_v1.md
+scada:
+  mode: auto            # auto: 有 WO033_SCADA_URL 走真实，否则 MOCK
+  timeout_s: 5
+  retries: 2
+  backoff_ms: 200
+  points:
+    - {xid: "DP_CRANE_U_CURRENT", name: "主起升U相电流", unit: "A", threshold_max: 260}
+    - {xid: "DP_CRANE_V_CURRENT", name: "主起升V相电流", unit: "A", threshold_max: 260}
+    - {xid: "DP_CRANE_W_CURRENT", name: "主起升W相电流", unit: "A", threshold_max: 260}
+    - {xid: "DP_CRANE_DC_BUS", name: "直流母线电压", unit: "V", threshold_min: 500, threshold_max: 570}
+    - {xid: "DP_CRANE_OUT_FREQ", name: "变频器输出频率", unit: "Hz", threshold_max: 50}
+    - {xid: "DP_INVERTER_01_TEMP", name: "IGBT散热温度", unit: "℃", threshold_max: 75}
+    - {xid: "DP_MOTOR_01_TEMP", name: "电机运行温度", unit: "℃", threshold_max: 70}
+    - {xid: "DP_CRANE_ALARM_CODE", name: "设备报警代码", unit: "", threshold_max: null}
+  concurrency: 8
+confidence_weights:
+  retrieval_relevance: 0.35
+  graph_linkage: 0.25
+  field_consistency: 0.20
+  evidence_completeness: 0.20
+memory:
+  short_ttl_s: 1800
+  episodic_retention_days: 30
+  long_term_top_k: 3

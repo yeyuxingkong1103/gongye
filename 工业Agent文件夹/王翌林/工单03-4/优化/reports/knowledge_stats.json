@@ -1,0 +1,33 @@
+{
+  "current_version": "v0.1.1",
+  "vector": {
+    "backend": "numpy-hash-vector",
+    "dim": 256,
+    "cases": 4,
+    "path": "/tmp/wo034_eval_xd_vgldl/runtime/knowledge_runtime/vectors/cases.json"
+  },
+  "graph": {
+    "backend": "property-graph-json",
+    "nodes": 18,
+    "edges": 18,
+    "node_types": {
+      "Case": 4,
+      "Device": 3,
+      "FaultCode": 3,
+      "RootCause": 4,
+      "Spare": 4
+    },
+    "relations": {
+      "ABOUT": 4,
+      "HAS_CODE": 4,
+      "CAUSED_BY": 4,
+      "USED_SPARE": 4,
+      "SIMILAR_TO": 2
+    },
+    "path": "/tmp/wo034_eval_xd_vgldl/runtime/knowledge_runtime/graph/graph.json"
+  },
+  "golden_samples": 4,
+  "versions": 2,
+  "exceptions": 0,
+  "regression_threshold": 0.8
+}

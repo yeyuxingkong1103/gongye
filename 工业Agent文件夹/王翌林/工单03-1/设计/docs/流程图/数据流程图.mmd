@@ -1,0 +1,21 @@
+flowchart LR
+    A[原始文档 21份/8大类] --> B[资产盘点<br/>doc_id+SHA256+Commit]
+    B --> C{格式路由}
+    C -->|MD/TXT| D[结构化解析]
+    C -->|PDF/DOCX/XLSX| D
+    C -->|SVG| E[图纸识别<br/>Qwen-VL/规则]
+    C -->|DWG等| X[parse_errors.jsonl]
+    D --> F[跨页表格合并<br/>LOTO安全框绑定]
+    E --> G[元器件JSON+摘要+坐标切片]
+    F --> H[14字段知识抽取]
+    G --> H
+    H --> I[Pandas+正则清洗<br/>前后对照]
+    I --> J[知识库 MongoDB<br/>型号/故障码/部件索引]
+    J --> K[人工复核队列]
+    J --> L[三策略切块]
+    L --> M[bge-large 向量库<br/>幂等+快照]
+    J --> N[五元组知识图谱]
+    M --> O[FastAPI 检索接口]
+    N --> P[Cypher / Neo4j]
+    O --> Q[03-2 诊断与工单 Agent]
+    P --> Q

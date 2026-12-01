@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IndustrialFaultDiagnosis",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fault_classification",
+    "confidence_score",
+    "evidence_sources",
+    "repair_steps_with_safety",
+    "required_spares",
+    "estimated_hours_and_level"
+  ],
+  "properties": {
+    "fault_classification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["device_id", "fault_type", "fault_code", "root_cause"],
+      "properties": {
+        "device_id": {"type": "string", "minLength": 1},
+        "fault_type": {"type": "string", "minLength": 1},
+        "fault_code": {"type": "string"},
+        "root_cause": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["candidate", "status"],
+            "properties": {
+              "candidate": {"type": "string", "minLength": 2},
+              "status": {"type": "string", "enum": ["已确认", "待检测确认", "待验证"]},
+              "support": {"type": "array", "items": {"type": "string"}},
+              "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+            }
+          }
+        }
+      }
+    },
+    "confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "evidence_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "evidence_type"],
+        "properties": {
+          "source": {"type": "string", "minLength": 1},
+          "section": {"type": "string"},
+          "evidence_type": {
+            "type": "string",
+            "enum": ["HISTORICAL_CASE", "KNOWLEDGE_BASE", "KNOWLEDGE_GRAPH", "SCADA", "MEMORY", "SAFETY_RULE"]
+          },
+          "metric": {"type": "string"},
+          "value": {"type": ["number", "string", "null"]},
+          "unit": {"type": "string"},
+          "quality": {"type": "string"},
+          "data_status": {"type": "string", "enum": ["REAL", "MOCK", "HISTORICAL", "UNAVAILABLE"]},
+          "source_type": {"type": "string", "enum": ["KNOWLEDGE", "MEMORY"]},
+          "excerpt": {"type": "string"}
+        }
+      }
+    },
+    "repair_steps_with_safety": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["step_order", "is_safety_warning", "action"],
+        "properties": {
+          "step_order": {"type": "integer", "minimum": 1},
+          "is_safety_warning": {"type": "boolean"},
+          "action": {"type": "string", "minLength": 4},
+          "rule_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "required_spares": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["part_no", "quantity", "stock_status"],
+        "properties": {
+          "part_no": {"type": "string", "minLength": 1},
+          "quantity": {"type": "integer", "minimum": 1},
+          "stock_status": {"type": "string", "enum": ["IN_STOCK", "PENDING_CHECK", "OUT_OF_STOCK", "NOT_REQUIRED"]}
+        }
+      }
+    },
+    "estimated_hours_and_level": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["estimated_hours", "urgency_level", "assignee_skill_required"],
+      "properties": {
+        "estimated_hours": {"type": "number", "exclusiveMinimum": 0, "maximum": 24},
+        "urgency_level": {"type": "string", "enum": ["P0", "P1", "P2", "P3"]},
+        "assignee_skill_required": {"type": "string", "minLength": 2}
+      }
+    }
+  }
+}

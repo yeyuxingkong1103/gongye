@@ -1,0 +1,15 @@
+{
+  "endpoint": "http://127.0.0.1:8031/api/v1/knowledge/search",
+  "concurrency": 20,
+  "duration_s": 36.6,
+  "requests": 114,
+  "success": 114,
+  "errors": 0,
+  "error_rate": 0.0,
+  "qps": 3.12,
+  "p50_ms": 6402.59,
+  "p95_ms": 6571.74,
+  "p99_ms": 6617.32,
+  "mean_ms": 5855.42,
+  "max_ms": 6624.6
+}

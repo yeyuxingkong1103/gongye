@@ -1,0 +1,35 @@
+flowchart TB
+    subgraph 接入层[接入层 / FastAPI]
+        API1[/assets 资产台账/]
+        API2[/knowledge 知识查询/]
+        API3[/knowledge/search 语义检索/]
+        API4[/graph/fault 五元组/]
+        API5[/metrics 运行指标/]
+    end
+    subgraph 服务层[服务层]
+        S1[KnowledgeService]
+        S2[AsyncParseRunner<br/>asyncio 并发/超时/重试]
+        S3[MultimodalPipeline]
+        S4[KnowledgeExtractor + Cleaner]
+        S5[Chunker + Evaluator]
+        S6[KnowledgeGraph]
+    end
+    subgraph 存储层[存储层/可降级]
+        M1[(MySQL / SQLite<br/>资产台账)]
+        M2[(MongoDB / 文件库<br/>解析JSON+知识条目)]
+        M3[(Redis / TTL缓存<br/>热资产目录)]
+        M4[(Qdrant/Milvus / NumPy<br/>长期记忆向量)]
+        M5[(Neo4j / NetworkX<br/>故障图谱)]
+        M6[(快照仓库<br/>NPZ+元数据)]
+    end
+    API1 --> S1
+    API2 --> S1
+    API3 --> S1
+    API4 --> S1
+    API5 --> S1
+    S1 --> S2 & S3 & S4 & S5 & S6
+    S2 --> M1 & M2
+    S3 --> M2
+    S4 --> M2 & M3
+    S5 --> M4 & M6
+    S6 --> M5

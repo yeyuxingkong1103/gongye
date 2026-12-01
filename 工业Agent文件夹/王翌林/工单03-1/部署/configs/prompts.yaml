@@ -1,0 +1,35 @@
+# AI 工具与 Prompt 规范（对应工单03-1 第四节）
+mineru:
+  task: 工业维护文档与 PDF 版面解析
+  output: Markdown + 结构化 JSON + 图片切片 + 页码/章节/表格编号
+  verify: 对比原文抽样 20 页，表头完整率与页码定位准确率 100%
+
+qwen_vl:
+  task: 电气原理图元器件识别
+  prompt: |
+    请识别图中所有电气元器件符号，输出 JSON：
+    [{"tag":"QF1","type":"断路器","name":"主回路塑壳断路器",
+      "from":["QS1"],"to":["KM1"],"confidence":0.98}]
+    对无法确认的符号，type 填 UNKNOWN 且 needs_review=true，禁止猜测。
+  verify: 与人工标注 40 个位号比对，类型准确率 ≥95%，Z1 污损符号进复核
+
+deepseek:
+  task: 工业知识抽取
+  prompt: |
+    请从文本中抽取设备、部件、故障代码、故障现象、根因、维修步骤、
+    安全要求和备件编码，严格按 14 字段 Schema 输出 JSON；
+    原文没有的信息填 null，不得补充原文以外的内容；
+    每个字段给出 0~1 的置信度，低于 0.75 时 needs_review=true。
+  verify: 抽查 20 条，字段可溯源率 100%，无凭空实体
+
+chunking:
+  task: 工业语义锚点与 Parent-Child 切块
+  rule: 故障现象/排查步骤/根因/处理方案/预防措施保持完整；LOTO 与步骤同块；跨页表格保留表头
+  verify: 同一 105 条测试集 Hit@3 对照
+
+kg:
+  task: 五元组抽取与 Cypher 生成
+  prompt: |
+    请抽取 [设备, 部件, 故障表象/故障码, 故障根因, 更换备件] 五元组，
+    生成 Neo4j MERGE Cypher，并为每条关系附带来源文件与章节证据。
+  verify: graph_validation.json issue_count=0，故障五元组覆盖率 ≥90%

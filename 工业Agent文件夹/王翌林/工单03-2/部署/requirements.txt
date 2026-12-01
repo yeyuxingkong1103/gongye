@@ -1,0 +1,14 @@
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.6
+numpy>=1.24
+PyYAML>=6.0
+transformers>=4.40
+torch>=2.1
+networkx>=3.0
+httpx>=0.27
+pytest>=8.0
+# 可选：接入真实服务时安装
+# redis>=5.0
+# pymongo>=4.6
+# neo4j>=5.20

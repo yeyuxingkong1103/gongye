@@ -1,0 +1,33 @@
+{
+  "name": "knowledge.publish_case",
+  "version": "1.0.0",
+  "server": "knowledge-mcp",
+  "title": "发布维修知识案例",
+  "keywords": ["知识", "案例", "沉淀", "入库", "发布案例", "知识库"],
+  "description": "把已完成且专家审核通过的工单沉淀为知识案例，增量更新向量库与知识图谱并执行回归测试。写操作；仅在获得专家或管理员授权后调用，未经审核的数据禁止发布。",
+  "inputSchema": {
+    "type": "object",
+    "required": ["workorder_id", "approval_token"],
+    "properties": {
+      "workorder_id": {"type": "string", "description": "已关闭且审核通过的工单号"},
+      "approval_token": {"type": "string", "description": "专家审核/发布授权令牌"},
+      "commit_sha": {"type": "string", "description": "关联代码提交 SHA（可选）"}
+    },
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": ["workorder_id", "status"],
+    "properties": {
+      "workorder_id": {"type": "string"}, "version": {"type": "string"},
+      "status": {"type": "string"}, "case_id": {"type": "string"},
+      "regression": {"type": "object"}
+    }
+  },
+  "requiresApproval": true,
+  "approval_action": "knowledge.publish",
+  "sideEffects": "write",
+  "timeout_ms": 10000,
+  "retries": 0,
+  "errorCodes": ["INVALID_ARGUMENT", "APPROVAL_REQUIRED", "PERMISSION_DENIED", "NOT_APPROVED"]
+}

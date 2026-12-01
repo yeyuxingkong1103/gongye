@@ -1,0 +1,31 @@
+{
+  "name": "scada.query_points",
+  "version": "1.0.0",
+  "server": "scada-mcp",
+  "title": "查询设备实时测点",
+  "keywords": ["测点", "SCADA", "温度", "电流", "电压", "振动", "实时数据", "实时", "运行数据"],
+  "description": "查询指定工业设备的 SCADA 实时测点（温度、电流、电压、振动等）及数据质量。只读工具，Agent 可自主调用；仅用于诊断取证，不得用于修改现场设备。返回数据带 data_status 标记，MOCK 数据不得当作真实采集。",
+  "inputSchema": {
+    "type": "object",
+    "required": ["device_id"],
+    "properties": {
+      "device_id": {"type": "string", "minLength": 3, "description": "设备编号，如 EQ-PORT-CRANE-03"},
+      "scenario": {"type": "string", "enum": ["normal", "err04_overheat", "stale"], "description": "Mock 场景"}
+    },
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": ["device_id", "points", "data_status"],
+    "properties": {
+      "device_id": {"type": "string"},
+      "points": {"type": "array", "items": {"type": "object"}},
+      "data_status": {"type": "string"}
+    }
+  },
+  "requiresApproval": false,
+  "sideEffects": "read",
+  "timeout_ms": 3000,
+  "retries": 1,
+  "errorCodes": ["INVALID_ARGUMENT", "TIMEOUT", "UPSTREAM_ERROR", "NOT_FOUND"]
+}

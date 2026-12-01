@@ -1,0 +1,53 @@
+{
+  "source": "03-3 诊断 Agent 输出（ERR04 港口门机主起升变频器过流，备件可满足）",
+  "session_id": "S-ERR04-034-B",
+  "site_id": "华东",
+  "trace_id": "trace-err04-034-b",
+  "fault_classification": {
+    "device_id": "EQ-PORT-CRANE-03",
+    "device_name": "港口3#门式起重机主起升机构",
+    "fault_type": "主起升变频器过流故障",
+    "fault_code": "ERR04",
+    "root_cause": [
+      {
+        "candidate": "变频器直流母线电容老化导致过流保护",
+        "status": "待检测确认",
+        "support": ["50个故障案例库.md#案例22", "SCADA DP_INVERTER_01_DC_VOLT=598V"],
+        "confidence": 0.84
+      }
+    ],
+    "system": "电气控制系统",
+    "location": "主起升变频柜 / 直流母线单元"
+  },
+  "confidence_score": 0.91,
+  "evidence_sources": [
+    {"source": "50个故障案例库.md", "section": "案例 22", "match_rate": 0.91},
+    {"source": "Scada-LTS", "metric": "DP_INVERTER_01_DC_VOLT",
+     "value": "598V（接近上限）", "data_status": "MOCK"},
+    {"source": "日点检表.md", "section": "变频器-直流母线", "match_rate": 0.86}
+  ],
+  "repair_steps_with_safety": [
+    {"step_order": 1, "is_safety_warning": true,
+     "warning_source": "电气安全红线十条.md 第3条", "rule_ids": ["R-03"],
+     "action": "【强制高压 LOTO】切断进线电源，挂牌上锁，逐相验电并等待母线电压 <36V"},
+    {"step_order": 2, "is_safety_warning": false,
+     "action": "测量直流母线电容容量与 ESR，确认是否老化失效"},
+    {"step_order": 3, "is_safety_warning": false,
+     "action": "更换 SINAMICS G120 变频器并核对参数与电机铭牌"},
+    {"step_order": 4, "is_safety_warning": true,
+     "warning_source": "电气安全红线十条.md 第5条", "rule_ids": ["R-05"],
+     "action": "送电前确认柜内无人、工具清点完毕，执行一人一锁一钥匙摘牌"},
+    {"step_order": 5, "is_safety_warning": false,
+     "action": "空载运行 5 分钟、带载运行 15 分钟，记录母线电压与输出电流"}
+  ],
+  "required_spares": [
+    {"part_no": "SP-DRV-VFD-G120-5K5", "part_name": "变频器", "quantity": 1,
+     "stock_status": "PENDING_CHECK"}
+  ],
+  "estimated_hours_and_level": {
+    "estimated_hours": 2.5,
+    "urgency_level": "P1",
+    "assignee_skill_required": "高压电工证",
+    "downtime_cost_per_hour": 15000
+  }
+}

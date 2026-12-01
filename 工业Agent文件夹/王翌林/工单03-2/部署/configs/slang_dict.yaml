@@ -1,0 +1,142 @@
+# 工业黑话 → 标准电气工程术语映射字典（任务1）
+# 结构：slang: 标准术语；boost: 改写后追加的检索增强词（可为空）
+version: "v1.2"
+entries:
+  - slang: "跳红灯"
+    standard: "故障指示灯报警"
+    boost: ["故障代码", "报警"]
+  - slang: "红灯"
+    standard: "故障指示灯亮"
+    boost: ["报警", "故障"]
+  - slang: "报04"
+    standard: "ERR04 过流故障"
+    boost: ["ERR04", "过流"]
+  - slang: "跳04"
+    standard: "ERR04 过流故障"
+    boost: ["ERR04", "过流"]
+  - slang: "04故障"
+    standard: "ERR04 过流故障"
+    boost: ["ERR04", "过流"]
+  - slang: "报过流"
+    standard: "过流故障"
+    boost: ["过流", "OC"]
+  - slang: "黑屏"
+    standard: "操作面板无显示"
+    boost: ["电源", "显示"]
+  - slang: "没显示"
+    standard: "操作面板无显示"
+    boost: ["电源", "显示"]
+  - slang: "嗡嗡响"
+    standard: "运行异响并伴随振动"
+    boost: ["缺相", "振动", "异响"]
+  - slang: "发烫"
+    standard: "设备过热温度过高"
+    boost: ["过热", "温度"]
+  - slang: "烫手"
+    standard: "设备过热温度过高"
+    boost: ["过热", "温度"]
+  - slang: "烧了"
+    standard: "元器件烧毁"
+    boost: ["烧毁", "过热"]
+  - slang: "冒烟"
+    standard: "元器件烧毁冒烟"
+    boost: ["烧毁", "过热", "绝缘"]
+  - slang: "没劲"
+    standard: "输出转矩不足"
+    boost: ["过载", "转矩"]
+  - slang: "带不动"
+    standard: "负载能力下降或过载"
+    boost: ["过载", "转矩"]
+  - slang: "卡死"
+    standard: "机械堵转"
+    boost: ["堵转", "机械卡阻"]
+  - slang: "不转"
+    standard: "电机不启动"
+    boost: ["启动", "堵转"]
+  - slang: "一送电就跳"
+    standard: "上电即跳闸"
+    boost: ["跳闸", "短路", "接地"]
+  - slang: "合闸就跳"
+    standard: "上电即跳闸"
+    boost: ["跳闸", "短路"]
+  - slang: "缺相"
+    standard: "缺相运行"
+    boost: ["缺相", "三相不平衡"]
+  - slang: "单相"
+    standard: "缺相运行"
+    boost: ["缺相", "熔断器"]
+  - slang: "掉站"
+    standard: "PLC 通信中断"
+    boost: ["PLC", "通信", "BF"]
+  - slang: "掉线"
+    standard: "通信中断"
+    boost: ["通信", "总线"]
+  - slang: "BF红灯"
+    standard: "PROFIBUS 总线故障 BF"
+    boost: ["BF", "总线故障"]
+  - slang: "SF红灯"
+    standard: "PLC 系统故障 SF"
+    boost: ["SF", "系统故障"]
+  - slang: "打火"
+    standard: "电弧放电打火"
+    boost: ["电弧", "接线端子"]
+  - slang: "火花"
+    standard: "电弧放电打火"
+    boost: ["电弧", "碳刷"]
+  - slang: "漏电"
+    standard: "接地故障漏电"
+    boost: ["接地", "绝缘"]
+  - slang: "麻手"
+    standard: "设备外壳带电"
+    boost: ["接地", "漏电"]
+  - slang: "轴电流"
+    standard: "轴承电蚀"
+    boost: ["电蚀", "轴承"]
+  - slang: "电蚀"
+    standard: "轴承电蚀"
+    boost: ["轴电流", "轴承"]
+  - slang: "划伤"
+    standard: "轴承滚道损伤"
+    boost: ["轴承", "磨损"]
+  - slang: "变频器报错"
+    standard: "变频器故障报警"
+    boost: ["变频器", "故障代码"]
+  - slang: "伺服报警"
+    standard: "伺服驱动器报警"
+    boost: ["伺服", "报警"]
+  - slang: "软启动跳闸"
+    standard: "软启动器保护跳闸"
+    boost: ["软启动", "跳闸"]
+  - slang: "热继跳"
+    standard: "热继电器过载保护动作"
+    boost: ["热继电器", "过载"]
+  - slang: "空开跳"
+    standard: "断路器跳闸"
+    boost: ["断路器", "短路"]
+  - slang: "接触器不吸"
+    standard: "接触器线圈不吸合"
+    boost: ["接触器", "线圈"]
+  - slang: "接触器叭叭响"
+    standard: "接触器衔铁抖动异响"
+    boost: ["接触器", "线圈电压"]
+  - slang: "保险烧了"
+    standard: "熔断器熔断"
+    boost: ["熔断器", "短路"]
+  - slang: "编码器丢数"
+    standard: "编码器信号丢失"
+    boost: ["编码器", "信号"]
+  - slang: "过载保护"
+    standard: "过载保护动作"
+    boost: ["过载", "热继电器"]
+  - slang: "接地跳闸"
+    standard: "接地故障保护跳闸"
+    boost: ["接地", "漏电保护"]
+  - slang: "柜子味道大"
+    standard: "配电柜内绝缘过热异味"
+    boost: ["绝缘", "过热", "烧毁"]
+  - slang: "母线电压低"
+    standard: "直流母线电压偏低"
+    boost: ["母线电压", "欠压"]
+  - slang: "停电作业"
+    standard: "LOTO 停电验电挂牌上锁作业"
+    boost: ["LOTO", "停电", "验电", "挂牌上锁"]

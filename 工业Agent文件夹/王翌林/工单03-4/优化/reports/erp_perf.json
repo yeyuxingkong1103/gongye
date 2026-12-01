@@ -1,0 +1,14 @@
+{
+  "name": "erp_inventory",
+  "calls": 28,
+  "failures": 0,
+  "fallbacks": 0,
+  "max_concurrency": 5,
+  "p50_ms": 40.05,
+  "p95_ms": 40.4,
+  "p99_ms": 41.31,
+  "avg_ms": 39.34,
+  "samples": 28,
+  "wall_ms": 42.2,
+  "throughput_qps": 710.98
+}

@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant U as 调用方(03-2 Agent)
+    participant A as FastAPI
+    participant S as KnowledgeService
+    participant E as bge Embedder
+    participant V as VectorStore
+    participant G as KnowledgeGraph
+    U->>A: POST /api/v1/knowledge/search
+    A->>S: search(query, top_k, entity_id)
+    S->>E: encode_one(query, is_query=True)
+    E-->>S: 1024维归一化向量
+    S->>V: search(vector, top_k, entity_id)
+    V-->>S: Top-K chunk + score + memory_type
+    S-->>A: hits
+    A-->>U: {code:0, data:{hits}}
+    U->>A: GET /api/v1/graph/fault/ERR04
+    A->>S: graph_fault(code)
+    S->>G: fault_facts(code)
+    G-->>S: 设备/部件/根因/措施/备件/安全 + evidence
+    A-->>U: 五元组 + 证据链

@@ -1,0 +1,324 @@
+{
+  "generated_at": "2026-11-29T22:24:42+08:00",
+  "write_first": {
+    "written": 0,
+    "dedup": 3,
+    "backend": "bge-large-zh-v1.5",
+    "sql": "sqlite"
+  },
+  "write_second_dedup": {
+    "written": 0,
+    "dedup": 3,
+    "backend": "bge-large-zh-v1.5",
+    "sql": "sqlite"
+  },
+  "retrieval": {
+    "long_term_hits": [
+      {
+        "memory_id": "MEM-9146db84885b",
+        "entity_id": "EQ-PORT-CRANE-03",
+        "memory_type": "device_case",
+        "summary": "加速运行过电流",
+        "score": 0.6485,
+        "created_at": "2026-11-29T21:55:59+08:00",
+        "source_type": "MEMORY",
+        "memory_tier": "long_term"
+      },
+      {
+        "memory_id": "MEM-8b513d43f337",
+        "entity_id": "EQ-PORT-CRANE-03",
+        "memory_type": "device_case",
+        "summary": "变频器 ERR04 加速运行过电流故障专题",
+        "score": 0.6194,
+        "created_at": "2026-11-29T22:09:07+08:00",
+        "source_type": "MEMORY",
+        "memory_tier": "long_term"
+      },
+      {
+        "memory_id": "MEM-1d85f3ae8c42",
+        "entity_id": "ERR04",
+        "memory_type": "fault_case",
+        "summary": "ERR04 案例",
+        "score": 0.639,
+        "created_at": "2026-11-29T21:55:59+08:00",
+        "source_type": "MEMORY",
+        "memory_tier": "long_term"
+      }
+    ],
+    "episodic": [
+      {
+        "memory_id": "EPI-3c34c29513c6",
+        "device_id": "EQ-PORT-CRANE-03",
+        "session_id": "MEM-NEW-SESSION-001",
+        "summary": {
+          "fault_code": "ERR04",
+          "fault_type": "变频器 ERR04 加速运行过电流故障专题",
+          "confidence": 0.6817,
+          "root_causes": [
+            "IGBT 模块异常或驱动电路失效",
+            "变频器输出电缆相间短路或对地绝缘偏低",
+            "加速时间设置过短或负载突变"
+          ],
+          "review_status": "PENDING",
+          "approved": true
+        },
+        "query": "",
+        "content_hash": "cb3bb16bc515443c9398cd6609c4cf3108840fee",
+        "created_at": "2026-11-29T21:56:02+08:00",
+        "expire_at": "2026-12-29T13:56:02+00:00",
+        "source": "diagnosis_agent",
+        "_id": "episodic-08f3eca78a1d",
+        "source_type": "MEMORY",
+        "memory_tier": "episodic"
+      }
+    ],
+    "short_ttl_s": -1
+  },
+  "diagnosis_memory_used": 2,
+  "diagnosis_knowledge_used": 10,
+  "source_type_split_ok": true,
+  "memory_evidence": [
+    {
+      "source": "MEMORY:MEM-9146db84885b",
+      "section": "加速运行过电流",
+      "evidence_type": "MEMORY",
+      "source_type": "MEMORY"
+    },
+    {
+      "source": "MEMORY:MEM-8b513d43f337",
+      "section": "变频器 ERR04 加速运行过电流故障专题",
+      "evidence_type": "MEMORY",
+      "source_type": "MEMORY"
+    }
+  ],
+  "ttl_expired": true,
+  "cleanup": {
+    "short_expired": 0,
+    "episodic_archived": 1,
+    "sql_archived": 0,
+    "at": "2026-11-29T22:24:42+08:00"
+  },
+  "persistence": {
+    "short_term_redis": {
+      "backend": "memory-ttl",
+      "keys": [
+        "wo033:short:session:INJ-1-INJ-CASE-01",
+        "wo033:short:session:INJ-2-INJ-CASE-02",
+        "wo033:short:session:INJ-3-INJ-CASE-03",
+        "wo033:short:session:INJ-4-INJ-CASE-04",
+        "wo033:short:session:INJ-5-INJ-CASE-05",
+        "wo033:short:session:INJ-6-INJ-CASE-06",
+        "wo033:short:session:INJ-7-INJ-CASE-07",
+        "wo033:short:session:MEM-NEW-SESSION-001"
+      ],
+      "stats": {
+        "backend": "memory-ttl",
+        "active_keys": 8,
+        "namespace": "wo033:short"
+      }
+    },
+    "episodic_mongo": {
+      "backend": "jsonl-collection",
+      "sample": [
+        {
+          "memory_id": "EPI-324ae879dbf5",
+          "device_id": "EQ-PORT-CRANE-03",
+          "session_id": "S-DEMO-001",
+          "summary": {
+            "fault_code": "ERR04",
+            "fault_type": "变频器 ERR04 加速运行过电流故障专题",
+            "confidence": 0.5,
+            "root_causes": [
+              "IGBT 模块异常或驱动电路失效",
+              "变频器输出电缆相间短路或对地绝缘偏低",
+              "加速时间设置过短或负载突变"
+            ],
+            "review_status": "PENDING",
+            "approved": true
+          },
+          "query": "",
+          "content_hash": "298b131eabfd26096d126eae48009f03dd5870dd",
+          "created_at": "2026-11-29T21:47:05+08:00",
+          "expire_at": "2026-12-29T13:47:05+00:00",
+          "source": "diagnosis_agent",
+          "_id": "episodic-5ecafe445692"
+        },
+        {
+          "memory_id": "EPI-1f78ceec4684",
+          "device_id": "EQ-PORT-CRANE-03",
+          "session_id": "S-DEMO-002",
+          "summary": {
+            "fault_code": "ERR04",
+            "fault_type": "变频器 ERR04 加速运行过电流故障专题",
+            "confidence": 0.5,
+            "root_causes": [
+              "IGBT 模块异常或驱动电路失效",
+              "变频器输出电缆相间短路或对地绝缘偏低",
+              "加速时间设置过短或负载突变"
+            ],
+            "review_status": "PENDING",
+            "approved": true
+          },
+          "query": "",
+          "content_hash": "9229d159c1cb25dc1e1f39c8c7a14762c5ed721e",
+          "created_at": "2026-11-29T21:47:37+08:00",
+          "expire_at": "2026-12-29T13:47:37+00:00",
+          "source": "diagnosis_agent",
+          "_id": "episodic-68ccb061228e"
+        },
+        {
+          "memory_id": "EPI-b58ded75a505",
+          "device_id": "EQ-PORT-CRANE-03",
+          "session_id": "S-DEMO-002",
+          "summary": {
+            "fault_code": "ERR04",
+            "fault_type": "变频器 ERR04 加速运行过电流故障专题",
+            "confidence": 0.8358,
+            "root_causes": [
+              "IGBT 模块异常或驱动电路失效",
+              "变频器输出电缆相间短路或对地绝缘偏低",
+              "加速时间设置过短或负载突变"
+            ],
+            "review_status": "PENDING",
+            "approved": true
+          },
+          "query": "",
+          "content_hash": "24ea0b4245cccb553d16b1d46ff840568b7eeb63",
+          "created_at": "2026-11-29T21:48:01+08:00",
+          "expire_at": "2026-12-29T13:48:01+00:00",
+          "source": "diagnosis_agent",
+          "_id": "episodic-65c191e93080"
+        }
+      ],
+      "count": 73
+    },
+    "long_term_vector": {
+      "meta": {
+        "backend": "bge-large-zh-v1.5",
+        "dim": 1024,
+        "records": 9,
+        "vectors": 9,
+        "entities": 3
+      },
+      "sample": [
+        {
+          "entity_id": "EQ-PORT-CRANE-03",
+          "memory_type": "device_case",
+          "device_id": "EQ-PORT-CRANE-03",
+          "summary": "加速运行过电流",
+          "source": "session:MEM-SEED-001",
+          "content_hash": "9146db84885b0fc37bb4590117865b8749e7a126",
+          "memory_id": "MEM-9146db84885b",
+          "source_type": "MEMORY",
+          "created_at": "2026-11-29T21:55:59+08:00",
+          "text": "设备EQ-PORT-CRANE-03 故障ERR04 加速运行过电流；候选根因：IGBT模块过热/驱动异常；置信度0.86"
+        },
+        {
+          "entity_id": "ERR04",
+          "memory_type": "fault_case",
+          "device_id": "EQ-PORT-CRANE-03",
+          "summary": "ERR04 案例",
+          "source": "session:MEM-SEED-001",
+          "content_hash": "1d85f3ae8c4281e176ed6fb20cde20dc08c5bce2",
+          "memory_id": "MEM-1d85f3ae8c42",
+          "source_type": "MEMORY",
+          "created_at": "2026-11-29T21:55:59+08:00",
+          "text": "故障码ERR04 历史诊断：设备EQ-PORT-CRANE-03 故障ERR04 加速运行过电流；候选根因：IGBT模块过热/驱动异常；置信度0.86"
+        },
+        {
+          "entity_id": "EQ-PORT-CRANE-03",
+          "memory_type": "device_profile",
+          "device_id": "EQ-PORT-CRANE-03",
+          "summary": "设备画像",
+          "source": "long_term_memory",
+          "content_hash": "e36f6191cabce913acfb9960245a7275ad4f25c9",
+          "memory_id": "MEM-e36f6191cabc",
+          "source_type": "MEMORY",
+          "created_at": "2026-11-29T21:55:59+08:00",
+          "text": "设备画像 EQ-PORT-CRANE-03：最近故障 ERR04，高置信候选 ['IGBT模块过热/驱动异常']"
+        }
+      ]
+    },
+    "long_term_sql": {
+      "stats": {
+        "backend": "sqlite",
+        "total": 11,
+        "active": 11,
+        "path": "/home/dabaie/code/实训二/工单03-3/data/store/memory_meta.db"
+      },
+      "rows": [
+        {
+          "id": 9,
+          "memory_id": "MEM-cc9fc474fa1b",
+          "entity_id": "DEV-IGBT-001",
+          "device_id": "DEV-IGBT-001",
+          "memory_type": "device_case",
+          "source_type": "MEMORY",
+          "content": "设备DEV-IGBT-001 故障ERR04 变频器 ERR04 加速运行过电流故障专题；候选根因：IGBT 模块异常或驱动电路失效；变频器输出电缆相间短路或对地绝缘偏低；加速时间设置过短或负载突变；电机绕组匝间短路或对地绝缘下降；置信度0.8416",
+          "content_hash": "c766a929cc9898d3194bec82b188e9232887e412",
+          "source": "session:DBG-I1",
+          "created_at": "2026-11-29T22:19:19+08:00",
+          "expire_at": "2027-11-29T14:19:19+00:00",
+          "archived": 0
+        },
+        {
+          "id": 10,
+          "memory_id": "MEM-948698e23e48",
+          "entity_id": "ERR04",
+          "device_id": "DEV-IGBT-001",
+          "memory_type": "fault_case",
+          "source_type": "MEMORY",
+          "content": "故障码ERR04 历史诊断：设备DEV-IGBT-001 故障ERR04 变频器 ERR04 加速运行过电流故障专题；候选根因：IGBT 模块异常或驱动电路失效；变频器输出电缆相间短路或对地绝缘偏低；加速时间设置过短或负载突变；电机绕组匝间短路或对地绝缘下降；置信度0.8416",
+          "content_hash": "db95f9681d7d6d7eb1ee1553175e88dbf2018fd4",
+          "source": "session:DBG-I1",
+          "created_at": "2026-11-29T22:19:19+08:00",
+          "expire_at": "2027-11-29T14:19:19+00:00",
+          "archived": 0
+        },
+        {
+          "id": 11,
+          "memory_id": "MEM-a96cb11ff3ab",
+          "entity_id": "DEV-IGBT-001",
+          "device_id": "DEV-IGBT-001",
+          "memory_type": "device_profile",
+          "source_type": "MEMORY",
+          "content": "设备画像 DEV-IGBT-001：最近故障 ERR04，高置信候选 ['IGBT 模块异常或驱动电路失效', '变频器输出电缆相间短路或对地绝缘偏低']",
+          "content_hash": "c6352ff064c2c93d8339b3081c83a50c77a4b360",
+          "source": "long_term_memory",
+          "created_at": "2026-11-29T22:19:19+08:00",
+          "expire_at": "2027-11-29T14:19:19+00:00",
+          "archived": 0
+        },
+        {
+          "id": 7,
+          "memory_id": "MEM-e3a49ceec1f0",
+          "entity_id": "EQ-PORT-CRANE-03",
+          "device_id": "EQ-PORT-CRANE-03",
+          "memory_type": "device_case",
+          "source_type": "MEMORY",
+          "content": "设备EQ-PORT-CRANE-03 故障ERR04 变频器 ERR04 加速运行过电流故障专题；候选根因：DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。；IGBT 模块异常或驱动电路失效；变频器输出电缆相间短路或对地绝缘偏低；加速时间设置过短或负载突变；置信度0.7821",
+          "content_hash": "b60eabac8b937610ad21bb6a1673d3e534ec9bd2",
+          "source": "session:DBG-49d44fI",
+          "created_at": "2026-11-29T22:09:30+08:00",
+          "expire_at": "2027-11-29T14:09:30+00:00",
+          "archived": 0
+        },
+        {
+          "id": 8,
+          "memory_id": "MEM-5079062f497f",
+          "entity_id": "ERR04",
+          "device_id": "EQ-PORT-CRANE-03",
+          "memory_type": "fault_case",
+          "source_type": "MEMORY",
+          "content": "故障码ERR04 历史诊断：设备EQ-PORT-CRANE-03 故障ERR04 变频器 ERR04 加速运行过电流故障专题；候选根因：DP 头屏蔽层未压接，且总线与变频器输出电缆并行敷设 50m，干扰叠加。；IGBT 模块异常或驱动电路失效；变频器输出电缆相间短路或对地绝缘偏低；加速时间设置过短或负载突变；置信度0.7821",
+          "content_hash": "21955af706f04c005b238a6b49d8fee816b55e8f",
+          "source": "session:DBG-49d44fI",
+          "created_at": "2026-11-29T22:09:30+08:00",
+          "expire_at": "2027-11-29T14:09:30+00:00",
+          "archived": 0
+        }
+      ]
+    },
+    "generated_at": "2026-11-29T22:24:42+08:00"
+  }
+}

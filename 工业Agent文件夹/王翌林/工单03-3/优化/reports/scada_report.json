@@ -1,0 +1,625 @@
+{
+  "generated_at": "2026-11-29T22:24:29+08:00",
+  "policy": "无 WO033_SCADA_URL 时强制 MOCK，并在每个测点/告警标注 dataStatus=MOCK",
+  "scenarios": [
+    {
+      "scenario": "err04_overheat",
+      "data_status": "MOCK",
+      "degraded": false,
+      "quality": {
+        "total": 8,
+        "good": 8,
+        "bad": 0,
+        "stale": 0,
+        "unavailable": 0,
+        "fallback": 0
+      },
+      "cross_check": {
+        "violations": [
+          "IGBT散热温度(DP_INVERTER_01_TEMP)=88.0℃ 超出阈值[None, 75]",
+          "电机运行温度(DP_MOTOR_01_TEMP)=74.0℃ 超出阈值[None, 70]"
+        ],
+        "checks": [
+          {
+            "check": "三相电流不平衡度",
+            "value": 7.77,
+            "unit": "%",
+            "limit": "≤10%",
+            "passed": true
+          },
+          {
+            "check": "主起升U相电流",
+            "value": 214.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升V相电流",
+            "value": 198.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升W相电流",
+            "value": 206.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "直流母线电压",
+            "value": 512.0,
+            "unit": "V",
+            "limit": {
+              "min": 500,
+              "max": 570
+            },
+            "passed": true
+          },
+          {
+            "check": "变频器输出频率",
+            "value": 0.0,
+            "unit": "Hz",
+            "limit": {
+              "min": null,
+              "max": 50
+            },
+            "passed": true
+          },
+          {
+            "check": "IGBT散热温度",
+            "value": 88.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 75
+            },
+            "passed": false
+          },
+          {
+            "check": "电机运行温度",
+            "value": 74.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 70
+            },
+            "passed": false
+          },
+          {
+            "check": "活跃告警",
+            "value": [
+              "ERR04"
+            ],
+            "passed": true
+          }
+        ],
+        "consistency": "CONFLICT",
+        "bad_quality_points": [],
+        "alarm_codes": [
+          "ERR04"
+        ]
+      },
+      "timing": {
+        "wall_ms": 45.54,
+        "concurrency": 8,
+        "avg_point_ms": 28.24,
+        "attempts": 8
+      },
+      "elapsed_ms": 46.67,
+      "all_mock": true,
+      "note": "SCADA 为 MOCK 教学数据，已在证据与输出中标记 data_status=MOCK"
+    },
+    {
+      "scenario": "normal",
+      "data_status": "MOCK",
+      "degraded": false,
+      "quality": {
+        "total": 8,
+        "good": 8,
+        "bad": 0,
+        "stale": 0,
+        "unavailable": 0,
+        "fallback": 0
+      },
+      "cross_check": {
+        "violations": [],
+        "checks": [
+          {
+            "check": "三相电流不平衡度",
+            "value": 2.51,
+            "unit": "%",
+            "limit": "≤10%",
+            "passed": true
+          },
+          {
+            "check": "主起升U相电流",
+            "value": 120.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升V相电流",
+            "value": 118.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升W相电流",
+            "value": 121.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "直流母线电压",
+            "value": 540.0,
+            "unit": "V",
+            "limit": {
+              "min": 500,
+              "max": 570
+            },
+            "passed": true
+          },
+          {
+            "check": "变频器输出频率",
+            "value": 35.0,
+            "unit": "Hz",
+            "limit": {
+              "min": null,
+              "max": 50
+            },
+            "passed": true
+          },
+          {
+            "check": "IGBT散热温度",
+            "value": 62.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 75
+            },
+            "passed": true
+          },
+          {
+            "check": "电机运行温度",
+            "value": 58.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 70
+            },
+            "passed": true
+          },
+          {
+            "check": "活跃告警",
+            "value": [],
+            "passed": true,
+            "note": "无活跃告警"
+          }
+        ],
+        "consistency": "CONSISTENT",
+        "bad_quality_points": [],
+        "alarm_codes": []
+      },
+      "timing": {
+        "wall_ms": 41.26,
+        "concurrency": 8,
+        "avg_point_ms": 27.97,
+        "attempts": 8
+      },
+      "elapsed_ms": 41.45,
+      "all_mock": true,
+      "note": "SCADA 为 MOCK 教学数据，已在证据与输出中标记 data_status=MOCK"
+    },
+    {
+      "scenario": "stale",
+      "data_status": "MOCK",
+      "degraded": false,
+      "quality": {
+        "total": 8,
+        "good": 0,
+        "bad": 0,
+        "stale": 8,
+        "unavailable": 0,
+        "fallback": 0
+      },
+      "cross_check": {
+        "violations": [
+          "IGBT散热温度(DP_INVERTER_01_TEMP)=88.0℃ 超出阈值[None, 75]",
+          "电机运行温度(DP_MOTOR_01_TEMP)=74.0℃ 超出阈值[None, 70]"
+        ],
+        "checks": [
+          {
+            "check": "三相电流不平衡度",
+            "value": 7.77,
+            "unit": "%",
+            "limit": "≤10%",
+            "passed": true
+          },
+          {
+            "check": "主起升U相电流",
+            "value": 214.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升V相电流",
+            "value": 198.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升W相电流",
+            "value": 206.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "直流母线电压",
+            "value": 512.0,
+            "unit": "V",
+            "limit": {
+              "min": 500,
+              "max": 570
+            },
+            "passed": true
+          },
+          {
+            "check": "变频器输出频率",
+            "value": 0.0,
+            "unit": "Hz",
+            "limit": {
+              "min": null,
+              "max": 50
+            },
+            "passed": true
+          },
+          {
+            "check": "IGBT散热温度",
+            "value": 88.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 75
+            },
+            "passed": false
+          },
+          {
+            "check": "电机运行温度",
+            "value": 74.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 70
+            },
+            "passed": false
+          },
+          {
+            "check": "活跃告警",
+            "value": [
+              "ERR04"
+            ],
+            "passed": true
+          }
+        ],
+        "consistency": "CONFLICT",
+        "bad_quality_points": [
+          "DP_CRANE_U_CURRENT",
+          "DP_CRANE_V_CURRENT",
+          "DP_CRANE_W_CURRENT",
+          "DP_CRANE_DC_BUS",
+          "DP_CRANE_OUT_FREQ",
+          "DP_INVERTER_01_TEMP",
+          "DP_MOTOR_01_TEMP",
+          "DP_CRANE_ALARM_CODE"
+        ],
+        "alarm_codes": [
+          "ERR04"
+        ]
+      },
+      "timing": {
+        "wall_ms": 42.33,
+        "concurrency": 8,
+        "avg_point_ms": 25.4,
+        "attempts": 8
+      },
+      "elapsed_ms": 42.59,
+      "all_mock": true,
+      "note": "SCADA 为 MOCK 教学数据，已在证据与输出中标记 data_status=MOCK"
+    },
+    {
+      "scenario": "bad_quality",
+      "data_status": "MOCK",
+      "degraded": false,
+      "quality": {
+        "total": 8,
+        "good": 7,
+        "bad": 1,
+        "stale": 0,
+        "unavailable": 1,
+        "fallback": 0
+      },
+      "cross_check": {
+        "violations": [],
+        "checks": [
+          {
+            "check": "三相电流不平衡度",
+            "value": 2.51,
+            "unit": "%",
+            "limit": "≤10%",
+            "passed": true
+          },
+          {
+            "check": "主起升U相电流",
+            "value": 120.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升V相电流",
+            "value": 118.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升W相电流",
+            "value": 121.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "直流母线电压",
+            "value": 540.0,
+            "unit": "V",
+            "limit": {
+              "min": 500,
+              "max": 570
+            },
+            "passed": true
+          },
+          {
+            "check": "变频器输出频率",
+            "value": 0.0,
+            "unit": "Hz",
+            "limit": {
+              "min": null,
+              "max": 50
+            },
+            "passed": true
+          },
+          {
+            "check": "电机运行温度",
+            "value": 58.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 70
+            },
+            "passed": true
+          },
+          {
+            "check": "活跃告警",
+            "value": [
+              "ERR04"
+            ],
+            "passed": true
+          }
+        ],
+        "consistency": "CONSISTENT",
+        "bad_quality_points": [
+          "DP_INVERTER_01_TEMP"
+        ],
+        "alarm_codes": [
+          "ERR04"
+        ]
+      },
+      "timing": {
+        "wall_ms": 43.24,
+        "concurrency": 8,
+        "avg_point_ms": 27.72,
+        "attempts": 8
+      },
+      "elapsed_ms": 43.48,
+      "all_mock": true,
+      "note": "SCADA 为 MOCK 教学数据，已在证据与输出中标记 data_status=MOCK"
+    },
+    {
+      "scenario": "timeout",
+      "data_status": "HISTORICAL",
+      "degraded": true,
+      "quality": {
+        "total": 8,
+        "good": 0,
+        "bad": 0,
+        "stale": 0,
+        "unavailable": 0,
+        "fallback": 8
+      },
+      "cross_check": {
+        "violations": [
+          "IGBT散热温度(DP_INVERTER_01_TEMP)=88.0℃ 超出阈值[None, 75]",
+          "电机运行温度(DP_MOTOR_01_TEMP)=74.0℃ 超出阈值[None, 70]"
+        ],
+        "checks": [
+          {
+            "check": "三相电流不平衡度",
+            "value": 7.77,
+            "unit": "%",
+            "limit": "≤10%",
+            "passed": true
+          },
+          {
+            "check": "主起升U相电流",
+            "value": 214.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升V相电流",
+            "value": 198.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "主起升W相电流",
+            "value": 206.0,
+            "unit": "A",
+            "limit": {
+              "min": null,
+              "max": 260
+            },
+            "passed": true
+          },
+          {
+            "check": "直流母线电压",
+            "value": 512.0,
+            "unit": "V",
+            "limit": {
+              "min": 500,
+              "max": 570
+            },
+            "passed": true
+          },
+          {
+            "check": "变频器输出频率",
+            "value": 0.0,
+            "unit": "Hz",
+            "limit": {
+              "min": null,
+              "max": 50
+            },
+            "passed": true
+          },
+          {
+            "check": "IGBT散热温度",
+            "value": 88.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 75
+            },
+            "passed": false
+          },
+          {
+            "check": "电机运行温度",
+            "value": 74.0,
+            "unit": "℃",
+            "limit": {
+              "min": null,
+              "max": 70
+            },
+            "passed": false
+          },
+          {
+            "check": "活跃告警",
+            "value": [
+              "ERR04"
+            ],
+            "passed": true
+          }
+        ],
+        "consistency": "CONFLICT",
+        "bad_quality_points": [
+          "DP_CRANE_U_CURRENT",
+          "DP_CRANE_V_CURRENT",
+          "DP_CRANE_W_CURRENT",
+          "DP_CRANE_DC_BUS",
+          "DP_CRANE_OUT_FREQ",
+          "DP_INVERTER_01_TEMP",
+          "DP_MOTOR_01_TEMP",
+          "DP_CRANE_ALARM_CODE"
+        ],
+        "alarm_codes": [
+          "ERR04"
+        ]
+      },
+      "timing": {
+        "wall_ms": 695.88,
+        "concurrency": 8,
+        "avg_point_ms": 675.85,
+        "attempts": 24
+      },
+      "elapsed_ms": 696.09,
+      "all_mock": true,
+      "note": ""
+    }
+  ],
+  "concurrency": {
+    "rows": [
+      {
+        "concurrency": 1,
+        "wall_ms": 91.75,
+        "avg_point_ms": 10.16,
+        "points": 8
+      },
+      {
+        "concurrency": 8,
+        "wall_ms": 38.37,
+        "avg_point_ms": 22.4,
+        "points": 8
+      }
+    ],
+    "speedup": 2.39
+  },
+  "checks": {
+    "mock_labeled": true,
+    "timeout_degraded": true,
+    "stale_detected": true,
+    "bad_quality_detected": true
+  }
+}

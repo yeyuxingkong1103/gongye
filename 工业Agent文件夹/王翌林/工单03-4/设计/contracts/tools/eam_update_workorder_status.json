@@ -1,0 +1,33 @@
+{
+  "name": "eam.update_workorder_status",
+  "version": "1.0.0",
+  "server": "eam-mcp",
+  "title": "回写 EAM 工单状态",
+  "keywords": ["状态同步", "状态回写", "回写", "同步状态", "同步为", "状态"],
+  "description": "把平台工单状态（已派工/维修中/待审核/已关闭）同步回写 EAM。写操作；仅在获得维修主管或系统管理员授权后调用。只允许合法状态机流转，禁止跳状态。",
+  "inputSchema": {
+    "type": "object",
+    "required": ["workorder_id", "eam_workorder_no", "status", "approval_token"],
+    "properties": {
+      "workorder_id": {"type": "string"},
+      "eam_workorder_no": {"type": "string", "description": "EAM 工单号 EAM-WO-..."},
+      "status": {"type": "string", "enum": ["已派工", "维修中", "待审核", "已关闭"]},
+      "approval_token": {"type": "string", "description": "主管审批令牌（HITL）"}
+    },
+    "additionalProperties": false
+  },
+  "outputSchema": {
+    "type": "object",
+    "required": ["workorder_id", "eam_workorder_no", "synced"],
+    "properties": {
+      "workorder_id": {"type": "string"}, "eam_workorder_no": {"type": "string"},
+      "synced": {"type": "boolean"}, "status": {"type": "string"}
+    }
+  },
+  "requiresApproval": true,
+  "approval_action": "create_and_dispatch",
+  "sideEffects": "write",
+  "timeout_ms": 4000,
+  "retries": 1,
+  "errorCodes": ["INVALID_ARGUMENT", "APPROVAL_REQUIRED", "NOT_FOUND", "UPSTREAM_ERROR"]
+}

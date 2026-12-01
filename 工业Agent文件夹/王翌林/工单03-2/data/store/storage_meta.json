@@ -1,0 +1,12 @@
+{
+  "mongo": {
+    "backend": "jsonl-fallback",
+    "db": "wo032_retrieval",
+    "path": "/home/dabaie/code/实训二/工单03-2/data/store/mongo_eval",
+    "collections": {
+      "retrieval_traces": 965,
+      "retrieval_traces_sample": 20
+    }
+  },
+  "note": "未部署 MongoDB 时使用同集合语义的本地 JSONL，字段与索引完全一致"
+}
