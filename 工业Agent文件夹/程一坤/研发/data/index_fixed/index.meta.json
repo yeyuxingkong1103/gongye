@@ -1,0 +1,10 @@
+{
+  "strategy": "fixed",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "dim": 1024,
+  "mode": "st",
+  "n_chunks": 166,
+  "fingerprint": "69b8c399394c8454",
+  "built_at": "2026-11-29 18:20:49",
+  "snapshot_tag": "fixed-69b8c399394c8454"
+}

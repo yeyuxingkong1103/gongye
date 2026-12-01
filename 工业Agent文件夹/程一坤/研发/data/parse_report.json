@@ -1,0 +1,32 @@
+{
+  "n_docs": 19,
+  "n_ok": 19,
+  "n_error": 0,
+  "concurrency": 4,
+  "serial_seconds": 0.08,
+  "parallel_seconds": 0.05,
+  "speedup": 1.48,
+  "avg_per_file_ms": 0,
+  "slowest": [
+    {
+      "file": "README.md",
+      "ms": 1
+    },
+    {
+      "file": "保养计划/年度保养计划.md",
+      "ms": 1
+    },
+    {
+      "file": "制度文件/电气安全红线十条.md",
+      "ms": 1
+    },
+    {
+      "file": "制度文件/电气设备管理制度汇编.md",
+      "ms": 1
+    },
+    {
+      "file": "台账与票样/MTTR与MTBF月度统计示例.md",
+      "ms": 1
+    }
+  ]
+}

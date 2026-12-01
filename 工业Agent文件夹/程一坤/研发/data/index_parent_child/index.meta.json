@@ -1,0 +1,10 @@
+{
+  "strategy": "parent_child",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "dim": 1024,
+  "mode": "st",
+  "n_chunks": 621,
+  "fingerprint": "028f1773a3c31c47",
+  "built_at": "2026-11-29 18:23:13",
+  "snapshot_tag": "parent_child-028f1773a3c31c47"
+}

@@ -1,0 +1,35 @@
+{
+ "WO-20261130-001": {
+  "workorder_id": "WO-20261130-001",
+  "device_id": "EQ-PORT-CRANE-03",
+  "actual_fault": {
+   "fault_type": "变频器ERR04过流（IGBT过热，散热风道堵塞）",
+   "confirmed_root_cause": "待专家确认"
+  },
+  "repair_record": {
+   "actual_steps": [
+    "完成LOTO停电验电放电接地",
+    "清理散热风道更换散热风机",
+    "更换IGBT模块试运行通过"
+   ],
+   "actual_spares": [
+    {
+     "part_no": "SP-INV-IGBT-03",
+     "qty": 1
+    }
+   ],
+   "actual_hours": 3.0,
+   "test_result": "试运行通过"
+  },
+  "technician_feedback": "已恢复",
+  "photos": [],
+  "expert_review": {
+   "status": "APPROVED",
+   "reviewer": "专家-陈工",
+   "confirmed_root_cause": "IGBT过热：散热风道堵塞致散热失效",
+   "note": "",
+   "time": "2026-11-30 18:36:37"
+  },
+  "submitted_at": "2026-11-30 18:36:37"
+ }
+}

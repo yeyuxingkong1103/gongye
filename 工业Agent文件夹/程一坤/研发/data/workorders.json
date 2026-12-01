@@ -1,0 +1,400 @@
+{
+ "WO-20261129-001": {
+  "workorder_id": "WO-20261129-001",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流",
+  "fault_code": "ERR04",
+  "confidence": 0.85,
+  "evidence": [
+   {
+    "source": "案例库"
+   }
+  ],
+  "repair_steps": [
+   {
+    "action": "停电验电"
+   }
+  ],
+  "required_spares": [],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "低压电工证",
+  "status": "PENDING_APPROVAL",
+  "created_at": "2026-11-29 18:33:39",
+  "updated_at": "2026-11-29 18:33:39",
+  "diagnosis_session": ""
+ },
+ "WO-20261129-002": {
+  "workorder_id": "WO-20261129-002",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流故障",
+  "fault_code": "ERR04",
+  "confidence": 0.35,
+  "evidence": [
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 20｜变频器运行时 PLC 输入误动作",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3879
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3526
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 07｜星三角启动切换瞬间跳闸",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3321
+   },
+   {
+    "source": "Scada-LTS",
+    "metric": "DP_IGBT_TEMP",
+    "value": 88,
+    "unit": "℃",
+    "quality": "GOOD",
+    "data_status": "MOCK"
+   }
+  ],
+  "repair_steps": [
+   {
+    "step_order": 1,
+    "action": "完成停电、隔离、挂牌上锁(LOTO)、验电、放电、接地"
+   },
+   {
+    "step_order": 2,
+    "action": "依据排查步骤检查散热风机与 IGBT 温度（对照点检标准）"
+   },
+   {
+    "step_order": 3,
+    "action": "确认备件库存后更换损坏部件，试运行验证"
+   }
+  ],
+  "required_spares": [
+   {
+    "part_no": "SP-INV-IGBT-03",
+    "quantity": 1,
+    "stock_status": "PENDING_CHECK"
+   }
+  ],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "符合低压电工作业资质的电气维修人员",
+  "status": "DISPATCHED",
+  "created_at": "2026-11-29 18:37:38",
+  "updated_at": "2026-11-29 18:37:38",
+  "diagnosis_session": "PENDING_HUMAN",
+  "human_approved": true
+ },
+ "WO-20261129-003": {
+  "workorder_id": "WO-20261129-003",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流故障",
+  "fault_code": "ERR04",
+  "confidence": 0.35,
+  "evidence": [
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 20｜变频器运行时 PLC 输入误动作",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3879
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3526
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 07｜星三角启动切换瞬间跳闸",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3321
+   },
+   {
+    "source": "Scada-LTS",
+    "metric": "DP_IGBT_TEMP",
+    "value": 88,
+    "unit": "℃",
+    "quality": "GOOD",
+    "data_status": "MOCK"
+   }
+  ],
+  "repair_steps": [
+   {
+    "step_order": 1,
+    "action": "完成停电、隔离、挂牌上锁(LOTO)、验电、放电、接地"
+   },
+   {
+    "step_order": 2,
+    "action": "依据排查步骤检查散热风机与 IGBT 温度（对照点检标准）"
+   },
+   {
+    "step_order": 3,
+    "action": "确认备件库存后更换损坏部件，试运行验证"
+   }
+  ],
+  "required_spares": [],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "符合低压电工作业资质的电气维修人员",
+  "status": "DRAFT",
+  "created_at": "2026-11-29 18:37:38",
+  "updated_at": "2026-11-29 18:37:38",
+  "diagnosis_session": "PENDING_HUMAN",
+  "human_approved": true
+ },
+ "WO-20261129-004": {
+  "workorder_id": "WO-20261129-004",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流故障",
+  "fault_code": "ERR04",
+  "confidence": 0.35,
+  "evidence": [
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 20｜变频器运行时 PLC 输入误动作",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3879
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3526
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 07｜星三角启动切换瞬间跳闸",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3321
+   },
+   {
+    "source": "Scada-LTS",
+    "metric": "DP_IGBT_TEMP",
+    "value": 88,
+    "unit": "℃",
+    "quality": "GOOD",
+    "data_status": "MOCK"
+   }
+  ],
+  "repair_steps": [
+   {
+    "step_order": 1,
+    "action": "完成停电、隔离、挂牌上锁(LOTO)、验电、放电、接地"
+   },
+   {
+    "step_order": 2,
+    "action": "依据排查步骤检查散热风机与 IGBT 温度（对照点检标准）"
+   },
+   {
+    "step_order": 3,
+    "action": "确认备件库存后更换损坏部件，试运行验证"
+   }
+  ],
+  "required_spares": [
+   {
+    "part_no": "SP-INV-IGBT-03",
+    "quantity": 1,
+    "stock_status": "PENDING_CHECK"
+   }
+  ],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "符合低压电工作业资质的电气维修人员",
+  "status": "DISPATCHED",
+  "created_at": "2026-11-29 18:39:03",
+  "updated_at": "2026-11-29 18:39:03",
+  "diagnosis_session": "PENDING_HUMAN",
+  "human_approved": true
+ },
+ "WO-20261129-005": {
+  "workorder_id": "WO-20261129-005",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流故障",
+  "fault_code": "ERR04",
+  "confidence": 0.35,
+  "evidence": [
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 20｜变频器运行时 PLC 输入误动作",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3879
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3526
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 07｜星三角启动切换瞬间跳闸",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3321
+   },
+   {
+    "source": "Scada-LTS",
+    "metric": "DP_IGBT_TEMP",
+    "value": 88,
+    "unit": "℃",
+    "quality": "GOOD",
+    "data_status": "MOCK"
+   }
+  ],
+  "repair_steps": [
+   {
+    "step_order": 1,
+    "action": "完成停电、隔离、挂牌上锁(LOTO)、验电、放电、接地"
+   },
+   {
+    "step_order": 2,
+    "action": "依据排查步骤检查散热风机与 IGBT 温度（对照点检标准）"
+   },
+   {
+    "step_order": 3,
+    "action": "确认备件库存后更换损坏部件，试运行验证"
+   }
+  ],
+  "required_spares": [],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "符合低压电工作业资质的电气维修人员",
+  "status": "DRAFT",
+  "created_at": "2026-11-29 18:39:03",
+  "updated_at": "2026-11-29 18:39:03",
+  "diagnosis_session": "PENDING_HUMAN",
+  "human_approved": true
+ },
+ "WO-20261130-001": {
+  "workorder_id": "WO-20261130-001",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流故障",
+  "fault_code": "ERR04",
+  "confidence": 0.35,
+  "evidence": [
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 20｜变频器运行时 PLC 输入误动作",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3852
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3502
+   },
+   {
+    "source": "工单沉淀/NEWCASE-WO-20261129-004.md",
+    "section": "NEWCASE-WO-20261129-004",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3468
+   },
+   {
+    "source": "Scada-LTS",
+    "metric": "DP_IGBT_TEMP",
+    "value": 88,
+    "unit": "℃",
+    "quality": "GOOD",
+    "data_status": "MOCK"
+   }
+  ],
+  "repair_steps": [
+   {
+    "step_order": 1,
+    "action": "完成停电、隔离、挂牌上锁(LOTO)、验电、放电、接地"
+   },
+   {
+    "step_order": 2,
+    "action": "依据排查步骤检查散热风机与 IGBT 温度（对照点检标准）"
+   },
+   {
+    "step_order": 3,
+    "action": "确认备件库存后更换损坏部件，试运行验证"
+   }
+  ],
+  "required_spares": [
+   {
+    "part_no": "SP-INV-IGBT-03",
+    "quantity": 1,
+    "stock_status": "PENDING_CHECK"
+   }
+  ],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "符合低压电工作业资质的电气维修人员",
+  "status": "DISPATCHED",
+  "created_at": "2026-11-30 18:36:36",
+  "updated_at": "2026-11-30 18:36:37",
+  "diagnosis_session": "PENDING_HUMAN",
+  "human_approved": true
+ },
+ "WO-20261130-002": {
+  "workorder_id": "WO-20261130-002",
+  "device_id": "EQ-PORT-CRANE-03",
+  "site_id": "East_China",
+  "fault_type": "变频器过流故障",
+  "fault_code": "ERR04",
+  "confidence": 0.35,
+  "evidence": [
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 20｜变频器运行时 PLC 输入误动作",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3852
+   },
+   {
+    "source": "故障库/50个故障案例库.md",
+    "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3502
+   },
+   {
+    "source": "工单沉淀/NEWCASE-WO-20261129-004.md",
+    "section": "NEWCASE-WO-20261129-004",
+    "evidence_type": "KNOWLEDGE",
+    "score": 0.3468
+   },
+   {
+    "source": "Scada-LTS",
+    "metric": "DP_IGBT_TEMP",
+    "value": 88,
+    "unit": "℃",
+    "quality": "GOOD",
+    "data_status": "MOCK"
+   }
+  ],
+  "repair_steps": [
+   {
+    "step_order": 1,
+    "action": "完成停电、隔离、挂牌上锁(LOTO)、验电、放电、接地"
+   },
+   {
+    "step_order": 2,
+    "action": "依据排查步骤检查散热风机与 IGBT 温度（对照点检标准）"
+   },
+   {
+    "step_order": 3,
+    "action": "确认备件库存后更换损坏部件，试运行验证"
+   }
+  ],
+  "required_spares": [],
+  "estimated_hours": 2.5,
+  "urgency_level": "P1",
+  "assignee_skill_required": "符合低压电工作业资质的电气维修人员",
+  "status": "DRAFT",
+  "created_at": "2026-11-30 18:36:36",
+  "updated_at": "2026-11-30 18:36:36",
+  "diagnosis_session": "PENDING_HUMAN",
+  "human_approved": true
+ }
+}
