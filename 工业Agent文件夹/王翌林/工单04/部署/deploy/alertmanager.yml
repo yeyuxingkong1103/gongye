@@ -1,0 +1,8 @@
+route:
+  receiver: internal-operations
+  group_by: [alertname]
+  group_wait: 30s
+  repeat_interval: 4h
+# 部署方必须配置内部值班webhook；默认仅保存告警，不伪称已通知。
+receivers:
+  - name: internal-operations

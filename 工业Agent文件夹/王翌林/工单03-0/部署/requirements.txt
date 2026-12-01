@@ -1,0 +1,20 @@
+# 工单03-0 运行依赖（Python 3.10）
+# 说明：torch 请按部署环境安装 CPU/CUDA 版本，见 deploy/install_env.sh
+sentence-transformers>=3.0
+torch>=2.0
+qdrant-client>=1.9
+networkx>=3.2
+jsonschema>=4.0
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+pydantic>=2.0
+streamlit>=1.35
+pandas>=2.0
+numpy>=1.24
+jieba>=0.42
+PyYAML>=6.0
+pytest>=8.0
+requests>=2.31
+openpyxl>=3.1
+pymupdf>=1.24

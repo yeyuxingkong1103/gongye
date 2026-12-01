@@ -1,0 +1,27 @@
+mindmap
+  root((工业故障诊断<br/>MVP 通用 RAG))
+    数据层
+      EEMS 17 份 Markdown
+      8 大目录资产
+    处理层
+      TextLoader 通用加载
+      固定字符切块 500/50
+      bge-large-zh-v1.5 1024 维
+      Qdrant HNSW 余弦
+      稠密检索 Top-3
+      简单 Prompt 生成
+    应用层
+      Streamlit 白盒工作台
+      技师问答终端
+      RAG 透视窗
+      Badcase 一键打标
+      FastAPI 查询接口
+    评测层
+      Golden Test Set 105 条
+      Hit@3 召回率
+      时延与 Token 统计
+      三大缺陷归因
+    已知缺陷
+      语义漂移 ERR04 vs ERR02
+      表格与安全框被切碎
+      无 SCADA 与工单动作

@@ -1,0 +1,20 @@
+{
+  "item_count": 175,
+  "case_count": 50,
+  "topic_count": 1,
+  "needs_review_count": 43,
+  "fault_codes": [
+    "A.320",
+    "A.400",
+    "A.410",
+    "A.810",
+    "A.910",
+    "BF",
+    "ERR04",
+    "F30001",
+    "OB86",
+    "OC",
+    "OV",
+    "SF"
+  ]
+}

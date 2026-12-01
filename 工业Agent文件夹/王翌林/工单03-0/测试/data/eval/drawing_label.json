@@ -1,0 +1,449 @@
+{
+  "drawing": "DWG-PORT-CRANE-03-ELEC-01",
+  "component_count": 40,
+  "components": [
+    {
+      "tag": "QS1",
+      "type": "隔离开关",
+      "name": "主回路隔离开关",
+      "from": "L1,L2,L3",
+      "to": "QF1"
+    },
+    {
+      "tag": "QF1",
+      "type": "断路器",
+      "name": "主回路塑壳断路器",
+      "from": "QS1",
+      "to": "KM1"
+    },
+    {
+      "tag": "QF2",
+      "type": "断路器",
+      "name": "控制回路断路器",
+      "from": "TC1",
+      "to": "PS1"
+    },
+    {
+      "tag": "QF3",
+      "type": "断路器",
+      "name": "制动回路断路器",
+      "from": "L1,L2",
+      "to": "R1"
+    },
+    {
+      "tag": "FU1",
+      "type": "熔断器",
+      "name": "主回路快速熔断器",
+      "from": "KM1",
+      "to": "U1"
+    },
+    {
+      "tag": "FU2",
+      "type": "熔断器",
+      "name": "控制回路熔断器",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "FU3",
+      "type": "熔断器",
+      "name": "照明回路熔断器",
+      "from": "TC1",
+      "to": "HL3"
+    },
+    {
+      "tag": "KM1",
+      "type": "接触器",
+      "name": "主接触器",
+      "from": "QF1",
+      "to": "FR1"
+    },
+    {
+      "tag": "KM2",
+      "type": "接触器",
+      "name": "正转接触器",
+      "from": "FR1",
+      "to": "U1"
+    },
+    {
+      "tag": "KM3",
+      "type": "接触器",
+      "name": "反转接触器",
+      "from": "FR1",
+      "to": "U1"
+    },
+    {
+      "tag": "KM4",
+      "type": "接触器",
+      "name": "制动接触器",
+      "from": "QF3",
+      "to": "R1"
+    },
+    {
+      "tag": "FR1",
+      "type": "热继电器",
+      "name": "主电机热继电器",
+      "from": "KM1",
+      "to": "M1"
+    },
+    {
+      "tag": "FR2",
+      "type": "热继电器",
+      "name": "液压泵热继电器",
+      "from": "KM2",
+      "to": "M2"
+    },
+    {
+      "tag": "U1",
+      "type": "变频器",
+      "name": "主起升汇川变频器",
+      "from": "KM2,KM3",
+      "to": "M1"
+    },
+    {
+      "tag": "U2",
+      "type": "变频器",
+      "name": "小车行走变频器",
+      "from": "QF1",
+      "to": "M2"
+    },
+    {
+      "tag": "M1",
+      "type": "电机",
+      "name": "主起升三相异步电机",
+      "from": "U1",
+      "to": "PE1"
+    },
+    {
+      "tag": "M2",
+      "type": "电机",
+      "name": "液压泵电机",
+      "from": "U2",
+      "to": "PE1"
+    },
+    {
+      "tag": "M3",
+      "type": "电机",
+      "name": "回转电机",
+      "from": "KM4",
+      "to": "PE1"
+    },
+    {
+      "tag": "R1",
+      "type": "制动电阻",
+      "name": "能耗制动电阻",
+      "from": "KM4",
+      "to": "PE1"
+    },
+    {
+      "tag": "TC1",
+      "type": "控制变压器",
+      "name": "380V/220V控制变压器",
+      "from": "L1,L2",
+      "to": "QF2"
+    },
+    {
+      "tag": "PS1",
+      "type": "开关电源",
+      "name": "DC24V开关电源",
+      "from": "QF2",
+      "to": "PLC1"
+    },
+    {
+      "tag": "PLC1",
+      "type": "PLC",
+      "name": "主控PLC S7-1200",
+      "from": "PS1",
+      "to": "KA1"
+    },
+    {
+      "tag": "HMI1",
+      "type": "触摸屏",
+      "name": "司机室触摸屏",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "SB1",
+      "type": "按钮",
+      "name": "启动按钮",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "SB2",
+      "type": "按钮",
+      "name": "停止按钮",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "SB3",
+      "type": "按钮",
+      "name": "急停按钮",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "SA1",
+      "type": "转换开关",
+      "name": "本地/远程转换开关",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "KA1",
+      "type": "中间继电器",
+      "name": "主接触器控制继电器",
+      "from": "PLC1",
+      "to": "KM1"
+    },
+    {
+      "tag": "KA2",
+      "type": "中间继电器",
+      "name": "制动控制继电器",
+      "from": "PLC1",
+      "to": "KM4"
+    },
+    {
+      "tag": "KA3",
+      "type": "中间继电器",
+      "name": "报警输出继电器",
+      "from": "PLC1",
+      "to": "HL2"
+    },
+    {
+      "tag": "KT1",
+      "type": "时间继电器",
+      "name": "星三角延时继电器",
+      "from": "PLC1",
+      "to": "KM3"
+    },
+    {
+      "tag": "HL1",
+      "type": "指示灯",
+      "name": "电源指示灯",
+      "from": "PS1",
+      "to": "PE1"
+    },
+    {
+      "tag": "HL2",
+      "type": "指示灯",
+      "name": "故障指示灯",
+      "from": "KA3",
+      "to": "PE1"
+    },
+    {
+      "tag": "HL3",
+      "type": "指示灯",
+      "name": "照明指示灯",
+      "from": "FU3",
+      "to": "PE1"
+    },
+    {
+      "tag": "SQ1",
+      "type": "限位开关",
+      "name": "起升上限位",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "SQ2",
+      "type": "限位开关",
+      "name": "起升下限位",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "B1",
+      "type": "编码器",
+      "name": "起升编码器",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "PT1",
+      "type": "温度传感器",
+      "name": "IGBT散热温度PT100",
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "CT1",
+      "type": "电流互感器",
+      "name": "主回路电流互感器",
+      "from": "U1",
+      "to": "PLC1"
+    },
+    {
+      "tag": "Z1",
+      "type": "浪涌保护器",
+      "name": "控制回路浪涌保护器",
+      "from": "QF2",
+      "to": "PE1"
+    }
+  ],
+  "connections": [
+    {
+      "from": "L1,L2,L3",
+      "to": "QF1"
+    },
+    {
+      "from": "QS1",
+      "to": "KM1"
+    },
+    {
+      "from": "TC1",
+      "to": "PS1"
+    },
+    {
+      "from": "L1,L2",
+      "to": "R1"
+    },
+    {
+      "from": "KM1",
+      "to": "U1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "TC1",
+      "to": "HL3"
+    },
+    {
+      "from": "QF1",
+      "to": "FR1"
+    },
+    {
+      "from": "FR1",
+      "to": "U1"
+    },
+    {
+      "from": "FR1",
+      "to": "U1"
+    },
+    {
+      "from": "QF3",
+      "to": "R1"
+    },
+    {
+      "from": "KM1",
+      "to": "M1"
+    },
+    {
+      "from": "KM2",
+      "to": "M2"
+    },
+    {
+      "from": "KM2,KM3",
+      "to": "M1"
+    },
+    {
+      "from": "QF1",
+      "to": "M2"
+    },
+    {
+      "from": "U1",
+      "to": "PE1"
+    },
+    {
+      "from": "U2",
+      "to": "PE1"
+    },
+    {
+      "from": "KM4",
+      "to": "PE1"
+    },
+    {
+      "from": "KM4",
+      "to": "PE1"
+    },
+    {
+      "from": "L1,L2",
+      "to": "QF2"
+    },
+    {
+      "from": "QF2",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "KA1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PLC1",
+      "to": "KM1"
+    },
+    {
+      "from": "PLC1",
+      "to": "KM4"
+    },
+    {
+      "from": "PLC1",
+      "to": "HL2"
+    },
+    {
+      "from": "PLC1",
+      "to": "KM3"
+    },
+    {
+      "from": "PS1",
+      "to": "PE1"
+    },
+    {
+      "from": "KA3",
+      "to": "PE1"
+    },
+    {
+      "from": "FU3",
+      "to": "PE1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "PS1",
+      "to": "PLC1"
+    },
+    {
+      "from": "U1",
+      "to": "PLC1"
+    },
+    {
+      "from": "QF2",
+      "to": "PE1"
+    }
+  ],
+  "note": "人工标注；Z1 因图纸污损类型不可辨，识别结果应为 UNKNOWN/needs_review"
+}

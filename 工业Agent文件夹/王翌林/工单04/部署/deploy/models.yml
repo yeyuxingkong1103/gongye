@@ -1,0 +1,34 @@
+# 分别在中心与边缘宿主机启用central/edge profile；禁止自动下载模型。
+services:
+  central-llm:
+    image: vllm/vllm-openai:v0.7.3
+    profiles: [central]
+    environment: {HF_HUB_OFFLINE: '1', TRANSFORMERS_OFFLINE: '1'}
+    volumes: ["${WO04_MODEL_DIR:?离线模型目录}:/model:ro"]
+    entrypoint: [/bin/bash, -ec]
+    command:
+      - >-
+        args=(); if [ "${WO04_MODEL_QUANTIZATION:-none}" != none ]; then args+=(--quantization "${WO04_MODEL_QUANTIZATION}"); fi;
+        exec python -m vllm.entrypoints.openai.api_server --model /model --served-model-name qwen-central
+        --revision "${WO04_MODEL_REVISION:?必须锁定模型版本}"
+        --dtype "${WO04_MODEL_DTYPE:-half}" --tensor-parallel-size "${WO04_TENSOR_PARALLEL:-4}"
+        --gpu-memory-utilization "${WO04_GPU_MEMORY_UTILIZATION:-0.90}" --api-key "${WO04_LLM_API_KEY:?必须设置推理密钥}" "$${args[@]}"
+    ports: ["${WO04_CENTER_BIND_IP:?中心内网IP}:8000:8000"]
+    gpus: all
+    ipc: host
+  edge-llm:
+    image: vllm/vllm-openai:v0.7.3
+    profiles: [edge]
+    environment: {HF_HUB_OFFLINE: '1', TRANSFORMERS_OFFLINE: '1'}
+    volumes: ["${WO04_EDGE_MODEL_DIR:?离线7B或14B目录}:/model:ro"]
+    entrypoint: [/bin/bash, -ec]
+    command:
+      - >-
+        args=(); if [ "${WO04_EDGE_QUANTIZATION:-none}" != none ]; then args+=(--quantization "${WO04_EDGE_QUANTIZATION}"); fi;
+        exec python -m vllm.entrypoints.openai.api_server --model /model --served-model-name qwen-edge
+        --revision "${WO04_EDGE_MODEL_REVISION:?必须锁定模型版本}"
+        --dtype "${WO04_EDGE_DTYPE:-half}" --tensor-parallel-size "${WO04_EDGE_TENSOR_PARALLEL:-1}"
+        --gpu-memory-utilization "${WO04_EDGE_GPU_MEMORY_UTILIZATION:-0.85}" --api-key "${WO04_LLM_API_KEY:?必须设置推理密钥}" "$${args[@]}"
+    ports: ["${WO04_EDGE_BIND_IP:?边缘内网IP}:8000:8000"]
+    gpus: all
+    ipc: host

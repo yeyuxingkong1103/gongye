@@ -1,0 +1,540 @@
+{
+  "mode": "contract",
+  "status": "CONTRACT_PASS",
+  "reasons": [],
+  "metrics": {},
+  "per_question": [
+    {
+      "test_id": "GOLDEN-001",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-002",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-003",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-004",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-005",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-006",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-007",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-008",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-009",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-010",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-011",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-012",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-013",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-014",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-015",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-016",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-017",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-018",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-019",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-020",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-021",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-022",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-023",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-024",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-025",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-026",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-027",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-028",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-029",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-030",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-031",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-032",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-033",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-034",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-035",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-036",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-037",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-038",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-039",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-040",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-041",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-042",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-043",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-044",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-045",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-046",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-047",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-048",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-049",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-050",
+      "category_group": "精确短码/元器件",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-051",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-052",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-053",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-054",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-055",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-056",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-057",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-058",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-059",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-060",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-061",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-062",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-063",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-064",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-065",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-066",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-067",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-068",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-069",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-070",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-071",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-072",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-073",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-074",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-075",
+      "category_group": "多表多参数联合核验",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-076",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-077",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-078",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-079",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-080",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-081",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-082",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-083",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-084",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-085",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-086",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-087",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-088",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-089",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-090",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-091",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-092",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-093",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-094",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-095",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-096",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-097",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-098",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-099",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-100",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-101",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-102",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-103",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-104",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    },
+    {
+      "test_id": "GOLDEN-105",
+      "category_group": "高危停机及应急",
+      "contract_errors": []
+    }
+  ],
+  "categories": {},
+  "versions": {
+    "evaluation_sha256": "d3402ff043a0a268e16a14b85914f251e32394ffdecf8760406dc8b9f371fe92",
+    "ragas_required": "0.2.15",
+    "dataset_sha256": "38fc656f2af0d008f16d653ab2320b9662cf24c2ab2108e7a267aa416a15a534"
+  },
+  "scope": "data/evidence contract only; not Ragas or release approval"
+}

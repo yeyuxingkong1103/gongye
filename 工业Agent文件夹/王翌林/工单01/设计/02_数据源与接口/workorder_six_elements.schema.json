@@ -1,0 +1,193 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.local/schemas/workorder-six-elements.schema.json",
+  "title": "工业设备故障诊断工单六要素 JSON Schema",
+  "description": "母胎产品模块三/模块四交接契约：诊断 Agent 必须按严格溯源输出六要素，EAM 才能创建并派工。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fault_classification",
+    "confidence_score",
+    "evidence_sources",
+    "repair_steps_with_safety",
+    "required_spares",
+    "estimated_hours_and_level"
+  ],
+  "properties": {
+    "workorder_no": {"type": "string"},
+    "source": {"type": "string"},
+    "site_id": {"type": "string"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "fault_classification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["device_id", "fault_type", "fault_code", "root_cause"],
+      "properties": {
+        "device_id": {"type": "string", "pattern": "^EQ-[A-Z0-9-]+$", "examples": ["EQ-PORT-CRANE-03"]},
+        "device_name": {"type": "string"},
+        "system": {"type": "string", "enum": ["电气控制系统", "液压传动系统", "机械结构系统", "工业通讯系统", "传感器系统"]},
+        "fault_type": {"type": "string", "minLength": 2, "examples": ["主起升变频器过流故障"]},
+        "fault_code": {"type": "string", "examples": ["ERR04"]},
+        "root_cause": {"type": "string", "minLength": 8},
+        "location": {"type": "string"}
+      }
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "诊断置信度；<0.75 必须转人工专家审核，>=0.75 才允许自动派工"
+    },
+    "evidence_sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "严格知识库溯源，禁止无来源结论",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source"],
+        "properties": {
+          "source": {"type": "string", "minLength": 2, "pattern": "\\S", "examples": ["50个故障案例库.md", "Scada-LTS"]},
+          "section": {"type": "string", "pattern": "\\S", "examples": ["案例 21"]},
+          "match_rate": {"type": "number", "minimum": 0, "maximum": 1},
+          "metric": {"type": "string", "pattern": "\\S", "examples": ["DP_INVERTER_01_TEMP"]},
+          "value": {"type": "string", "examples": ["88°C（>85°C 预警阈值）"]},
+          "page": {"type": "string"}
+        },
+        "anyOf": [
+          {"required": ["section"]},
+          {"required": ["metric"]}
+        ]
+      }
+    },
+    "repair_steps_with_safety": {
+      "type": "array",
+      "minItems": 2,
+      "description": "有序排故步骤；第一条必须是安全红线/LOTO 步骤",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["step_order", "is_safety_warning", "action"],
+        "properties": {
+          "step_order": {"type": "integer", "minimum": 1},
+          "is_safety_warning": {"type": "boolean"},
+          "warning_source": {"type": "string", "examples": ["电气安全红线十条.md 第3条"]},
+          "action": {"type": "string", "minLength": 5}
+        }
+      },
+      "allOf": [
+        {
+          "items": [
+            {
+              "required": ["step_order", "is_safety_warning"],
+              "properties": {
+                "step_order": {"const": 1},
+                "is_safety_warning": {"const": true}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "required_spares": {
+      "type": "array",
+      "description": "经 ERP 库存校验后的备件清单；允许为空数组",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["part_no", "part_name", "quantity", "stock_status"],
+        "properties": {
+          "part_no": {"type": "string", "pattern": "^SP-[A-Z0-9-]+$"},
+          "part_name": {"type": "string"},
+          "quantity": {"type": "integer", "minimum": 1},
+          "bin_location": {"type": "string"},
+          "stock_status": {"type": "string", "enum": ["INSTOCK", "LOW", "OUT", "CROSS_WAREHOUSE"]},
+          "local_stock": {"type": "integer", "minimum": 0},
+          "is_shortage": {"type": "boolean"},
+          "spare_alert": {"type": "string", "enum": ["NONE", "备件缺失预警"]}
+        },
+        "if": {
+          "properties": {"is_shortage": {"const": true}},
+          "required": ["is_shortage"]
+        },
+        "then": {
+          "required": ["spare_alert"],
+          "properties": {"spare_alert": {"const": "备件缺失预警"}}
+        }
+      }
+    },
+    "estimated_hours_and_level": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["estimated_hours", "urgency_level", "assignee_skill_required"],
+      "properties": {
+        "estimated_hours": {"type": "number", "exclusiveMinimum": 0, "maximum": 72},
+        "urgency_level": {"type": "string", "enum": ["P0", "P1", "P2"]},
+        "assignee_skill_required": {"type": "string", "examples": ["高压电工持证"]},
+        "downtime_cost_per_hour": {"type": "number", "minimum": 0}
+      }
+    },
+    "dispatch": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "strategy": {"type": "string", "enum": ["auto", "manual_review"]},
+        "rule": {"type": "string"},
+        "assigned_technician_id": {"type": "string"},
+        "assigned_technician_name": {"type": "string"},
+        "match_reason": {"type": "string"},
+        "planned_start": {"type": "string", "format": "date-time"},
+        "status": {"type": "string", "enum": ["PENDING", "ASSIGNED", "IN_PROGRESS", "DONE", "REVIEW"]}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"confidence_score": {"type": "number", "exclusiveMaximum": 0.75}},
+        "required": ["confidence_score"]
+      },
+      "then": {
+        "properties": {
+          "dispatch": {
+            "properties": {"strategy": {"const": "manual_review"}, "status": {"const": "REVIEW"}},
+            "required": ["strategy", "status"]
+          }
+        },
+        "required": ["dispatch"]
+      }
+    },
+    {
+      "if": {
+        "properties": {"confidence_score": {"type": "number", "minimum": 0.75}},
+        "required": ["confidence_score"]
+      },
+      "then": {
+        "properties": {
+          "dispatch": {
+            "properties": {"strategy": {"const": "auto"}},
+            "required": ["strategy"]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "repair_steps_with_safety": {"type": "array", "minItems": 1}
+        },
+        "required": ["repair_steps_with_safety"]
+      },
+      "then": {
+        "properties": {
+          "repair_steps_with_safety": {
+            "items": {
+              "if": {"properties": {"step_order": {"const": 1}}, "required": ["step_order"]},
+              "then": {"properties": {"is_safety_warning": {"const": true}}}
+            }
+          }
+        }
+      }
+    }
+  ]
+}
