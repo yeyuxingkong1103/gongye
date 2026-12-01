@@ -72,7 +72,7 @@ def _span(state, name, t0, status="ok", extra=None):
 
 
 def _over_limit(state):
-    """步数/工具数超限检查 → 强制转人工（防无限循环，工单 P1-12）"""
+    """步数/工具数超限检查 → 强制转人工（防无限循环）"""
     return state.get("steps_used", 0) >= MAX_STEPS or state.get("tools_used", 0) >= MAX_TOOLS
 
 
