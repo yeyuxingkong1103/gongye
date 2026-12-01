@@ -1,0 +1,25 @@
+# OTel Collector：接收 OTLP，落文件供内网检索；生产可改为 Jaeger/Langfuse 导出
+receivers:
+  otlp:
+    protocols:
+      grpc: { endpoint: 0.0.0.0:4317 }
+      http: { endpoint: 0.0.0.0:4318 }
+
+processors:
+  batch: { timeout: 5s }
+  memory_limiter:
+    check_interval: 2s
+    limit_mib: 512
+
+exporters:
+  file:
+    path: /var/log/otel/traces.jsonl
+  debug:
+    verbosity: normal
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, batch]
+      exporters: [file, debug]

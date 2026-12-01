@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "name": "Scada-LTS 测点快照",
+    "data_status": "MOCK",
+    "note": "本文件为演示用模拟采样，字段结构对齐 Scada-LTS REST API /api/point_value/getValue/{xid} 与 /api/alarms/live。所有数值均标记 MOCK，禁止当作真实现场采集结果。 西南基地测点为工单04扩展的教学模拟数据，同样标记 MOCK。",
+    "snapshot_time": "2026-11-27T15:42:10+08:00"
+  },
+  "devices": {
+    "EQ-PORT-CRANE-03": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_01_CURRENT_A",
+          "name": "主起升变频器输出电流",
+          "value": 168.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:05+08:00",
+          "warning_threshold": 150.0,
+          "trip_threshold": 180.0
+        },
+        {
+          "xid": "DP_INVERTER_01_TEMP",
+          "name": "IGBT 散热温度",
+          "value": 82.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:05+08:00",
+          "warning_threshold": 75.0,
+          "trip_threshold": 85.0
+        },
+        {
+          "xid": "DP_BUS_VOLTAGE",
+          "name": "直流母线电压",
+          "value": 702.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:05+08:00",
+          "warning_threshold": 760.0,
+          "trip_threshold": 800.0
+        },
+        {
+          "xid": "DP_OUTPUT_FREQ",
+          "name": "变频器输出频率",
+          "value": 0.0,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:05+08:00",
+          "warning_threshold": 50.0,
+          "trip_threshold": 55.0
+        },
+        {
+          "xid": "DP_MOTOR_TEMP",
+          "name": "主起升电机运行温度",
+          "value": 63.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:05+08:00",
+          "warning_threshold": 80.0,
+          "trip_threshold": 95.0
+        },
+        {
+          "xid": "DP_BRAKE_STATUS",
+          "name": "起升制动器状态（1=打开）",
+          "value": 0.0,
+          "unit": "",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:05+08:00",
+          "warning_threshold": null,
+          "trip_threshold": null
+        }
+      ],
+      "alarms": [
+        {
+          "alarm_id": "ALM-20261127-001",
+          "code": "ERR04",
+          "message": "主起升变频器加速运行过电流",
+          "level": "CRITICAL",
+          "active": true,
+          "timestamp": "2026-11-27T15:41:58+08:00"
+        }
+      ]
+    },
+    "EQ-PORT-CRANE-07": {
+      "points": [
+        {
+          "xid": "DP_INVERTER_07_CURRENT_A",
+          "name": "主起升变频器输出电流",
+          "value": 96.0,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:40:00+08:00",
+          "warning_threshold": 150.0,
+          "trip_threshold": 180.0
+        },
+        {
+          "xid": "DP_INVERTER_07_TEMP",
+          "name": "IGBT 散热温度",
+          "value": 68.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:40:00+08:00",
+          "warning_threshold": 75.0,
+          "trip_threshold": 85.0
+        },
+        {
+          "xid": "DP_BUS_VOLTAGE_07",
+          "name": "直流母线电压",
+          "value": 690.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:40:00+08:00",
+          "warning_threshold": 760.0,
+          "trip_threshold": 800.0
+        },
+        {
+          "xid": "DP_OUTPUT_FREQ_07",
+          "name": "变频器输出频率",
+          "value": 32.5,
+          "unit": "Hz",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:40:00+08:00",
+          "warning_threshold": 50.0,
+          "trip_threshold": 55.0
+        }
+      ],
+      "alarms": []
+    },
+    "EJ2-A01-F-003": {
+      "points": [
+        {
+          "xid": "EJ2_INV_CURRENT",
+          "name": "变频器输出电流",
+          "value": 12.6,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:38:20+08:00",
+          "warning_threshold": 13.0,
+          "trip_threshold": 15.4
+        },
+        {
+          "xid": "EJ2_INV_TEMP",
+          "name": "变频器散热温度",
+          "value": 71.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:38:20+08:00",
+          "warning_threshold": 70.0,
+          "trip_threshold": 80.0
+        },
+        {
+          "xid": "EJ2_BUS_VOLTAGE",
+          "name": "直流母线电压",
+          "value": 528.0,
+          "unit": "V",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:38:20+08:00",
+          "warning_threshold": 540.0,
+          "trip_threshold": 510.0
+        }
+      ],
+      "alarms": [
+        {
+          "alarm_id": "ALM-20261127-002",
+          "code": "F0004",
+          "message": "变频器过温预警",
+          "level": "WARN",
+          "active": true,
+          "timestamp": "2026-11-27T15:37:40+08:00"
+        }
+      ]
+    },
+    "EJ2-A01-M-003": {
+      "points": [
+        {
+          "xid": "EJ2_MOTOR_TEMP",
+          "name": "电机驱动端轴承温度",
+          "value": 84.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:39:10+08:00",
+          "warning_threshold": 80.0,
+          "trip_threshold": 95.0
+        },
+        {
+          "xid": "EJ2_MOTOR_CURRENT",
+          "name": "电机运行电流",
+          "value": 14.2,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:39:10+08:00",
+          "warning_threshold": 15.4,
+          "trip_threshold": 17.0
+        }
+      ],
+      "alarms": []
+    },
+    "XN-MET-M-001": {
+      "points": [
+        {
+          "xid": "XN_MOTOR_TEMP",
+          "name": "1#主电机驱动端轴承温度",
+          "value": 86.0,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:00+08:00",
+          "warning_threshold": 80.0,
+          "trip_threshold": 95.0
+        },
+        {
+          "xid": "XN_MOTOR_CURRENT",
+          "name": "1#主电机 A 相电流",
+          "value": 0.6,
+          "unit": "A",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:00+08:00",
+          "warning_threshold": 230.0,
+          "trip_threshold": 260.0
+        }
+      ],
+      "alarms": [
+        {
+          "alarm_id": "ALM-20261127-XN01",
+          "code": "ERR02",
+          "message": "主电机输出缺相，B/C 相电流异常",
+          "level": "CRITICAL",
+          "active": true,
+          "timestamp": "2026-11-27T15:41:30+08:00"
+        }
+      ]
+    },
+    "XN-MET-P-001": {
+      "points": [
+        {
+          "xid": "XN_PLC_CAB_TEMP",
+          "name": "PLC 柜内温度",
+          "value": 43.5,
+          "unit": "℃",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:00+08:00",
+          "warning_threshold": 40.0,
+          "trip_threshold": 55.0
+        },
+        {
+          "xid": "XN_PLC_COMM",
+          "name": "PLC 通讯状态（1=正常）",
+          "value": 0.0,
+          "unit": "",
+          "quality": "GOOD",
+          "timestamp": "2026-11-27T15:42:00+08:00",
+          "warning_threshold": null,
+          "trip_threshold": null
+        }
+      ],
+      "alarms": []
+    }
+  }
+}

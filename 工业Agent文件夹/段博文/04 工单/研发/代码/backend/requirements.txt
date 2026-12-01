@@ -1,0 +1,19 @@
+# 工单04 运行依赖（Python 3.10+）
+# 说明：优先从工厂内网 PyPI 镜像安装；离线环境使用 deploy/offline 下的 wheel 包。
+fastapi==0.141.1
+uvicorn==0.54.0
+pydantic==2.13.5
+PyJWT==2.15.1
+requests==2.34.2
+prometheus-client==0.24.1
+jieba==0.42.1
+pymupdf==1.26.7
+python-multipart==0.0.20
+# 生产向量库/图数据库客户端（未启动服务时自动降级）
+pymilvus==2.6.3
+neo4j==6.0.2
+redis==6.4.0
+# 测试与压测
+pytest==8.4.2
+httpx==0.28.1
+psutil==7.1.3

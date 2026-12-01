@@ -1,0 +1,11 @@
+{
+  "name": "工业设备故障智能诊断与工单管理Agent",
+  "short_name": "工业诊断Agent",
+  "start_url": "/console/",
+  "display": "standalone",
+  "background_color": "#0b1f3a",
+  "theme_color": "#0b1f3a",
+  "icons": [
+    { "src": "/console/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,234 @@
+# 工单04 一键编排：Nginx + API + vLLM(中心/边缘) + Milvus/Neo4j/Redis/MySQL + 监控
+# 说明：
+#   1. GPU 相关服务使用 profiles: ["gpu"]，无 GPU 时 `docker compose up -d` 不会启动它们；
+#   2. 本文件已在开发机通过 YAML 解析校验，但 Docker 守护进程未启动，未实跑容器（见 部署验证记录.md）；
+#   3. 所有外部系统（SCADA/ERP/EAM）默认 MOCK，切换真实地址需改 .env 并在内网白名单放行。
+name: industrial-agent
+
+x-common: &common
+  restart: unless-stopped
+  networks: [frontend-net, backend-net]
+  logging:
+    driver: json-file
+    options: { max-size: "50m", max-file: "5" }
+
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: ia-nginx
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ../研发/代码/frontend:/usr/share/nginx/html:ro
+      - ./certs:/etc/nginx/certs:ro
+      - ./logs/nginx:/var/log/nginx
+    depends_on:
+      agent-api:
+        condition: service_started
+    <<: *common
+
+  agent-api:
+    build:
+      context: ..
+      dockerfile: 部署/Dockerfile
+    image: industrial-agent-api:1.0.0
+    container_name: ia-api
+    env_file: [.env]
+    environment:
+      AGENT_DB_PATH: /data/agent.db
+      AGENT_TRACE_DIR: /data/traces
+      AGENT_UPLOAD_DIR: /data/uploads
+      AGENT_BACKUP_DIR: /data/backups
+      REDIS_URL: redis://redis:6379/0
+      MILVUS_URI: http://milvus:19530
+      NEO4J_URI: bolt://neo4j:7687
+      VLLM_BASE_URL: http://vllm-center:8001/v1
+    volumes:
+      - agent-data:/data
+    ports: ["8034:8034"]
+    depends_on: [redis]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8034/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+    <<: *common
+
+  vllm-center:
+    image: vllm/vllm-openai:v0.6.3
+    container_name: ia-vllm-center
+    profiles: ["gpu"]
+    command: >
+      --model Qwen/Qwen2.5-72B-Instruct
+      --served-model-name Qwen2.5-72B-Instruct
+      --quantization fp8
+      --tensor-parallel-size 8
+      --max-model-len 32768
+      --gpu-memory-utilization 0.92
+      --port 8001
+    environment:
+      HUGGING_FACE_HUB_TOKEN: ${HF_TOKEN:-}
+    volumes:
+      - ${MODEL_DIR:-./models}:/models:ro
+      - vllm-cache:/root/.cache/huggingface
+    ports: ["8001:8001"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    <<: *common
+
+  vllm-edge:
+    image: vllm/vllm-openai:v0.6.3
+    container_name: ia-vllm-edge
+    profiles: ["gpu"]
+    command: >
+      --model Qwen/Qwen2.5-7B-Instruct-AWQ
+      --served-model-name Qwen2.5-7B-Instruct
+      --quantization awq
+      --max-model-len 16384
+      --gpu-memory-utilization 0.85
+      --port 8002
+    volumes:
+      - ${MODEL_DIR:-./models}:/models:ro
+      - vllm-cache:/root/.cache/huggingface
+    ports: ["8002:8002"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    <<: *common
+
+  redis:
+    image: redis:7-alpine
+    container_name: ia-redis
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "2gb", "--maxmemory-policy", "allkeys-lru"]
+    volumes: [redis-data:/data]
+    ports: ["6379:6379"]
+    <<: *common
+
+  mysql:
+    image: mysql:8.0
+    container_name: ia-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-change-me}
+      MYSQL_DATABASE: industrial_agent
+      MYSQL_USER: ${MYSQL_USER:-agent}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-change-me}
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes: [mysql-data:/var/lib/mysql]
+    ports: ["3306:3306"]
+    <<: *common
+
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.16
+    container_name: ia-etcd
+    environment:
+      ETCD_AUTO_COMPACTION_MODE: revision
+      ETCD_AUTO_COMPACTION_RETENTION: "1000"
+      ETCD_QUOTA_BACKEND_BYTES: "4294967296"
+    command: etcd -advertise-client-urls=http://etcd:2379 -listen-client-urls=http://0.0.0.0:2379 --data-dir=/etcd
+    volumes: [etcd-data:/etcd]
+    <<: *common
+
+  minio:
+    image: minio/minio:RELEASE.2024-10-13T13-34-11Z
+    container_name: ia-minio
+    environment:
+      MINIO_ROOT_USER: ${MINIO_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_PASSWORD:-minioadmin}
+    command: minio server /minio_data --console-address ":9001"
+    volumes: [minio-data:/minio_data]
+    ports: ["9000:9000", "9001:9001"]
+    <<: *common
+
+  milvus:
+    image: milvusdb/milvus:v2.4.15
+    container_name: ia-milvus
+    command: ["milvus", "run", "standalone"]
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+      MINIO_ACCESS_KEY_ID: ${MINIO_USER:-minioadmin}
+      MINIO_SECRET_ACCESS_KEY: ${MINIO_PASSWORD:-minioadmin}
+    volumes: [milvus-data:/var/lib/milvus]
+    ports: ["19530:19530", "9091:9091"]
+    depends_on: [etcd, minio]
+    <<: *common
+
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: ia-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-change-me}
+      NEO4J_server_memory_heap_max__size: 2G
+    volumes: [neo4j-data:/data]
+    ports: ["7474:7474", "7687:7687"]
+    <<: *common
+
+  prometheus:
+    image: prom/prometheus:v2.55.0
+    container_name: ia-prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prom-data:/prometheus
+    ports: ["9090:9090"]
+    <<: *common
+
+  grafana:
+    image: grafana/grafana:11.2.2
+    container_name: ia-grafana
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:-change-me}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes: [grafana-data:/var/lib/grafana]
+    ports: ["3000:3000"]
+    depends_on: [prometheus]
+    <<: *common
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.110.0
+    container_name: ia-otel
+    command: ["--config=/etc/otel/config.yaml"]
+    volumes:
+      - ./otel-collector.yaml:/etc/otel/config.yaml:ro
+      - ./logs/otel:/var/log/otel
+    ports: ["4317:4317", "4318:4318"]
+    <<: *common
+
+  backup-cron:
+    image: alpine:3.20
+    container_name: ia-backup
+    profiles: ["ops"]
+    command: ["sh", "-c", "apk add --no-cache tar sqlite gzip >/dev/null 2>&1; while true; do sh /scripts/backup.sh || true; sleep 86400; done"]
+    volumes:
+      - agent-data:/data
+      - ./backup.sh:/scripts/backup.sh:ro
+      - ./backups:/backups
+    <<: *common
+
+networks:
+  frontend-net:
+    driver: bridge
+  backend-net:
+    driver: bridge
+    internal: true
+
+volumes:
+  agent-data:
+  redis-data:
+  mysql-data:
+  etcd-data:
+  minio-data:
+  milvus-data:
+  neo4j-data:
+  prom-data:
+  grafana-data:
+  vllm-cache:

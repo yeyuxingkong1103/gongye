@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#0b1f3a" />
+<title>工业设备故障智能诊断与工单管理Agent</title>
+<link rel="manifest" href="/console/manifest.json" />
+<link rel="stylesheet" href="/console/styles.css" />
+</head>
+<body>
+<!-- 登录页 -->
+<section id="login" class="login-wrap">
+  <div class="login-brand">
+    <div class="brand-mark">IA</div>
+    <h1>工业设备故障智能诊断<br />与工单管理 Agent</h1>
+    <p>私有化部署 · 多基地协同 · 全链路可追溯</p>
+    <ul class="login-facts">
+      <li><b>3</b> 大生产基地统一接入</li>
+      <li><b>6</b> 类工业设备 · 12 个故障短代码</li>
+      <li><b>LOTO</b> 电气安全红线强校验</li>
+    </ul>
+  </div>
+  <div class="login-card">
+    <h2>内网账号登录</h2>
+    <p class="muted">生产数据不出内网，模型本地推理</p>
+    <label>账号<input id="loginUser" value="tech01" autocomplete="username" /></label>
+    <label>密码<input id="loginPass" type="password" value="tech123" autocomplete="current-password" /></label>
+    <button id="loginBtn" class="btn primary block">登录系统</button>
+    <div class="demo-accounts" id="demoAccounts"></div>
+    <p class="login-note">演示环境：SCADA / ERP / EAM 为 Mock，界面已标注模拟状态</p>
+  </div>
+</section>
+
+<!-- 主应用 -->
+<div id="shell" class="shell hidden">
+  <aside class="sidebar">
+    <div class="sidebar-brand"><span class="brand-mark small">IA</span><span>工业诊断 Agent</span></div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="diagnose"><span>◈</span>智能诊断</button>
+      <button class="nav-item" data-page="orders"><span>▤</span>工单中心</button>
+      <button class="nav-item" data-page="devices"><span>▦</span>设备台账</button>
+      <button class="nav-item" data-page="spares"><span>▣</span>备件库存</button>
+      <button class="nav-item" data-page="monitor"><span>◉</span>运行监控</button>
+      <button class="nav-item admin-only" data-page="admin"><span>⚙</span>管理后台</button>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="net-status" id="netStatus"><i></i>内网在线</div>
+      <div class="userbox">
+        <div class="avatar" id="avatar">王</div>
+        <div><b id="userName">王师傅</b><small id="userRole">维修技师 · 华东基地</small></div>
+        <button class="btn ghost tiny" id="logoutBtn">退出</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h2 id="pageTitle">智能诊断</h2>
+        <p id="pageSub">输入现场现象，Agent 自动完成检索、图谱、SCADA、诊断与建单</p>
+      </div>
+      <div class="top-actions">
+        <span class="chip" id="baseChip">华东基地</span>
+        <span class="chip mock" id="mockChip">SCADA MOCK</span>
+        <span class="chip" id="versionChip">v1.0.0</span>
+        <button class="btn ghost" id="refreshBtn">刷新</button>
+      </div>
+    </header>
+
+    <!-- 智能诊断 -->
+    <section class="page active" id="page-diagnose">
+      <div class="diag-grid">
+        <div class="card input-card">
+          <div class="card-head"><h3>故障描述</h3><span class="muted">支持语音 / 拍照 / 设备编号</span></div>
+          <div class="field-row">
+            <label>设备
+              <select id="deviceSelect"><option value="">自动识别 / 未指定</option></select>
+            </label>
+            <label>故障码
+              <input id="codeInput" placeholder="如 ERR04 / KM1 / QF2" />
+            </label>
+          </div>
+          <textarea id="question" rows="5" placeholder="例：门机03号主起升变频器跳红灯报04，设备启动不了，现场听到嗡嗡声…"></textarea>
+          <div class="composer-tools">
+            <button class="tool-btn" id="voiceBtn" title="语音输入">◉ 语音</button>
+            <label class="tool-btn" for="photoInput">▣ 拍照</label>
+            <input id="photoInput" type="file" accept="image/*" capture="environment" hidden />
+            <button class="tool-btn" id="scanBtn" title="识别设备编号">▤ 扫码/编号</button>
+            <button class="tool-btn" id="offlineBtn" title="缓存离线包">⇩ 离线包</button>
+            <span class="grow"></span>
+            <label class="check"><input type="checkbox" id="needOrder" /> 诊断后创建工单</label>
+          </div>
+          <div class="examples" id="examples"></div>
+          <button class="btn primary block big" id="sendBtn">开始诊断</button>
+          <p class="hint" id="uploadHint"></p>
+        </div>
+
+        <div class="card result-card" id="resultCard">
+          <div class="empty-state" id="emptyState">
+            <div class="radar"></div>
+            <h3>等待诊断请求</h3>
+            <p>系统将依次执行：短代码识别 → 混合检索 → 知识图谱 → SCADA → 诊断 → 安全校验 → 建单</p>
+          </div>
+          <div id="resultBody" class="hidden"></div>
+        </div>
+      </div>
+      <div class="card trace-card hidden" id="traceCard">
+        <div class="card-head"><h3>全链路 Trace</h3><span class="muted" id="traceMeta"></span></div>
+        <div class="waterfall" id="waterfall"></div>
+      </div>
+    </section>
+
+    <!-- 工单中心 -->
+    <section class="page" id="page-orders">
+      <div class="card">
+        <div class="card-head">
+          <h3>维修工单</h3>
+          <div class="filters">
+            <select id="orderStatus"><option value="">全部状态</option><option>待派工</option><option>已派工</option><option>维修中</option><option>待专家审核</option><option>已审核</option><option>已完成</option></select>
+            <button class="btn ghost" id="reloadOrders">刷新</button>
+          </div>
+        </div>
+        <div id="orderList" class="order-list"></div>
+      </div>
+      <div class="card hidden" id="orderDetail"></div>
+    </section>
+
+    <!-- 设备台账 -->
+    <section class="page" id="page-devices">
+      <div class="card">
+        <div class="card-head"><h3>设备台账</h3><span class="muted">按基地数据域隔离展示</span></div>
+        <div id="deviceGrid" class="device-grid"></div>
+      </div>
+    </section>
+
+    <!-- 备件库存 -->
+    <section class="page" id="page-spares">
+      <div class="card">
+        <div class="card-head">
+          <h3>备件库存（ERP-MOCK）</h3>
+          <div class="filters"><input id="spareKey" placeholder="名称 / 型号 / 故障码" /><button class="btn ghost" id="searchSpares">查询</button></div>
+        </div>
+        <div class="table-wrap"><table id="spareTable"><thead><tr><th>备件编号</th><th>名称</th><th>型号</th><th>库存</th><th>安全线</th><th>采购周期</th><th>状态</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <!-- 运行监控 -->
+    <section class="page" id="page-monitor">
+      <div class="kpi-grid" id="kpiGrid"></div>
+      <div class="two-col">
+        <div class="card"><div class="card-head"><h3>诊断路由分布</h3></div><div id="routeBars" class="bars"></div></div>
+        <div class="card"><div class="card-head"><h3>模型成本（元）</h3></div><div id="costPanel"></div></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>最近 Trace</h3><span class="muted">点击查看完整链路</span></div>
+        <div id="recentTraces" class="trace-list"></div>
+      </div>
+      <div class="card"><div class="card-head"><h3>电气安全红线（安全一票否决）</h3></div><ol id="redlines" class="redlines"></ol></div>
+    </section>
+
+    <!-- 管理后台 -->
+    <section class="page" id="page-admin">
+      <div class="two-col">
+        <div class="card"><div class="card-head"><h3>数据概览</h3></div><div id="adminCounts"></div></div>
+        <div class="card"><div class="card-head"><h3>备份与恢复</h3></div>
+          <div class="filters"><input id="backupNote" placeholder="备份说明" /><button class="btn primary" id="backupBtn">立即备份</button></div>
+          <div id="backupList" class="backup-list"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>操作审计（已脱敏）</h3><button class="btn ghost" id="reloadAudit">刷新</button></div>
+        <div class="table-wrap"><table id="auditTable"><thead><tr><th>时间</th><th>账号</th><th>角色</th><th>基地</th><th>动作</th><th>方法</th><th>路径</th><th>状态</th></tr></thead><tbody></tbody></table></div>
+      </div>
+      <div class="card"><div class="card-head"><h3>令牌吊销记录</h3></div><div id="tokenList" class="token-list"></div></div>
+    </section>
+  </main>
+  <nav class="mobile-nav" id="mobileNav"></nav>
+</div>
+
+<div id="toast" class="toast"></div>
+<div id="modal" class="modal hidden"><div class="modal-body"><div class="card-head"><h3 id="modalTitle"></h3><button class="btn ghost tiny" id="modalClose">关闭</button></div><div id="modalContent"></div></div></div>
+<script src="/console/js/api.js"></script>
+<script src="/console/js/ui.js"></script>
+<script src="/console/js/pages.js"></script>
+<script src="/console/js/app.js"></script>
+</body>
+</html>

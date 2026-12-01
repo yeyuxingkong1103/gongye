@@ -1,0 +1,224 @@
+{
+  "diagnose_summary": {
+    "trace_id": "5cbca534a20d48c8abd205410f33880c",
+    "device_no": "EQ-PORT-CRANE-03",
+    "route": "center",
+    "model": "Qwen2.5-72B-Instruct",
+    "confidence": 0.93,
+    "timings": {
+      "total_ms": 53.9,
+      "spans": 11
+    },
+    "cost": {
+      "tokens_in": 206,
+      "tokens_out": 81,
+      "cost": 0.001796,
+      "route": "center",
+      "edge_saving": 0.0
+    },
+    "mock_flags": {
+      "llm": "OFFLINE",
+      "scada": "MOCK",
+      "erp": "ERP-MOCK",
+      "eam": "EAM-MOCK"
+    }
+  },
+  "trace": {
+    "trace": {
+      "trace_id": "5cbca534a20d48c8abd205410f33880c",
+      "name": "diagnosis",
+      "kind": "trace",
+      "start_ms": 1795779901073.228,
+      "end_ms": 1795779901127.0837,
+      "duration_ms": 53.856,
+      "status": "OK",
+      "attrs": {
+        "question": "门机03号主起升变频器跳红灯报04，启动不了，帮我分析原因并给维修步骤",
+        "username": "admin",
+        "base": "华东基地",
+        "device_no": "EQ-PORT-CRANE-03",
+        "fault_code": "ERR04",
+        "route": "center",
+        "confidence": 0.93,
+        "work_order_no": "",
+        "safety_blocked": false
+      }
+    },
+    "spans": [
+      {
+        "span_id": "39e04b495a76419c",
+        "name": "query_understanding",
+        "node": "understanding",
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attrs": {
+          "device_no": "EQ-PORT-CRANE-03",
+          "fault_code": "ERR04",
+          "codes": [
+            "ERR04"
+          ],
+          "slang_hits": 1,
+          "blocked": false,
+          "violations": []
+        }
+      },
+      {
+        "span_id": "b0b1c62d78dc4fff",
+        "name": "model_routing",
+        "node": "routing",
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attrs": {
+          "route": "center",
+          "model": "Qwen2.5-72B-Instruct",
+          "reason": "复杂度3：短代码/多证据/需完整维修方案，走中心72B"
+        }
+      },
+      {
+        "span_id": "aa2ee3120cdf4d77",
+        "name": "cache_lookup",
+        "node": "cache",
+        "duration_ms": 10.044189453125,
+        "status": "OK",
+        "attrs": {
+          "hit": false,
+          "key": "089c8d3c49a5b2b2c77ae8c6c66dcaa8",
+          "bypass": false,
+          "enabled": true
+        }
+      },
+      {
+        "span_id": "0f4a440cb987470c",
+        "name": "rag_retrieval",
+        "node": "retrieval",
+        "duration_ms": 4.0869140625,
+        "status": "OK",
+        "attrs": {
+          "profile": "optimized",
+          "candidates": 13,
+          "hits": 7,
+          "top_docs": [
+            "一、故障码对照-002",
+            "2.2 现场排查步骤-004",
+            "2.1 可能原因（按现场出现频次排序）-003"
+          ]
+        }
+      },
+      {
+        "span_id": "ba4a0cee104e4875",
+        "name": "graph_query",
+        "node": "graph",
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attrs": {
+          "backend": "offline",
+          "causes": 4,
+          "path_nodes": 6
+        }
+      },
+      {
+        "span_id": "5490098338a04716",
+        "name": "scada_query",
+        "node": "tool",
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attrs": {
+          "status": "OK",
+          "data_status": "MOCK",
+          "anomalies": 2,
+          "degraded": false
+        }
+      },
+      {
+        "span_id": "b1d818e6616c4d4b",
+        "name": "erp_spares",
+        "node": "tool",
+        "duration_ms": 9.605712890625,
+        "status": "OK",
+        "attrs": {
+          "status": "OK",
+          "items": 1,
+          "low_stock": 0
+        }
+      },
+      {
+        "span_id": "68ca2bbaaab04f33",
+        "name": "diagnosis_build",
+        "node": "reasoning",
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attrs": {
+          "confidence": 0.93,
+          "handover": false,
+          "category": "加速运行过电流"
+        }
+      },
+      {
+        "span_id": "a70ac29c42f74dcd",
+        "name": "llm_generate",
+        "node": "llm",
+        "duration_ms": 14.134521484375,
+        "status": "OK",
+        "attrs": {
+          "model": "Qwen2.5-72B-Instruct(OFFLINE)",
+          "mode": "offline",
+          "tokens_in": 206,
+          "tokens_out": 81,
+          "cost": 0.001796,
+          "latency_ms": 0.0
+        }
+      },
+      {
+        "span_id": "2439b1bbb057472c",
+        "name": "safety_check",
+        "node": "safety",
+        "duration_ms": 1.003173828125,
+        "status": "OK",
+        "attrs": {
+          "passed": true,
+          "blocked": false,
+          "handover": false,
+          "violations": 0
+        }
+      },
+      {
+        "span_id": "8fdb31b772354dd9",
+        "name": "eam_workorder",
+        "node": "tool",
+        "duration_ms": 0.0,
+        "status": "OK",
+        "attrs": {
+          "status": "SKIPPED",
+          "work_order_no": ""
+        }
+      }
+    ],
+    "resource": {
+      "service.name": "industrial-diagnosis-agent",
+      "service.version": "1.0.0",
+      "deployment.environment": "native",
+      "gen_ai.system": "vllm",
+      "gen_ai.request.model": "Qwen2.5-72B-Instruct",
+      "host.name": "factory-inner-net"
+    },
+    "summary": {
+      "total_spans": 11,
+      "errors": [],
+      "slowest": {
+        "span_id": "a70ac29c42f74dcd",
+        "name": "llm_generate",
+        "node": "llm",
+        "duration_ms": 14.134521484375,
+        "status": "OK",
+        "attrs": {
+          "model": "Qwen2.5-72B-Instruct(OFFLINE)",
+          "mode": "offline",
+          "tokens_in": 206,
+          "tokens_out": 81,
+          "cost": 0.001796,
+          "latency_ms": 0.0
+        }
+      }
+    }
+  }
+}
