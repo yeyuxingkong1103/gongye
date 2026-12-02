@@ -1,0 +1,14 @@
+# 工单03-2 对照实验 C：在图谱增强开启/关闭下比较 Top-3 与图谱路径覆盖
+config_version: "graphrag-v1.0-20261201"
+experiment_branch: "feature/03-2-graphrag"
+embedding: {backend: "hash(降级)", dim: 256}
+dense: {top_k: 20}
+bm25: {top_k: 20, k1: 1.5, b: 0.75}
+fusion: {method: "RRF", rrf_k: 60}
+reranker: {model: "deterministic-rerank-v1", timeout_s: 3, retries: 2, fallback: "RRF"}
+graph:
+  enabled: true
+  weight: 0.30
+  max_paths: 8
+  source: "wo03-1_graph_stats.json"
+cache: {backend: "dict(TTL)-Redis降级", ttl_s: 600, version_in_key: true}

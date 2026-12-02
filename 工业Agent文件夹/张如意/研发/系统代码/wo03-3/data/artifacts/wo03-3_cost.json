@@ -1,0 +1,14 @@
+{
+  "session_id": "analysis-2",
+  "prompt_tokens": 687,
+  "completion_tokens": 360,
+  "estimated_cost_yuan": 0.001407,
+  "llm_called": false,
+  "prompt_compression": {
+    "token_before": 878,
+    "token_after": 413,
+    "reduction": 0.5296,
+    "kept_safety": true,
+    "kept_codes": []
+  }
+}

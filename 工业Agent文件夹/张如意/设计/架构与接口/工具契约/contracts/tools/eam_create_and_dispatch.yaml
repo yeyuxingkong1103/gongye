@@ -1,0 +1,39 @@
+# 工具契约：EAM 工单创建与派工（写操作，需人工审批）
+contract_version: "1.0.0"
+mcp_server_version: "1.0.0"
+name: eam_create_and_dispatch
+domain: EAM
+description: >
+  创建 EAM 维修工单并将工单派给具备资质的技师。参数 workorder_id 工单号、
+  supervisor 主管、decision 审批结论（approved/rejected）。写操作，仅在维修主管
+  确认后调用；requiresApproval=true。
+permissions:
+  kind: write
+  requires_approval: true
+  allowed_roles: ["supervisor"]
+  approval_note: "MCP tools/call 需携带 _approval=true，且 _user 必须为主管角色；审计留痕"
+input_schema:
+  type: object
+  required: ["workorder_id", "supervisor"]
+  properties:
+    workorder_id: {type: string, pattern: "^WO-\\d{8}-\\d{3}$"}
+    supervisor: {type: string}
+    decision: {type: string, enum: ["approved", "rejected"]}
+    assignee_skill_required: {type: string}
+output_schema:
+  type: object
+  required: ["ok", "workorder_id"]
+  properties:
+    ok: {type: boolean}
+    workorder_id: {type: string}
+    status: {type: string}
+    assignee: {type: [object, "null"]}
+    data_status: {type: string, enum: ["MOCK"]}
+errors: ["APPROVAL_REQUIRED", "ROLE_FORBIDDEN", "WORKORDER_NOT_FOUND", "INVENTORY_BLOCKED"]
+constraints:
+  - "未获主管 decision=approved 不得写库或派工（一票否决）"
+  - "资质硬过滤：不满足高压电工证的人员不得推荐高风险作业"
+  - "低置信度诊断（<0.75）不得自动派工"
+call_example:
+  arguments: {workorder_id: "WO-20261130-120", supervisor: "admin", decision: "approved", _approval: true}
+  mock_result: {ok: true, workorder_id: "WO-20261130-120", status: "已派工", data_status: "MOCK"}

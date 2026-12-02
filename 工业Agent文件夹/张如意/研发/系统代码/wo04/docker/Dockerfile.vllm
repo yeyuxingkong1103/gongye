@@ -1,0 +1,6 @@
+# 生产建议直接使用 vllm/vllm-openai 官方镜像（见 compose）。
+# 本 Dockerfile 供离线 air-gapped 环境重打包镜像使用；权重须由内部模型仓库挂载，不得打进镜像。
+FROM vllm/vllm-openai:v0.6.6
+ENV MODEL_ID=/models/Qwen2.5-72B-Instruct-FP8
+EXPOSE 8000
+ENTRYPOINT ["python", "-m", "vllm.entrypoints.openai.api_server"]

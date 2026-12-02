@@ -1,46 +1,40 @@
 # Python
-__pycache__/
-*.py[cod]
-*.pyo
-.pytest_cache/
-pytest_tmp/
-*.egg-info/
-build/
-dist/
-.venv/
-venv/
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/.pytest_cache/
+**/pytest_tmp/
+**/*.egg-info/
+**/build/
+**/dist/
+**/.venv/
+**/venv/
 
 # 密钥与环境（禁止入库；生产通过密钥管理服务注入）
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.crt
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.crt
 
-# 模型权重（体积大且受许可约束）
-*.safetensors
-*.bin
-*.gguf
-models/
+# 模型权重（体积大且受许可约束；本机路径/SHA 见 README 与运行证据）
+**/*.safetensors
+**/*.bin
+**/*.gguf
+**/models/
 
-# 原始数据集与快照（用 manifest/哈希与来源路径追溯；本地文件保留但不入库）
-data/knowledge/
-data/snapshots/
+# 原始数据集、快照与向量库运行数据（用 manifest/哈希追溯；本地文件保留但不入库）
+**/data/knowledge/
+**/data/snapshots/
+**/data/vectordb/*.db/
+**/*.db
+**/*.sqlite3
+**/*.sqlite
 
 # 日志与临时文件
-*.log
-server.log
+**/*.log
+**/server.log
 Thumbs.db
 .DS_Store
-
-# Streamlit 本地配置
-.streamlit/
-
-# 本地数据库文件（运行时生成，不入库）
-*.db
-*.sqlite3
-
-# Milvus Lite 运行数据（数据库不入库；项目内仅保留 wo02_milvus_meta.json）
-data/vectordb/wo02_milvus.db/
-data/vectordb/*.db/
+**/.streamlit/

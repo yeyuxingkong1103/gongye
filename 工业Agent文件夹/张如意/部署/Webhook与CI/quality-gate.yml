@@ -1,0 +1,60 @@
+name: industrial-agent-quality-gate
+
+on:
+  push:
+    branches: [main, develop, "release/**"]
+    tags: ["v*"]
+  pull_request:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  quality-gate:
+    name: 静态检查 + 全量回归 + RAG/Agent 质量门禁
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 安装锁定依赖
+        run: pip install -r requirements.txt
+      - name: 静态检查（语法编译）
+        run: |
+          python -m compileall -q common server scripts wo01 wo02 wo03-1 wo03-2 wo03-3 wo03-4 wo03-0 wo04 wo05
+      - name: 全量回归（逐工单目录，禁止 pytest . 全量收集）
+        run: python run_all_tests.py
+      - name: 质量门禁（通过 / 不通过 / 安全一票否决）
+        run: python wo05/src/eval_gate.py --dataset data/artifacts/wo02_golden.jsonl --mode full
+      - name: 上传评测证据
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-evidence
+          path: |
+            data/artifacts/test_results.json
+            data/artifacts/wo05_eval_report.json
+            data/artifacts/wo05_badcase_report.json
+            data/artifacts/eval_results_raw.json
+
+  build-and-release:
+    name: 构建镜像（Tag 触发，绑定 Commit）
+    needs: quality-gate
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 计算镜像 Tag（禁止 latest）
+        id: tag
+        run: echo "image_tag=${GITHUB_REF_NAME}-g${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+      - name: 构建 FastAPI 镜像
+        run: docker build -f wo04/docker/Dockerfile.fastapi -t agent-diag:${{ steps.tag.outputs.image_tag }} .
+      - name: 生成部署清单（Tag/Commit/时间/操作人）
+        run: |
+          printf 'tag=%s\ncommit=%s\ntime=%s\noperator=%s\n' \
+            "$GITHUB_REF_NAME" "$GITHUB_SHA" "$(date -u +%FT%TZ)" "$GITHUB_ACTOR" > deploy_record.txt
+      - name: 触发灰度（5%→50%→100% 由发布系统执行）
+        run: echo "灰度发布触发；deploy_record.txt 随制品归档"

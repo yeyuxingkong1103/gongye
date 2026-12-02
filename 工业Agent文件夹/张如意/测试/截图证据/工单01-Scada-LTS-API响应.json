@@ -1,0 +1,48 @@
+{
+  "datasources": [
+    {
+      "id": 1,
+      "xid": "DS_VIRTUAL_01",
+      "name": "Virtual DS",
+      "type": "VIRTUAL",
+      "enabled": true
+    }
+  ],
+  "points": [
+    {
+      "xid": "DP_INVERTER_01_DC_VOLT",
+      "unit": "V",
+      "http": 200,
+      "value": "742.0",
+      "ts": 1796131399061
+    },
+    {
+      "xid": "DP_INVERTER_01_TEMP",
+      "unit": "℃",
+      "http": 200,
+      "value": "88.0",
+      "ts": 1796131399061
+    },
+    {
+      "xid": "DP_MOTOR_TEMP",
+      "unit": "℃",
+      "http": 200,
+      "value": "115.0",
+      "ts": 1796131399061
+    },
+    {
+      "xid": "DP_INVERTER_01_FREQ",
+      "unit": "Hz",
+      "http": 200,
+      "value": "50.0",
+      "ts": 1796131399061
+    },
+    {
+      "xid": "DP_MAIN_CURRENT_A",
+      "unit": "A",
+      "http": 200,
+      "value": "96.0",
+      "ts": 1796131399061
+    }
+  ]
+}

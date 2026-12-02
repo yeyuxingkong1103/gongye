@@ -1,0 +1,115 @@
+{
+  "generated": "2026-12-01 19:22:19",
+  "total": 9,
+  "passed": 9,
+  "results": [
+    {
+      "dir": "wo01",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 5.3,
+          "tail": "...........                                                              [100%]\n============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n11 passed, 5 warnings in 4.11s\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo02",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 2.3,
+          "tail": ".............                                                            [100%]\n============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n13 passed, 5 warnings in 1.22s\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo03-1",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 3.7,
+          "tail": ".........                                                                [100%]\n9 passed in 2.65s\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo03-2",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 8.0,
+          "tail": ".................                                                        [100%]\n============================== warnings summary ===============================\nwo03-2/tests/test_wo03-2_retrieval.py::test_rerank_failure_and_timeout_fallback\n  C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jieba\\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 6.95s\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo03-3",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 2.4,
+          "tail": ".................                                                        [100%]\n============================== warnings summary ===============================\nwo03-3/tests/test_wo03-3_agent.py::test_03_err04_diagnosis_six_fields_and_mock_labels\n  C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jieba\\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 1.27s\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo03-4",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 2.0,
+          "tail": "..............                                                           [100%]\n14 passed in 0.96s\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo03-0",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 1.4,
+          "tail": "..........                                                               [100%]\n10 passed in 0.35s\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo04",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 2.1,
+          "tail": ".............                                                            [100%]\n13 passed in 1.04s\n"
+        }
+      ]
+    },
+    {
+      "dir": "wo05",
+      "ok": true,
+      "runs": [
+        {
+          "attempt": 1,
+          "rc": 0,
+          "seconds": 2.9,
+          "tail": ".................                                                        [100%]\n17 passed in 1.88s\n"
+        }
+      ]
+    }
+  ]
+}

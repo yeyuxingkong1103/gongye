@@ -1,0 +1,36 @@
+<html><head><meta charset="utf-8"><style>body{font-family:"Microsoft YaHei";background:#f6f8fb;padding:28px}h1{font-size:22px}h2{font-size:16px;margin:22px 0 8px}table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid #ccd6e0;padding:6px 8px;font-size:12px;vertical-align:top}th{background:#e8f0fb}</style></head><body><h1>工单01 母胎业务解构与 ROI 业务账核算报告（Excel 预览）</h1>
+<h2>用户角色与痛点</h2><table>
+<tr><th>核心用户角色</th><th>角色特征与业务职责</th><th>母胎产品揭示的现场核心痛点</th><th>智能化赋能设计目标</th></tr>
+<tr><td>一线运维技术员（初级/中级，1,400+人）</td><td>分布在三大基地车间、矿山、港口现场，负责日常巡检、故障报修与一线抢修；新员工上手慢。</td><td>故障码/黑话记不全，翻 12,000 份手册慢；带电误操作风险高；夜间与偏远现场缺少专家支援。</td><td>短码精确检索 + 首步 LOTO 安全提示 + 语音/拍照提报，让初级技师独立处置常见故障。</td></tr>
+<tr><td>资深维修专家 / 老法师（高级技师/总工）</td><td>核心技师平均年龄 52 岁，未来 3~5 年面临集中退休潮；负责疑难故障兜底与技术把关。</td><td>被重复电话咨询打断；经验散落在个人笔记；知识传承面临断层。</td><td>低置信度才转人工；专家审核即沉淀案例；把个人经验固化为可检索知识资产。</td></tr>
+<tr><td>运维调度主管 / EAM 工单管理员</td><td>负责三大基地工单审核、按技能派工、ERP 备件跨仓调拨与维修质量追踪。</td><td>派工靠经验，技能资质与负荷不透明；备件库存不可见，跨仓调拨滞后；工单进度靠电话催。</td><td>技能资质硬过滤 + 加权评分派工；ERP 库存联动与缺件预警；工单状态机全程可追踪。</td></tr>
+</table>
+<h2>四大模块闭环</h2><table>
+<tr><th>模块</th><th>端到端流程</th><th>解决的业务痛点</th><th>本项目实测证据</th></tr>
+<tr><td>模块一：工业级多模态知识库底座</td><td>多格式文档解析 → 工业锚点分块 → 元数据打标入库（向量库 + 图谱）</td><td>查手册慢；图纸/跨页表格/安全框被切碎</td><td>wo03-1：17 份文档资产盘点；锚点切块 Hit@3 0.72→1.00；163 节点/161 关系</td></tr>
+<tr><td>模块二：高精准混合检索与知识图谱增强引擎</td><td>多模态提报 &amp; 黑话转写 → 调取 SCADA 实时参数校验 → Dense+BM25 双路召回 + RRF 重排 + Neo4j 五元组推理</td><td>ERR04 召成 ERR02；召回对但排序错；缺关联关系</td><td>wo03-2：Hit@3 0.78→0.94；MRR 0.683→0.785；Token 成本 ↓50%</td></tr>
+<tr><td>模块三：结构化故障诊断 Agent</td><td>多源证据融合 → 根因推理 → 置信度评估 → LOTO 安全校验 → 强制六要素 JSON；&lt;0.75 转人工</td><td>历史案例误当现故障；无证据结论；带电作业指导</td><td>wo03-3：Schema 合规 100%；6 条注入攻击成功率 0；低置信 100% 转人工</td></tr>
+<tr><td>模块四：工单智能生成、派工与数据飞轮闭环</td><td>一键转标准工单 → ERP 备件库存联动/缺件调拨草稿 → 资质硬过滤智能派工 → 技师完工回填 → 专家复核 → 脱敏沉淀回流知识库</td><td>手工填单；备件不透明；经验不沉淀</td><td>wo03-4：六要素 18/18 合规；幂等验证通过；MCP 工具选择率 0.571→1.00</td></tr>
+</table>
+<h2>六大ROI业务账</h2><table>
+<tr><th>核心业务核算维度</th><th>智能化前基线(As-Is)</th><th>智能化后目标(To-Be)</th><th>业务价值提升幅度</th><th>教学项目可验证锚点（实测）</th></tr>
+<tr><td>1. 故障原因定位时长</td><td>47 分钟</td><td>3.2 分钟</td><td>缩短 93.2%</td><td>wo03-2 混合检索 Hit@3 0.78→0.94，MRR 0.683→0.785</td></tr>
+<tr><td>2. 设备平均修复时长（MTTR）</td><td>6.8 小时</td><td>2.6 小时</td><td>缩短 61.8%</td><td>wo03-3 结构化诊断 + 首步 LOTO；wo03-4 备件/派工闭环</td></tr>
+<tr><td>3. 一线技术员独立处置率</td><td>34%</td><td>81%</td><td>提升 47 个百分点（2.38 倍）</td><td>wo03-3 置信度分流：≥0.75 自动输出，&lt;0.75 转人工</td></tr>
+<tr><td>4. 工单平均流转周期</td><td>2.6 天</td><td>1.3 天</td><td>缩短 50.0%</td><td>wo03-4 显式状态机 + 主管审批 + EAM 派工</td></tr>
+<tr><td>5. 重复性故障复发率</td><td>28%</td><td>9%</td><td>下降 19 个百分点（相对下降 67.9%）</td><td>wo03-4 专家审核后知识飞轮 + 回归测试</td></tr>
+<tr><td>6. 新员工独立上手周期</td><td>8 周</td><td>6 周</td><td>缩短 25.0%</td><td>词典/锚点检索 + 分步安全指引（wo03-1/wo03-2）</td></tr>
+</table>
+<h2>数据规模与口径</h2><table>
+<tr><th>项目</th><th>数值</th><th>口径/说明</th></tr>
+<tr><td>教学知识库业务文档</td><td>17 份 / 8 个目录</td><td>data/knowledge/.../8大业务目录，README/resume/tools 不计入</td></tr>
+<tr><td>教学故障案例</td><td>50 个</td><td>电机10/PLC10/伺服10/通讯10/传感器10，五段式</td></tr>
+<tr><td>备件台账</td><td>27 项</td><td>备件管理/备件安全库存表.md</td></tr>
+<tr><td>母胎手册/图纸/SOP 总量</td><td>约 12,000 余份</td><td>母胎设定（非教学数据，MOCK）</td></tr>
+<tr><td>母胎设备规模</td><td>约 3.2 万台</td><td>母胎设定（MOCK）</td></tr>
+<tr><td>一线运维技术员</td><td>约 1,400 人</td><td>母胎设定（MOCK）</td></tr>
+<tr><td>停机成本</td><td>15,000~30,000 元/小时</td><td>母胎设定（MOCK）</td></tr>
+<tr><td>6 大 ROI 数值</td><td>见“六大ROI业务账”页</td><td>母胎验收表锁定值（TO-BE 目标，MOCK）</td></tr>
+<tr><td>ERR04/ERR02/KM1/QF2/IGBT/汇川 教学库计数</td><td>ERR04=0 / ERR02=0 / ERR05=0 / KM1=0 / QF2=0 / IGBT=0 / 汇川=0</td><td>实测为 0，故 ERR04 演示全部标 MOCK/扩展案例，不得声称来自教学原文</td></tr>
+</table>
+</body></html>

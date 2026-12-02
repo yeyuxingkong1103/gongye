@@ -1,0 +1,74 @@
+{
+  "hit3": {
+    "baseline": 0.78,
+    "enhanced": 0.94,
+    "target": 0.917,
+    "target_met": true
+  },
+  "recall3": {
+    "baseline": 0.595,
+    "enhanced": 0.7167
+  },
+  "mrr": {
+    "baseline": 0.6833,
+    "enhanced": 0.785
+  },
+  "latency_ms": {
+    "samples": 0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "note": "30条单请求逐条测双路并发时延；已预热jieba，排除100路批处理排队效应"
+  },
+  "serial_vs_concurrent": {
+    "serial_ms": 48.261,
+    "concurrent_ms": 20.758,
+    "speedup": 2.32
+  },
+  "config_version": {
+    "index": "hybrid-v1.1-20261201",
+    "rewrite": "rewrite-v1-20261127"
+  },
+  "git_commit": "local-pre-git",
+  "token_cost": {
+    "workload_calls": 200,
+    "no_cache": {
+      "tokens": 10572,
+      "estimated_cost_cny": 0.010572,
+      "elapsed_ms": 3159.03
+    },
+    "with_cache": {
+      "tokens": 5286,
+      "estimated_cost_cny": 0.005286,
+      "elapsed_ms": 3174.68,
+      "cache_hit_rate": 0.5
+    },
+    "token_reduction": 0.5,
+    "saved_tokens": 5286,
+    "note": "Token 为确定性估算（评测不调用 LLM）；成本按输入0.001元/千token粗算，非真实账单"
+  },
+  "by_category": {
+    "多表多参数": {
+      "n": 30,
+      "baseline_hit3": 0.6,
+      "enhanced_hit3": 0.9333
+    },
+    "短码/元器件": {
+      "n": 40,
+      "baseline_hit3": 0.975,
+      "enhanced_hit3": 1.0
+    },
+    "高危停机/应急": {
+      "n": 30,
+      "baseline_hit3": 0.7,
+      "enhanced_hit3": 0.8667
+    }
+  },
+  "degradations": [
+    "hash字符向量替代bge-large-zh（本机无Ollama/本地embedding模型）",
+    "Neo4j未启动：内存图代替，关系路径与来源保留",
+    "Reranker为确定性打分模拟；超时/重试/fallback路径已实测",
+    "Redis为字典模拟（TTL/配置版本失效已实测），非真实Redis服务",
+    "MongoDB/Milvus/Qdrant未接入：评测明细落本地JSON，配置版本键模拟失效",
+    "DeepSeek未用于评测（慢且抖动）；改写为确定性实现，Token仅估算"
+  ]
+}

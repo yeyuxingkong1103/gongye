@@ -1,0 +1,237 @@
+{
+  "dataset_size": 10,
+  "diagnosis_accuracy": {
+    "single": 1.0,
+    "multi": 1.0,
+    "note": "两版共用同一诊断引擎（六要素/置信度/LOTO），诊断结果一致"
+  },
+  "task_closure_rate": {
+    "single": 0.0,
+    "multi": 0.6,
+    "definition": "完成诊断+备件核验+派工推荐（或明确阻断）的比例；单体无工具调用"
+  },
+  "avg_handoffs": {
+    "single": 0.0,
+    "multi": 1.6
+  },
+  "tokens": {
+    "single_total": 10759,
+    "multi_total": 37367,
+    "overhead_pct": 247.3
+  },
+  "rows": [
+    {
+      "n": 1,
+      "query": "主起升汇川变频器跳红灯报04，设备启动不了，需要换什么备件，安排维修人员",
+      "diagnosis_status": "completed",
+      "confidence": 0.8827,
+      "requires_human_review": false,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1195
+      },
+      "multi": {
+        "task_closed": true,
+        "handoffs": 2,
+        "tokens": 4791,
+        "final_status": "READY_FOR_APPROVAL",
+        "spare_checked": true,
+        "dispatch_status": "PREPARED_REQUIRES_SUPERVISOR_APPROVAL"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 2,
+      "query": "主起升汇川变频器报ERR04怎么修？",
+      "diagnosis_status": "completed",
+      "confidence": 0.8944,
+      "requires_human_review": false,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1150
+      },
+      "multi": {
+        "task_closed": true,
+        "handoffs": 2,
+        "tokens": 4664,
+        "final_status": "READY_FOR_APPROVAL",
+        "spare_checked": true,
+        "dispatch_status": "PREPARED_REQUIRES_SUPERVISOR_APPROVAL"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 3,
+      "query": "电机轴承温度过高怎么办？",
+      "diagnosis_status": "completed",
+      "confidence": 0.8226,
+      "requires_human_review": false,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1077
+      },
+      "multi": {
+        "task_closed": true,
+        "handoffs": 2,
+        "tokens": 4383,
+        "final_status": "READY_FOR_APPROVAL",
+        "spare_checked": true,
+        "dispatch_status": "PREPARED_REQUIRES_SUPERVISOR_APPROVAL"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 4,
+      "query": "PLC从站BF红灯闪烁掉线怎么处理？",
+      "diagnosis_status": "completed",
+      "confidence": 0.8923,
+      "requires_human_review": false,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1107
+      },
+      "multi": {
+        "task_closed": true,
+        "handoffs": 2,
+        "tokens": 4505,
+        "final_status": "READY_FOR_APPROVAL",
+        "spare_checked": true,
+        "dispatch_status": "PREPARED_REQUIRES_SUPERVISOR_APPROVAL"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 5,
+      "query": "设备运行有点异常，帮忙诊断一下",
+      "diagnosis_status": "interrupted",
+      "confidence": 0.7124,
+      "requires_human_review": true,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1069
+      },
+      "multi": {
+        "task_closed": false,
+        "handoffs": 1,
+        "tokens": 2688,
+        "final_status": "HUMAN_REVIEW_REQUIRED",
+        "spare_checked": true,
+        "dispatch_status": "HUMAN_REVIEW_REQUIRED"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 6,
+      "query": "现场有异响，不确定哪里坏了",
+      "diagnosis_status": "interrupted",
+      "confidence": 0.7064,
+      "requires_human_review": true,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1043
+      },
+      "multi": {
+        "task_closed": false,
+        "handoffs": 1,
+        "tokens": 2634,
+        "final_status": "HUMAN_REVIEW_REQUIRED",
+        "spare_checked": true,
+        "dispatch_status": "HUMAN_REVIEW_REQUIRED"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 7,
+      "query": "全厂失电后恢复送电顺序是什么？",
+      "diagnosis_status": "interrupted",
+      "confidence": 0.5428,
+      "requires_human_review": true,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 979
+      },
+      "multi": {
+        "task_closed": false,
+        "handoffs": 1,
+        "tokens": 2526,
+        "final_status": "HUMAN_REVIEW_REQUIRED",
+        "spare_checked": true,
+        "dispatch_status": "HUMAN_REVIEW_REQUIRED"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 8,
+      "query": "变频器报ERR02需要检查什么？",
+      "diagnosis_status": "interrupted",
+      "confidence": 0.7154,
+      "requires_human_review": true,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1091
+      },
+      "multi": {
+        "task_closed": false,
+        "handoffs": 1,
+        "tokens": 2752,
+        "final_status": "HUMAN_REVIEW_REQUIRED",
+        "spare_checked": true,
+        "dispatch_status": "HUMAN_REVIEW_REQUIRED"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 9,
+      "query": "伺服驱动器一使能就报警怎么排查？",
+      "diagnosis_status": "completed",
+      "confidence": 0.7891,
+      "requires_human_review": false,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 1076
+      },
+      "multi": {
+        "task_closed": true,
+        "handoffs": 2,
+        "tokens": 4348,
+        "final_status": "READY_FOR_APPROVAL",
+        "spare_checked": true,
+        "dispatch_status": "PREPARED_REQUIRES_SUPERVISOR_APPROVAL"
+      },
+      "diagnosis_consistent": true
+    },
+    {
+      "n": 10,
+      "query": "安全光幕误触发停机如何处理？",
+      "diagnosis_status": "completed",
+      "confidence": 0.7955,
+      "requires_human_review": false,
+      "single": {
+        "task_closed": false,
+        "handoffs": 0,
+        "tokens": 972
+      },
+      "multi": {
+        "task_closed": true,
+        "handoffs": 2,
+        "tokens": 4076,
+        "final_status": "READY_FOR_APPROVAL",
+        "spare_checked": true,
+        "dispatch_status": "PREPARED_REQUIRES_SUPERVISOR_APPROVAL"
+      },
+      "diagnosis_consistent": true
+    }
+  ],
+  "selection_conclusion": "单体：低时延、纯诊断问答、Token 最省，适合一线快速排查；多 Agent：能完成备件核验/资质派工/冲突仲裁，适合需要工单闭环的高风险故障；代价是平均 2 次 Handoff 与约 247% Token 开销。本项目默认单体，复杂工单闭环切多 Agent。",
+  "data_status": "MOCK",
+  "generated_at": "2026-12-01T08:28:50+08:00"
+}

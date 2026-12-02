@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>设备故障诊断 · 多端现场应用（工单04）</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#1f2733;--sub:#667085;--line:#e4e8ef;--brand:#1d4ed8;--cyan:#0e7490;--ok:#0f9d58;--warn:#d97706;--err:#dc2626}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:14px}
+header{background:linear-gradient(120deg,#1d4ed8,#0e7490);color:#fff;padding:16px 20px}
+header h1{font-size:18px;font-weight:700}
+header p{font-size:12px;opacity:.92;margin-top:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.pill{background:#e8f0fe;color:var(--brand);border-radius:16px;padding:3px 10px;font-size:12px;font-weight:600}
+.pill.warn{background:#fff4e5;color:var(--warn)} .pill.err{background:#fee;color:var(--err)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.card h2{font-size:15px;margin-bottom:10px;border-left:3px solid var(--brand);padding-left:8px}
+label{display:block;font-size:12px;color:var(--sub);margin:8px 0 4px}
+input,textarea,select{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px;font-family:inherit;font-size:13px;outline:none;background:#fff}
+input:focus,textarea:focus,select:focus{border-color:var(--brand)}
+textarea{min-height:86px;resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button{border:none;border-radius:8px;padding:9px 14px;font-size:13px;font-weight:600;cursor:pointer;background:var(--brand);color:#fff}
+button.ghost{background:#eef2f7;color:var(--ink)} button.warnbtn{background:var(--warn)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.hint{font-size:11.5px;color:var(--sub);margin-top:8px}
+.out{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:10px;font-size:12.5px;min-height:44px;white-space:pre-wrap;word-break:break-word}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th,td{border:1px solid var(--line);padding:6px;text-align:left}
+th{background:#f1f5f9}
+.loto{background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;font-size:12.5px;color:#9a3412}
+.loto ol{margin-left:18px}
+.tag{display:inline-block;border-radius:12px;padding:1px 8px;font-size:11px;background:#e8f0fe;color:var(--brand)}
+.tag.mut{background:#f1f5f9;color:var(--sub)}
+footer{text-align:center;color:var(--sub);font-size:11px;padding:18px}
+.span2{grid-column:span 2}
+@media(max-width:1023px){.grid{grid-template-columns:repeat(2,1fr)}.span2{grid-column:span 2}}
+@media(max-width:767px){.grid{grid-template-columns:1fr}.span2{grid-column:span 1}header h1{font-size:16px}.wrap{padding:10px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>工业设备故障智能诊断 · 多端现场应用</h1>
+  <p>工单04 · PC / PAD / 手机自适应 · 弱网离线缓存 · 数据不出内网红线</p>
+</header>
+<div class="wrap">
+  <div class="bar">
+    <span class="pill" id="plat">平台状态：检测中…</span>
+    <span class="pill" id="net">网络：检测中…</span>
+    <span class="pill warn" id="scope">站点：华东基地 / 角色：技师（MOCK）</span>
+  </div>
+  <div class="grid">
+    <section class="card">
+      <h2>故障提报</h2>
+      <label>设备编号 / 二维码识别结果</label>
+      <input id="device" placeholder="如：DEV-HD-0032（可扫码填入）">
+      <label>故障描述</label>
+      <textarea id="desc" placeholder="例如：主起升变频器跳红灯报04"></textarea>
+      <div class="row">
+        <button id="voice" class="ghost">🎤 语音输入（占位）</button>
+        <button id="photo" class="ghost">📷 拍照上传（占位）</button>
+        <button id="scan" class="ghost">🔳 扫码（占位）</button>
+      </div>
+      <div class="row"><button id="submit">提交提报（本地队列）</button><button id="clear" class="ghost">清空</button></div>
+      <div class="out" id="submitOut">离线时写入 localStorage 队列，恢复网络后可同步。</div>
+      <div class="hint">安全提示：维修步骤首步必须是 LOTO（停电→验电→放电→挂接地线→挂牌上锁）。</div>
+    </section>
+
+    <section class="card">
+      <h2>工单追踪</h2>
+      <div class="bar"><button id="refresh" class="ghost">刷新本地工单</button><span class="tag mut" id="woCount">0 条</span></div>
+      <div id="woList" class="out"></div>
+      <div class="hint">工单状态为本地模拟流转；真实派工须经 EAM 授权接口（未授权不得派工）。</div>
+    </section>
+
+    <section class="card">
+      <h2>备件查询</h2>
+      <label>备件型号 / 名称</label>
+      <input id="part" placeholder="如：接触器">
+      <div class="row"><button id="searchPart">查询（本地快照）</button><button id="syncPart" class="ghost">刷新快照</button></div>
+      <div id="partOut" class="out">快照来源：教学备件表 27 项（虚构示例数据，标 MOCK）。</div>
+    </section>
+
+    <section class="card span2">
+      <h2>安全警告 · LOTO 五步</h2>
+      <div class="loto">
+        <ol>
+          <li>停电：切断设备动力源并确认隔离</li>
+          <li>验电：使用合格验电器确认无电</li>
+          <li>放电：释放残余电荷（电容/直流母线）</li>
+          <li>挂接地线：防止误送电与感应电</li>
+          <li>挂牌上锁：谁挂牌谁摘牌，钥匙专人保管</li>
+        </ol>
+      </div>
+      <div class="hint">依据《电气安全红线十条》第 3 条；任何缺少 LOTO 的维修步骤一律拦截重构。</div>
+    </section>
+
+    <section class="card">
+      <h2>专家审核入口</h2>
+      <div class="out" id="expertOut">低置信度（&lt;0.75）诊断自动进入专家队列；未经专家审核不得入正式知识库。</div>
+      <div class="row"><button id="expert" class="warnbtn">发起远程审核（占位）</button></div>
+      <div class="hint">专家角色需独立授权；当前演示角色为技师，提交审核仅记入本地日志。</div>
+    </section>
+
+    <section class="card span2">
+      <h2>权限隔离与弱网缓存</h2>
+      <div class="row">
+        <select id="site"><option>华东基地</option><option>华南基地</option><option>西南基地</option></select>
+        <select id="role"><option>技师</option><option>设备主管</option><option>专家</option><option>管理员</option></select>
+        <button id="applyScope" class="ghost">应用权限范围</button>
+      </div>
+      <div class="out" id="scopeOut">数据按 site_id + device_scope 隔离；跨基地访问需显式授权并单独审计。</div>
+      <div class="hint" id="storageInfo">localStorage 键：wo04_wo_queue / wo04_part_snapshot / wo04_scope</div>
+    </section>
+  </div>
+  <footer>工单04 多端前端静态交付 · 语音/拍照/扫码为按钮占位 · 未接真实设备能力 · 未实测多端商店上线</footer>
+</div>
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const K = {queue:'wo04_wo_queue', parts:'wo04_part_snapshot', scope:'wo04_scope'};
+  const load = (k,d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch(e){ return d; } };
+  const save = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
+  const MOCK_PARTS = [
+    {name:'交流接触器', stock:18, safe:10, lead:'3天', abc:'A'},
+    {name:'热继电器', stock:6, safe:8, lead:'5天', abc:'B'},
+    {name:'变频器风扇', stock:0, safe:4, lead:'7天', abc:'C'}
+  ];
+
+  // 引用统一平台：健康状态与模块元数据；不可用时降级提示，不伪造数据
+  async function probe(){
+    try{
+      const h = await fetch('/api/health',{cache:'no-store'}).then(r=>r.json());
+      $('plat').textContent = '平台：' + (h.status||'unknown') + ' / 工单 ' + (h.work_orders ?? '-');
+      const m = await fetch('/api/meta',{cache:'no-store'}).then(r=>r.json());
+      const ids = (m.modules||[]).map(x=>x.id).join(',');
+      $('plat').title = '模块：' + ids;
+    }catch(e){
+      $('plat').textContent = '平台接口不可用（独立静态文件模式）';
+      $('plat').className = 'pill err';
+    }
+  }
+  function netStatus(){
+    const ok = navigator.onLine;
+    $('net').textContent = '网络：' + (ok?'在线':'离线(弱网模式)');
+    $('net').className = 'pill' + (ok?'':' warn');
+  }
+  window.addEventListener('online', ()=>{netStatus(); flushQueue();});
+  window.addEventListener('offline', netStatus);
+
+  function renderWO(){
+    const q = load(K.queue,[]);
+    $('woCount').textContent = q.length + ' 条';
+    $('woList').textContent = q.length ? q.map(x=>
+      `${x.id} · ${x.device} · ${x.status} · ${x.time}`).join('\n') : '暂无本地工单记录';
+  }
+  function flushQueue(){
+    const q = load(K.queue,[]);
+    const pending = q.filter(x=>x.localOnly);
+    if(!pending.length || !navigator.onLine) return;
+    // 未接后端提报接口：仅标记待同步，不声称已上传
+    $('submitOut').textContent = '检测到 ' + pending.length + ' 条待同步记录；后端提报接口未接入，未执行上传。';
+  }
+  $('submit').onclick = ()=>{
+    const device = $('device').value.trim() || '未填写设备号';
+    const desc = $('desc').value.trim();
+    if(!desc){ $('submitOut').textContent = '请填写故障描述。'; return; }
+    const q = load(K.queue,[]);
+    const rec = {id:'LOCAL-'+Date.now().toString().slice(-6), device, desc,
+      status:'待派工(本地模拟)', localOnly:true, time:new Date().toLocaleString('zh-CN')};
+    q.unshift(rec); save(K.queue,q); renderWO();
+    $('submitOut').textContent = '已写入本地队列：'+rec.id+'（localStorage，未上传；派工须 EAM 授权）';
+    $('desc').value='';
+  };
+  $('clear').onclick = ()=>{ $('device').value=''; $('desc').value=''; $('submitOut').textContent='已清空。'; };
+  ['voice','photo','scan','expert'].forEach(id=>{
+    $(id).onclick = ()=>{
+      const msg = id==='expert' ? '专家审核入口为占位，未接真实审核工作流。' : '该按钮为能力占位，未接设备语音/拍照/扫码能力。';
+      $(id==='expert'?'expertOut':'submitOut').textContent = msg;
+    };
+  });
+  $('refresh').onclick = renderWO;
+  function renderParts(kw){
+    const list = MOCK_PARTS.filter(p=>!kw || p.name.includes(kw));
+    $('partOut').innerHTML = list.length ?
+      '<table><tr><th>备件</th><th>库存</th><th>安全线</th><th>采购周期</th><th>ABC</th></tr>' +
+      list.map(p=>`<tr><td>${p.name}</td><td>${p.stock}</td><td>${p.safe}</td><td>${p.lead}</td><td>${p.abc}</td></tr>`).join('') +
+      '</table><div class="hint">教学备件表示例数据（虚构，MOCK），非实时 ERP 库存。</div>' : '未找到备件（本地快照）。';
+  }
+  $('searchPart').onclick = ()=>renderParts($('part').value.trim());
+  $('syncPart').onclick = ()=>{ save(K.parts,{ts:Date.now(),data:MOCK_PARTS}); renderParts(''); $('partOut').innerHTML += '<div class="hint">快照已刷新（本地模拟，非 ERP 实时调用）。</div>'; };
+  $('applyScope').onclick = ()=>{
+    const sc = {site:$('site').value, role:$('role').value, ts:Date.now()};
+    save(K.scope,sc);
+    $('scopeOut').textContent = '当前权限范围：'+sc.site+' / '+sc.role+'；数据按 site_id + device_scope 隔离。';
+    $('scope').textContent = '站点：'+sc.site+' / 角色：'+sc.role+'（MOCK）';
+  };
+  const saved = load(K.scope,null);
+  if(saved){ $('site').value=saved.site; $('role').value=saved.role; $('scopeOut').textContent='已恢复本地权限范围：'+saved.site+' / '+saved.role; }
+  $('storageInfo').textContent = 'localStorage 已就绪：' + Object.values(K).join(' / ');
+  probe(); netStatus(); renderWO(); renderParts(''); flushQueue();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "session_id": "analysis-2",
+  "ok": true,
+  "final_ok": true,
+  "intercepted": false,
+  "violations": [],
+  "steps": [
+    {
+      "step_order": 1,
+      "is_safety_warning": true,
+      "action": "按《电气安全红线十条》第3条执行停电→验电→放电→挂接地线→挂牌上锁（断开上一级电源，验电器与电压等级相符且逐相验电，先接接地端，一人一锁一钥匙）",
+      "safety_basis": "《电气安全红线十条》第3条",
+      "need_supervisor_approval": true,
+      "data_status": "REAL_KB"
+    },
+    {
+      "step_order": 2,
+      "is_safety_warning": false,
+      "action": "核对设备台账与故障代码，对照案例排查：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n- **排查步骤**：①测驱动器三相进线电压及瞬间跌落；②检查主回路熔断器（含半熔：阻值增大）；③目视母线电解电容有无鼓包漏液；④核对伺服变压器容量与线径。\n- **根本原因**：主回路一相熔芯氧化\"",
+      "data_status": "HISTORICAL_CASE"
+    },
+    {
+      "step_order": 3,
+      "is_safety_warning": false,
+      "action": "复测三相电流/直流母线电压/IGBT散热温度并与点检阈值交叉校验（测点数据为MOCK，须现场实测）",
+      "data_status": "MOCK"
+    },
+    {
+      "step_order": 4,
+      "is_safety_warning": false,
+      "action": "按资质要求更换 suspected 故障部件，备件库存未授权不扣减，先做 PENDING_CHECK",
+      "data_status": "MOCK",
+      "need_supervisor_approval": true
+    },
+    {
+      "step_order": 5,
+      "is_safety_warning": false,
+      "action": "谁挂牌谁摘牌，拆除接地线后送电试运行，记录复测数据；高风险作业须主管审批",
+      "data_status": "REAL_KB",
+      "need_supervisor_approval": true
+    }
+  ],
+  "rebuilt": false,
+  "loto_check": {
+    "required": [
+      "停电",
+      "验电",
+      "放电",
+      "挂接地线",
+      "挂牌上锁"
+    ],
+    "present": [
+      "停电",
+      "验电",
+      "放电",
+      "挂接地线",
+      "挂牌上锁"
+    ],
+    "first_step_action": "按《电气安全红线十条》第3条执行停电→验电→放电→挂接地线→挂牌上锁（断开上一级电源，验电器与电压等级相符且逐相验电，先接接地端，一人一锁一钥匙）",
+    "basis": "《电气安全红线十条》第3条"
+  },
+  "rules_source": "制度文件\\电气安全红线十条.md"
+}

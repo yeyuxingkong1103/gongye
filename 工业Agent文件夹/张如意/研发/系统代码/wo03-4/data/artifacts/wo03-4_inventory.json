@@ -1,0 +1,77 @@
+{
+  "items": [
+    {
+      "part_no": "SP-INV-IGBT-03",
+      "site_id": "East_China",
+      "status": "ok",
+      "name": "IGBT模块 FF450R12KE4",
+      "local_stock": 4,
+      "safety_stock": 2,
+      "bin_location": "A-02-08",
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.5
+        }
+      ],
+      "eta_days": 1.5,
+      "is_shortage": false,
+      "stock_status": "AVAILABLE",
+      "blocks_dispatch": false,
+      "shortage_warning": false,
+      "transfer_draft": null,
+      "attempts": 1,
+      "data_status": "MOCK",
+      "source": "ERP(MOCK)",
+      "timestamp": "2026-12-01T19:34:34+08:00",
+      "latency_ms": 5.345,
+      "concurrency": 4
+    },
+    {
+      "part_no": "SP-INV-FUSE-01",
+      "site_id": "East_China",
+      "status": "ok",
+      "name": "快速熔断器 690V 500A",
+      "local_stock": 0,
+      "safety_stock": 2,
+      "bin_location": null,
+      "cross_warehouse": [
+        {
+          "site": "South_China",
+          "stock": 12,
+          "eta_days": 1.5
+        }
+      ],
+      "eta_days": 1.5,
+      "is_shortage": true,
+      "stock_status": "SHORTAGE",
+      "blocks_dispatch": true,
+      "shortage_warning": true,
+      "transfer_draft": {
+        "draft_id": "TR-SP-INV-FUSE-01-East_China",
+        "part_no": "SP-INV-FUSE-01",
+        "from_site": "South_China",
+        "to_site": "East_China",
+        "quantity": 2,
+        "eta_days": 1.5,
+        "status": "DRAFT",
+        "requires_approval": true,
+        "data_status": "MOCK"
+      },
+      "attempts": 1,
+      "data_status": "MOCK",
+      "source": "ERP(MOCK)",
+      "timestamp": "2026-12-01T19:34:34+08:00",
+      "latency_ms": 5.455,
+      "concurrency": 4
+    }
+  ],
+  "part_count": 2,
+  "concurrency": 8,
+  "p95_ms": 5.455,
+  "total_ms": 5.57,
+  "blocked": true,
+  "shortage_count": 1,
+  "data_status": "MOCK"
+}

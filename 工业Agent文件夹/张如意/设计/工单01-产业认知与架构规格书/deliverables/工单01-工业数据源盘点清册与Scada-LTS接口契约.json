@@ -1,0 +1,773 @@
+{
+  "name": "工业数据源盘点清册与Scada-LTS接口契约",
+  "teaching_inventory": {
+    "total_docs": 17,
+    "total_categories": 8,
+    "categories": {
+      "保养计划": {
+        "count": 1,
+        "files": [
+          {
+            "name": "年度保养计划.md",
+            "format": "md",
+            "size_bytes": 8070,
+            "sha256_12": "e1ab08c927c8",
+            "source": "保养计划/年度保养计划.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "制度文件": {
+        "count": 2,
+        "files": [
+          {
+            "name": "电气安全红线十条.md",
+            "format": "md",
+            "size_bytes": 2341,
+            "sha256_12": "d9df2a468969",
+            "source": "制度文件/电气安全红线十条.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "电气设备管理制度汇编.md",
+            "format": "md",
+            "size_bytes": 9602,
+            "sha256_12": "b93d9b3fac65",
+            "source": "制度文件/电气设备管理制度汇编.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "台账与票样": {
+        "count": 4,
+        "files": [
+          {
+            "name": "MTTR与MTBF月度统计示例.md",
+            "format": "md",
+            "size_bytes": 6105,
+            "sha256_12": "742edbf4e346",
+            "source": "台账与票样/MTTR与MTBF月度统计示例.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "作业票与操作票票样.md",
+            "format": "md",
+            "size_bytes": 4037,
+            "sha256_12": "cc5db0339cd5",
+            "source": "台账与票样/作业票与操作票票样.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "点检记录台账示例.md",
+            "format": "md",
+            "size_bytes": 2873,
+            "sha256_12": "2fc7a1e3174b",
+            "source": "台账与票样/点检记录台账示例.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "设备台账示例.md",
+            "format": "md",
+            "size_bytes": 3243,
+            "sha256_12": "68eab50c8e77",
+            "source": "台账与票样/设备台账示例.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "培训材料": {
+        "count": 1,
+        "files": [
+          {
+            "name": "新员工电气安全培训大纲.md",
+            "format": "md",
+            "size_bytes": 9383,
+            "sha256_12": "ee9a812a182c",
+            "source": "培训材料/新员工电气安全培训大纲.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "备件管理": {
+        "count": 1,
+        "files": [
+          {
+            "name": "备件安全库存表.md",
+            "format": "md",
+            "size_bytes": 6315,
+            "sha256_12": "2439e959fd03",
+            "source": "备件管理/备件安全库存表.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "应急演练": {
+        "count": 5,
+        "files": [
+          {
+            "name": "演练复盘报告样例1-电机烧毁.md",
+            "format": "md",
+            "size_bytes": 5435,
+            "sha256_12": "7a29eded8074",
+            "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "演练复盘报告样例2-PLC掉站.md",
+            "format": "md",
+            "size_bytes": 4925,
+            "sha256_12": "81b9608c9146",
+            "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "演练复盘报告样例3-全厂失电桌面推演.md",
+            "format": "md",
+            "size_bytes": 5494,
+            "sha256_12": "212de66e5c77",
+            "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "电机烧毁应急演练方案.md",
+            "format": "md",
+            "size_bytes": 9740,
+            "sha256_12": "c6352fe1b3e8",
+            "source": "应急演练/电机烧毁应急演练方案.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "电气设备应急预案.md",
+            "format": "md",
+            "size_bytes": 9328,
+            "sha256_12": "50914b2ea257",
+            "source": "应急演练/电气设备应急预案.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "故障库": {
+        "count": 1,
+        "files": [
+          {
+            "name": "50个故障案例库.md",
+            "format": "md",
+            "size_bytes": 40072,
+            "sha256_12": "150d50c855ca",
+            "source": "故障库/50个故障案例库.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      },
+      "点检标准": {
+        "count": 2,
+        "files": [
+          {
+            "name": "周点检表.md",
+            "format": "md",
+            "size_bytes": 5969,
+            "sha256_12": "50a13fdfac44",
+            "source": "点检标准/周点检表.md",
+            "data_status": "REAL_KB"
+          },
+          {
+            "name": "日点检表.md",
+            "format": "md",
+            "size_bytes": 7846,
+            "sha256_12": "d820b5a5c05a",
+            "source": "点检标准/日点检表.md",
+            "data_status": "REAL_KB"
+          }
+        ]
+      }
+    },
+    "note": "统计覆盖 data/knowledge 下 8 大业务目录 17 份业务 MD；README/resume/tools 不计入。"
+  },
+  "scada": {
+    "system": "Scada-LTS",
+    "deployment_status": "本机无 Java/Maven，未完成本地化部署；接口契约按 Scada-LTS 开源 REST API 定义，全部示例响应标 MOCK。",
+    "auth": {
+      "mechanisms": [
+        "HTTP Basic Auth",
+        "Session Cookie (JSESSIONID)"
+      ],
+      "login": {
+        "method": "POST",
+        "path": "/api/login",
+        "body": {
+          "username": "admin",
+          "password": "<REDACTED>"
+        },
+        "credential_lifecycle": "Session 默认空闲 30 分钟过期；HTTP Basic 无状态、每次请求携带；生产须走 HTTPS + 密钥托管。"
+      }
+    },
+    "endpoints": [
+      {
+        "id": "datapoint_snapshot",
+        "method": "GET",
+        "path": "/api/point_value/getValue/{xid}",
+        "query": {
+          "xid": "DP_INVERTER_01_DC_VOLT"
+        },
+        "response_schema": {
+          "type": "object",
+          "required": [
+            "xid",
+            "value",
+            "timestamp",
+            "quality"
+          ],
+          "properties": {
+            "xid": {
+              "type": "string"
+            },
+            "value": {
+              "type": "number"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "timestamp": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "quality": {
+              "type": "string",
+              "enum": [
+                "GOOD",
+                "BAD",
+                "UNCERTAIN"
+              ]
+            },
+            "data_status": {
+              "type": "string",
+              "enum": [
+                "MOCK"
+              ]
+            }
+          }
+        },
+        "example_curl": "curl -u admin:*** -s \"http://scada-lts.local/api/point_value/getValue/DP_INVERTER_01_DC_VOLT\"",
+        "example_python": "import requests\nr = requests.get('http://scada-lts.local/api/point_value/getValue/DP_INVERTER_01_DC_VOLT',\n                 auth=('admin', '***'), timeout=5)\nprint(r.json())",
+        "mock_response": {
+          "xid": "DP_INVERTER_01_DC_VOLT",
+          "value": 742.0,
+          "unit": "V",
+          "timestamp": "2026-11-27T18:00:00+08:00",
+          "quality": "GOOD",
+          "threshold": "510~580V",
+          "data_status": "MOCK"
+        },
+        "agent_use": "知识库判定过欠压时调用；实际母线电压越限可将诊断置信度拉升至 0.90+（须与安全校验联动）。"
+      },
+      {
+        "id": "active_alarms",
+        "method": "GET",
+        "path": "/api/events/search",
+        "query": {
+          "acknowledged": "false",
+          "alarmLevel": "HIGH"
+        },
+        "response_schema": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "code",
+              "desc",
+              "alarmLevel"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "desc": {
+                "type": "string"
+              },
+              "alarmLevel": {
+                "type": "string",
+                "enum": [
+                  "HIGH",
+                  "MEDIUM",
+                  "LOW"
+                ]
+              },
+              "acknowledged": {
+                "type": "boolean"
+              },
+              "data_status": {
+                "type": "string",
+                "enum": [
+                  "MOCK"
+                ]
+              }
+            }
+          }
+        },
+        "example_curl": "curl -u admin:*** -s \"http://scada-lts.local/api/events/search?acknowledged=false&alarmLevel=HIGH\"",
+        "example_python": "import requests\nr = requests.get('http://scada-lts.local/api/events/search',\n                 params={'acknowledged': 'false', 'alarmLevel': 'HIGH'},\n                 auth=('admin', '***'), timeout=5)\nfor ev in r.json():\n    print(ev['code'], ev['desc'], ev['alarmLevel'])",
+        "mock_response": [
+          {
+            "code": "ERR04",
+            "desc": "加速器过流（教学设定）",
+            "acknowledged": false,
+            "alarmLevel": "HIGH"
+          }
+        ],
+        "agent_use": "活跃告警码自动触发黑话转写与知识图谱锚定。"
+      },
+      {
+        "id": "latest_values",
+        "method": "GET",
+        "path": "/api/point_value/getLatestValues",
+        "query": {
+          "xids": "DP_INVERTER_01_DC_VOLT,DP_INVERTER_01_TEMP,DP_MOTOR_TEMP"
+        },
+        "response_schema": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object"
+          }
+        },
+        "example_curl": "curl -u admin:*** -s \"http://scada-lts.local/api/point_value/getLatestValues?xids=DP_INVERTER_01_DC_VOLT,DP_INVERTER_01_TEMP,DP_MOTOR_TEMP\"",
+        "example_python": "import requests\nxids = 'DP_INVERTER_01_DC_VOLT,DP_INVERTER_01_TEMP,DP_MOTOR_TEMP'\nr = requests.get('http://scada-lts.local/api/point_value/getLatestValues',\n                 params={'xids': xids}, auth=('admin', '***'), timeout=5)\nprint(r.json())",
+        "mock_response": {
+          "DP_INVERTER_01_DC_VOLT": {
+            "value": 742.0,
+            "unit": "V",
+            "quality": "GOOD",
+            "data_status": "MOCK"
+          },
+          "DP_INVERTER_01_TEMP": {
+            "value": 88.0,
+            "unit": "℃",
+            "quality": "GOOD",
+            "data_status": "MOCK"
+          },
+          "DP_MOTOR_TEMP": {
+            "value": 115.0,
+            "unit": "℃",
+            "quality": "GOOD",
+            "data_status": "MOCK"
+          },
+          "DP_INVERTER_01_FREQ": {
+            "value": 50.0,
+            "unit": "Hz",
+            "quality": "GOOD",
+            "data_status": "MOCK"
+          },
+          "DP_MAIN_CURRENT_A": {
+            "value": 96.0,
+            "unit": "A",
+            "quality": "GOOD",
+            "data_status": "MOCK"
+          }
+        },
+        "agent_use": "并发批量读取多测点，降低 Agent 工具调用次数。"
+      }
+    ],
+    "points": [
+      {
+        "xid": "DP_INVERTER_01_DC_VOLT",
+        "name": "变频器1 直流母线电压",
+        "unit": "V",
+        "normal_range": "510~580V",
+        "sample_value": 742.0,
+        "quality": "GOOD",
+        "data_status": "MOCK"
+      },
+      {
+        "xid": "DP_INVERTER_01_TEMP",
+        "name": "变频器1 IGBT散热温度",
+        "unit": "℃",
+        "normal_range": "≤75℃",
+        "sample_value": 88.0,
+        "quality": "GOOD",
+        "data_status": "MOCK"
+      },
+      {
+        "xid": "DP_MOTOR_TEMP",
+        "name": "主电机运行温度",
+        "unit": "℃",
+        "normal_range": "≤90℃",
+        "sample_value": 115.0,
+        "quality": "GOOD",
+        "data_status": "MOCK"
+      },
+      {
+        "xid": "DP_INVERTER_01_FREQ",
+        "name": "变频器1 输出频率",
+        "unit": "Hz",
+        "normal_range": "0~50Hz",
+        "sample_value": 50.0,
+        "quality": "GOOD",
+        "data_status": "MOCK"
+      },
+      {
+        "xid": "DP_MAIN_CURRENT_A",
+        "name": "主回路 A 相电流",
+        "unit": "A",
+        "normal_range": "≤80A",
+        "sample_value": 96.0,
+        "quality": "GOOD",
+        "data_status": "MOCK"
+      }
+    ],
+    "data_status": "MOCK"
+  },
+  "erp_eam": {
+    "erp": {
+      "interface": "query_spare_inventory(part_no, site_id)",
+      "request_schema": {
+        "type": "object",
+        "required": [
+          "part_no",
+          "site_id"
+        ],
+        "properties": {
+          "part_no": {
+            "type": "string"
+          },
+          "site_id": {
+            "type": "string",
+            "enum": [
+              "East_China",
+              "South_China",
+              "West_China"
+            ]
+          }
+        }
+      },
+      "response_schema": {
+        "type": "object",
+        "required": [
+          "part_no",
+          "local_stock",
+          "safety_stock",
+          "is_shortage",
+          "bin_location",
+          "cross_warehouse"
+        ],
+        "properties": {
+          "part_no": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "local_stock": {
+            "type": "integer"
+          },
+          "safety_stock": {
+            "type": "integer"
+          },
+          "is_shortage": {
+            "type": "boolean"
+          },
+          "bin_location": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cross_warehouse": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "site": {
+                  "type": "string"
+                },
+                "stock": {
+                  "type": "integer"
+                },
+                "eta_days": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "source": {
+            "type": "string"
+          },
+          "timestamp": {
+            "type": "string"
+          },
+          "data_status": {
+            "type": "string",
+            "enum": [
+              "MOCK"
+            ]
+          }
+        }
+      },
+      "samples": [
+        {
+          "name": "IGBT模块 FF450R12KE4",
+          "local_stock": 4,
+          "safety_stock": 2,
+          "bin_location": "A-02-08",
+          "cross_warehouse": [
+            {
+              "site": "South_China",
+              "stock": 12,
+              "eta_days": 1.5
+            }
+          ],
+          "part_no": "SP-INV-IGBT-03",
+          "site_id": "East_China",
+          "is_shortage": false,
+          "data_status": "MOCK",
+          "source": "ERP(MOCK)",
+          "timestamp": "2026-11-27T18:00:00+08:00"
+        },
+        {
+          "name": "快速熔断器 690V 500A",
+          "local_stock": 0,
+          "safety_stock": 2,
+          "bin_location": null,
+          "cross_warehouse": [
+            {
+              "site": "South_China",
+              "stock": 12,
+              "eta_days": 1.5
+            }
+          ],
+          "part_no": "SP-INV-FUSE-01",
+          "site_id": "East_China",
+          "is_shortage": true,
+          "data_status": "MOCK",
+          "source": "ERP(MOCK)",
+          "timestamp": "2026-11-27T18:00:00+08:00"
+        },
+        {
+          "name": "伺服驱动器 MR-JE-40A",
+          "local_stock": 1,
+          "safety_stock": 1,
+          "bin_location": "B-01-03",
+          "cross_warehouse": [
+            {
+              "site": "East_China",
+              "stock": 3,
+              "eta_days": 2.0
+            }
+          ],
+          "part_no": "SP-SERVO-MRJE",
+          "site_id": "East_China",
+          "is_shortage": false,
+          "data_status": "MOCK",
+          "source": "ERP(MOCK)",
+          "timestamp": "2026-11-27T18:00:00+08:00"
+        }
+      ],
+      "redline": "local_stock<=0 且 is_shortage=true → 工单标记备件缺失预警并生成跨仓调拨申请草稿；未经授权不得扣减库存或提交正式调拨。"
+    },
+    "eam": {
+      "endpoint": "POST /api/eam/v1/workorder/create_and_dispatch",
+      "input_six_elements_schema": {
+        "type": "object",
+        "required": [
+          "fault_classification",
+          "confidence_score",
+          "evidence_sources",
+          "repair_steps_with_safety",
+          "required_spares",
+          "estimated_hours_and_level"
+        ],
+        "properties": {
+          "fault_classification": {
+            "type": "object",
+            "required": [
+              "device_id",
+              "fault_type",
+              "fault_code",
+              "root_cause"
+            ],
+            "properties": {
+              "device_id": {
+                "type": "string",
+                "example": "EQ-PORT-CRANE-03"
+              },
+              "fault_type": {
+                "type": "string"
+              },
+              "fault_code": {
+                "type": "string",
+                "example": "ERR04"
+              },
+              "root_cause": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "candidate": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "CANDIDATE",
+                        "待现场检测确认",
+                        "CONFIRMED"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "confidence_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "evidence_sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source"
+              ],
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "section": {
+                  "type": "string"
+                },
+                "data_status": {
+                  "type": "string",
+                  "enum": [
+                    "REAL_KB",
+                    "HISTORICAL_CASE",
+                    "MOCK"
+                  ]
+                },
+                "source_type": {
+                  "type": "string",
+                  "enum": [
+                    "KNOWLEDGE",
+                    "MEMORY"
+                  ]
+                }
+              }
+            }
+          },
+          "repair_steps_with_safety": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "step_order",
+                "is_safety_warning",
+                "action"
+              ],
+              "properties": {
+                "step_order": {
+                  "type": "integer"
+                },
+                "is_safety_warning": {
+                  "type": "boolean"
+                },
+                "action": {
+                  "type": "string"
+                },
+                "warning_source": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required_spares": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "part_no": {
+                  "type": "string"
+                },
+                "part_name": {
+                  "type": "string"
+                },
+                "quantity": {
+                  "type": "integer"
+                },
+                "bin_location": {
+                  "type": "string"
+                },
+                "stock_status": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "estimated_hours_and_level": {
+            "type": "object",
+            "required": [
+              "estimated_hours",
+              "urgency_level",
+              "assignee_skill_required"
+            ],
+            "properties": {
+              "estimated_hours": {
+                "type": "number"
+              },
+              "urgency_level": {
+                "type": "string",
+                "enum": [
+                  "P0",
+                  "P1",
+                  "P2"
+                ]
+              },
+              "assignee_skill_required": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "safety_rule": "repair_steps_with_safety 第 1 步必须为 LOTO 五步（停电→验电→放电→挂接地线→挂牌上锁），依据《电气安全红线十条》第 3 条；缺失即拦截重生成。"
+      },
+      "dispatch_query": {
+        "required_skill": "高压电工持证",
+        "site_id": "East_China",
+        "candidates": [
+          {
+            "id": "T-001",
+            "name": "张师傅",
+            "skills": [
+              "高压电工持证",
+              "变频器维修"
+            ],
+            "load": 2,
+            "site": "East_China",
+            "exp": 8,
+            "score": 0.87,
+            "data_status": "MOCK"
+          }
+        ],
+        "excluded_example": [
+          {
+            "id": "T-002",
+            "name": "李工",
+            "skills": [
+              "低压电工",
+              "PLC维修"
+            ],
+            "load": 1,
+            "site": "East_China",
+            "exp": 5
+          }
+        ],
+        "rule": "先按资质硬过滤，再做 S/E/W/L 加权评分；不满足资质者不得因其他维度得分高而入选。"
+      },
+      "route_rule": "confidence_score < 0.75 → 人工专家审核；>= 0.75 → 自动派工候选（仍需主管审批）。",
+      "data_status": "MOCK"
+    }
+  },
+  "honesty": {
+    "real": "教学知识库 8 大目录文档与哈希（REAL_KB）",
+    "mock": "Scada-LTS 接口响应、ERP 库存、EAM 技师/派工为本机 Mock（MOCK），未与真实生产系统集成；Scada-LTS 本机无 Java/Maven，未完成本地部署。"
+  }
+}

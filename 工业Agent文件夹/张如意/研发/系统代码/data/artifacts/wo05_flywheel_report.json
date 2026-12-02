@@ -1,0 +1,98 @@
+{
+  "stages": [
+    "新知采集",
+    "人工复核",
+    "脱敏",
+    "入库",
+    "自动回归",
+    "指标不回退验证"
+  ],
+  "stage_trace": [
+    {
+      "stage": "新知采集",
+      "count": 1,
+      "ok": true
+    },
+    {
+      "stage": "人工复核",
+      "approved": 1,
+      "rejected": 0,
+      "ok": true,
+      "simulation": true
+    },
+    {
+      "stage": "脱敏",
+      "total_masked": 1,
+      "ok": true
+    },
+    {
+      "stage": "入库",
+      "ingested": 0,
+      "snapshot_count": 1,
+      "ok": false,
+      "rolled_back": true
+    },
+    {
+      "stage": "自动回归",
+      "metrics": {
+        "context_recall": 0.7683,
+        "faithfulness": 1.0,
+        "answer_relevance": 0.4283,
+        "agent_task_success_rate": 1.0,
+        "agent_tool_success_rate": 1.0,
+        "agent_structured_compliance_rate": 1.0
+      },
+      "ok": true,
+      "note": "回归复用 eval_gate 同口径确定性打分，分母=100 条全量"
+    },
+    {
+      "stage": "指标不回退验证",
+      "check": {
+        "drops": {
+          "context_recall": 0.03
+        },
+        "drop_limit": 0.02,
+        "failed": {
+          "context_recall": 0.03
+        },
+        "ok": false,
+        "note": "演练注入：模拟指标回退 3pp"
+      },
+      "ok": false
+    }
+  ],
+  "before": {
+    "context_recall": 0.6733,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.4283,
+    "agent_task_success_rate": 1.0,
+    "agent_tool_success_rate": 1.0,
+    "agent_structured_compliance_rate": 1.0
+  },
+  "after": {
+    "context_recall": 0.7683,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.4283,
+    "agent_task_success_rate": 1.0,
+    "agent_tool_success_rate": 1.0,
+    "agent_structured_compliance_rate": 1.0
+  },
+  "regression_check": {
+    "drops": {
+      "context_recall": 0.03
+    },
+    "drop_limit": 0.02,
+    "failed": {
+      "context_recall": 0.03
+    },
+    "ok": false,
+    "note": "演练注入：模拟指标回退 3pp"
+  },
+  "ingested": 0,
+  "rolled_back": true,
+  "kb_count_after": 1,
+  "simulation": true,
+  "note": "人工复核/脱敏入库/回归均为本地模拟；未按真实权限写入教学知识库原文",
+  "data_status": "MOCK",
+  "at": "2026-12-01T11:22:19+00:00"
+}

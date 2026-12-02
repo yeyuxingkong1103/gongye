@@ -1,0 +1,22 @@
+<html><head><meta charset="utf-8"><style>
+body{font-family:"Microsoft YaHei";background:#0f1724;color:#e8eefb;padding:30px}h1{font-size:24px}h2{font-size:16px;color:#8fd0ff;margin-top:24px}
+.warn{background:#4a2a00;border:1px solid #c47a00;color:#ffd28a;padding:12px 16px;border-radius:8px;line-height:1.6}
+table{border-collapse:collapse;width:100%;background:#141f33;margin-top:10px}th,td{border:1px solid #2c405e;padding:8px 10px;font-size:13px}th{background:#1e3355}.ok{color:#7ff0b5}
+pre{background:#1a2638;border:1px solid #2c405e;padding:14px;border-radius:8px;font-size:12px;white-space:pre-wrap}</style></head><body>
+<h1>Scada-LTS 真实本地部署 · REST API 实测</h1>
+<div class="warn">✅ 真实运行：Scada-LTS <b>v2.7.8.1</b>（Docker：Tomcat 9.0.86-jre11 + MySQL 5.7），地址 <b>http://localhost:8080/Scada-LTS/</b>，登录用户 <b>Admin</b>。<br>
+⚠️ 测点数值来自本机“虚拟数据源”，属于 <b>MOCK 数值</b>，用于验证接口契约与运行链路，不代表真实现场采集。</div>
+<h2>GET /api/datasource/getAll → HTTP 200</h2><pre>[
+  {
+    &quot;id&quot;: 1,
+    &quot;xid&quot;: &quot;DS_VIRTUAL_01&quot;,
+    &quot;name&quot;: &quot;Virtual DS&quot;,
+    &quot;type&quot;: &quot;VIRTUAL&quot;,
+    &quot;enabled&quot;: true
+  }
+]</pre>
+<h2>GET /api/point_value/getValue/{xid} → HTTP 200</h2><table><tr><th>xid</th><th>单位</th><th>HTTP</th><th>实时值</th><th>时间戳</th></tr><tr><td>DP_INVERTER_01_DC_VOLT</td><td>V</td><td class="ok">HTTP 200</td><td><b>742.0</b></td><td>2026-12-01T21:23:19+08:00</td></tr><tr><td>DP_INVERTER_01_TEMP</td><td>℃</td><td class="ok">HTTP 200</td><td><b>88.0</b></td><td>2026-12-01T21:23:19+08:00</td></tr><tr><td>DP_MOTOR_TEMP</td><td>℃</td><td class="ok">HTTP 200</td><td><b>115.0</b></td><td>2026-12-01T21:23:19+08:00</td></tr><tr><td>DP_INVERTER_01_FREQ</td><td>Hz</td><td class="ok">HTTP 200</td><td><b>50.0</b></td><td>2026-12-01T21:23:19+08:00</td></tr><tr><td>DP_MAIN_CURRENT_A</td><td>A</td><td class="ok">HTTP 200</td><td><b>96.0</b></td><td>2026-12-01T21:23:19+08:00</td></tr></table>
+<h2>可执行 curl 示例（已实测）</h2><pre>curl -c cookies.txt -X POST "http://localhost:8080/Scada-LTS/login.htm" -d "username=admin&amp;password=admin"
+curl -b cookies.txt "http://localhost:8080/Scada-LTS/api/point_value/getValue/DP_INVERTER_01_DC_VOLT"
+curl -b cookies.txt "http://localhost:8080/Scada-LTS/api/point_value/getValue/DP_INVERTER_01_TEMP"</pre>
+<h2>说明</h2><p style="color:#93a4c3;font-size:13px;line-height:1.7">真实 Scada-LTS v2.7.8.1 的 REST 路径与本项目工单契约中的 <code>/api/events/search</code> 存在版本差异；本截图验证了登录、数据源查询、实时测点取值三类真实接口。告警检索接口以本项目契约/Mock 文档为准，未冒充真实事件。</p></body></html>

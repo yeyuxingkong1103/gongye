@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工业设备故障智能诊断与工单管理 Agent · 交付总入口</title>
+<style>
+  :root{--bg:#0b1220;--panel:#111c31;--panel2:#16243d;--line:#24375a;--text:#e8eefb;
+        --muted:#93a4c3;--accent:#4da3ff;--accent2:#38d39f;--warn:#ffcc66}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;color:var(--text);
+       background:radial-gradient(1200px 600px at 20% -10%,#17325c 0%,transparent 55%),
+                  radial-gradient(900px 500px at 100% 0%,#0f3a35 0%,transparent 50%),var(--bg);
+       min-height:100vh;padding:36px 26px 60px}
+  .wrap{max-width:1280px;margin:0 auto}
+  header{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between;
+         border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}
+  h1{font-size:30px;letter-spacing:.5px;line-height:1.25}
+  .sub{color:var(--muted);margin-top:8px;font-size:14px}
+  .badge{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+         background:rgba(77,163,255,.08);color:#bcd7ff;border-radius:999px;padding:6px 12px;font-size:13px}
+  .grid{display:grid;gap:16px}
+  .frontends{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-bottom:24px}
+  .card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);
+        border-radius:16px;padding:18px 18px 16px;transition:.18s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-2px);border-color:#3d6ea8;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:13px;line-height:1.65;min-height:44px}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  a.btn{display:inline-block;text-decoration:none;font-size:13px;padding:8px 12px;border-radius:10px;
+        border:1px solid #2f4c77;color:#d9e8ff;background:rgba(77,163,255,.10)}
+  a.btn.primary{background:linear-gradient(135deg,#2f7fe0,#4da3ff);border-color:#4da3ff;color:#fff;font-weight:600}
+  a.btn.green{background:rgba(56,211,159,.12);border-color:#2f7a62;color:#b9f5df}
+  a.btn:hover{filter:brightness(1.12)}
+  .metrics{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:30px}
+  .metric{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .metric .k{font-size:12px;color:var(--muted)}
+  .metric .v{font-size:22px;font-weight:700;margin-top:5px;color:#dff0ff}
+  .metric .v.green{color:var(--accent2)} .metric .v.warn{color:var(--warn)}
+  h2.section{font-size:18px;margin:30px 0 14px;display:flex;align-items:center;gap:10px}
+  h2.section:before{content:"";width:4px;height:18px;background:var(--accent);border-radius:2px}
+  .stage-grid{grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+  .stage .tag{font-size:11px;color:#9fd3ff;border:1px solid #2d557f;border-radius:999px;padding:3px 8px;margin-right:6px}
+  .stage .metric-line{color:#9fe6c8;font-size:12px;margin-top:10px}
+  footer{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px;line-height:1.8}
+  .hint{background:rgba(255,204,102,.08);border:1px solid rgba(255,204,102,.25);color:#ffe3a3;
+        border-radius:12px;padding:12px 16px;font-size:13px;margin-bottom:22px;line-height:1.7}
+  code{background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>工业设备故障智能诊断与工单管理 Agent</h1>
+      <div class="sub">张如意 · 设计 / 研发 / 测试 / 优化 / 部署 · 2026-12-01</div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <span class="badge">✅ 121 项测试全绿</span>
+      <span class="badge">✅ 质量门禁 PASS</span>
+      <span class="badge">✅ bge-large + Milvus HNSW</span>
+    </div>
+  </header>
+
+  <div class="hint">
+    <b>使用方式：</b>先双击 <code>部署\启动前端\启动全部前端.bat</code>，等待约 20 秒后使用下面的按钮。
+    工单02 白盒首次加载 bge-large + Milvus 约 15~30 秒。关闭时双击 <code>停止全部前端.bat</code>。
+  </div>
+
+  <h2 class="section">一、前端入口</h2>
+  <div class="grid frontends">
+    <div class="card">
+      <h3>统一平台 · 9 个工单模块</h3>
+      <p>自动挂载 wo01、wo02、wo03-0~03-4、wo04、wo05；每个模块可对话、看 Trace、验收证据。</p>
+      <div class="links">
+        <a class="btn primary" href="http://localhost:8000/" target="_blank">打开平台 →</a>
+        <a class="btn" href="http://localhost:8000/api/health" target="_blank">健康检查</a>
+        <a class="btn" href="http://localhost:8000/api/meta" target="_blank">模块元数据</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>工单02 · 正式栈白盒工作台</h3>
+      <p>bge-large-zh-v1.5（1024 维）+ Milvus Lite HNSW/COSINE + 真实 DeepSeek；左侧问答，右侧 Top-3 透视。</p>
+      <div class="links">
+        <a class="btn primary" href="http://localhost:8501/" target="_blank">打开白盒 →</a>
+        <a class="btn green" href="../../测试/截图证据/工单02-正式栈-运行截图-带标注.png" target="_blank">运行截图</a>
+        <a class="btn" href="../../测试/总验收报告/总验收报告.md" target="_blank">总验收报告</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>工单04 · PC / PAD / 手机多端页面</h3>
+      <p>单文件响应式页面：故障提报、工单追踪、备件查询、LOTO 安全警告、专家审核入口。</p>
+      <div class="links">
+        <a class="btn primary" href="http://localhost:8001/" target="_blank">打开多端 →</a>
+        <a class="btn" href="../../部署/部署与运维手册/03-部署手册.md" target="_blank">部署手册</a>
+        <a class="btn" href="../../部署/部署与运维手册/04-运维手册.md" target="_blank">运维手册</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section">二、核心指标（实测）</h2>
+  <div class="grid metrics">
+    <div class="metric"><div class="k">工单模块</div><div class="v green">9 / 9</div></div>
+    <div class="metric"><div class="k">pytest 断言</div><div class="v green">121</div></div>
+    <div class="metric"><div class="k">工单02 Hit@3</div><div class="v green">0.78</div></div>
+    <div class="metric"><div class="k">严格内容级</div><div class="v warn">0.62</div></div>
+    <div class="metric"><div class="k">向量库</div><div class="v" style="font-size:16px">Milvus HNSW</div></div>
+    <div class="metric"><div class="k">真实 LLM</div><div class="v" style="font-size:16px">DeepSeek ✓</div></div>
+  </div>
+
+  <h2 class="section">三、五个阶段目录</h2>
+  <div class="grid stage-grid">
+    <div class="card stage">
+      <h3><span class="tag">设计</span>产业认知、架构与接口</h3>
+      <p>工单01 四件套、ROI 报告、数据源清册、56 组黑话词典、PRD、泳道图、SCADA/ERP/EAM 契约。</p>
+      <div class="metric-line">3 角色 / 4 模块 / 6 大 ROI</div>
+      <div class="links">
+        <a class="btn" href="../../设计/README.md" target="_blank">设计说明</a>
+        <a class="btn" href="../../设计/工单01-产业认知与架构规格书/工单01-母胎业务解构与ROI业务账核算报告.pdf" target="_blank">ROI 报告</a>
+        <a class="btn" href="../../设计/架构与接口/PRD与架构图/工单01-系统业务流程图与Agent架构技术规格书PRD.pdf" target="_blank">PRD</a>
+      </div>
+    </div>
+    <div class="card stage">
+      <h3><span class="tag">研发</span>可运行系统代码</h3>
+      <p>9 个工单模块、统一平台、bge-large + Milvus、DeepSeek、完整测试与评测。</p>
+      <div class="metric-line">Python 3.12 · FastAPI · Streamlit · 147 chunks</div>
+      <div class="links">
+        <a class="btn" href="../../研发/README.md" target="_blank">研发说明</a>
+        <a class="btn" href="../../研发/系统代码/README.md" target="_blank">代码 README</a>
+        <a class="btn" href="../../研发/系统代码/run_all_tests.py" target="_blank">测试入口</a>
+      </div>
+    </div>
+    <div class="card stage">
+      <h3><span class="tag">测试</span>黄金集、评测与验收</h3>
+      <p>100 条黄金集、121 项回归、正式栈逐条记录、质量门禁、截图与过程证据。</p>
+      <div class="metric-line">Hit@3 0.78 · 严格 0.62 · 失败 22% · 门禁 PASS</div>
+      <div class="links">
+        <a class="btn" href="../../测试/README.md" target="_blank">测试说明</a>
+        <a class="btn" href="../../测试/总验收报告/总验收报告.md" target="_blank">总验收报告</a>
+        <a class="btn" href="../../测试/截图证据/工单02-正式栈-运行截图-带标注.png" target="_blank">正式栈截图</a>
+      </div>
+    </div>
+    <div class="card stage">
+      <h3><span class="tag">优化</span>检索、知识工程、Agent 与质量</h3>
+      <p>切块 0.72→1.00、混合检索 0.78→0.94、MRR/Token 优化、多 Agent 选型、Badcase 治理。</p>
+      <div class="metric-line">Token↓50% · 注入 0/6 · 低置信 100% 转人工</div>
+      <div class="links">
+        <a class="btn" href="../../优化/README.md" target="_blank">优化说明</a>
+        <a class="btn" href="../../优化/检索优化/wo03-2_compare.json" target="_blank">逐条对比</a>
+        <a class="btn" href="../../优化/Agent与成本/MODEL_PROMPT_MATRIX.md" target="_blank">Prompt 矩阵</a>
+      </div>
+    </div>
+    <div class="card stage">
+      <h3><span class="tag">部署</span>容器化、多端与上线运维</h3>
+      <p>8 服务 Compose、Nginx、多端页面、EAM Webhook 幂等、质量门禁 CI、部署/运维手册。</p>
+      <div class="metric-line">Webhook 验签/幂等实测 · 3.2 倍并发未验证</div>
+      <div class="links">
+        <a class="btn" href="../../部署/README.md" target="_blank">部署说明</a>
+        <a class="btn" href="../../部署/部署与运维手册/03-部署手册.md" target="_blank">部署手册</a>
+        <a class="btn" href="../../部署/Webhook与CI/03-质量门禁接入CI.md" target="_blank">质量门禁 CI</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section">四、报告与证据</h2>
+  <div class="grid frontends">
+    <div class="card">
+      <h3>总验收报告</h3>
+      <p>9 个工单总体验收、关键指标、诚实降级清单与交付物索引。</p>
+      <div class="links">
+        <a class="btn primary" href="../../测试/总验收报告/总验收报告.md" target="_blank">打开总报告</a>
+        <a class="btn" href="../../测试/总验收报告/工单原文索引.md" target="_blank">工单原文索引</a>
+        <a class="btn" href="../../测试/评测结果/test_results.json" target="_blank">测试结果 JSON</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>截图证据</h3>
+      <p>正式栈运行截图、白盒问答、架构图；附建议补拍清单。</p>
+      <div class="links">
+        <a class="btn primary" href="../../测试/截图证据/README.md" target="_blank">截图清单</a>
+        <a class="btn" href="../../测试/截图证据/工单02-正式栈-运行截图-带标注.png" target="_blank">正式栈截图</a>
+        <a class="btn" href="../../测试/截图证据/工单01-业务泳道图.png" target="_blank">泳道图</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>过程证据</h3>
+      <p>Git 日志、分支图、PR 记录、代码评审、CI 日志、发布记录、密钥自查。</p>
+      <div class="links">
+        <a class="btn primary" href="../../测试/过程证据/00-证据说明.md" target="_blank">证据说明</a>
+        <a class="btn" href="../../测试/过程证据/git-log-graph.txt" target="_blank">分支图</a>
+        <a class="btn" href="../../测试/过程证据/ci-local.log" target="_blank">CI 日志</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    代码根目录：<code>研发/系统代码/</code> ｜ 测试入口：<code>python run_all_tests.py</code><br>
+    环境受限项（Scada-LTS 本地部署、Docker 起容器、Qwen-72B/3.2 倍 GPU 性能、独立 Milvus/Qdrant 集群、
+    MinerU/Qwen-VL、云端 GitHub Actions、应用商店上架）已在总验收报告中逐条注明，未实测项不伪造数字。
+  </footer>
+</div>
+</body>
+</html>

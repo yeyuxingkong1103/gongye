@@ -14,17 +14,21 @@ jobs:
   quality-gate:
     name: 静态检查 + 全量回归 + RAG/Agent 质量门禁
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 研发/系统代码
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: 研发/系统代码/requirements.txt
       - name: 安装锁定依赖
         run: pip install -r requirements.txt
       - name: 静态检查（语法编译）
         run: |
-          python -m compileall -q common server scripts wo01 wo02 wo03-1 wo03-2 wo03-3 wo03-4 wo03-0 wo04 wo05
+          python -m compileall -q common server scripts wo01 wo02 wo03-0 wo03-1 wo03-2 wo03-3 wo03-4 wo04 wo05
       - name: 全量回归（逐工单目录，禁止 pytest . 全量收集）
         run: python run_all_tests.py
       - name: 质量门禁（通过 / 不通过 / 安全一票否决）
@@ -35,10 +39,10 @@ jobs:
         with:
           name: quality-evidence
           path: |
-            data/artifacts/test_results.json
-            data/artifacts/wo05_eval_report.json
-            data/artifacts/wo05_badcase_report.json
-            data/artifacts/eval_results_raw.json
+            研发/系统代码/data/artifacts/test_results.json
+            研发/系统代码/data/artifacts/wo05_eval_report.json
+            研发/系统代码/data/artifacts/wo05_badcase_report.json
+            研发/系统代码/data/artifacts/eval_results_raw.json
 
   build-and-release:
     name: 构建镜像（Tag 触发，绑定 Commit）
@@ -51,7 +55,9 @@ jobs:
         id: tag
         run: echo "image_tag=${GITHUB_REF_NAME}-g${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
       - name: 构建 FastAPI 镜像
-        run: docker build -f wo04/docker/Dockerfile.fastapi -t agent-diag:${{ steps.tag.outputs.image_tag }} .
+        run: |
+          docker build -f 研发/系统代码/wo04/docker/Dockerfile.fastapi \
+            -t agent-diag:${{ steps.tag.outputs.image_tag }} 研发/系统代码
       - name: 生成部署清单（Tag/Commit/时间/操作人）
         run: |
           printf 'tag=%s\ncommit=%s\ntime=%s\noperator=%s\n' \

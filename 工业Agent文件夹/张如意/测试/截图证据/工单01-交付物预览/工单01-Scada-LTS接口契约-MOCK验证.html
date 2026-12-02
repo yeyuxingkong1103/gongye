@@ -1,0 +1,36 @@
+<html><head><meta charset="utf-8"><style>body{font-family:"Microsoft YaHei";background:#0f1724;color:#e8eefb;padding:28px}h1{font-size:22px}h2{font-size:16px;color:#8fd0ff;margin-top:22px}.warn{background:#4a2a00;border:1px solid #c47a00;color:#ffd28a;padding:12px 16px;border-radius:8px}pre{background:#1a2638;border:1px solid #2c405e;padding:14px;border-radius:8px;font-size:12px;white-space:pre-wrap}</style></head><body><h1>工单01 · Scada-LTS 接口契约验证（MOCK）</h1><div class="warn">⚠️ 本页为 common/tools.py 的 Mock REST 响应，用于验证接口契约与数据字段；<b>不是 Scada-LTS 真实本地化部署</b>。本机无 JDK/Gradle/Docker 引擎，真实部署截图未完成（详见截图清单）。</div><h2>GET /api/point_value/getValue/DP_INVERTER_01_DC_VOLT（MOCK 响应）</h2><pre>{
+  &quot;xid&quot;: &quot;DP_INVERTER_01_DC_VOLT&quot;,
+  &quot;value&quot;: 742.0,
+  &quot;unit&quot;: &quot;V&quot;,
+  &quot;quality&quot;: &quot;GOOD&quot;,
+  &quot;threshold&quot;: &quot;510~580V&quot;,
+  &quot;timestamp&quot;: &quot;2026-11-27T18:00:00+08:00&quot;,
+  &quot;data_status&quot;: &quot;MOCK&quot;,
+  &quot;source&quot;: &quot;Scada-LTS(MOCK)&quot;
+}</pre><h2>GET /api/events/search?acknowledged=false&amp;alarmLevel=HIGH（MOCK 响应）</h2><pre>[
+  {
+    &quot;code&quot;: &quot;ERR04&quot;,
+    &quot;desc&quot;: &quot;加速器过流（教学设定）&quot;,
+    &quot;acknowledged&quot;: false,
+    &quot;alarmLevel&quot;: &quot;HIGH&quot;,
+    &quot;data_status&quot;: &quot;MOCK&quot;
+  }
+]</pre><h2>ERP 备件库存 Mock（用于 EAM 派工前的备件核验）</h2><pre>{
+  &quot;name&quot;: &quot;IGBT模块 FF450R12KE4&quot;,
+  &quot;local_stock&quot;: 4,
+  &quot;safety_stock&quot;: 2,
+  &quot;bin_location&quot;: &quot;A-02-08&quot;,
+  &quot;cross_warehouse&quot;: [
+    {
+      &quot;site&quot;: &quot;South_China&quot;,
+      &quot;stock&quot;: 12,
+      &quot;eta_days&quot;: 1.5
+    }
+  ],
+  &quot;part_no&quot;: &quot;SP-INV-IGBT-03&quot;,
+  &quot;site_id&quot;: &quot;East_China&quot;,
+  &quot;is_shortage&quot;: false,
+  &quot;data_status&quot;: &quot;MOCK&quot;,
+  &quot;source&quot;: &quot;ERP(MOCK)&quot;,
+  &quot;timestamp&quot;: &quot;2026-11-27T18:00:00+08:00&quot;
+}</pre></body></html>
