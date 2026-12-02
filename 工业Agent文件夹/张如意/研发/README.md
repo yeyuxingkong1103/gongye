@@ -57,6 +57,6 @@ set PY=C:/Users/xiaoyi/AppData/Local/Programs/Python/Python312/python.exe
 
 - 全量回归：**9/9 目录、121 项断言、0 skip/xfail**。
 - 质量门禁：**PASS**（Context Recall 0.7683 / Faithfulness 1.0 / Relevance 0.4283；安全 6/6）。
-- 工单02 正式栈：Hit@3 **0.78（78/100）**，严格 0.62，失败 22%。
+- 工单02 正式栈：Hit@3 **0.78（78/100）**，严格 0.61（短码严格 37/40），失败 22%。
 
 详见 `../测试/总验收报告/总验收报告.md`。

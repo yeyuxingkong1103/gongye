@@ -35,16 +35,18 @@
     "hit3": 0.78,
     "hits": 78,
     "dataset_size": 100,
-    "strict_hit3": 0.62,
+    "strict_hit3": 0.61,
+    "strict_hits": 61,
     "hard_failure_rate": 0.22,
+    "hard_failure_count": 22,
     "baseline_in_band": true,
     "by_category": {
       "短码/元器件": {
         "n": 40,
         "hits": 40,
-        "strict": 38,
+        "strict": 37,
         "hit3": 1.0,
-        "strict_hit3": 0.95
+        "strict_hit3": 0.925
       },
       "多表多参数": {
         "n": 30,
@@ -62,13 +64,33 @@
       }
     },
     "latency_ms": {
-      "mean": 59.08,
-      "p50": 59.21,
-      "p95": 65.35,
-      "max": 66.24,
+      "mean": 17.3,
+      "p50": 15.56,
+      "p95": 17.69,
+      "max": 177.93,
       "note": "单条 Query 的 bge 编码 + Milvus HNSW 检索"
     },
-    "embedding_model": "bge:D:\\zg6\\bge-large-zh-v1.5"
+    "embedding_model": "bge:D:\\zg6\\bge-large-zh-v1.5",
+    "embedding_dim": 1024,
+    "vector_db": {
+      "backend": "milvus-lite",
+      "db_path": "C:\\Users\\xiaoyi\\.wo02_vectordb\\wo02_milvus.db",
+      "collection": "wo02_chunks",
+      "embedding_model": "D:\\zg6\\bge-large-zh-v1.5",
+      "dim": 1024,
+      "chunks": 147,
+      "metric_type": "COSINE",
+      "index_type": "HNSW",
+      "hnsw_params": {
+        "M": 16,
+        "efConstruction": 200
+      },
+      "created_at": "2026-12-01T18:20:47+08:00",
+      "query_prefix": true,
+      "embed_seconds": 6.2,
+      "source": "wo02 official MVP stack"
+    },
+    "generated_at": "2026-12-02T13:32:53+08:00"
   },
   "real_llm": {
     "model": "deepseek-flash",
@@ -81,5 +103,7 @@
     "wo02/docs/白盒工作台-正式栈-初始.png",
     "wo02/docs/白盒工作台-正式栈截图.png"
   ],
-  "note": "截图来自真实运行中的 Streamlit；回答为真实 DeepSeek 调用（非离线降级）。"
+  "note": "截图来自真实运行中的 Streamlit；回答为真实 DeepSeek 调用（非离线降级）。",
+  "revalidated_at": "2026-12-02T13:34:40+08:00",
+  "official_eval_note": "2026-12-02 短码黄金集修正后复测：Hit@3 0.78 保持，严格内容级 0.61，短码严格 37/40"
 }

@@ -35,9 +35,9 @@
     {
       "stage": "自动回归",
       "metrics": {
-        "context_recall": 0.7683,
+        "context_recall": 0.765,
         "faithfulness": 1.0,
-        "answer_relevance": 0.4283,
+        "answer_relevance": 0.427,
         "agent_task_success_rate": 1.0,
         "agent_tool_success_rate": 1.0,
         "agent_structured_compliance_rate": 1.0
@@ -70,9 +70,9 @@
     "agent_structured_compliance_rate": 1.0
   },
   "after": {
-    "context_recall": 0.7683,
+    "context_recall": 0.765,
     "faithfulness": 1.0,
-    "answer_relevance": 0.4283,
+    "answer_relevance": 0.427,
     "agent_task_success_rate": 1.0,
     "agent_tool_success_rate": 1.0,
     "agent_structured_compliance_rate": 1.0
@@ -94,5 +94,5 @@
   "simulation": true,
   "note": "人工复核/脱敏入库/回归均为本地模拟；未按真实权限写入教学知识库原文",
   "data_status": "MOCK",
-  "at": "2026-12-02T00:16:37+00:00"
+  "at": "2026-12-02T05:48:30+00:00"
 }

@@ -90,3 +90,12 @@ def test_report_has_20plus_badcases_and_three_defects():
               "bge-large", "Milvus"]:
         assert k in txt, k
     assert len(pdf) >= 3
+    # 白盒打标池：≥20 条完整上下文（query / Top-3 全文 / 回答 / 缺陷类型）
+    pool = ART / "badcases_pool.jsonl"
+    assert pool.exists(), "缺少 badcases_pool.jsonl"
+    rows = [json.loads(ln) for ln in pool.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    assert len(rows) >= 20
+    for r in rows:
+        assert {"query", "retrieved_chunks", "model_answer", "defect_type"} <= set(r)
+        assert r["retrieved_chunks"] and r["retrieved_chunks"][0].get("text")
+        assert r["model_answer"]

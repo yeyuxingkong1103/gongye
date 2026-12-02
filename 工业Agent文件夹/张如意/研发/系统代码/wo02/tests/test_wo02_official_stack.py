@@ -32,7 +32,8 @@ def test_official_eval_artifacts():
     ev = json.loads((ART / "wo02_eval_official.json").read_text(encoding="utf-8"))
     assert ev["dataset_size"] == 100
     assert ev["hits"] == 78 and ev["hit3"] == 0.78
-    assert ev["strict_hits"] == 62 and ev["strict_hit3"] == 0.62
+    assert ev["strict_hits"] == 61 and ev["strict_hit3"] == 0.61
+    assert ev["by_category"]["短码/元器件"]["strict"] == 37
     assert ev["baseline_in_band"] is True
     assert ev["hard_failure_count"] == 22
     assert ev["by_category"]["短码/元器件"]["hit3"] == 1.0

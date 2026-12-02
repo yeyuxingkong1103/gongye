@@ -2,7 +2,7 @@
   "work_order": "03-1",
   "version": "v0.1-03-1",
   "commit_sha": "local-pre-git",
-  "generated_at": "2026-12-02T08:15:58+08:00",
+  "generated_at": "2026-12-02T13:47:53+08:00",
   "knowledge_base": {
     "root": "data/knowledge/Electrical-Equipment-Maintenance-System-main",
     "doc_count": 17,
@@ -114,13 +114,13 @@
   "artifacts": [
     {
       "name": "wo03-1_inventory.json",
-      "bytes": 9882,
-      "sha256": "2350fe5e2fb1703aa19aaac27f0f15c498cad62229182a6f6a8b148ad70288a2"
+      "bytes": 9886,
+      "sha256": "8e11f3bf2625bb40f814a93e8f857c5c384a2722a02247dc56862765f602b7b3"
     },
     {
       "name": "wo03-1_chunk_compare.json",
       "bytes": 2071,
-      "sha256": "33d1eb26172ff7df41d83606e939d9fbd79dfc9b065400129be5ae0b4030ffa6"
+      "sha256": "ddc10f0c812bcdc047ed27b7cf6ed9b870ae71c4cbccd537cb63898c096b9df0"
     },
     {
       "name": "wo03-1_entities.json",

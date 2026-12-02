@@ -244,87 +244,87 @@
     {
       "source": "保养计划/年度保养计划.md",
       "status": "OK",
-      "elapsed_ms": 0.212
+      "elapsed_ms": 0.225
     },
     {
       "source": "制度文件/电气安全红线十条.md",
       "status": "OK",
-      "elapsed_ms": 0.505
+      "elapsed_ms": 0.24
     },
     {
       "source": "制度文件/电气设备管理制度汇编.md",
       "status": "OK",
-      "elapsed_ms": 0.2
+      "elapsed_ms": 0.237
     },
     {
       "source": "台账与票样/MTTR与MTBF月度统计示例.md",
       "status": "OK",
-      "elapsed_ms": 0.219
+      "elapsed_ms": 0.209
     },
     {
       "source": "台账与票样/作业票与操作票票样.md",
       "status": "OK",
-      "elapsed_ms": 0.187
+      "elapsed_ms": 0.202
     },
     {
       "source": "台账与票样/点检记录台账示例.md",
       "status": "OK",
-      "elapsed_ms": 0.183
+      "elapsed_ms": 0.197
     },
     {
       "source": "台账与票样/设备台账示例.md",
       "status": "OK",
-      "elapsed_ms": 0.179
+      "elapsed_ms": 0.202
     },
     {
       "source": "培训材料/新员工电气安全培训大纲.md",
       "status": "OK",
-      "elapsed_ms": 0.189
+      "elapsed_ms": 0.206
     },
     {
       "source": "备件管理/备件安全库存表.md",
       "status": "OK",
-      "elapsed_ms": 0.194
+      "elapsed_ms": 0.204
     },
     {
       "source": "应急演练/演练复盘报告样例1-电机烧毁.md",
       "status": "OK",
-      "elapsed_ms": 0.44
+      "elapsed_ms": 0.202
     },
     {
       "source": "应急演练/演练复盘报告样例2-PLC掉站.md",
       "status": "OK",
-      "elapsed_ms": 0.296
+      "elapsed_ms": 0.195
     },
     {
       "source": "应急演练/演练复盘报告样例3-全厂失电桌面推演.md",
       "status": "OK",
-      "elapsed_ms": 0.225
+      "elapsed_ms": 0.194
     },
     {
       "source": "应急演练/电机烧毁应急演练方案.md",
       "status": "OK",
-      "elapsed_ms": 0.223
+      "elapsed_ms": 0.262
     },
     {
       "source": "应急演练/电气设备应急预案.md",
       "status": "OK",
-      "elapsed_ms": 0.207
+      "elapsed_ms": 0.205
     },
     {
       "source": "故障库/50个故障案例库.md",
       "status": "OK",
-      "elapsed_ms": 0.231
+      "elapsed_ms": 0.229
     },
     {
       "source": "点检标准/周点检表.md",
       "status": "OK",
-      "elapsed_ms": 0.2
+      "elapsed_ms": 0.197
     },
     {
       "source": "点检标准/日点检表.md",
       "status": "OK",
-      "elapsed_ms": 0.196
+      "elapsed_ms": 0.195
     }
   ],
   "parse_errors": [],

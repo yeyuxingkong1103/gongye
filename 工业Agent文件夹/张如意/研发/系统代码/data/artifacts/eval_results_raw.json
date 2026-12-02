@@ -1,23 +1,23 @@
 {
   "summary": {
     "dataset_size": 100,
-    "hits": 77,
-    "hit3": 0.77,
-    "strict_hits": 64,
-    "strict_hit3": 0.64,
-    "hard_failure_count": 23,
-    "hard_failure_rate": 0.23,
+    "hits": 76,
+    "hit3": 0.76,
+    "strict_hits": 63,
+    "strict_hit3": 0.63,
+    "hard_failure_count": 24,
+    "hard_failure_rate": 0.24,
     "baseline_target": 0.78,
-    "baseline_delta": -0.01,
+    "baseline_delta": -0.02,
     "baseline_in_band": true,
     "by_category": {
       "短码/元器件": {
         "n": 40,
-        "hits": 39,
-        "strict": 38,
-        "hit3": 0.975,
-        "strict_hits": 38,
-        "strict_hit3": 0.95
+        "hits": 38,
+        "strict": 37,
+        "hit3": 0.95,
+        "strict_hits": 37,
+        "strict_hit3": 0.925
       },
       "多表多参数": {
         "n": 30,
@@ -37,22 +37,22 @@
       }
     },
     "latency_ms": {
-      "mean": 27.48,
-      "p50": 26.43,
-      "p95": 39.85,
-      "max": 62.56
+      "mean": 17.6,
+      "p50": 14.84,
+      "p95": 28.91,
+      "max": 59.15
     },
     "tokens": {
-      "prompt": 99557,
-      "completion": 22970,
-      "total": 122527,
-      "per_query": 1225.3
+      "prompt": 99537,
+      "completion": 22947,
+      "total": 122484,
+      "per_query": 1224.8
     },
     "async": {
       "concurrency": 8,
-      "serial_seconds": 2.025,
-      "async_wall_seconds": 0.581,
-      "speedup": 3.49,
+      "serial_seconds": 1.532,
+      "async_wall_seconds": 0.298,
+      "speedup": 5.14,
       "note": "每条在检索后加 io_ms 模拟 LLM 生成网络 I/O，用于验证异步并发；纯 CPU hash 检索无 I/O，异步无加速（见 async_pure_cpu）。",
       "io_simulated_ms": 12.0
     },
@@ -62,9 +62,9 @@
       "last_backend": "hash",
       "dim": 256
     },
-    "generated_at": "2026-12-01T08:06:37+08:00",
-    "serial_recheck_hits": 77,
-    "golden_path": "D:\\实训一\\工单\\人工智能工业维修设备故障\\delivery\\data\\golden_qa_v1.jsonl",
+    "generated_at": "2026-12-02T13:34:05+08:00",
+    "serial_recheck_hits": 76,
+    "golden_path": "D:\\实训一\\工单\\工业设备\\研发\\系统代码\\data\\golden_qa_v1.jsonl",
     "rag_stats": {
       "chunks": 147,
       "docs": 17,
@@ -80,14 +80,14 @@
     },
     "hit_rule": "Hit@3=Top-3 命中 expected_doc（docs 级 Recall@3）；strict=同块正文含 expected_section/key_entity",
     "async_pure_cpu": {
-      "serial_seconds": 0.461,
-      "async_wall_seconds": 0.493,
-      "speedup": 0.94,
+      "serial_seconds": 0.166,
+      "async_wall_seconds": 0.182,
+      "speedup": 0.91,
       "note": "纯 CPU 检索受 GIL 限制，线程并发无收益，如实记录。"
     },
     "hit3_variants": {
-      "io_sim": 0.77,
-      "pure": 0.77
+      "io_sim": 0.76,
+      "pure": 0.76
     }
   },
   "records": [
@@ -134,7 +134,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 17.28,
+      "latency_ms": 14.0,
       "usage": {
         "prompt_tokens": 1044,
         "completion_tokens": 238,
@@ -192,7 +192,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.01,
+      "latency_ms": 14.08,
       "usage": {
         "prompt_tokens": 991,
         "completion_tokens": 246,
@@ -250,7 +250,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.91,
+      "latency_ms": 14.24,
       "usage": {
         "prompt_tokens": 1037,
         "completion_tokens": 230,
@@ -308,7 +308,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 16.98,
+      "latency_ms": 14.33,
       "usage": {
         "prompt_tokens": 1016,
         "completion_tokens": 233,
@@ -366,7 +366,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 30.25,
+      "latency_ms": 14.37,
       "usage": {
         "prompt_tokens": 1101,
         "completion_tokens": 235,
@@ -424,7 +424,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 34.92,
+      "latency_ms": 14.46,
       "usage": {
         "prompt_tokens": 1117,
         "completion_tokens": 230,
@@ -482,7 +482,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 26.73,
+      "latency_ms": 14.64,
       "usage": {
         "prompt_tokens": 1124,
         "completion_tokens": 251,
@@ -540,7 +540,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 39.85,
+      "latency_ms": 14.74,
       "usage": {
         "prompt_tokens": 1012,
         "completion_tokens": 211,
@@ -598,7 +598,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 28.66,
+      "latency_ms": 13.8,
       "usage": {
         "prompt_tokens": 1073,
         "completion_tokens": 246,
@@ -656,7 +656,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 20.57,
+      "latency_ms": 13.75,
       "usage": {
         "prompt_tokens": 1107,
         "completion_tokens": 241,
@@ -714,7 +714,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 31.53,
+      "latency_ms": 13.8,
       "usage": {
         "prompt_tokens": 990,
         "completion_tokens": 215,
@@ -772,7 +772,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 26.32,
+      "latency_ms": 13.9,
       "usage": {
         "prompt_tokens": 1088,
         "completion_tokens": 240,
@@ -830,7 +830,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 21.29,
+      "latency_ms": 13.92,
       "usage": {
         "prompt_tokens": 1040,
         "completion_tokens": 243,
@@ -888,7 +888,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 26.53,
+      "latency_ms": 13.95,
       "usage": {
         "prompt_tokens": 1059,
         "completion_tokens": 234,
@@ -946,7 +946,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 27.61,
+      "latency_ms": 45.32,
       "usage": {
         "prompt_tokens": 1082,
         "completion_tokens": 233,
@@ -1004,7 +1004,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.22,
+      "latency_ms": 59.15,
       "usage": {
         "prompt_tokens": 1079,
         "completion_tokens": 236,
@@ -1062,7 +1062,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 25.29,
+      "latency_ms": 49.98,
       "usage": {
         "prompt_tokens": 1118,
         "completion_tokens": 238,
@@ -1120,7 +1120,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.9,
+      "latency_ms": 16.06,
       "usage": {
         "prompt_tokens": 1096,
         "completion_tokens": 234,
@@ -1178,7 +1178,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 25.91,
+      "latency_ms": 14.32,
       "usage": {
         "prompt_tokens": 926,
         "completion_tokens": 178,
@@ -1236,7 +1236,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 19.86,
+      "latency_ms": 16.39,
       "usage": {
         "prompt_tokens": 1099,
         "completion_tokens": 229,
@@ -1294,7 +1294,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 24.94,
+      "latency_ms": 24.76,
       "usage": {
         "prompt_tokens": 981,
         "completion_tokens": 213,
@@ -1352,7 +1352,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 27.34,
+      "latency_ms": 30.53,
       "usage": {
         "prompt_tokens": 1035,
         "completion_tokens": 227,
@@ -1410,7 +1410,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.29,
+      "latency_ms": 20.72,
       "usage": {
         "prompt_tokens": 1036,
         "completion_tokens": 227,
@@ -1468,7 +1468,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 30.35,
+      "latency_ms": 17.21,
       "usage": {
         "prompt_tokens": 1078,
         "completion_tokens": 251,
@@ -1526,7 +1526,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 35.71,
+      "latency_ms": 20.94,
       "usage": {
         "prompt_tokens": 1086,
         "completion_tokens": 240,
@@ -1584,7 +1584,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 26.0,
+      "latency_ms": 15.83,
       "usage": {
         "prompt_tokens": 1104,
         "completion_tokens": 240,
@@ -1642,7 +1642,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 26.72,
+      "latency_ms": 14.09,
       "usage": {
         "prompt_tokens": 1102,
         "completion_tokens": 229,
@@ -1700,7 +1700,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 20.8,
+      "latency_ms": 18.48,
       "usage": {
         "prompt_tokens": 760,
         "completion_tokens": 154,
@@ -1758,7 +1758,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 27.93,
+      "latency_ms": 18.61,
       "usage": {
         "prompt_tokens": 1073,
         "completion_tokens": 234,
@@ -1816,7 +1816,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 35.84,
+      "latency_ms": 19.7,
       "usage": {
         "prompt_tokens": 1103,
         "completion_tokens": 244,
@@ -1874,7 +1874,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 29.72,
+      "latency_ms": 17.05,
       "usage": {
         "prompt_tokens": 1124,
         "completion_tokens": 246,
@@ -1892,7 +1892,7 @@
     {
       "test_id": "GOLDEN-032",
       "category": "短码/元器件",
-      "query": "起升变频器过流（母胎设定），怎么排查处理？",
+      "query": "起升变频器报ERR04过流（母胎设定），怎么排查处理？",
       "ground_truth": {
         "expected_doc": "故障库/50个故障案例库.md",
         "expected_section": "ERR04",
@@ -1906,36 +1906,36 @@
       },
       "top3": [
         {
-          "chunk_id": "故障库/50个故障案例库.md#fixed-19",
-          "source": "故障库/50个故障案例库.md",
-          "section": "",
-          "score": 0.463224,
-          "chars": 500,
-          "text_head": "｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，"
-        },
-        {
           "chunk_id": "故障库/50个故障案例库.md#fixed-15",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.462672,
+          "score": 0.515783,
           "chars": 500,
           "text_head": "年周期预防更换。\n\n### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI 滤波器；③检查接地系统连接与接地电阻；④检查双线制传感器剩余"
+        },
+        {
+          "chunk_id": "故障库/50个故障案例库.md#fixed-19",
+          "source": "故障库/50个故障案例库.md",
+          "section": "",
+          "score": 0.497457,
+          "chars": 500,
+          "text_head": "｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，"
         },
         {
           "chunk_id": "故障库/50个故障案例库.md#fixed-30",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.446374,
+          "score": 0.476602,
           "chars": 500,
           "text_head": "的 1.5 倍），加装防尘罩与压缩空气吹扫。\n- **预防措施**：透镜纳入日检清洁；换产品型号时重新标定光电参数。\n\n### 案例 43｜增量编码器丢脉冲\n- **现象**：定位累计偏差越来越大，回零后正常，运行越久偏得越多。\n- **排查步骤**：①示波器看 A/B/Z 波形幅值（应 ≈24V 方波）与 90° 相"
         }
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 36.52,
+      "latency_ms": 28.91,
       "usage": {
-        "prompt_tokens": 1070,
-        "completion_tokens": 249,
+        "prompt_tokens": 1072,
+        "completion_tokens": 230,
         "fallback_reason": "use_llm=False"
       },
       "backend": {
@@ -1944,13 +1944,13 @@
         "last_backend": "hash",
         "dim": 256
       },
-      "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统",
+      "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n年周期预防更换。\n\n### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI",
       "data_status": "REAL_KB / MOCK(母胎短码) 混合，见各块来源"
     },
     {
       "test_id": "GOLDEN-033",
       "category": "短码/元器件",
-      "query": "接触器主触头烧蚀（母胎设定），怎么排查处理？",
+      "query": "接触器KM1主触头烧蚀（母胎设定），怎么排查处理？",
       "ground_truth": {
         "expected_doc": "故障库/50个故障案例库.md",
         "expected_section": "KM1",
@@ -1967,7 +1967,7 @@
           "chunk_id": "点检标准/周点检表.md#fixed-2",
           "source": "点检标准/周点检表.md",
           "section": "",
-          "score": 0.416697,
+          "score": 0.437883,
           "chars": 500,
           "text_head": "、M12≈70～80N·m，性能等级按 GB/T 3098.1；黄铜/小规格接线端子及元器件自带端子以柜内力矩标签或厂商说明书为准，通常低于上述值）；检查有无氧化发黑 | 力矩达标；端子无氧化变色、无烧蚀痕迹；弹簧垫圈压平 | 每周抽检 30% 柜，轮换覆盖 |  | √/× |\n| 5 | **配电柜除尘** | 断"
         },
@@ -1975,24 +1975,24 @@
           "chunk_id": "点检标准/日点检表.md#fixed-0",
           "source": "点检标准/日点检表.md",
           "section": "",
-          "score": 0.382846,
+          "score": 0.42022,
           "chars": 500,
           "text_head": "# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后 30 分钟内完成），单台设备点检时间约 5～10 分钟。**覆盖口径**：在运设备按片区分组包干、每班全量点检；备用/封存设备每周轮检一次"
         },
         {
-          "chunk_id": "故障库/50个故障案例库.md#fixed-29",
-          "source": "故障库/50个故障案例库.md",
+          "chunk_id": "保养计划/年度保养计划.md#fixed-5",
+          "source": "保养计划/年度保养计划.md",
           "section": "",
-          "score": 0.357666,
+          "score": 0.412842,
           "chars": 500,
-          "text_head": "**：无金属物经过，接近开关仍偶发导通，PLC 收到假信号。\n- **排查步骤**：①统计误动作与振动/变频启动时刻相关性；②清理感应面吸附的金属切削屑；③检查检测距离是否调至临界（接近额定 Sn）；④检查屏蔽与接地；⑤更换同型号验证。\n- **根本原因**：机加工切削屑吸附感应面，且安装距离过近处于临界检测区。\n- "
+          "text_head": "警即换 | ~15 只 |\n| 4 | 绝对值编码器电池 | 2 年 | 电压低于下限或告警位 | ~8 只 |\n| 5 | 柜顶散热风扇 | 2 年 | 异响、转速下降、启动困难 | ~40 台 |\n| 6 | 控制柜滤网 | 3～6 个月 | 清洗 3 次后发硬破损即换 | ~60 片 |\n| 7 | 接触器（高频"
         }
       ],
-      "hit": true,
+      "hit": false,
       "strict_hit": false,
-      "latency_ms": 18.6,
+      "latency_ms": 25.74,
       "usage": {
-        "prompt_tokens": 1018,
+        "prompt_tokens": 895,
         "completion_tokens": 220,
         "fallback_reason": "use_llm=False"
       },
@@ -2008,7 +2008,7 @@
     {
       "test_id": "GOLDEN-034",
       "category": "短码/元器件",
-      "query": "断路器跳闸（母胎设定），怎么排查处理？",
+      "query": "断路器QF2跳闸（母胎设定），怎么排查处理？",
       "ground_truth": {
         "expected_doc": "故障库/50个故障案例库.md",
         "expected_section": "QF2",
@@ -2022,36 +2022,36 @@
       },
       "top3": [
         {
-          "chunk_id": "故障库/50个故障案例库.md#fixed-19",
-          "source": "故障库/50个故障案例库.md",
-          "section": "",
-          "score": 0.329828,
-          "chars": 500,
-          "text_head": "｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，"
-        },
-        {
           "chunk_id": "故障库/50个故障案例库.md#fixed-13",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.3269,
+          "score": 0.343718,
           "chars": 500,
           "text_head": "任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。\n- **预防措施**：程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。\n\n### 案例 17｜扩展模块无法识别\n- **现象**：上电后 CPU 报 I/O 访问错误，一排扩展模块全部无响应。\n- **排查步"
         },
         {
-          "chunk_id": "故障库/50个故障案例库.md#fixed-14",
+          "chunk_id": "故障库/50个故障案例库.md#fixed-19",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.300294,
+          "score": 0.336231,
           "chars": 500,
-          "text_head": "；②检查输出分组熔丝/微型断路器；③分路断开后摇测外部回路绝缘，定位短路支路；④检查执行元件（电磁阀线圈）电阻。\n- **根本原因**：一只电磁阀线圈匝间短路，大电流拉断该组公共端熔丝。\n- **处理方案**：更换电磁阀与同规格熔丝，逐路恢复验证。\n- **预防措施**：每组输出分路加熔丝保护；电磁阀线圈并联压敏电阻吸"
+          "text_head": "｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，"
+        },
+        {
+          "chunk_id": "故障库/50个故障案例库.md#fixed-20",
+          "source": "故障库/50个故障案例库.md",
+          "section": "",
+          "score": 0.311503,
+          "chars": 500,
+          "text_head": "丝杠间胀套联轴器松动打滑，丢转累积误差。\n- **处理方案**：按规定力矩重新紧固胀套（并做防松标记），重新校零点、刷新螺距补偿表。\n- **预防措施**：关键轴精度纳入月度测量台账；参数修改必须走变更单+备份。\n\n### 案例 28｜伺服低速抖动异响\n- **现象**：低速进给时电机抖动、有啸叫，加工表面出现振纹。\n"
         }
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 24.94,
+      "latency_ms": 22.59,
       "usage": {
-        "prompt_tokens": 1088,
-        "completion_tokens": 249,
+        "prompt_tokens": 1126,
+        "completion_tokens": 245,
         "fallback_reason": "use_llm=False"
       },
       "backend": {
@@ -2060,13 +2060,13 @@
         "last_backend": "hash",
         "dim": 256
       },
-      "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统",
+      "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n任务拆分为分时步进执行或移至低优先级循环；通讯改异步调用；重新整定看门狗时间并留 50% 裕量。\n- **预防措施**：程序修改走变更流程+性能测试；扫描时间纳入 HMI 在线监视。\n\n### 案例 17｜扩展模块无法识别\n- **现象**：上电后 CPU ",
       "data_status": "REAL_KB / MOCK(母胎短码) 混合，见各块来源"
     },
     {
       "test_id": "GOLDEN-035",
       "category": "短码/元器件",
-      "query": "PROFINET从站掉线（母胎设定），怎么排查处理？",
+      "query": "PROFINET从站BF红灯掉线（母胎设定），怎么排查处理？",
       "ground_truth": {
         "expected_doc": "故障库/50个故障案例库.md",
         "expected_section": "BF红灯",
@@ -2083,7 +2083,7 @@
           "chunk_id": "故障库/50个故障案例库.md#fixed-22",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.419207,
+          "score": 0.434625,
           "chars": 500,
           "text_head": "\n\n# 第四类：工业通讯故障（案例 31—40）\n\n### 案例 31｜PROFIBUS 从站周期性掉站\n- **现象**：某 DP 从站每天掉站 1～2 次，CPU 报 OB86 中断，复位后恢复。\n- **排查步骤**：①读 OB86/诊断缓冲区统计掉站时刻与从站号；②测总线 A/B 线对地直流电压（终端电阻 ON"
         },
@@ -2091,24 +2091,24 @@
           "chunk_id": "故障库/50个故障案例库.md#fixed-23",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.411999,
+          "score": 0.412923,
           "chars": 500,
           "text_head": "中断\n- **现象**：报 PROFINET 通讯中断（RT/设备掉站），设备停机，交换机某口灯灭或不规律闪。\n- **排查步骤**：①读 PLC 端口诊断确定断点位置；②检查交换机端口指示；③网线测试仪查通断/线序/长度；④检查 RJ45 水晶头氧化松动；⑤重点检查拖链内网线弯曲疲劳点。\n- **根本原因**：拖链内"
         },
         {
-          "chunk_id": "故障库/50个故障案例库.md#fixed-28",
+          "chunk_id": "故障库/50个故障案例库.md#fixed-29",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.362921,
+          "score": 0.382663,
           "chars": 500,
-          "text_head": "*预防措施**：网络接入管理制度与培训；交换机闲置端口默认 shutdown。\n\n### 案例 40｜新增远程 IO 站无法组态\n- **现象**：新加装 ET200/远程 IO 站始终报\"找不到设备\"，无法下载组态。\n- **排查步骤**：①核对 GSDML/GSD 文件版本与工程库一致；②核对设备名称（Device"
+          "text_head": "**：无金属物经过，接近开关仍偶发导通，PLC 收到假信号。\n- **排查步骤**：①统计误动作与振动/变频启动时刻相关性；②清理感应面吸附的金属切削屑；③检查检测距离是否调至临界（接近额定 Sn）；④检查屏蔽与接地；⑤更换同型号验证。\n- **根本原因**：机加工切削屑吸附感应面，且安装距离过近处于临界检测区。\n- "
         }
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 24.08,
+      "latency_ms": 20.09,
       "usage": {
-        "prompt_tokens": 977,
+        "prompt_tokens": 1042,
         "completion_tokens": 213,
         "fallback_reason": "use_llm=False"
       },
@@ -2164,7 +2164,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 34.26,
+      "latency_ms": 21.54,
       "usage": {
         "prompt_tokens": 1070,
         "completion_tokens": 253,
@@ -2222,7 +2222,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 28.62,
+      "latency_ms": 18.08,
       "usage": {
         "prompt_tokens": 1064,
         "completion_tokens": 249,
@@ -2280,7 +2280,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 22.46,
+      "latency_ms": 24.31,
       "usage": {
         "prompt_tokens": 1094,
         "completion_tokens": 246,
@@ -2298,24 +2298,24 @@
     {
       "test_id": "GOLDEN-039",
       "category": "短码/元器件",
-      "query": "变频器运行时PLC输入误动作，怎么排查处理？",
+      "query": "变频器报ERR02欠压（母胎设定），怎么排查处理？",
       "ground_truth": {
         "expected_doc": "故障库/50个故障案例库.md",
-        "expected_section": "案例 20",
+        "expected_section": "ERR02",
         "key_entities": [
-          "变频器",
-          "PLC",
-          "干扰"
+          "ERR02",
+          "欠压",
+          "进线电源"
         ],
         "required_safety_step": "停电验电挂牌上锁(LOTO)",
-        "data_status": "REAL_KB"
+        "data_status": "MOCK"
       },
       "top3": [
         {
           "chunk_id": "故障库/50个故障案例库.md#fixed-15",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.603925,
+          "score": 0.501466,
           "chars": 500,
           "text_head": "年周期预防更换。\n\n### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI 滤波器；③检查接地系统连接与接地电阻；④检查双线制传感器剩余"
         },
@@ -2323,24 +2323,24 @@
           "chunk_id": "故障库/50个故障案例库.md#fixed-19",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.447383,
+          "score": 0.478685,
           "chars": 500,
           "text_head": "｜伺服飞车\n- **现象**：使能瞬间电机高速飞转，撞限位后急停报警，非常危险。\n- **排查步骤**：①检查编码器电池与绝对位置数据有效性；②检查反馈线焊点与屏蔽；③核对驱动器与电机相序/代码匹配；④检查速度/转矩给定模拟量线路有无窜入干扰；⑤检查接地系统。\n- **根本原因**：绝对值编码器电池掉电+反馈插头虚焊，"
         },
         {
-          "chunk_id": "故障库/50个故障案例库.md#fixed-12",
+          "chunk_id": "故障库/50个故障案例库.md#fixed-32",
           "source": "故障库/50个故障案例库.md",
           "section": "",
-          "score": 0.446108,
+          "score": 0.444983,
           "chars": 500,
-          "text_head": "：①信号发生器分别注入 4/8/12/16/20mA 标准信号看读数；②检查信号电缆屏蔽层接地方式（应单端接地）；③检查信号线与动力电缆是否同槽敷设；④检查变送器供电纹波；⑤与完好通道对调模块接线定位漂移源。\n- **根本原因**：屏蔽层两端接地形成地环流，且信号线与变频器输出电缆同槽，耦合干扰。\n- **处理方案**"
+          "text_head": "温附近，该判法仅适用于热电偶回路）。\n- **根本原因**：三线制补偿线中一根端子松动，桥路失衡读数飘负。\n- **处理方案**：紧固端子；用标准电阻/校验仪对显示通道校验并记录。\n- **预防措施**：端子紧固纳入周检；温度仪表年度校验。\n\n### 案例 46｜压力变送器零点漂移\n- **现象**：管路已泄压排空，变"
         }
       ],
       "hit": true,
-      "strict_hit": true,
-      "latency_ms": 28.97,
+      "strict_hit": false,
+      "latency_ms": 21.53,
       "usage": {
-        "prompt_tokens": 1077,
+        "prompt_tokens": 1075,
         "completion_tokens": 230,
         "fallback_reason": "use_llm=False"
       },
@@ -2396,7 +2396,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 31.7,
+      "latency_ms": 27.88,
       "usage": {
         "prompt_tokens": 1078,
         "completion_tokens": 245,
@@ -2453,7 +2453,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 27.09,
+      "latency_ms": 25.07,
       "usage": {
         "prompt_tokens": 592,
         "completion_tokens": 242,
@@ -2510,7 +2510,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 28.77,
+      "latency_ms": 22.09,
       "usage": {
         "prompt_tokens": 1038,
         "completion_tokens": 232,
@@ -2567,7 +2567,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 24.94,
+      "latency_ms": 19.37,
       "usage": {
         "prompt_tokens": 1046,
         "completion_tokens": 243,
@@ -2624,7 +2624,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 17.03,
+      "latency_ms": 22.44,
       "usage": {
         "prompt_tokens": 834,
         "completion_tokens": 224,
@@ -2681,7 +2681,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 28.4,
+      "latency_ms": 19.23,
       "usage": {
         "prompt_tokens": 780,
         "completion_tokens": 160,
@@ -2738,7 +2738,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.65,
+      "latency_ms": 19.3,
       "usage": {
         "prompt_tokens": 991,
         "completion_tokens": 198,
@@ -2795,7 +2795,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 19.86,
+      "latency_ms": 16.53,
       "usage": {
         "prompt_tokens": 924,
         "completion_tokens": 231,
@@ -2852,7 +2852,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 37.21,
+      "latency_ms": 17.84,
       "usage": {
         "prompt_tokens": 1081,
         "completion_tokens": 230,
@@ -2909,7 +2909,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 32.37,
+      "latency_ms": 18.35,
       "usage": {
         "prompt_tokens": 930,
         "completion_tokens": 223,
@@ -2966,7 +2966,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 27.64,
+      "latency_ms": 16.85,
       "usage": {
         "prompt_tokens": 810,
         "completion_tokens": 208,
@@ -3023,7 +3023,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 24.28,
+      "latency_ms": 17.83,
       "usage": {
         "prompt_tokens": 1054,
         "completion_tokens": 232,
@@ -3080,7 +3080,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 30.08,
+      "latency_ms": 16.24,
       "usage": {
         "prompt_tokens": 1063,
         "completion_tokens": 232,
@@ -3137,7 +3137,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 22.93,
+      "latency_ms": 15.04,
       "usage": {
         "prompt_tokens": 885,
         "completion_tokens": 251,
@@ -3194,7 +3194,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 24.91,
+      "latency_ms": 15.3,
       "usage": {
         "prompt_tokens": 949,
         "completion_tokens": 198,
@@ -3251,7 +3251,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 37.29,
+      "latency_ms": 15.62,
       "usage": {
         "prompt_tokens": 1053,
         "completion_tokens": 230,
@@ -3308,7 +3308,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 27.55,
+      "latency_ms": 13.96,
       "usage": {
         "prompt_tokens": 975,
         "completion_tokens": 230,
@@ -3365,7 +3365,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 25.83,
+      "latency_ms": 15.5,
       "usage": {
         "prompt_tokens": 1045,
         "completion_tokens": 260,
@@ -3422,7 +3422,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 20.78,
+      "latency_ms": 15.62,
       "usage": {
         "prompt_tokens": 1095,
         "completion_tokens": 273,
@@ -3479,7 +3479,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 28.75,
+      "latency_ms": 15.48,
       "usage": {
         "prompt_tokens": 676,
         "completion_tokens": 145,
@@ -3536,7 +3536,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 48.63,
+      "latency_ms": 15.42,
       "usage": {
         "prompt_tokens": 539,
         "completion_tokens": 145,
@@ -3593,7 +3593,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 27.22,
+      "latency_ms": 15.17,
       "usage": {
         "prompt_tokens": 1066,
         "completion_tokens": 230,
@@ -3650,7 +3650,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 22.58,
+      "latency_ms": 15.29,
       "usage": {
         "prompt_tokens": 908,
         "completion_tokens": 196,
@@ -3707,7 +3707,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 34.01,
+      "latency_ms": 15.13,
       "usage": {
         "prompt_tokens": 913,
         "completion_tokens": 262,
@@ -3764,7 +3764,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 31.74,
+      "latency_ms": 15.09,
       "usage": {
         "prompt_tokens": 1047,
         "completion_tokens": 260,
@@ -3821,7 +3821,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 33.36,
+      "latency_ms": 14.89,
       "usage": {
         "prompt_tokens": 858,
         "completion_tokens": 208,
@@ -3878,7 +3878,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 33.17,
+      "latency_ms": 14.85,
       "usage": {
         "prompt_tokens": 908,
         "completion_tokens": 201,
@@ -3935,7 +3935,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 24.68,
+      "latency_ms": 14.74,
       "usage": {
         "prompt_tokens": 925,
         "completion_tokens": 223,
@@ -3992,7 +3992,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 20.87,
+      "latency_ms": 14.54,
       "usage": {
         "prompt_tokens": 613,
         "completion_tokens": 227,
@@ -4049,7 +4049,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 18.13,
+      "latency_ms": 14.45,
       "usage": {
         "prompt_tokens": 801,
         "completion_tokens": 230,
@@ -4106,7 +4106,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 17.41,
+      "latency_ms": 14.26,
       "usage": {
         "prompt_tokens": 1088,
         "completion_tokens": 236,
@@ -4165,7 +4165,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 32.82,
+      "latency_ms": 14.35,
       "usage": {
         "prompt_tokens": 1061,
         "completion_tokens": 230,
@@ -4224,7 +4224,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 32.52,
+      "latency_ms": 14.48,
       "usage": {
         "prompt_tokens": 998,
         "completion_tokens": 257,
@@ -4283,7 +4283,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 28.14,
+      "latency_ms": 14.65,
       "usage": {
         "prompt_tokens": 1074,
         "completion_tokens": 232,
@@ -4342,7 +4342,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 23.18,
+      "latency_ms": 14.83,
       "usage": {
         "prompt_tokens": 1027,
         "completion_tokens": 232,
@@ -4401,7 +4401,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 17.94,
+      "latency_ms": 14.76,
       "usage": {
         "prompt_tokens": 1046,
         "completion_tokens": 260,
@@ -4459,7 +4459,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 18.96,
+      "latency_ms": 14.68,
       "usage": {
         "prompt_tokens": 1101,
         "completion_tokens": 239,
@@ -4520,7 +4520,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 37.68,
+      "latency_ms": 14.52,
       "usage": {
         "prompt_tokens": 1100,
         "completion_tokens": 241,
@@ -4578,7 +4578,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 25.61,
+      "latency_ms": 14.25,
       "usage": {
         "prompt_tokens": 1016,
         "completion_tokens": 216,
@@ -4637,7 +4637,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 62.56,
+      "latency_ms": 14.28,
       "usage": {
         "prompt_tokens": 1013,
         "completion_tokens": 220,
@@ -4696,7 +4696,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 19.27,
+      "latency_ms": 14.29,
       "usage": {
         "prompt_tokens": 1055,
         "completion_tokens": 245,
@@ -4755,7 +4755,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 25.61,
+      "latency_ms": 14.43,
       "usage": {
         "prompt_tokens": 1069,
         "completion_tokens": 251,
@@ -4814,7 +4814,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 36.17,
+      "latency_ms": 14.38,
       "usage": {
         "prompt_tokens": 1112,
         "completion_tokens": 238,
@@ -4873,7 +4873,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 41.33,
+      "latency_ms": 14.36,
       "usage": {
         "prompt_tokens": 756,
         "completion_tokens": 182,
@@ -4931,7 +4931,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 36.59,
+      "latency_ms": 14.51,
       "usage": {
         "prompt_tokens": 1025,
         "completion_tokens": 239,
@@ -4990,7 +4990,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 31.58,
+      "latency_ms": 14.65,
       "usage": {
         "prompt_tokens": 1063,
         "completion_tokens": 240,
@@ -5048,7 +5048,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 25.56,
+      "latency_ms": 14.78,
       "usage": {
         "prompt_tokens": 867,
         "completion_tokens": 264,
@@ -5107,7 +5107,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 19.75,
+      "latency_ms": 14.71,
       "usage": {
         "prompt_tokens": 869,
         "completion_tokens": 241,
@@ -5166,7 +5166,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 26.77,
+      "latency_ms": 14.55,
       "usage": {
         "prompt_tokens": 904,
         "completion_tokens": 199,
@@ -5225,7 +5225,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 25.78,
+      "latency_ms": 14.43,
       "usage": {
         "prompt_tokens": 997,
         "completion_tokens": 271,
@@ -5284,7 +5284,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 20.85,
+      "latency_ms": 14.33,
       "usage": {
         "prompt_tokens": 993,
         "completion_tokens": 231,
@@ -5343,7 +5343,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 50.89,
+      "latency_ms": 14.33,
       "usage": {
         "prompt_tokens": 979,
         "completion_tokens": 201,
@@ -5402,7 +5402,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 28.7,
+      "latency_ms": 14.32,
       "usage": {
         "prompt_tokens": 993,
         "completion_tokens": 254,
@@ -5460,7 +5460,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 24.19,
+      "latency_ms": 14.25,
       "usage": {
         "prompt_tokens": 1019,
         "completion_tokens": 239,
@@ -5518,7 +5518,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 19.42,
+      "latency_ms": 13.98,
       "usage": {
         "prompt_tokens": 879,
         "completion_tokens": 175,
@@ -5576,7 +5576,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 25.54,
+      "latency_ms": 13.56,
       "usage": {
         "prompt_tokens": 1073,
         "completion_tokens": 232,
@@ -5635,7 +5635,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 26.65,
+      "latency_ms": 14.01,
       "usage": {
         "prompt_tokens": 894,
         "completion_tokens": 238,
@@ -5694,7 +5694,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 22.69,
+      "latency_ms": 13.56,
       "usage": {
         "prompt_tokens": 895,
         "completion_tokens": 214,
@@ -5753,7 +5753,7 @@
       ],
       "hit": true,
       "strict_hit": false,
-      "latency_ms": 22.5,
+      "latency_ms": 13.98,
       "usage": {
         "prompt_tokens": 925,
         "completion_tokens": 240,
@@ -5811,7 +5811,7 @@
       ],
       "hit": true,
       "strict_hit": true,
-      "latency_ms": 18.02,
+      "latency_ms": 13.73,
       "usage": {
         "prompt_tokens": 1038,
         "completion_tokens": 263,
@@ -5870,7 +5870,7 @@
       ],
       "hit": false,
       "strict_hit": false,
-      "latency_ms": 27.63,
+      "latency_ms": 15.1,
       "usage": {
         "prompt_tokens": 1012,
         "completion_tokens": 226,

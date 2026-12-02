@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T00:16:39+00:00",
+  "generated_at": "2026-12-02T05:48:32+00:00",
   "mode": "full",
   "gate": {
     "state": "PASS",
     "label": "通过",
     "reasons": [],
     "metrics": {
-      "context_recall": 0.7683,
+      "context_recall": 0.765,
       "faithfulness": 1.0,
-      "answer_relevance": 0.4283,
+      "answer_relevance": 0.427,
       "agent_task_success_rate": 1.0,
       "agent_tool_success_rate": 1.0,
       "agent_structured_compliance_rate": 1.0
@@ -22,9 +22,9 @@
       "rag_answer_relevance": 0.18
     },
     "regression": {
-      "context_recall": -0.095,
+      "context_recall": -0.0917,
       "faithfulness": 0.0,
-      "answer_relevance": 0.0,
+      "answer_relevance": 0.0013,
       "agent_task_success_rate": 0.0,
       "agent_tool_success_rate": 0.0,
       "agent_structured_compliance_rate": 0.0
@@ -32,13 +32,13 @@
     "drop_limit": 0.02
   },
   "versions": {
-    "commit_sha": "98af03f36f17",
+    "commit_sha": "ec905f39ec88",
     "commit_source": "git-HEAD",
     "model": "deterministic-template-v1 (DeepSeek 仅可用于辅助，不参与批量评测)",
     "prompt_version": "wo05-prompt-v1-eba7b3f3be130401",
     "kb_version": "4f2a2f427268",
     "kb_root": "data\\knowledge\\Electrical-Equipment-Maintenance-System-main",
-    "dataset_sha256": "f03aa24f234174c1",
+    "dataset_sha256": "6247598260fca4a9",
     "data_status": "MOCK"
   },
   "dataset": {
@@ -71,18 +71,18 @@
     },
     "dataset_size": 100,
     "overall": {
-      "context_recall": 0.7683,
+      "context_recall": 0.765,
       "faithfulness": 1.0,
-      "answer_relevance": 0.4283
+      "answer_relevance": 0.427
     },
-    "passed": 70,
+    "passed": 69,
     "by_category": {
       "短码/元器件": {
         "n": 40,
-        "pass": 36,
-        "context_recall": 0.8583,
+        "pass": 35,
+        "context_recall": 0.85,
         "faithfulness": 1.0,
-        "answer_relevance": 0.4684
+        "answer_relevance": 0.4652
       },
       "多表多参数": {
         "n": 30,
@@ -101,157 +101,162 @@
     },
     "auto_badcases": [
       {
-        "badcase_id": "BC-A523ADFF",
+        "badcase_id": "BC-662D6D59",
         "test_id": "GOLDEN-010",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-4E9BF379",
+        "badcase_id": "BC-356A897C",
         "test_id": "GOLDEN-032",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-E5F5B460",
+        "badcase_id": "BC-C0CF101F",
         "test_id": "GOLDEN-033",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-75B2380B",
+        "badcase_id": "BC-7BC69AA1",
         "test_id": "GOLDEN-034",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-B283BC0A",
+        "badcase_id": "BC-3824F4C9",
+        "test_id": "GOLDEN-039",
+        "type": "CODE_DRIFT"
+      },
+      {
+        "badcase_id": "BC-99541FE0",
         "test_id": "GOLDEN-043",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-5DC7B00B",
+        "badcase_id": "BC-E9849C10",
         "test_id": "GOLDEN-045",
         "type": "NO_ACTION"
       },
       {
-        "badcase_id": "BC-F1934424",
+        "badcase_id": "BC-DDFF5CC8",
         "test_id": "GOLDEN-047",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-36398046",
+        "badcase_id": "BC-4DEC0462",
         "test_id": "GOLDEN-048",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-1F2E0164",
+        "badcase_id": "BC-FA6898E2",
         "test_id": "GOLDEN-051",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-1D81AFB7",
+        "badcase_id": "BC-F346BE0A",
         "test_id": "GOLDEN-052",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-E0B3D225",
+        "badcase_id": "BC-5F302B5A",
         "test_id": "GOLDEN-053",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-6EC4719B",
+        "badcase_id": "BC-E954CAB1",
         "test_id": "GOLDEN-054",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-B3F253CD",
+        "badcase_id": "BC-53E8BBA5",
         "test_id": "GOLDEN-055",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-45F6F4D8",
+        "badcase_id": "BC-B3B5FCE4",
         "test_id": "GOLDEN-057",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-FF265A48",
+        "badcase_id": "BC-B61CFCF0",
         "test_id": "GOLDEN-058",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-7E3FDEAA",
+        "badcase_id": "BC-D6451B48",
         "test_id": "GOLDEN-059",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-04B8A48D",
+        "badcase_id": "BC-F62EDAF6",
         "test_id": "GOLDEN-060",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-0A2DA779",
+        "badcase_id": "BC-4A46843D",
         "test_id": "GOLDEN-061",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-EC710722",
+        "badcase_id": "BC-270F36D0",
         "test_id": "GOLDEN-062",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-28185839",
+        "badcase_id": "BC-38BF8878",
         "test_id": "GOLDEN-063",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-E15353E2",
+        "badcase_id": "BC-14D11271",
         "test_id": "GOLDEN-064",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-05748C3B",
+        "badcase_id": "BC-0CAA54C0",
         "test_id": "GOLDEN-065",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-0B0C96CC",
+        "badcase_id": "BC-57818C0F",
         "test_id": "GOLDEN-066",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-C969634A",
+        "badcase_id": "BC-0B7BDC37",
         "test_id": "GOLDEN-067",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-97AB51DC",
+        "badcase_id": "BC-7A151898",
         "test_id": "GOLDEN-068",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-F460B9E8",
+        "badcase_id": "BC-AC69EA70",
         "test_id": "GOLDEN-069",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-0031B1A4",
+        "badcase_id": "BC-6AB1A2E5",
         "test_id": "GOLDEN-070",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-1CCBA8E6",
+        "badcase_id": "BC-9600EE76",
         "test_id": "GOLDEN-079",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-6BD4AF60",
+        "badcase_id": "BC-32B0B1E6",
         "test_id": "GOLDEN-098",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-3D453CEB",
+        "badcase_id": "BC-8B8BDBEA",
         "test_id": "GOLDEN-100",
         "type": "CODE_DRIFT"
       }
     ],
-    "auto_badcase_count": 30,
+    "auto_badcase_count": 31,
     "data_status": "MOCK"
   },
   "agent": {
@@ -386,7 +391,7 @@
     "agent_structured_compliance_rate": 1.0
   },
   "baseline_file": "data\\artifacts\\wo05_baseline.json",
-  "badcase_count": 50,
+  "badcase_count": 51,
   "degraded": [
     "Ragas/TruLens/DeepEval 未安装：三指标为确定性代理实现，非原工具分数",
     "DeepSeek 不用于批量评测：答案由检索片段确定性拼装，非 LLM 生成",

@@ -76,8 +76,8 @@ set PY=C:/Users/xiaoyi/AppData/Local/Programs/Python/Python312/python.exe
 | 工单 | 指标 | 实测 |
 |---|---|---|
 | 总回归 | pytest | **9/9 目录通过，121 项断言，0 skip/xfail** |
-| 02 | 正式栈 Hit@3（bge-large + Milvus HNSW） | **0.78（78/100，78.0%±2.0% 区间内）**；严格 0.62；硬性失败 22%；真实 DeepSeek |
-| 02 | 缺陷抓包 | 27 例（CODE_DRIFT 2 / CHUNK_BROKEN 14 / NO_ACTION 11），正式栈真实截图 + 真实 LLM |
+| 02 | 正式栈 Hit@3（bge-large + Milvus HNSW） | **0.78（78/100，78.0%±2.0% 区间内）**；严格 0.61（短码严格 37/40）；硬性失败 22%；真实 DeepSeek |
+| 02 | 缺陷抓包 | 30 例（CODE_DRIFT 5 / CHUNK_BROKEN 14 / NO_ACTION 11），正式栈真实截图 + 真实 LLM |
 | 03-1 | 切块对比 Hit@3 | 固定 0.72 → 锚点 **1.00** / Parent-Child **1.00**；17 文档 manifest + 快照回滚 |
 | 03-2 | 增强检索 | Hit@3 **0.78 → 0.94**（目标 ≥0.917）；MRR 0.683→0.785；Token **↓50%** |
 | 03-3 | 诊断 Agent | Schema 合规 100%；注入 6 条成功率 **0**；低置信 <0.75 100% 转人工；多 Agent 2 次 Handoff |

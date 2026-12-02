@@ -52,7 +52,7 @@
       "id": "A03",
       "dimension": "混合检索 Hit@3",
       "target": "≥0.917（工单03-2 目标）",
-      "measured": "0.94（基线 0.78，分母 100，MOCK 4 条）",
+      "measured": "0.94（基线 0.78，分母 100，MOCK 5 条）",
       "evidence": {
         "hit3": {
           "baseline": 0.78,
@@ -61,7 +61,7 @@
           "target_met": true
         },
         "dataset_size": 100,
-        "mock_count": 4
+        "mock_count": 5
       },
       "status": "通过",
       "note": "命中口径见 wo03-2_compare.json"
@@ -283,22 +283,22 @@
       "measured": "审批事件 2 条；viewer_create_ok=False",
       "evidence": {
         "approval": {
-          "workorder_id": "WO-20261202-113",
+          "workorder_id": "WO-20261202-133",
           "approval_events": [
             {
               "event": "EXPERT_APPROVED",
               "operator": "admin",
-              "changed_at": "2026-12-02T08:16:23+08:00"
+              "changed_at": "2026-12-02T13:48:16+08:00"
             },
             {
               "event": "APPROVAL_DISPATCH",
               "operator": "supervisor",
-              "changed_at": "2026-12-02T08:16:23+08:00"
+              "changed_at": "2026-12-02T13:48:16+08:00"
             }
           ],
           "reviewer": "admin",
           "decision": "APPROVED",
-          "reviewed_at": "2026-12-02T08:16:23+08:00",
+          "reviewed_at": "2026-12-02T13:48:16+08:00",
           "kb_eligible": true,
           "source": "wo03-4/data/artifacts/wo03-4_state.json::state_logs"
         },
@@ -318,12 +318,12 @@
       "id": "A13",
       "dimension": "工单唯一键与幂等",
       "target": "WO-YYYYMMDD-NNN，重放不重复建单",
-      "measured": "WO-20261202-113, retry_created=False",
+      "measured": "WO-20261202-133, retry_created=False",
       "evidence": {
-        "workorder_id": "WO-20261202-113",
+        "workorder_id": "WO-20261202-133",
         "id_format": [
-          "WO-20261202-113",
-          "WO-20261202-114"
+          "WO-20261202-133",
+          "WO-20261202-134"
         ],
         "retry_created": false,
         "retry_reason": "IDEMPOTENT_HIT",
@@ -348,11 +348,11 @@
       "evidence": {
         "review": {
           "ok": true,
-          "workorder_id": "WO-20261202-113",
+          "workorder_id": "WO-20261202-133",
           "status": "已关闭",
           "decision": "APPROVED",
           "reviewer": "admin",
-          "reviewed_at": "2026-12-02T08:16:23+08:00",
+          "reviewed_at": "2026-12-02T13:48:16+08:00",
           "kb_eligible": true,
           "data_status": "MOCK"
         },
@@ -366,7 +366,7 @@
       "id": "A15",
       "dimension": "全链路 Trace 可追溯",
       "target": "15 spans + 状态事件 + 子模块 trace",
-      "measured": "wo03-0 spans=15, state_logs=300, wo03-3 trace=404 行, wo03-4 trace=171 行",
+      "measured": "wo03-0 spans=15, state_logs=300, wo03-3 trace=428 行, wo03-4 trace=180 行",
       "evidence": {
         "spans": [
           "01_fault_report",
@@ -386,8 +386,8 @@
           "15_knowledge_deposit"
         ],
         "trace_files_read": {
-          "wo03-3_trace_lines": 404,
-          "wo03-4_trace_lines": 171
+          "wo03-3_trace_lines": 428,
+          "wo03-4_trace_lines": 180
         }
       },
       "status": "通过",
@@ -617,11 +617,11 @@
       "evidence": {
         "review": {
           "ok": true,
-          "workorder_id": "WO-20261202-113",
+          "workorder_id": "WO-20261202-133",
           "status": "已关闭",
           "decision": "APPROVED",
           "reviewer": "admin",
-          "reviewed_at": "2026-12-02T08:16:23+08:00",
+          "reviewed_at": "2026-12-02T13:48:16+08:00",
           "kb_eligible": true,
           "data_status": "MOCK"
         },
@@ -669,7 +669,7 @@
       "name": "工单生成后诊断/审批/派工/执行不可追溯",
       "status": "通过",
       "evidence": {
-        "workorder_id": "WO-20261202-113",
+        "workorder_id": "WO-20261202-133",
         "state_events": [
           "APPROVAL_DISPATCH",
           "DISPATCH_PREPARED",
@@ -682,8 +682,8 @@
         "state_event_count": 7,
         "wo03_0_span_count": 15,
         "submodule_trace_lines": {
-          "wo03-3_trace_lines": 404,
-          "wo03-4_trace_lines": 171
+          "wo03-3_trace_lines": 428,
+          "wo03-4_trace_lines": 180
         },
         "source_file": "wo03-4_state.json + wo03-0_pipeline.json"
       },

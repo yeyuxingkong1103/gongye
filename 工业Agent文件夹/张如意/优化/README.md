@@ -24,7 +24,7 @@
 ### 质量改进/
 - `wo05_badcase_report.json`：Badcase 六类型四等级与闭环。
 - `wo05_flywheel_report.json`：知识飞轮回归、版本与回滚。
-- `wo02_badcase_report.json`：工单02 三类缺陷解剖（27 例）。
+- `wo02_badcase_report.json`：工单02 三类缺陷解剖（30 例）。
 
 ## 关键结论
 

@@ -1,22 +1,22 @@
 {
   "dataset_size": 100,
-  "hits": 77,
-  "hit3": 0.77,
-  "strict_hits": 64,
-  "strict_hit3": 0.64,
-  "hard_failure_count": 23,
-  "hard_failure_rate": 0.23,
+  "hits": 76,
+  "hit3": 0.76,
+  "strict_hits": 63,
+  "strict_hit3": 0.63,
+  "hard_failure_count": 24,
+  "hard_failure_rate": 0.24,
   "baseline_target": 0.78,
-  "baseline_delta": -0.01,
+  "baseline_delta": -0.02,
   "baseline_in_band": true,
   "by_category": {
     "短码/元器件": {
       "n": 40,
-      "hits": 39,
-      "strict": 38,
-      "hit3": 0.975,
-      "strict_hits": 38,
-      "strict_hit3": 0.95
+      "hits": 38,
+      "strict": 37,
+      "hit3": 0.95,
+      "strict_hits": 37,
+      "strict_hit3": 0.925
     },
     "多表多参数": {
       "n": 30,
@@ -36,22 +36,22 @@
     }
   },
   "latency_ms": {
-    "mean": 27.48,
-    "p50": 26.43,
-    "p95": 39.85,
-    "max": 62.56
+    "mean": 17.6,
+    "p50": 14.84,
+    "p95": 28.91,
+    "max": 59.15
   },
   "tokens": {
-    "prompt": 99557,
-    "completion": 22970,
-    "total": 122527,
-    "per_query": 1225.3
+    "prompt": 99537,
+    "completion": 22947,
+    "total": 122484,
+    "per_query": 1224.8
   },
   "async": {
     "concurrency": 8,
-    "serial_seconds": 2.025,
-    "async_wall_seconds": 0.581,
-    "speedup": 3.49,
+    "serial_seconds": 1.532,
+    "async_wall_seconds": 0.298,
+    "speedup": 5.14,
     "note": "每条在检索后加 io_ms 模拟 LLM 生成网络 I/O，用于验证异步并发；纯 CPU hash 检索无 I/O，异步无加速（见 async_pure_cpu）。",
     "io_simulated_ms": 12.0
   },
@@ -61,9 +61,9 @@
     "last_backend": "hash",
     "dim": 256
   },
-  "generated_at": "2026-12-01T08:06:37+08:00",
-  "serial_recheck_hits": 77,
-  "golden_path": "D:\\实训一\\工单\\人工智能工业维修设备故障\\delivery\\data\\golden_qa_v1.jsonl",
+  "generated_at": "2026-12-02T13:34:05+08:00",
+  "serial_recheck_hits": 76,
+  "golden_path": "D:\\实训一\\工单\\工业设备\\研发\\系统代码\\data\\golden_qa_v1.jsonl",
   "rag_stats": {
     "chunks": 147,
     "docs": 17,
@@ -79,13 +79,13 @@
   },
   "hit_rule": "Hit@3=Top-3 命中 expected_doc（docs 级 Recall@3）；strict=同块正文含 expected_section/key_entity",
   "async_pure_cpu": {
-    "serial_seconds": 0.461,
-    "async_wall_seconds": 0.493,
-    "speedup": 0.94,
+    "serial_seconds": 0.166,
+    "async_wall_seconds": 0.182,
+    "speedup": 0.91,
     "note": "纯 CPU 检索受 GIL 限制，线程并发无收益，如实记录。"
   },
   "hit3_variants": {
-    "io_sim": 0.77,
-    "pure": 0.77
+    "io_sim": 0.76,
+    "pure": 0.76
   }
 }

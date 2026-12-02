@@ -1,30 +1,30 @@
 {
   "dataset_size": 100,
-  "mock_count": 4,
+  "mock_count": 5,
   "hit_metric": "Top3 的 section/doc 命中 expected，或含 key_entity（与 wo02 同口径）",
   "recall_metric": "Top3 覆盖 ground_truth.key_entities 比例的宏平均",
   "mrr_metric": "首次命中名次倒数均值，未命中记0",
   "baseline": {
     "strategy": "fixed_chunks(500/50)+dense-only hash embedding",
-    "hit3": 0.78,
-    "hits": 78,
-    "recall3": 0.595,
-    "mrr": 0.6833
+    "hit3": 0.77,
+    "hits": 77,
+    "recall3": 0.585,
+    "mrr": 0.68
   },
   "enhanced": {
     "strategy": "slang+dual(dense/BM25)+RRF+Reranker+GraphRAG(anchor chunks)",
     "hit3": 0.94,
     "hits": 94,
-    "recall3": 0.7167,
+    "recall3": 0.71,
     "mrr": 0.785
   },
-  "hit3_delta": 0.16,
+  "hit3_delta": 0.17,
   "target": 0.917,
   "target_met": true,
   "latency_ms": {
     "samples": 30,
-    "p50": 30.22,
-    "p95": 33.75,
+    "p50": 26.84,
+    "p95": 33.38,
     "note": "30条单请求逐条测双路并发时延；已预热jieba，排除100路批处理排队效应"
   },
   "config_version": {
@@ -1742,43 +1742,43 @@
     {
       "test_id": "GOLDEN-032",
       "category": "短码/元器件",
-      "query": "起升变频器过流（母胎设定），怎么排查处理？",
+      "query": "起升变频器报ERR04过流（母胎设定），怎么排查处理？",
       "data_status": "MOCK",
       "baseline_top3": [
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.463224
+          "score": 0.515783
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.462672
+          "score": 0.497457
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.446374
+          "score": 0.476602
         }
       ],
       "enhanced_top3": [
         {
           "section": "案例 20｜变频器运行时 PLC 输入误动作",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.574524,
-          "rerank_score": 7.084788
+          "score": 0.711186,
+          "rerank_score": 8.864466
         },
         {
-          "section": "案例 08｜变频电机轴承频繁损坏（电蚀）",
+          "section": "案例 02｜电机缺相运行",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.403668,
-          "rerank_score": 4.898016
+          "score": 0.545133,
+          "rerank_score": 6.731157
         },
         {
-          "section": "案例 15｜模拟量输入漂移跳变",
+          "section": "案例 43｜增量编码器丢脉冲",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.386952,
-          "rerank_score": 4.697424
+          "score": 0.429304,
+          "rerank_score": 5.202784
         }
       ],
       "baseline_hit": true,
@@ -1797,48 +1797,48 @@
     {
       "test_id": "GOLDEN-033",
       "category": "短码/元器件",
-      "query": "接触器主触头烧蚀（母胎设定），怎么排查处理？",
+      "query": "接触器KM1主触头烧蚀（母胎设定），怎么排查处理？",
       "data_status": "MOCK",
       "baseline_top3": [
         {
           "section": "",
           "doc": "点检标准/周点检表.md",
-          "score": 0.416697
+          "score": 0.437883
         },
         {
           "section": "",
           "doc": "点检标准/日点检表.md",
-          "score": 0.382846
+          "score": 0.42022
         },
         {
           "section": "",
-          "doc": "故障库/50个故障案例库.md",
-          "score": 0.357666
+          "doc": "保养计划/年度保养计划.md",
+          "score": 0.412842
         }
       ],
       "enhanced_top3": [
         {
           "section": "案例 02｜电机缺相运行",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.493444,
-          "rerank_score": 6.021328
+          "score": 0.482866,
+          "rerank_score": 5.886994
         },
         {
           "section": "案例 12｜PLC 数字量输出点不动作",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.458212,
-          "rerank_score": 5.598544
+          "score": 0.448174,
+          "rerank_score": 5.47069
         },
         {
           "section": "案例 17｜扩展模块无法识别",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.424924,
-          "rerank_score": 5.181088
+          "score": 0.423767,
+          "rerank_score": 5.161139
         }
       ],
-      "baseline_hit": true,
+      "baseline_hit": false,
       "enhanced_hit": true,
-      "baseline_rank": 3,
+      "baseline_rank": 0,
       "enhanced_rank": 1,
       "baseline_entity_recall": 0.3333,
       "enhanced_entity_recall": 0.3333,
@@ -1852,43 +1852,43 @@
     {
       "test_id": "GOLDEN-034",
       "category": "短码/元器件",
-      "query": "断路器跳闸（母胎设定），怎么排查处理？",
+      "query": "断路器QF2跳闸（母胎设定），怎么排查处理？",
       "data_status": "MOCK",
       "baseline_top3": [
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.329828
+          "score": 0.343718
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.3269
+          "score": 0.336231
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.300294
+          "score": 0.311503
         }
       ],
       "enhanced_top3": [
         {
           "section": "案例 07｜星三角启动切换瞬间跳闸",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.590997,
-          "rerank_score": 7.328097
+          "score": 0.586151,
+          "rerank_score": 7.260467
         },
         {
           "section": "案例 01｜电机启动即跳闸",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.581529,
-          "rerank_score": 7.214481
+          "score": 0.568007,
+          "rerank_score": 7.042739
         },
         {
           "section": "案例 20｜变频器运行时 PLC 输入误动作",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.404545,
-          "rerank_score": 4.895449
+          "score": 0.395784,
+          "rerank_score": 4.786908
         }
       ],
       "baseline_hit": true,
@@ -1907,43 +1907,43 @@
     {
       "test_id": "GOLDEN-035",
       "category": "短码/元器件",
-      "query": "PROFINET从站掉线（母胎设定），怎么排查处理？",
+      "query": "PROFINET从站BF红灯掉线（母胎设定），怎么排查处理？",
       "data_status": "MOCK",
       "baseline_top3": [
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.419207
+          "score": 0.434625
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.411999
+          "score": 0.412923
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.362921
+          "score": 0.382663
         }
       ],
       "enhanced_top3": [
         {
           "section": "案例 32｜PROFINET 通讯中断",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.752077,
-          "rerank_score": 9.383557
+          "score": 0.727866,
+          "rerank_score": 9.071994
+        },
+        {
+          "section": "案例 11｜CPU 报 SF/ERR 红灯停机",
+          "doc": "故障库/50个故障案例库.md",
+          "score": 0.56399,
+          "rerank_score": 6.95333
         },
         {
           "section": "案例 31｜PROFIBUS 从站周期性掉站",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.428005,
-          "rerank_score": 5.176969
-        },
-        {
-          "section": "案例 40｜新增远程 IO 站无法组态",
-          "doc": "故障库/50个故障案例库.md",
-          "score": 0.413209,
-          "rerank_score": 4.999417
+          "score": 0.414381,
+          "rerank_score": 5.005905
         }
       ],
       "baseline_hit": true,
@@ -2127,51 +2127,51 @@
     {
       "test_id": "GOLDEN-039",
       "category": "短码/元器件",
-      "query": "变频器运行时PLC输入误动作，怎么排查处理？",
-      "data_status": "REAL_KB",
+      "query": "变频器报ERR02欠压（母胎设定），怎么排查处理？",
+      "data_status": "MOCK",
       "baseline_top3": [
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.603925
+          "score": 0.501466
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.447383
+          "score": 0.478685
         },
         {
           "section": "",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.446108
+          "score": 0.444983
         }
       ],
       "enhanced_top3": [
         {
           "section": "案例 20｜变频器运行时 PLC 输入误动作",
           "doc": "故障库/50个故障案例库.md",
-          "score": 1.347686,
-          "rerank_score": 17.126474
+          "score": 0.574716,
+          "rerank_score": 7.087092
         },
         {
-          "section": "案例 15｜模拟量输入漂移跳变",
+          "section": "案例 23｜伺服报欠压",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.846601,
-          "rerank_score": 10.649773
+          "score": 0.553884,
+          "rerank_score": 6.837108
         },
         {
-          "section": "案例 13｜PLC 数字量输入信号丢失",
+          "section": "案例 46｜压力变送器零点漂移",
           "doc": "故障库/50个故障案例库.md",
-          "score": 0.663448,
-          "rerank_score": 8.455804
+          "score": 0.403464,
+          "rerank_score": 4.877568
         }
       ],
       "baseline_hit": true,
       "enhanced_hit": true,
       "baseline_rank": 1,
       "enhanced_rank": 1,
-      "baseline_entity_recall": 1.0,
-      "enhanced_entity_recall": 1.0,
+      "baseline_entity_recall": 0.0,
+      "enhanced_entity_recall": 0.3333,
       "reranker_status": "ok",
       "graph_status": "ok",
       "cache": {
