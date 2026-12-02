@@ -45,6 +45,13 @@ def test_official_eval_artifacts():
     # 每条的 Top-3 必须来自 Milvus 返回且分数非空
     for r in ev["records"][:5]:
         assert len(r["top3"]) == 3 and all(c["score"] is not None for c in r["top3"])
+    # 可选 LLM 裁判证据：100/100 判完、0 错误、逐条有语义 Hit/缺陷/理由
+    lj = json.loads((ART / "wo02_llm_judge.json").read_text(encoding="utf-8"))
+    assert lj["summary"]["dataset_size"] == 100
+    assert lj["summary"]["judged"] == 100 and lj["summary"]["errors"] == 0
+    assert len(lj["records"]) == 100
+    assert all({"test_id", "llm_hit", "llm_defect", "llm_reason"} <= set(r)
+               for r in lj["records"])
 
 
 def test_meta_and_screenshots_exist():

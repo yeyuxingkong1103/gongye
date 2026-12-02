@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 13:54:30",
+  "generated": "2026-12-02 14:11:36",
   "total": 9,
   "passed": 9,
   "results": [
@@ -10,8 +10,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 13.5,
-          "tail": "...........                                                              [100%]\n============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n11 passed, 5 warnings in 10.79s\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
+          "seconds": 5.5,
+          "tail": "...........                                                              [100%]\n============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n11 passed, 5 warnings in 4.11s\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
         }
       ]
     },
@@ -22,8 +22,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 5.3,
-          "tail": ".............                                                            [100%]\n============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n13 passed, 5 warnings in 2.81s\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
+          "seconds": 2.5,
+          "tail": ".............                                                            [100%]\n============================== warnings summary ===============================\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute\n\n<frozen importlib._bootstrap>:488\n  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n13 passed, 5 warnings in 1.32s\nsys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute\n"
         }
       ]
     },
@@ -34,8 +34,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 8.9,
-          "tail": ".........                                                                [100%]\n9 passed in 6.69s\n"
+          "seconds": 3.9,
+          "tail": ".........                                                                [100%]\n9 passed in 2.73s\n"
         }
       ]
     },
@@ -46,8 +46,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 15.3,
-          "tail": ".................                                                        [100%]\n============================== warnings summary ===============================\nwo03-2/tests/test_wo03-2_retrieval.py::test_rerank_failure_and_timeout_fallback\n  C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jieba\\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 13.14s\n"
+          "seconds": 8.6,
+          "tail": ".................                                                        [100%]\n============================== warnings summary ===============================\nwo03-2/tests/test_wo03-2_retrieval.py::test_rerank_failure_and_timeout_fallback\n  C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jieba\\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 7.33s\n"
         }
       ]
     },
@@ -58,8 +58,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 4.5,
-          "tail": ".................                                                        [100%]\n============================== warnings summary ===============================\nwo03-3/tests/test_wo03-3_agent.py::test_03_err04_diagnosis_six_fields_and_mock_labels\n  C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jieba\\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 2.42s\n"
+          "seconds": 2.6,
+          "tail": ".................                                                        [100%]\n============================== warnings summary ===============================\nwo03-3/tests/test_wo03-3_agent.py::test_03_err04_diagnosis_six_fields_and_mock_labels\n  C:\\Users\\xiaoyi\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\jieba\\_compat.py:18: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n17 passed, 1 warning in 1.29s\n"
         }
       ]
     },
@@ -70,8 +70,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 3.8,
-          "tail": "..............                                                           [100%]\n14 passed in 1.62s\n"
+          "seconds": 2.4,
+          "tail": "..............                                                           [100%]\n14 passed in 1.20s\n"
         }
       ]
     },
@@ -82,8 +82,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 2.9,
-          "tail": "..........                                                               [100%]\n10 passed in 0.85s\n"
+          "seconds": 1.5,
+          "tail": "..........                                                               [100%]\n10 passed in 0.38s\n"
         }
       ]
     },
@@ -94,8 +94,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 3.6,
-          "tail": ".............                                                            [100%]\n13 passed in 1.48s\n"
+          "seconds": 2.1,
+          "tail": ".............                                                            [100%]\n13 passed in 0.92s\n"
         }
       ]
     },
@@ -106,8 +106,8 @@
         {
           "attempt": 1,
           "rc": 0,
-          "seconds": 10.8,
-          "tail": ".................                                                        [100%]\n17 passed in 8.81s\n"
+          "seconds": 4.7,
+          "tail": ".................                                                        [100%]\n17 passed in 3.47s\n"
         }
       ]
     }

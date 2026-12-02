@@ -1,8 +1,8 @@
 {
   "cases": [
     {
-      "case_id": "KB-WO-20261202-138",
-      "workorder_id": "WO-20261202-138",
+      "case_id": "KB-WO-20261202-147",
+      "workorder_id": "WO-20261202-147",
       "device_id": "DP-CRANE-01",
       "title": "DP-CRANE-01 变频器加速运行过电流故障",
       "phenomenon": "变频器过流",
@@ -35,13 +35,13 @@
       "root_cause_mismatch": false,
       "source_type": "MEMORY",
       "data_status": "MOCK",
-      "created_at": "2026-12-02T13:54:13+08:00",
+      "created_at": "2026-12-02T14:11:28+08:00",
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9"
+      "commit": "mock-cd3edacece96"
     },
     {
-      "case_id": "KB-WO-20261202-142",
-      "workorder_id": "WO-20261202-142",
+      "case_id": "KB-WO-20261202-151",
+      "workorder_id": "WO-20261202-151",
       "device_id": "DP-CRANE-01",
       "title": "DP-CRANE-01 变频器加速运行过电流故障",
       "phenomenon": "变频器加速运行过电流故障",
@@ -80,13 +80,13 @@
       "root_cause_mismatch": false,
       "source_type": "MEMORY",
       "data_status": "MOCK",
-      "created_at": "2026-12-02T13:54:13+08:00",
+      "created_at": "2026-12-02T14:11:28+08:00",
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9"
+      "commit": "mock-cd3edacece96"
     },
     {
-      "case_id": "KB-WO-20261202-143",
-      "workorder_id": "WO-20261202-143",
+      "case_id": "KB-WO-20261202-152",
+      "workorder_id": "WO-20261202-152",
       "device_id": "DP-FLYWHEEL-TEST-99",
       "title": "DP-FLYWHEEL-TEST-99 专用飞轮回归故障ZYX99",
       "phenomenon": "专用飞轮回归故障ZYX99",
@@ -120,15 +120,15 @@
       "root_cause_mismatch": false,
       "source_type": "MEMORY",
       "data_status": "MOCK",
-      "created_at": "2026-12-02T13:54:13+08:00",
+      "created_at": "2026-12-02T14:11:28+08:00",
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9"
+      "commit": "mock-cd3edacece96"
     }
   ],
   "versions": [
     {
       "version": "v1",
-      "commit_sha": "mock-e0dceaeeedbc",
+      "commit_sha": "mock-df565963de53",
       "regression_pass": false,
       "eligible_count": 1,
       "published": 0,
@@ -138,7 +138,7 @@
       "rolled_back": true,
       "failures": [
         {
-          "case_id": "KB-WO-20261202-143",
+          "case_id": "KB-WO-20261202-152",
           "reason": "REGRESSION_FAILED"
         }
       ],
@@ -149,11 +149,11 @@
         "denominator": 1
       },
       "data_status": "MOCK",
-      "updated_at": "2026-12-02T13:54:12+08:00"
+      "updated_at": "2026-12-02T14:11:27+08:00"
     },
     {
       "version": "v2",
-      "commit_sha": "mock-db0bf98c6fce",
+      "commit_sha": "mock-5a5e35c4ba31",
       "regression_pass": true,
       "eligible_count": 1,
       "published": 1,
@@ -169,18 +169,18 @@
         "denominator": 1
       },
       "data_status": "MOCK",
-      "updated_at": "2026-12-02T13:54:12+08:00"
+      "updated_at": "2026-12-02T14:11:27+08:00"
     },
     {
       "version": "v3",
-      "commit_sha": "mock-341a65a5fa03",
+      "commit_sha": "mock-4449fcd1401a",
       "regression_pass": true,
       "eligible_count": 1,
       "published": 0,
       "snapshot": [
         {
-          "case_id": "KB-WO-20261202-143",
-          "workorder_id": "WO-20261202-143",
+          "case_id": "KB-WO-20261202-152",
+          "workorder_id": "WO-20261202-152",
           "device_id": "DP-FLYWHEEL-TEST-99",
           "title": "DP-FLYWHEEL-TEST-99 专用飞轮回归故障ZYX99",
           "phenomenon": "专用飞轮回归故障ZYX99",
@@ -214,9 +214,9 @@
           "root_cause_mismatch": false,
           "source_type": "MEMORY",
           "data_status": "MOCK",
-          "created_at": "2026-12-02T13:54:12+08:00",
+          "created_at": "2026-12-02T14:11:27+08:00",
           "version": "v2",
-          "commit": "mock-db0bf98c6fce"
+          "commit": "mock-5a5e35c4ba31"
         }
       ],
       "snapshot_count": 1,
@@ -224,10 +224,10 @@
       "rolled_back": false,
       "failures": [
         {
-          "case_id": "KB-WO-20261202-143",
+          "case_id": "KB-WO-20261202-152",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         }
       ],
       "exception_queue_size": 2,
@@ -237,13 +237,13 @@
         "denominator": 1
       },
       "data_status": "MOCK",
-      "updated_at": "2026-12-02T13:54:12+08:00"
+      "updated_at": "2026-12-02T14:11:27+08:00"
     },
     {
       "version": "v4",
-      "commit_sha": "mock-ffa1337ae9e9",
+      "commit_sha": "mock-cd3edacece96",
       "regression_pass": true,
-      "eligible_count": 67,
+      "eligible_count": 71,
       "published": 3,
       "snapshot": [],
       "snapshot_count": 0,
@@ -251,992 +251,1052 @@
       "rolled_back": false,
       "failures": [
         {
+          "case_id": "KB-WO-20261202-153",
+          "reason": "DUPLICATE_CONFLICT",
+          "best_score": 1.0,
+          "best_case_id": "KB-WO-20261202-151"
+        },
+        {
+          "case_id": "KB-WO-20261202-138",
+          "reason": "DUPLICATE_CONFLICT",
+          "best_score": 1.0,
+          "best_case_id": "KB-WO-20261202-147"
+        },
+        {
+          "case_id": "KB-WO-20261202-142",
+          "reason": "DUPLICATE_CONFLICT",
+          "best_score": 1.0,
+          "best_case_id": "KB-WO-20261202-151"
+        },
+        {
+          "case_id": "KB-WO-20261202-143",
+          "reason": "DUPLICATE_CONFLICT",
+          "best_score": 1.0,
+          "best_case_id": "KB-WO-20261202-152"
+        },
+        {
           "case_id": "KB-WO-20261202-144",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-135",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-131",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-132",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261202-133",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-127",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261202-124",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-120",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-121",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261202-122",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-116",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261202-113",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-107",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261202-111",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-112",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261202-104",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-102",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-101",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-099",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-091",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261202-095",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-096",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261202-097",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-087",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261202-088",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261202-082",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261202-086",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-079",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-077",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-075",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-073",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-071",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-069",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-067",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-059",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-063",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-064",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-065",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-056",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-048",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-052",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-053",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-054",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-039",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-043",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-044",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-045",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-030",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-034",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-035",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-036",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-025",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-026",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-027",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-021",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-016",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-017",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-018",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-012",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-010",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-002",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-138"
+          "best_case_id": "KB-WO-20261202-147"
         },
         {
           "case_id": "KB-WO-20261201-006",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         },
         {
           "case_id": "KB-WO-20261201-007",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-143"
+          "best_case_id": "KB-WO-20261202-152"
         },
         {
           "case_id": "KB-WO-20261201-008",
           "reason": "DUPLICATE_CONFLICT",
           "best_score": 1.0,
-          "best_case_id": "KB-WO-20261202-142"
+          "best_case_id": "KB-WO-20261202-151"
         }
       ],
-      "exception_queue_size": 66,
+      "exception_queue_size": 70,
       "regression": {
         "suite": "wo03-4 knowledge regression (MOCK)",
         "pass": true,
         "denominator": 3
       },
       "data_status": "MOCK",
-      "updated_at": "2026-12-02T13:54:13+08:00"
+      "updated_at": "2026-12-02T14:11:28+08:00"
     }
   ],
   "exception_queue": [
     {
       "version": "v1",
-      "commit": "mock-e0dceaeeedbc",
-      "at": "2026-12-02T13:54:12+08:00",
-      "case_id": "KB-WO-20261202-143",
+      "commit": "mock-df565963de53",
+      "at": "2026-12-02T14:11:27+08:00",
+      "case_id": "KB-WO-20261202-152",
       "reason": "REGRESSION_FAILED"
     },
     {
       "version": "v3",
-      "commit": "mock-341a65a5fa03",
-      "at": "2026-12-02T13:54:12+08:00",
+      "commit": "mock-4449fcd1401a",
+      "at": "2026-12-02T14:11:27+08:00",
+      "case_id": "KB-WO-20261202-152",
+      "reason": "DUPLICATE_CONFLICT",
+      "best_score": 1.0,
+      "best_case_id": "KB-WO-20261202-152"
+    },
+    {
+      "version": "v4",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
+      "case_id": "KB-WO-20261202-153",
+      "reason": "DUPLICATE_CONFLICT",
+      "best_score": 1.0,
+      "best_case_id": "KB-WO-20261202-151"
+    },
+    {
+      "version": "v4",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
+      "case_id": "KB-WO-20261202-138",
+      "reason": "DUPLICATE_CONFLICT",
+      "best_score": 1.0,
+      "best_case_id": "KB-WO-20261202-147"
+    },
+    {
+      "version": "v4",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
+      "case_id": "KB-WO-20261202-142",
+      "reason": "DUPLICATE_CONFLICT",
+      "best_score": 1.0,
+      "best_case_id": "KB-WO-20261202-151"
+    },
+    {
+      "version": "v4",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-143",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-144",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-135",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-131",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-132",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-133",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-127",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-124",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-120",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-121",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-122",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-116",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-113",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-107",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-111",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-112",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-104",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-102",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-101",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-099",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-091",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-095",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-096",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-097",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-087",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-088",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-082",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261202-086",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-079",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-077",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-075",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-073",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-071",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-069",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-067",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-059",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-063",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-064",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-065",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-056",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-048",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-052",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-053",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-054",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-039",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-043",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-044",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-045",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-030",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-034",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-035",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-036",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-025",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-026",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-027",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-021",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-016",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-017",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-018",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-012",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-010",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-002",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-138"
+      "best_case_id": "KB-WO-20261202-147"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-006",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-007",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-143"
+      "best_case_id": "KB-WO-20261202-152"
     },
     {
       "version": "v4",
-      "commit": "mock-ffa1337ae9e9",
-      "at": "2026-12-02T13:54:13+08:00",
+      "commit": "mock-cd3edacece96",
+      "at": "2026-12-02T14:11:28+08:00",
       "case_id": "KB-WO-20261201-008",
       "reason": "DUPLICATE_CONFLICT",
       "best_score": 1.0,
-      "best_case_id": "KB-WO-20261202-142"
+      "best_case_id": "KB-WO-20261202-151"
     }
   ],
   "backend": "dict快照 → Milvus/Qdrant+Neo4j 降级",

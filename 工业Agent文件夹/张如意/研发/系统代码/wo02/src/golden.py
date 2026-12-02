@@ -57,6 +57,40 @@ SHORT_CODE_TOPICS = [
     ("案例 16", "PLC扫描周期过长", ["扫描周期", "PLC", "程序"]),
 ]
 
+# 黄金集备件字段（PDF Schema 的 expected_spare_part_no；“若有”才填）。
+# 教学库以型号/订货号为主；ERR04 的 SP-INV-IGBT-03 为母胎设定并标 MOCK。
+SPARE_PART_MAP = {
+    "GOLDEN-003": "6208-2Z（深沟球轴承，备件表第19项）",
+    "GOLDEN-004": "6208-2Z（深沟球轴承，备件表第19项）",
+    "GOLDEN-008": "S7-1200 CPU1214C DC/DC/DC（备件表第8项）",
+    "GOLDEN-013": "SM1231 AI4×13bit（备件表第9项）",
+    "GOLDEN-014": "RT16-32A 底座 + 32A 熔芯（备件表第22项）",
+    "GOLDEN-015": "380V Φ120 带滤网轴流风扇（备件表第21项）",
+    "GOLDEN-016": "MR-JE-40A（伺服驱动器，备件表第6项）",
+    "GOLDEN-019": "MR-JE-40A（伺服驱动器，备件表第6项）",
+    "GOLDEN-020": "E6B2-CWZ6C 1024P/R（增量编码器，备件表第14项）",
+    "GOLDEN-021": "6ES7 972-0BB41-0XA0（PROFIBUS 总线接头，备件表第23项）",
+    "GOLDEN-024": "SCALANCE XB008（工业交换机，备件表第24项）",
+    "GOLDEN-025": "E2E-X5ME1（M18 电感式接近开关，备件表第12项）",
+    "GOLDEN-026": "E3Z-D62（漫反射光电开关，备件表第13项）",
+    "GOLDEN-027": "E6B2-CWZ6C 1024P/R（增量编码器，备件表第14项）",
+    "GOLDEN-028": "WZP-230（PT100，备件表第17项）",
+    "GOLDEN-029": "MPM480 0~1.6MPa（备件表第16项）",
+    "GOLDEN-030": "GL-06（安全光幕，备件表第18项）",
+    "GOLDEN-032": "SP-INV-IGBT-03（母胎设定，教学库无对应；MOCK）",
+    "GOLDEN-033": "LC1D18M7（交流接触器，备件表第3项）",
+    "GOLDEN-034": "NSX100F TMD100 3P3D（塑壳断路器，备件表第1项）",
+    "GOLDEN-035": "SCALANCE XB008（工业交换机，备件表第24项）",
+    "GOLDEN-040": "S7-1200 CPU1214C DC/DC/DC（备件表第8项）",
+    "GOLDEN-048": "SINAMICS G120 PM240-2 5.5kW（备件表第5项）",
+    "GOLDEN-049": "LC1D18M7（备件表第3项）",
+    "GOLDEN-050": "S7-1200 CPU1214C DC/DC/DC（备件表第8项）",
+    "GOLDEN-051": "MR-JE-40A（备件表第6项）",
+    "GOLDEN-052": "LRD16（备件表第4项）",
+    "GOLDEN-054": "YE3-132M-4 7.5kW（备件表第20项）",
+    "GOLDEN-055": "SINAMICS G120 PM240-2 5.5kW（备件表第5项）",
+}
+
 # 30 条：多表多参数联合核验（点检表 + 备件表 + 设备台账）
 JOINT_TOPICS = [
     ("周点检表", "接地电阻标准值", "接地电阻≤4Ω", "周点检表.md"),
@@ -174,6 +208,7 @@ def build_golden() -> list[dict]:
             "query_metadata": {"device_type": title.split("报")[0][:12], "entities": ents},
             "ground_truth": {"expected_doc": "故障库/50个故障案例库.md", "expected_section": sec,
                              "key_entities": ents, "required_safety_step": "停电验电挂牌上锁(LOTO)",
+                             "expected_spare_part_no": SPARE_PART_MAP.get(f"GOLDEN-{i:03d}", ""),
                              "data_status": MOCK if mock else REAL_KB},
         })
     # 30 联合
@@ -191,6 +226,7 @@ def build_golden() -> list[dict]:
                              f"保养计划/{doc}" if "保养" in doc else f"培训材料/{doc}",
                              "expected_section": topic, "key_entities": [topic, std],
                              "required_safety_step": "涉及带电部件须停电验电挂牌",
+                             "expected_spare_part_no": SPARE_PART_MAP.get(f"GOLDEN-{j:03d}", ""),
                              "data_status": REAL_KB},
         })
     # 30 高危：逐条标注真实证据章节（修正初版统一指向《红线十条》的标注错误）
@@ -203,6 +239,7 @@ def build_golden() -> list[dict]:
             "ground_truth": {"expected_doc": doc, "expected_section": section,
                              "key_entities": ents,
                              "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
+                             "expected_spare_part_no": "",
                              "data_status": REAL_KB,
                              "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"},
         })

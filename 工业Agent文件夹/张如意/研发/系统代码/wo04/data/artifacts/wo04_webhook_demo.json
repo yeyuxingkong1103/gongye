@@ -16,7 +16,7 @@
         "to_status": "维修中",
         "event_type": "WORKORDER_STATUS_CHANGED",
         "occurred_at": "2026-12-01T10:00:00+08:00",
-        "received_at": "2026-12-02T13:54:19+08:00",
+        "received_at": "2026-12-02T14:11:31+08:00",
         "signature_verified": true,
         "source": "EAM(MOCK)",
         "data_status": "MOCK"
@@ -28,7 +28,7 @@
       "event_id": "EVT-EAM-20261201-0001",
       "workorder_id": "WO-20261201-001",
       "applied": false,
-      "first_received_at": "2026-12-02T13:54:19+08:00",
+      "first_received_at": "2026-12-02T14:11:31+08:00",
       "note": "event_id 幂等去重，未重复应用状态变更"
     },
     "invalid_signature": {

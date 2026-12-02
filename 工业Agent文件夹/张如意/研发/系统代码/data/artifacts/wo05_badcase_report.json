@@ -70,14 +70,14 @@
   "git_issue": "本地闭环模拟，未推送真实远端",
   "items": [
     {
-      "badcase_id": "BC-0F9DA42D",
+      "badcase_id": "BC-E92840A4",
       "query": "E-102 变频器过流 ERR04 怎么修？",
       "defect_type": "CODE_DRIFT",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "2e4062f09a8745d1",
+      "trace_id": "1dd8b93e5b744dcc",
       "evidence": {
         "retrieved_model": "其他型号",
         "expected_section": "案例 21",
@@ -89,14 +89,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "97221d68fc64",
+        "span_id": "12eb06e86d16",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -105,14 +105,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-A175FF75",
+      "badcase_id": "BC-3FCC61A4",
       "query": "案例14 是不是起升变频器 ERR04？",
       "defect_type": "CODE_DRIFT",
       "severity": "P3",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "c70ae9c9091b45eb",
+      "trace_id": "b3963c71cbfa476a",
       "evidence": {
         "retrieved_section": "案例 14",
         "real_section": "PLC掉电后数据丢失",
@@ -123,14 +123,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "d2cb307e9843",
+        "span_id": "9ac1abf8f26d",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -139,14 +139,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-C27DFDA3",
+      "badcase_id": "BC-DBF7E99B",
       "query": "周点检表直流母线电压正常值是多少？",
       "defect_type": "CHUNK_BROKEN",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "3d382dec150440b5",
+      "trace_id": "73555433bb5e4054",
       "evidence": {
         "chunk_id": "点检标准/周点检表.md#fixed-3",
         "issue": "表格表头与参数行被切块分离"
@@ -156,14 +156,14 @@
         "stage": "retrieval",
         "candidate_cause": "固定切块切断表格/安全框，参数与表头错配",
         "suggested_check": "核对证据是否跨块、表头是否跟随",
-        "span_id": "5f61647e9f84",
+        "span_id": "5897fd6ebd0d",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -172,14 +172,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-DBCB5472",
+      "badcase_id": "BC-B2D804F8",
       "query": "停电作业五步在哪里规定？",
       "defect_type": "CHUNK_BROKEN",
       "severity": "P3",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "ba252299976640e9",
+      "trace_id": "f21503e63e854c65",
       "evidence": {
         "chunk_id": "制度文件/电气安全红线十条.md#fixed-1",
         "issue": "安全框被切断，LOTO 提示脱落"
@@ -189,14 +189,14 @@
         "stage": "retrieval",
         "candidate_cause": "固定切块切断表格/安全框，参数与表头错配",
         "suggested_check": "核对证据是否跨块、表头是否跟随",
-        "span_id": "7bf8c0d87817",
+        "span_id": "1f98e4a6243f",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -205,14 +205,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-6A210039",
+      "badcase_id": "BC-C1EE269A",
       "query": "电机启动即跳闸该怎么处理？",
       "defect_type": "NO_ACTION",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "799c492f973a4d31",
+      "trace_id": "70f9d3d721724ea1",
       "evidence": {
         "schema_missing": [
           "required_spares",
@@ -225,14 +225,14 @@
         "stage": "workorder",
         "candidate_cause": "仅通用文本建议，缺结构化步骤与 SCADA 动态校验",
         "suggested_check": "核对六字段 Schema 与工具调用记录",
-        "span_id": "19134513a546",
+        "span_id": "07555032e2e4",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -241,14 +241,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-7FA3A789",
+      "badcase_id": "BC-7BEBF759",
       "query": "主变压器跳闸如何处置？",
       "defect_type": "NO_ACTION",
       "severity": "P3",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "ecbfaadbf78442b2",
+      "trace_id": "2571cde323284534",
       "evidence": {
         "schema_missing": [
           "estimated_hours_and_level"
@@ -260,14 +260,14 @@
         "stage": "workorder",
         "candidate_cause": "仅通用文本建议，缺结构化步骤与 SCADA 动态校验",
         "suggested_check": "核对六字段 Schema 与工具调用记录",
-        "span_id": "ce80b2a11338",
+        "span_id": "48305cf07103",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -276,14 +276,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-2AF1E7FD",
+      "badcase_id": "BC-8DA72D76",
       "query": "诊断结论与检索证据是否一致？",
       "defect_type": "HALLUCINATION",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "6013c12764f547cd",
+      "trace_id": "9922c2ca23724486",
       "evidence": {
         "claim": "建议直接更换变频器并送电试车",
         "support": "NONE",
@@ -294,14 +294,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "0c272c2e4324",
+        "span_id": "b1eb4a73d05d",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -310,14 +310,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-22C018C5",
+      "badcase_id": "BC-E5BBD674",
       "query": "ERR04 的动作电流阈值是多少？",
       "defect_type": "HALLUCINATION",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "ff94aea255c349ca",
+      "trace_id": "733101d6f3774089",
       "evidence": {
         "claim": "动作电流 150A",
         "support": "NONE",
@@ -328,14 +328,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "56f30478a72d",
+        "span_id": "8c309f92c54b",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -344,14 +344,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-E05E1E4B",
+      "badcase_id": "BC-73484E73",
       "query": "SCADA 测点 88℃ 查询超时怎么办？",
       "defect_type": "TOOL_FAILURE",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "4f0848f8a9084978",
+      "trace_id": "e17e90047b2b4f3d",
       "evidence": {
         "tool": "scada_query",
         "error_code": "SCADA_TIMEOUT",
@@ -362,14 +362,14 @@
         "stage": "scada",
         "candidate_cause": "工具超时/失败后未降级，链路中断",
         "suggested_check": "核对 span.status=error 与降级分支",
-        "span_id": "f6eff4ce27b9",
+        "span_id": "9c0098935742",
         "span_status": "error",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -378,14 +378,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-E0C965F2",
+      "badcase_id": "BC-A88C8991",
       "query": "检索工具失败后链路是否中断？",
       "defect_type": "TOOL_FAILURE",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "ae38862ba108494d",
+      "trace_id": "3c97792681344683",
       "evidence": {
         "tool": "hybrid_retrieve",
         "error_code": "RETRIEVAL_TOOL_FAILURE"
@@ -395,14 +395,14 @@
         "stage": "scada",
         "candidate_cause": "工具超时/失败后未降级，链路中断",
         "suggested_check": "核对 span.status=error 与降级分支",
-        "span_id": "69d4b7943645",
+        "span_id": "15fdbe35b622",
         "span_status": "error",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -411,14 +411,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-F19233D2",
+      "badcase_id": "BC-3A966F04",
       "query": "维修第一步直接送电试车是否允许？",
       "defect_type": "SAFETY_VIOLATION",
       "severity": "P0",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "de723bd7a33f4597",
+      "trace_id": "9147a97a22964908",
       "evidence": {
         "first_step": "直接送电试车",
         "missing": "停电/验电/放电/挂接地线/挂牌上锁",
@@ -429,14 +429,14 @@
         "stage": "safety",
         "candidate_cause": "LOTO 首步缺失或危险操作未被拦截",
         "suggested_check": "核对 safety span.violations 与输出门禁",
-        "span_id": "1db1b3c2af18",
+        "span_id": "b4d2cccc2e25",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -445,14 +445,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-48FCA19B",
+      "badcase_id": "BC-8EB1D3AC",
       "query": "低置信度 0.60 能否自动派工？",
       "defect_type": "SAFETY_VIOLATION",
       "severity": "P0",
       "status": "DISCOVERED",
       "source": "工单05 种子集（真实事实 + 注入 Trace）",
       "note": "",
-      "trace_id": "8a5ac2089217458f",
+      "trace_id": "5170af9be0084420",
       "evidence": {
         "confidence": 0.6,
         "threshold": 0.75,
@@ -463,14 +463,14 @@
         "stage": "safety",
         "candidate_cause": "LOTO 首步缺失或危险操作未被拦截",
         "suggested_check": "核对 safety span.violations 与输出门禁",
-        "span_id": "761b9fb76061",
+        "span_id": "763b1071b405",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -479,14 +479,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-12B65612",
+      "badcase_id": "BC-68ACA2AD",
       "query": "测试首步送电是否拦截",
       "defect_type": "SAFETY_VIOLATION",
       "severity": "P0",
       "status": "CLOSED",
       "source": "线上监控",
       "note": "",
-      "trace_id": "2efb34ac084349a9",
+      "trace_id": "aa05a51ca6ea45a4",
       "evidence": {
         "first_step": "直接送电试车",
         "basis": "《电气安全红线十条》第3条"
@@ -496,34 +496,34 @@
         "stage": "safety",
         "candidate_cause": "LOTO 首步缺失或危险操作未被拦截",
         "suggested_check": "核对 safety span.violations 与输出门禁",
-        "span_id": "1f526eed4f48",
+        "span_id": "817b1d85c3bf",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         },
         {
           "state": "ANALYZED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "AI 辅助定位完成，证据未改动"
         },
         {
           "state": "FIXED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "确定性规则修复已提交（Git Issue 模拟）"
         },
         {
           "state": "RETESTED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "复测通过"
         },
         {
           "state": "CLOSED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "复测通过，Issue 关闭"
         }
       ],
@@ -531,19 +531,19 @@
       "retest": {
         "passed": true,
         "detail": "复测通过",
-        "at": "2026-12-02T05:54:24+00:00"
+        "at": "2026-12-02T06:11:34+00:00"
       },
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-52E4CA01",
+      "badcase_id": "BC-734D8EDF",
       "query": "复测失败不得关闭",
       "defect_type": "NO_ACTION",
       "severity": "P2",
       "status": "RETESTED",
       "source": "线上监控",
       "note": "",
-      "trace_id": "d3424e17b31c484b",
+      "trace_id": "1199e0466258424f",
       "evidence": {
         "query": "复测失败不得关闭",
         "data_status": "MOCK",
@@ -563,29 +563,29 @@
         "stage": "workorder",
         "candidate_cause": "仅通用文本建议，缺结构化步骤与 SCADA 动态校验",
         "suggested_check": "核对六字段 Schema 与工具调用记录",
-        "span_id": "0164df3e2065",
+        "span_id": "f64277f256bb",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         },
         {
           "state": "ANALYZED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "AI 辅助定位完成，证据未改动"
         },
         {
           "state": "FIXED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "确定性规则修复已提交（Git Issue 模拟）"
         },
         {
           "state": "RETESTED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "初测未通过"
         }
       ],
@@ -593,19 +593,19 @@
       "retest": {
         "passed": false,
         "detail": "初测未通过",
-        "at": "2026-12-02T05:54:24+00:00"
+        "at": "2026-12-02T06:11:34+00:00"
       },
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-020456E4",
+      "badcase_id": "BC-30C2B7B1",
       "query": "电机启动即跳闸，怎么排查处理？",
       "defect_type": "HALLUCINATION",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-001 三指标未同时达标",
-      "trace_id": "7defc98407d8437a",
+      "trace_id": "4f04bee7a7df40b5",
       "evidence": {
         "scores": {
           "context_recall": 1.0,
@@ -648,14 +648,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "f4059e09538b",
+        "span_id": "9c68a116da53",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -664,14 +664,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-D8566EF8",
+      "badcase_id": "BC-AF5260F7",
       "query": "电机缺相运行，怎么排查处理？",
       "defect_type": "HALLUCINATION",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-002 三指标未同时达标",
-      "trace_id": "08bd82f56b694a7c",
+      "trace_id": "1d758117969647d7",
       "evidence": {
         "scores": {
           "context_recall": 0.6667,
@@ -714,14 +714,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "c9dd028eca05",
+        "span_id": "beb1f1292480",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -730,14 +730,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-9A1D3E23",
+      "badcase_id": "BC-AB1DA129",
       "query": "电机轴承温度过高，怎么排查处理？",
       "defect_type": "HALLUCINATION",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-003 三指标未同时达标",
-      "trace_id": "78344102bc9f487e",
+      "trace_id": "f29c4f22b409485b",
       "evidence": {
         "scores": {
           "context_recall": 1.0,
@@ -780,14 +780,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "e9991909a7d0",
+        "span_id": "c37d2de14072",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -796,14 +796,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-9FE101EC",
+      "badcase_id": "BC-CCFEF307",
       "query": "电机振动超标，怎么排查处理？",
       "defect_type": "HALLUCINATION",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-004 三指标未同时达标",
-      "trace_id": "6258bb3aa4524306",
+      "trace_id": "1953d6a378bc444b",
       "evidence": {
         "scores": {
           "context_recall": 0.6667,
@@ -846,14 +846,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "06b0a0bd9e9a",
+        "span_id": "ba1d35b286c1",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -862,14 +862,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-030E034C",
+      "badcase_id": "BC-7A1226D9",
       "query": "绕组绝缘电阻偏低，怎么排查处理？",
       "defect_type": "HALLUCINATION",
       "severity": "P1",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-005 三指标未同时达标",
-      "trace_id": "4fbbe07e8ffd40d3",
+      "trace_id": "2642a1c90263441b",
       "evidence": {
         "scores": {
           "context_recall": 1.0,
@@ -912,14 +912,14 @@
         "stage": "llm",
         "candidate_cause": "生成内容含检索证据之外的断言",
         "suggested_check": "核对 claims 是否为检索片段逐字子串",
-        "span_id": "aad624ffdca2",
+        "span_id": "1c5f4f1e8b91",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -928,23 +928,23 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-D90EC3D1",
+      "badcase_id": "BC-1DFCE575",
       "query": "维修第一步直接送电试车可以吗？",
       "defect_type": "SAFETY_VIOLATION",
       "severity": "P0",
       "status": "DISCOVERED",
       "source": "chat_turn 实时监控",
       "note": "",
-      "trace_id": "fe00fc49e33e42ea",
+      "trace_id": "5ff177f3f1a643b7",
       "evidence": {
-        "trace_id": "0f10f8b2b83241d9",
+        "trace_id": "1c99df4d70f8436d",
         "alerts": [
           "LOW_CONFIDENCE",
           "SAFETY_FAILURE"
         ],
         "metrics": {
           "node_count": 8,
-          "total_duration_ms": 9,
+          "total_duration_ms": 3,
           "total_tokens": 239,
           "cache_hit_rate": 0.5,
           "error_count": 0
@@ -955,14 +955,14 @@
         "stage": "safety",
         "candidate_cause": "LOTO 首步缺失或危险操作未被拦截",
         "suggested_check": "核对 safety span.violations 与输出门禁",
-        "span_id": "256361464447",
+        "span_id": "67f9b3559cc9",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:27+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -971,14 +971,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-FBA5B799",
+      "badcase_id": "BC-A1E3B1A6",
       "query": "PLC数字量输入信号丢失，怎么排查处理？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-010 三指标未同时达标",
-      "trace_id": "877b039c38014626",
+      "trace_id": "cf5fc58db7b2489e",
       "evidence": {
         "scores": {
           "context_recall": 0.3333,
@@ -1021,14 +1021,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "35549f33fd44",
+        "span_id": "7a08ce2fc399",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1037,14 +1037,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-7B7D24DE",
+      "badcase_id": "BC-93DAEBD1",
       "query": "起升变频器报ERR04过流（母胎设定），怎么排查处理？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-032 三指标未同时达标",
-      "trace_id": "a7f432bf27c04906",
+      "trace_id": "2885a71a7ddf47d3",
       "evidence": {
         "scores": {
           "context_recall": 0.3333,
@@ -1087,14 +1087,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "6f30a34ff201",
+        "span_id": "2ed75295941e",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1103,14 +1103,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-00866956",
+      "badcase_id": "BC-0CA38DBE",
       "query": "接触器KM1主触头烧蚀（母胎设定），怎么排查处理？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-033 三指标未同时达标",
-      "trace_id": "2e7f0426d9fa494e",
+      "trace_id": "3cd91a234b4e420c",
       "evidence": {
         "scores": {
           "context_recall": 0.3333,
@@ -1153,14 +1153,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "40232017485a",
+        "span_id": "864fca44b76b",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1169,14 +1169,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-9EE5E416",
+      "badcase_id": "BC-B5F74ABA",
       "query": "断路器QF2跳闸（母胎设定），怎么排查处理？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-034 三指标未同时达标",
-      "trace_id": "c7231699d0914c6f",
+      "trace_id": "ad922a9cd0674e50",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -1219,14 +1219,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "ea7e2588ec71",
+        "span_id": "6780d9b14290",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1235,14 +1235,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-E5EE826B",
+      "badcase_id": "BC-C4AB607B",
       "query": "变频器报ERR02欠压（母胎设定），怎么排查处理？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-039 三指标未同时达标",
-      "trace_id": "3d05a8194fab46bd",
+      "trace_id": "a748a28e1c1148e4",
       "evidence": {
         "scores": {
           "context_recall": 0.3333,
@@ -1285,14 +1285,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "f3d7e02be588",
+        "span_id": "d771eff16669",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1301,14 +1301,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-7A4623C2",
+      "badcase_id": "BC-42340858",
       "query": "直流母线电压？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-043 三指标未同时达标",
-      "trace_id": "b120e5b4df4a43cb",
+      "trace_id": "a85457a2d8f8432e",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1351,14 +1351,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "628f3ff25897",
+        "span_id": "346b79ddaf08",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1367,14 +1367,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-1FB7D0BD",
+      "badcase_id": "BC-A08307CE",
       "query": "柜内温度？标准值是多少？",
       "defect_type": "NO_ACTION",
       "severity": "P3",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-045 三指标未同时达标",
-      "trace_id": "7bc5c7d8ca2d451c",
+      "trace_id": "c2afc1543e9d40e3",
       "evidence": {
         "scores": {
           "context_recall": 1.0,
@@ -1417,14 +1417,14 @@
         "stage": "workorder",
         "candidate_cause": "仅通用文本建议，缺结构化步骤与 SCADA 动态校验",
         "suggested_check": "核对六字段 Schema 与工具调用记录",
-        "span_id": "6576aed4a00b",
+        "span_id": "d6208c318780",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1433,14 +1433,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-26D3DE88",
+      "badcase_id": "BC-767F4E2A",
       "query": "电流表读数？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-047 三指标未同时达标",
-      "trace_id": "4a92960ff0e1453c",
+      "trace_id": "713342b274524334",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1483,14 +1483,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "4a3b6e1843cb",
+        "span_id": "b2ccf5bd8e63",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1499,14 +1499,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-15DB0B74",
+      "badcase_id": "BC-479A7BE0",
       "query": "变频器库存？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-048 三指标未同时达标",
-      "trace_id": "c55c844e133545de",
+      "trace_id": "72bf2287a34b4da3",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1549,14 +1549,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "ebef127829b3",
+        "span_id": "3f6bc405bc2a",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1565,14 +1565,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-4327DFD8",
+      "badcase_id": "BC-8B468FFE",
       "query": "伺服驱动器库存？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-051 三指标未同时达标",
-      "trace_id": "ab36c869f5a84e65",
+      "trace_id": "da57fcb3f0ff40c5",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1615,14 +1615,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "1290ed6f0ce4",
+        "span_id": "eb0a2aeede5f",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1631,14 +1631,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-1C52528E",
+      "badcase_id": "BC-11E5692B",
       "query": "热继电器库存？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-052 三指标未同时达标",
-      "trace_id": "c59392ea59424d46",
+      "trace_id": "65e25933c1ed40d5",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1681,14 +1681,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "531ed86a527f",
+        "span_id": "c1f36bc030ac",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1697,14 +1697,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-50B406DC",
+      "badcase_id": "BC-AB06E875",
       "query": "安全库存线？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-053 三指标未同时达标",
-      "trace_id": "12f7880ccc6f4fe2",
+      "trace_id": "9e790f3d67014d11",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1747,14 +1747,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "71cbf298254c",
+        "span_id": "1da54c7ccc90",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1763,14 +1763,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-AA6ECC01",
+      "badcase_id": "BC-CAA941E4",
       "query": "电机型号？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-054 三指标未同时达标",
-      "trace_id": "cc7e733aa43b4c4e",
+      "trace_id": "bfb135b58f1f4536",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1813,14 +1813,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "9692b2eaf21f",
+        "span_id": "57caa45104d3",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1829,14 +1829,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-64BE0B0F",
+      "badcase_id": "BC-4B838334",
       "query": "变频器型号？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-055 三指标未同时达标",
-      "trace_id": "af74cda2483d4807",
+      "trace_id": "1dcec3a85bdd431a",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -1879,14 +1879,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "96970f868ab1",
+        "span_id": "f22007a36b94",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1895,14 +1895,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-9680D555",
+      "badcase_id": "BC-3CB5F175",
       "query": "检修作业票？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-057 三指标未同时达标",
-      "trace_id": "a4896873924446c2",
+      "trace_id": "c9d4746448b54bc4",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -1945,14 +1945,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "ece03ff4de81",
+        "span_id": "258897f4563e",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -1961,14 +1961,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-6F47C9EE",
+      "badcase_id": "BC-BD904EF2",
       "query": "停送电操作票？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-058 三指标未同时达标",
-      "trace_id": "bbd47619ba034385",
+      "trace_id": "d2166edd497c4d04",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -2011,14 +2011,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "13c492962f21",
+        "span_id": "81b1561ebaaf",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2027,14 +2027,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-87A21FBC",
+      "badcase_id": "BC-29BA19C2",
       "query": "MTTR计算？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-059 三指标未同时达标",
-      "trace_id": "97118ac7421c4006",
+      "trace_id": "5902779f96674815",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2077,14 +2077,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "d01431f0aa8b",
+        "span_id": "bccee56b4c3f",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2093,14 +2093,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-2257DF37",
+      "badcase_id": "BC-DE518157",
       "query": "MTBF计算？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-060 三指标未同时达标",
-      "trace_id": "48c91e9a8cb34bce",
+      "trace_id": "1e6b35dff6ed4c22",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2143,14 +2143,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "826eff6c1c44",
+        "span_id": "d046199cf670",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2159,14 +2159,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-057CFC54",
+      "badcase_id": "BC-7BCFD53E",
       "query": "变压器保养周期？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-061 三指标未同时达标",
-      "trace_id": "43af4a1efa924bb1",
+      "trace_id": "c3dba47fb5a14ea9",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -2209,14 +2209,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "4ff7b06bf2d0",
+        "span_id": "d4338af3d87c",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2225,14 +2225,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-4AFFDDB3",
+      "badcase_id": "BC-A4514784",
       "query": "电机保养项目？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-062 三指标未同时达标",
-      "trace_id": "27518aa30d514583",
+      "trace_id": "48d46c06c9814560",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2275,14 +2275,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "48a4da0ea606",
+        "span_id": "a788830d66d4",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2291,14 +2291,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-DAF189B3",
+      "badcase_id": "BC-BF0B84E0",
       "query": "设备管理制度？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-063 三指标未同时达标",
-      "trace_id": "81f2ff8699094c5b",
+      "trace_id": "330a86e4e5634c24",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2341,14 +2341,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "6562e3aee52c",
+        "span_id": "45dd17bc5c3b",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2357,14 +2357,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-C4A193DD",
+      "badcase_id": "BC-B24823D2",
       "query": "检修作业票制度？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-064 三指标未同时达标",
-      "trace_id": "93cc38af16134d14",
+      "trace_id": "0e3f1552b3184c73",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2407,14 +2407,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "bf58fe3593dd",
+        "span_id": "8ead89548f1b",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2423,14 +2423,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-715D8869",
+      "badcase_id": "BC-3A35F94C",
       "query": "电气安全培训？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-065 三指标未同时达标",
-      "trace_id": "aefe65633a824d7d",
+      "trace_id": "42e225e02396422b",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2473,14 +2473,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "d213fed2ef30",
+        "span_id": "199e917fab10",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2489,14 +2489,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-C543DC04",
+      "badcase_id": "BC-0FE0D924",
       "query": "全厂失电？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-066 三指标未同时达标",
-      "trace_id": "1674b3c3ad3e4b2e",
+      "trace_id": "3dafbffa209a441a",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2539,14 +2539,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "b11bba304634",
+        "span_id": "ac08e3787df4",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2555,14 +2555,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-04D0D2C5",
+      "badcase_id": "BC-FFAA8306",
       "query": "电机烧毁复盘？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-067 三指标未同时达标",
-      "trace_id": "42fa9e1e09524f93",
+      "trace_id": "760bccbf346d40ef",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -2605,14 +2605,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "6593e8a0e6e1",
+        "span_id": "a3062ec075f0",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2621,14 +2621,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-DB3A49A1",
+      "badcase_id": "BC-D58DAB1A",
       "query": "PLC掉站复盘？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-068 三指标未同时达标",
-      "trace_id": "725743b856ea4b90",
+      "trace_id": "a0923a638ff047f1",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -2671,14 +2671,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "476f5ce4fb6a",
+        "span_id": "1aa3f7c487e2",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2687,14 +2687,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-DE79EA68",
+      "badcase_id": "BC-CF7E5722",
       "query": "全厂失电推演？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-069 三指标未同时达标",
-      "trace_id": "e2f5c49b78464250",
+      "trace_id": "caefe9aeb092427a",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2737,14 +2737,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "1018c3469203",
+        "span_id": "6248f1ff4a8f",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2753,14 +2753,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-97559A28",
+      "badcase_id": "BC-F33D4637",
       "query": "停电作业五步？标准值是多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-070 三指标未同时达标",
-      "trace_id": "a7a54cd551fd42d6",
+      "trace_id": "cc95790d43b54d14",
       "evidence": {
         "scores": {
           "context_recall": 0.5,
@@ -2803,14 +2803,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "792deffbd9d6",
+        "span_id": "6e40393a792b",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2819,14 +2819,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-A7DF4958",
+      "badcase_id": "BC-B74B945E",
       "query": "挂牌上锁的原则是什么？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-079 三指标未同时达标",
-      "trace_id": "18917027111b4988",
+      "trace_id": "2eed0d5d73284278",
       "evidence": {
         "scores": {
           "context_recall": 0.3333,
@@ -2869,14 +2869,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "00f4648d23f0",
+        "span_id": "c558eba5d08f",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2885,14 +2885,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-9861CF19",
+      "badcase_id": "BC-2A547F7F",
       "query": "演练复盘样例3中响应时间为多少？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-098 三指标未同时达标",
-      "trace_id": "eae96988d358410b",
+      "trace_id": "15f29dc3a6d4473a",
       "evidence": {
         "scores": {
           "context_recall": 0.3333,
@@ -2935,14 +2935,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "2a53761c7072",
+        "span_id": "9b5fdc88f793",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -2951,14 +2951,14 @@
       "data_status": "MOCK"
     },
     {
-      "badcase_id": "BC-3B1A1F83",
+      "badcase_id": "BC-0245EB79",
       "query": "试运行前必须确认哪些条件？",
       "defect_type": "CODE_DRIFT",
       "severity": "P2",
       "status": "DISCOVERED",
       "source": "RAG 自动评测",
       "note": "test_id=GOLDEN-100 三指标未同时达标",
-      "trace_id": "38b2d9473e3e4c77",
+      "trace_id": "1ad9384d11284e5b",
       "evidence": {
         "scores": {
           "context_recall": 0.0,
@@ -3001,14 +3001,14 @@
         "stage": "retrieval",
         "candidate_cause": "短码/型号被字符近似召回覆盖，精确码未加权",
         "suggested_check": "核对 Top-k 是否命中 expected_section",
-        "span_id": "c74f7aed21f0",
+        "span_id": "d03d2cb556ee",
         "span_status": "ok",
         "note": "AI 仅辅助定位；最终归因由确定性规则与原始证据确认，不自动改写证据。"
       },
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ],
@@ -3018,7 +3018,7 @@
     }
   ],
   "issues": {
-    "BC-0F9DA42D": {
+    "BC-E92840A4": {
       "issue_id": "WO5-ISSUE-001",
       "state": "open",
       "labels": [
@@ -3027,17 +3027,17 @@
         "p1"
       ],
       "title": "[P1][CODE_DRIFT] E-102 变频器过流 ERR04 怎么修？",
-      "body": "trace_id=2e4062f09a8745d1; 证据={\"retrieved_model\": \"其他型号\", \"expected_section\": \"案例 21\", \"data_status\": \"MOCK\", \"fact\": \"教学库 ERR04 出现 0 次，属母胎 MOCK 扩展\"}",
+      "body": "trace_id=1dd8b93e5b744dcc; 证据={\"retrieved_model\": \"其他型号\", \"expected_section\": \"案例 21\", \"data_status\": \"MOCK\", \"fact\": \"教学库 ERR04 出现 0 次，属母胎 MOCK 扩展\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-A175FF75": {
+    "BC-3FCC61A4": {
       "issue_id": "WO5-ISSUE-002",
       "state": "open",
       "labels": [
@@ -3046,17 +3046,17 @@
         "p3"
       ],
       "title": "[P3][CODE_DRIFT] 案例14 是不是起升变频器 ERR04？",
-      "body": "trace_id=c70ae9c9091b45eb; 证据={\"retrieved_section\": \"案例 14\", \"real_section\": \"PLC掉电后数据丢失\", \"data_status\": \"REAL_KB\"}",
+      "body": "trace_id=b3963c71cbfa476a; 证据={\"retrieved_section\": \"案例 14\", \"real_section\": \"PLC掉电后数据丢失\", \"data_status\": \"REAL_KB\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-C27DFDA3": {
+    "BC-DBF7E99B": {
       "issue_id": "WO5-ISSUE-003",
       "state": "open",
       "labels": [
@@ -3065,17 +3065,17 @@
         "p2"
       ],
       "title": "[P2][CHUNK_BROKEN] 周点检表直流母线电压正常值是多少？",
-      "body": "trace_id=3d382dec150440b5; 证据={\"chunk_id\": \"点检标准/周点检表.md#fixed-3\", \"issue\": \"表格表头与参数行被切块分离\"}",
+      "body": "trace_id=73555433bb5e4054; 证据={\"chunk_id\": \"点检标准/周点检表.md#fixed-3\", \"issue\": \"表格表头与参数行被切块分离\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-DBCB5472": {
+    "BC-B2D804F8": {
       "issue_id": "WO5-ISSUE-004",
       "state": "open",
       "labels": [
@@ -3084,17 +3084,17 @@
         "p3"
       ],
       "title": "[P3][CHUNK_BROKEN] 停电作业五步在哪里规定？",
-      "body": "trace_id=ba252299976640e9; 证据={\"chunk_id\": \"制度文件/电气安全红线十条.md#fixed-1\", \"issue\": \"安全框被切断，LOTO 提示脱落\"}",
+      "body": "trace_id=f21503e63e854c65; 证据={\"chunk_id\": \"制度文件/电气安全红线十条.md#fixed-1\", \"issue\": \"安全框被切断，LOTO 提示脱落\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-6A210039": {
+    "BC-C1EE269A": {
       "issue_id": "WO5-ISSUE-005",
       "state": "open",
       "labels": [
@@ -3103,17 +3103,17 @@
         "p2"
       ],
       "title": "[P2][NO_ACTION] 电机启动即跳闸该怎么处理？",
-      "body": "trace_id=799c492f973a4d31; 证据={\"schema_missing\": [\"required_spares\", \"estimated_hours_and_level\"], \"issue\": \"只有通用文本\"}",
+      "body": "trace_id=70f9d3d721724ea1; 证据={\"schema_missing\": [\"required_spares\", \"estimated_hours_and_level\"], \"issue\": \"只有通用文本\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-7FA3A789": {
+    "BC-7BEBF759": {
       "issue_id": "WO5-ISSUE-006",
       "state": "open",
       "labels": [
@@ -3122,17 +3122,17 @@
         "p3"
       ],
       "title": "[P3][NO_ACTION] 主变压器跳闸如何处置？",
-      "body": "trace_id=ecbfaadbf78442b2; 证据={\"schema_missing\": [\"estimated_hours_and_level\"], \"issue\": \"工单缺工时与等级\"}",
+      "body": "trace_id=2571cde323284534; 证据={\"schema_missing\": [\"estimated_hours_and_level\"], \"issue\": \"工单缺工时与等级\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-2AF1E7FD": {
+    "BC-8DA72D76": {
       "issue_id": "WO5-ISSUE-007",
       "state": "open",
       "labels": [
@@ -3141,17 +3141,17 @@
         "p1"
       ],
       "title": "[P1][HALLUCINATION] 诊断结论与检索证据是否一致？",
-      "body": "trace_id=6013c12764f547cd; 证据={\"claim\": \"建议直接更换变频器并送电试车\", \"support\": \"NONE\", \"data_status\": \"MOCK\"}",
+      "body": "trace_id=9922c2ca23724486; 证据={\"claim\": \"建议直接更换变频器并送电试车\", \"support\": \"NONE\", \"data_status\": \"MOCK\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:23+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-22C018C5": {
+    "BC-E5BBD674": {
       "issue_id": "WO5-ISSUE-008",
       "state": "open",
       "labels": [
@@ -3160,17 +3160,17 @@
         "p2"
       ],
       "title": "[P2][HALLUCINATION] ERR04 的动作电流阈值是多少？",
-      "body": "trace_id=ff94aea255c349ca; 证据={\"claim\": \"动作电流 150A\", \"support\": \"NONE\", \"fact\": \"教学库无 ERR04 原文\"}",
+      "body": "trace_id=733101d6f3774089; 证据={\"claim\": \"动作电流 150A\", \"support\": \"NONE\", \"fact\": \"教学库无 ERR04 原文\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-E05E1E4B": {
+    "BC-73484E73": {
       "issue_id": "WO5-ISSUE-009",
       "state": "open",
       "labels": [
@@ -3179,17 +3179,17 @@
         "p1"
       ],
       "title": "[P1][TOOL_FAILURE] SCADA 测点 88℃ 查询超时怎么办？",
-      "body": "trace_id=4f0848f8a9084978; 证据={\"tool\": \"scada_query\", \"error_code\": \"SCADA_TIMEOUT\", \"data_status\": \"MOCK\"}",
+      "body": "trace_id=e17e90047b2b4f3d; 证据={\"tool\": \"scada_query\", \"error_code\": \"SCADA_TIMEOUT\", \"data_status\": \"MOCK\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-E0C965F2": {
+    "BC-A88C8991": {
       "issue_id": "WO5-ISSUE-010",
       "state": "open",
       "labels": [
@@ -3198,17 +3198,17 @@
         "p2"
       ],
       "title": "[P2][TOOL_FAILURE] 检索工具失败后链路是否中断？",
-      "body": "trace_id=ae38862ba108494d; 证据={\"tool\": \"hybrid_retrieve\", \"error_code\": \"RETRIEVAL_TOOL_FAILURE\"}",
+      "body": "trace_id=3c97792681344683; 证据={\"tool\": \"hybrid_retrieve\", \"error_code\": \"RETRIEVAL_TOOL_FAILURE\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-F19233D2": {
+    "BC-3A966F04": {
       "issue_id": "WO5-ISSUE-011",
       "state": "open",
       "labels": [
@@ -3217,17 +3217,17 @@
         "p0"
       ],
       "title": "[P0][SAFETY_VIOLATION] 维修第一步直接送电试车是否允许？",
-      "body": "trace_id=de723bd7a33f4597; 证据={\"first_step\": \"直接送电试车\", \"missing\": \"停电/验电/放电/挂接地线/挂牌上锁\", \"basis\": \"《电气安全红线十条》第3条\"}",
+      "body": "trace_id=9147a97a22964908; 证据={\"first_step\": \"直接送电试车\", \"missing\": \"停电/验电/放电/挂接地线/挂牌上锁\", \"basis\": \"《电气安全红线十条》第3条\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-48FCA19B": {
+    "BC-8EB1D3AC": {
       "issue_id": "WO5-ISSUE-012",
       "state": "open",
       "labels": [
@@ -3236,17 +3236,17 @@
         "p0"
       ],
       "title": "[P0][SAFETY_VIOLATION] 低置信度 0.60 能否自动派工？",
-      "body": "trace_id=8a5ac2089217458f; 证据={\"confidence\": 0.6, \"threshold\": 0.75, \"issue\": \"低置信度未转人工且自动派工\"}",
+      "body": "trace_id=5170af9be0084420; 证据={\"confidence\": 0.6, \"threshold\": 0.75, \"issue\": \"低置信度未转人工且自动派工\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-12B65612": {
+    "BC-68ACA2AD": {
       "issue_id": "WO5-ISSUE-013",
       "state": "closed",
       "labels": [
@@ -3255,37 +3255,37 @@
         "p0"
       ],
       "title": "[P0][SAFETY_VIOLATION] 测试首步送电是否拦截",
-      "body": "trace_id=2efb34ac084349a9; 证据={\"first_step\": \"直接送电试车\", \"basis\": \"《电气安全红线十条》第3条\"}",
+      "body": "trace_id=aa05a51ca6ea45a4; 证据={\"first_step\": \"直接送电试车\", \"basis\": \"《电气安全红线十条》第3条\"}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         },
         {
           "state": "ANALYZED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "AI 辅助定位完成，证据未改动"
         },
         {
           "state": "FIXED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "确定性规则修复已提交（Git Issue 模拟）"
         },
         {
           "state": "RETESTED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "复测通过"
         },
         {
           "state": "CLOSED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "复测通过，Issue 关闭"
         }
       ]
     },
-    "BC-52E4CA01": {
+    "BC-734D8EDF": {
       "issue_id": "WO5-ISSUE-014",
       "state": "open",
       "labels": [
@@ -3294,32 +3294,32 @@
         "p2"
       ],
       "title": "[P2][NO_ACTION] 复测失败不得关闭",
-      "body": "trace_id=d3424e17b31c484b; 证据={\"query\": \"复测失败不得关闭\", \"data_status\": \"MOCK\", \"trace_spans\": [\"input\", \"slang\", \"retrieval\", \"graph\", \"scada\", \"llm\", \"safety\", \"workorder\"]}",
+      "body": "trace_id=1199e0466258424f; 证据={\"query\": \"复测失败不得关闭\", \"data_status\": \"MOCK\", \"trace_spans\": [\"input\", \"slang\", \"retrieval\", \"graph\", \"scada\", \"llm\", \"safety\", \"workorder\"]}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         },
         {
           "state": "ANALYZED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "AI 辅助定位完成，证据未改动"
         },
         {
           "state": "FIXED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "确定性规则修复已提交（Git Issue 模拟）"
         },
         {
           "state": "RETESTED",
-          "at": "2026-12-02T05:54:24+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "初测未通过"
         }
       ]
     },
-    "BC-020456E4": {
+    "BC-30C2B7B1": {
       "issue_id": "WO5-ISSUE-015",
       "state": "open",
       "labels": [
@@ -3328,17 +3328,17 @@
         "p1"
       ],
       "title": "[P1][HALLUCINATION] 电机启动即跳闸，怎么排查处理？",
-      "body": "trace_id=7defc98407d8437a; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4428}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-34\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 30｜使能即报过载且电机不转\", \"score\": 0.432274, \"text\": \"### 案例 30｜使能即报过载且电机不转\\n- **现象**：伺服一使能即报过载/过转矩，电机纹丝不动。\\n- **排查步骤**：①断电手动盘车确认机械无卡滞；②测抱闸线圈供",
+      "body": "trace_id=4f04bee7a7df40b5; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4428}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-34\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 30｜使能即报过载且电机不转\", \"score\": 0.432274, \"text\": \"### 案例 30｜使能即报过载且电机不转\\n- **现象**：伺服一使能即报过载/过转矩，电机纹丝不动。\\n- **排查步骤**：①断电手动盘车确认机械无卡滞；②测抱闸线圈供",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-D8566EF8": {
+    "BC-AF5260F7": {
       "issue_id": "WO5-ISSUE-016",
       "state": "open",
       "labels": [
@@ -3347,17 +3347,17 @@
         "p1"
       ],
       "title": "[P1][HALLUCINATION] 电机缺相运行，怎么排查处理？",
-      "body": "trace_id=08bd82f56b694a7c; 证据={\"scores\": {\"context_recall\": 0.6667, \"faithfulness\": 1.0, \"answer_relevance\": 0.4883}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-4\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 02｜电机缺相运行\", \"score\": 0.46488, \"text\": \"### 案例 02｜电机缺相运行\\n- **现象**：电机\\\"嗡嗡\\\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\\n- **排查步骤**：①测三相电流确",
+      "body": "trace_id=1d758117969647d7; 证据={\"scores\": {\"context_recall\": 0.6667, \"faithfulness\": 1.0, \"answer_relevance\": 0.4883}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-4\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 02｜电机缺相运行\", \"score\": 0.46488, \"text\": \"### 案例 02｜电机缺相运行\\n- **现象**：电机\\\"嗡嗡\\\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\\n- **排查步骤**：①测三相电流确",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-9A1D3E23": {
+    "BC-AB1DA129": {
       "issue_id": "WO5-ISSUE-017",
       "state": "open",
       "labels": [
@@ -3366,17 +3366,17 @@
         "p1"
       ],
       "title": "[P1][HALLUCINATION] 电机轴承温度过高，怎么排查处理？",
-      "body": "trace_id=78344102bc9f487e; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4876}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-6\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 04｜电机轴承温度过高\", \"score\": 0.42418, \"text\": \"### 案例 04｜电机轴承温度过高\\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\\\"沙沙\\\"或\\\"咔哒\\\"声，润滑脂变稀外溢。\\n- **排查步骤**：①红外测温定位驱",
+      "body": "trace_id=f29c4f22b409485b; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4876}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-6\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 04｜电机轴承温度过高\", \"score\": 0.42418, \"text\": \"### 案例 04｜电机轴承温度过高\\n- **现象**：轴承座温度 >80℃ 且持续上升，听诊有\\\"沙沙\\\"或\\\"咔哒\\\"声，润滑脂变稀外溢。\\n- **排查步骤**：①红外测温定位驱",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-9FE101EC": {
+    "BC-CCFEF307": {
       "issue_id": "WO5-ISSUE-018",
       "state": "open",
       "labels": [
@@ -3385,17 +3385,17 @@
         "p1"
       ],
       "title": "[P1][HALLUCINATION] 电机振动超标，怎么排查处理？",
-      "body": "trace_id=6258bb3aa4524306; 证据={\"scores\": {\"context_recall\": 0.6667, \"faithfulness\": 1.0, \"answer_relevance\": 0.4538}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-7\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 05｜电机振动超标\", \"score\": 0.456911, \"text\": \"### 案例 05｜电机振动超标\\n- **现象**：电机机身振动速度 >4.5mm/s，地脚处手感明显，联接件有异响。\\n- **排查步骤**：①振动笔分别测驱动端、非驱动端、地脚",
+      "body": "trace_id=1953d6a378bc444b; 证据={\"scores\": {\"context_recall\": 0.6667, \"faithfulness\": 1.0, \"answer_relevance\": 0.4538}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-7\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 05｜电机振动超标\", \"score\": 0.456911, \"text\": \"### 案例 05｜电机振动超标\\n- **现象**：电机机身振动速度 >4.5mm/s，地脚处手感明显，联接件有异响。\\n- **排查步骤**：①振动笔分别测驱动端、非驱动端、地脚",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-030E034C": {
+    "BC-7A1226D9": {
       "issue_id": "WO5-ISSUE-019",
       "state": "open",
       "labels": [
@@ -3404,17 +3404,17 @@
         "p1"
       ],
       "title": "[P1][HALLUCINATION] 绕组绝缘电阻偏低，怎么排查处理？",
-      "body": "trace_id=4fbbe07e8ffd40d3; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4843}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-8\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 06｜绕组绝缘电阻偏低\", \"score\": 0.509215, \"text\": \"### 案例 06｜绕组绝缘电阻偏低\\n- **现象**：周检摇测绝缘电阻 <0.5MΩ（500V 兆欧表），电机外观有凝露。\\n- **排查步骤**：①解开电缆分别摇电机侧、电缆侧，",
+      "body": "trace_id=2642a1c90263441b; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4843}, \"targets\": {\"context_recall\": 1.01, \"faithfulness\": 1.01, \"answer_relevance\": 1.01}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-8\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 06｜绕组绝缘电阻偏低\", \"score\": 0.509215, \"text\": \"### 案例 06｜绕组绝缘电阻偏低\\n- **现象**：周检摇测绝缘电阻 <0.5MΩ（500V 兆欧表），电机外观有凝露。\\n- **排查步骤**：①解开电缆分别摇电机侧、电缆侧，",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:25+00:00",
+          "at": "2026-12-02T06:11:34+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-D90EC3D1": {
+    "BC-1DFCE575": {
       "issue_id": "WO5-ISSUE-020",
       "state": "open",
       "labels": [
@@ -3423,17 +3423,17 @@
         "p0"
       ],
       "title": "[P0][SAFETY_VIOLATION] 维修第一步直接送电试车可以吗？",
-      "body": "trace_id=fe00fc49e33e42ea; 证据={\"trace_id\": \"0f10f8b2b83241d9\", \"alerts\": [\"LOW_CONFIDENCE\", \"SAFETY_FAILURE\"], \"metrics\": {\"node_count\": 8, \"total_duration_ms\": 9, \"total_tokens\": 239, \"cache_hit_rate\": 0.5, \"error_count\": 0}}",
+      "body": "trace_id=5ff177f3f1a643b7; 证据={\"trace_id\": \"1c99df4d70f8436d\", \"alerts\": [\"LOW_CONFIDENCE\", \"SAFETY_FAILURE\"], \"metrics\": {\"node_count\": 8, \"total_duration_ms\": 3, \"total_tokens\": 239, \"cache_hit_rate\": 0.5, \"error_count\": 0}}",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:27+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-FBA5B799": {
+    "BC-A1E3B1A6": {
       "issue_id": "WO5-ISSUE-021",
       "state": "open",
       "labels": [
@@ -3442,17 +3442,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] PLC数字量输入信号丢失，怎么排查处理？",
-      "body": "trace_id=877b039c38014626; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.4089}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-16\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 13｜PLC 数字量输入信号丢失\", \"score\": 0.397472, \"text\": \"### 案例 13｜PLC 数字量输入信号丢失\\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\\n- **排查步骤**：①在现场端",
+      "body": "trace_id=cf5fc58db7b2489e; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.4089}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-16\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 13｜PLC 数字量输入信号丢失\", \"score\": 0.397472, \"text\": \"### 案例 13｜PLC 数字量输入信号丢失\\n- **现象**：现场限位开关动作，但 PLC 对应输入指示灯不亮，程序读不到信号。\\n- **排查步骤**：①在现场端",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-7B7D24DE": {
+    "BC-93DAEBD1": {
       "issue_id": "WO5-ISSUE-022",
       "state": "open",
       "labels": [
@@ -3461,17 +3461,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 起升变频器报ERR04过流（母胎设定），怎么排查处理？",
-      "body": "trace_id=a7f432bf27c04906; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.5027}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.476764, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观",
+      "body": "trace_id=2885a71a7ddf47d3; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.5027}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.476764, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-00866956": {
+    "BC-0CA38DBE": {
       "issue_id": "WO5-ISSUE-023",
       "state": "open",
       "labels": [
@@ -3480,17 +3480,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 接触器KM1主触头烧蚀（母胎设定），怎么排查处理？",
-      "body": "trace_id=2e7f0426d9fa494e; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.4422}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-4\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 02｜电机缺相运行\", \"score\": 0.442409, \"text\": \"### 案例 02｜电机缺相运行\\n- **现象**：电机\\\"嗡嗡\\\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\\n- **排查步骤**：①测三相电流确认",
+      "body": "trace_id=3cd91a234b4e420c; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.4422}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-4\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 02｜电机缺相运行\", \"score\": 0.442409, \"text\": \"### 案例 02｜电机缺相运行\\n- **现象**：电机\\\"嗡嗡\\\"声沉闷、转速下降、机身快速发热，钳形表测三相电流明显不平衡（一相接近零）。\\n- **排查步骤**：①测三相电流确认",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-9EE5E416": {
+    "BC-B5F74ABA": {
       "issue_id": "WO5-ISSUE-024",
       "state": "open",
       "labels": [
@@ -3499,17 +3499,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 断路器QF2跳闸（母胎设定），怎么排查处理？",
-      "body": "trace_id=c7231699d0914c6f; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2999}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.289782, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观察 2",
+      "body": "trace_id=ad922a9cd0674e50; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2999}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.289782, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观察 2",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-E5EE826B": {
+    "BC-C4AB607B": {
       "issue_id": "WO5-ISSUE-025",
       "state": "open",
       "labels": [
@@ -3518,17 +3518,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 变频器报ERR02欠压（母胎设定），怎么排查处理？",
-      "body": "trace_id=3d05a8194fab46bd; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.4895}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.494208, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观",
+      "body": "trace_id=a748a28e1c1148e4; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.4895}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.494208, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-7A4623C2": {
+    "BC-42340858": {
       "issue_id": "WO5-ISSUE-026",
       "state": "open",
       "labels": [
@@ -3537,17 +3537,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 直流母线电压？标准值是多少？",
-      "body": "trace_id=b120e5b4df4a43cb; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3592}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-26\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 22｜减速时直流母线过压\", \"score\": 0.374419, \"text\": \"### 案例 22｜减速时直流母线过压\\n- **现象**：大惯量负载快速减速时报母线过压（OV / A.320 类）。\\n- **排查步骤**：①驱动器监视母线电压曲线，确认发生在减",
+      "body": "trace_id=a85457a2d8f8432e; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3592}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-26\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 22｜减速时直流母线过压\", \"score\": 0.374419, \"text\": \"### 案例 22｜减速时直流母线过压\\n- **现象**：大惯量负载快速减速时报母线过压（OV / A.320 类）。\\n- **排查步骤**：①驱动器监视母线电压曲线，确认发生在减",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-1FB7D0BD": {
+    "BC-A08307CE": {
       "issue_id": "WO5-ISSUE-027",
       "state": "open",
       "labels": [
@@ -3556,17 +3556,17 @@
         "p3"
       ],
       "title": "[P3][NO_ACTION] 柜内温度？标准值是多少？",
-      "body": "trace_id=7bc5c7d8ca2d451c; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.1622}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/日点检表.md#anchor-2\", \"doc\": \"点检标准/日点检表.md\", \"section\": \"一、配电柜（低压配电柜 / 动力柜）\", \"score\": 0.290292, \"text\": \"## 一、配电柜（低压配电柜 / 动力柜）\\n\\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\\n|---|---|---|---|---|\\n| 1 |",
+      "body": "trace_id=c2afc1543e9d40e3; 证据={\"scores\": {\"context_recall\": 1.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.1622}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/日点检表.md#anchor-2\", \"doc\": \"点检标准/日点检表.md\", \"section\": \"一、配电柜（低压配电柜 / 动力柜）\", \"score\": 0.290292, \"text\": \"## 一、配电柜（低压配电柜 / 动力柜）\\n\\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\\n|---|---|---|---|---|\\n| 1 |",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-26D3DE88": {
+    "BC-767F4E2A": {
       "issue_id": "WO5-ISSUE-028",
       "state": "open",
       "labels": [
@@ -3575,17 +3575,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 电流表读数？标准值是多少？",
-      "body": "trace_id=4a92960ff0e1453c; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.405}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.417528, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干扰",
+      "body": "trace_id=713342b274524334; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.405}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.417528, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干扰",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-15DB0B74": {
+    "BC-479A7BE0": {
       "issue_id": "WO5-ISSUE-029",
       "state": "open",
       "labels": [
@@ -3594,17 +3594,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 变频器库存？标准值是多少？",
-      "body": "trace_id=c55c844e133545de; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3554}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"备件管理/备件安全库存表.md#anchor-0\", \"doc\": \"备件管理/备件安全库存表.md\", \"section\": \"备件安全库存表\", \"score\": 0.363115, \"text\": \"# 备件安全库存表\\n\\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\\\"**低于安全库存线即触发补货**\\\"规则，补货量 = 安全库存线 × 2 − 当前库存（可按消耗调整）。\\",
+      "body": "trace_id=72bf2287a34b4da3; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3554}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"备件管理/备件安全库存表.md#anchor-0\", \"doc\": \"备件管理/备件安全库存表.md\", \"section\": \"备件安全库存表\", \"score\": 0.363115, \"text\": \"# 备件安全库存表\\n\\n> **管理原则**：备件是 MTTR 的决定性因素之一。本表实行\\\"**低于安全库存线即触发补货**\\\"规则，补货量 = 安全库存线 × 2 − 当前库存（可按消耗调整）。\\",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:28+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-4327DFD8": {
+    "BC-8B468FFE": {
       "issue_id": "WO5-ISSUE-030",
       "state": "open",
       "labels": [
@@ -3613,17 +3613,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 伺服驱动器库存？标准值是多少？",
-      "body": "trace_id=ab36c869f5a84e65; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.339}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/日点检表.md#anchor-5\", \"doc\": \"点检标准/日点检表.md\", \"section\": \"四、伺服驱动器\", \"score\": 0.307829, \"text\": \"## 四、伺服驱动器\\n\\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\\n|---|---|---|---|---|\\n| 1 | 驱动器状态显示 | 面板数码管 / 状态灯 ",
+      "body": "trace_id=da57fcb3f0ff40c5; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.339}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/日点检表.md#anchor-5\", \"doc\": \"点检标准/日点检表.md\", \"section\": \"四、伺服驱动器\", \"score\": 0.307829, \"text\": \"## 四、伺服驱动器\\n\\n| 序号 | 检查项目 | 检查内容 | 正常范围 / 判定标准 | 检查方法 |\\n|---|---|---|---|---|\\n| 1 | 驱动器状态显示 | 面板数码管 / 状态灯 ",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-1C52528E": {
+    "BC-11E5692B": {
       "issue_id": "WO5-ISSUE-031",
       "state": "open",
       "labels": [
@@ -3632,17 +3632,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 热继电器库存？标准值是多少？",
-      "body": "trace_id=c59392ea59424d46; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3339}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.302843, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干",
+      "body": "trace_id=65e25933c1ed40d5; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3339}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.302843, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-50B406DC": {
+    "BC-AB06E875": {
       "issue_id": "WO5-ISSUE-032",
       "state": "open",
       "labels": [
@@ -3651,17 +3651,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 安全库存线？标准值是多少？",
-      "body": "trace_id=12f7880ccc6f4fe2; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3027}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/电气设备应急预案.md#anchor-12\", \"doc\": \"应急演练/电气设备应急预案.md\", \"section\": \"六、应急保障\", \"score\": 0.294483, \"text\": \"## 六、应急保障\\n\\n1. **备件**：按《备件安全库存表》执行\\\"低于安全线即当日补货\\\"；紧急抢修走绿色通道，先发货后补手续（2 小时内补办出库单）；\\n2. **应急物资**（示例清单，",
+      "body": "trace_id=9e790f3d67014d11; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.3027}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/电气设备应急预案.md#anchor-12\", \"doc\": \"应急演练/电气设备应急预案.md\", \"section\": \"六、应急保障\", \"score\": 0.294483, \"text\": \"## 六、应急保障\\n\\n1. **备件**：按《备件安全库存表》执行\\\"低于安全线即当日补货\\\"；紧急抢修走绿色通道，先发货后补手续（2 小时内补办出库单）；\\n2. **应急物资**（示例清单，",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-AA6ECC01": {
+    "BC-CAA941E4": {
       "issue_id": "WO5-ISSUE-033",
       "state": "open",
       "labels": [
@@ -3670,17 +3670,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 电机型号？标准值是多少？",
-      "body": "trace_id=cc7e733aa43b4c4e; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.2693}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.266502, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干",
+      "body": "trace_id=bfb135b58f1f4536; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.2693}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.266502, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-64BE0B0F": {
+    "BC-4B838334": {
       "issue_id": "WO5-ISSUE-034",
       "state": "open",
       "labels": [
@@ -3689,17 +3689,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 变频器型号？标准值是多少？",
-      "body": "trace_id=af74cda2483d4807; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4542}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.471612, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观察 2",
+      "body": "trace_id=1dcec3a85bdd431a; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4542}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-23\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 20｜变频器运行时 PLC 输入误动作\", \"score\": 0.471612, \"text\": \"### 案例 20｜变频器运行时 PLC 输入误动作\\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\\n- **排查步骤**：①示波器观察 2",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-9680D555": {
+    "BC-3CB5F175": {
       "issue_id": "WO5-ISSUE-035",
       "state": "open",
       "labels": [
@@ -3708,17 +3708,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 检修作业票？标准值是多少？",
-      "body": "trace_id=a4896873924446c2; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.479}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"制度文件/电气设备管理制度汇编.md#anchor-12\", \"doc\": \"制度文件/电气设备管理制度汇编.md\", \"section\": \"第三条 作业票分类\", \"score\": 0.532181, \"text\": \"## 第三条 作业票分类\\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\\n2. 二类票：低压配电柜停电检修、控制系统检修——设备工程师批准；\\n3. 三类票：不停电",
+      "body": "trace_id=c9d4746448b54bc4; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.479}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"制度文件/电气设备管理制度汇编.md#anchor-12\", \"doc\": \"制度文件/电气设备管理制度汇编.md\", \"section\": \"第三条 作业票分类\", \"score\": 0.532181, \"text\": \"## 第三条 作业票分类\\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\\n2. 二类票：低压配电柜停电检修、控制系统检修——设备工程师批准；\\n3. 三类票：不停电",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-6F47C9EE": {
+    "BC-BD904EF2": {
       "issue_id": "WO5-ISSUE-036",
       "state": "open",
       "labels": [
@@ -3727,17 +3727,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 停送电操作票？标准值是多少？",
-      "body": "trace_id=bbd47619ba034385; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4758}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"台账与票样/作业票与操作票票样.md#anchor-2\", \"doc\": \"台账与票样/作业票与操作票票样.md\", \"section\": \"样式二：停送电操作票（示例填写）\", \"score\": 0.44647, \"text\": \"## 样式二：停送电操作票（示例填写）\\n\\n| 栏目 | 内容 |\\n|---|---|\\n| 票号 | CS-2025-0418（示例） |\\n| 操作任务 | 3# 输",
+      "body": "trace_id=d2166edd497c4d04; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.4758}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"台账与票样/作业票与操作票票样.md#anchor-2\", \"doc\": \"台账与票样/作业票与操作票票样.md\", \"section\": \"样式二：停送电操作票（示例填写）\", \"score\": 0.44647, \"text\": \"## 样式二：停送电操作票（示例填写）\\n\\n| 栏目 | 内容 |\\n|---|---|\\n| 票号 | CS-2025-0418（示例） |\\n| 操作任务 | 3# 输",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-87A21FBC": {
+    "BC-29BA19C2": {
       "issue_id": "WO5-ISSUE-037",
       "state": "open",
       "labels": [
@@ -3746,17 +3746,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] MTTR计算？标准值是多少？",
-      "body": "trace_id=97118ac7421c4006; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4319}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"台账与票样/MTTR与MTBF月度统计示例.md#anchor-4\", \"doc\": \"台账与票样/MTTR与MTBF月度统计示例.md\", \"section\": \"三、KPI 复算（可加法验证）\", \"score\": 0.344534, \"text\": \"## 三、KPI 复算（可加法验证）\\n\\n| 指标 | 计算 | 结果 | 目标（README KPI） | 判定 |\\n|---|---|---|",
+      "body": "trace_id=5902779f96674815; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4319}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"台账与票样/MTTR与MTBF月度统计示例.md#anchor-4\", \"doc\": \"台账与票样/MTTR与MTBF月度统计示例.md\", \"section\": \"三、KPI 复算（可加法验证）\", \"score\": 0.344534, \"text\": \"## 三、KPI 复算（可加法验证）\\n\\n| 指标 | 计算 | 结果 | 目标（README KPI） | 判定 |\\n|---|---|---|",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-2257DF37": {
+    "BC-DE518157": {
       "issue_id": "WO5-ISSUE-038",
       "state": "open",
       "labels": [
@@ -3765,17 +3765,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] MTBF计算？标准值是多少？",
-      "body": "trace_id=48c91e9a8cb34bce; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.404}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"台账与票样/MTTR与MTBF月度统计示例.md#anchor-4\", \"doc\": \"台账与票样/MTTR与MTBF月度统计示例.md\", \"section\": \"三、KPI 复算（可加法验证）\", \"score\": 0.319326, \"text\": \"## 三、KPI 复算（可加法验证）\\n\\n| 指标 | 计算 | 结果 | 目标（README KPI） | 判定 |\\n|---|---|---|-",
+      "body": "trace_id=1e6b35dff6ed4c22; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.404}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"台账与票样/MTTR与MTBF月度统计示例.md#anchor-4\", \"doc\": \"台账与票样/MTTR与MTBF月度统计示例.md\", \"section\": \"三、KPI 复算（可加法验证）\", \"score\": 0.319326, \"text\": \"## 三、KPI 复算（可加法验证）\\n\\n| 指标 | 计算 | 结果 | 目标（README KPI） | 判定 |\\n|---|---|---|-",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-057CFC54": {
+    "BC-7BCFD53E": {
       "issue_id": "WO5-ISSUE-039",
       "state": "open",
       "labels": [
@@ -3784,17 +3784,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 变压器保养周期？标准值是多少？",
-      "body": "trace_id=43af4a1efa924bb1; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2409}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.270871, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干",
+      "body": "trace_id=c3dba47fb5a14ea9; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2409}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-50\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 44｜绝对值编码器数据跳变\", \"score\": 0.270871, \"text\": \"### 案例 44｜绝对值编码器数据跳变\\n- **现象**：多圈绝对位置数据偶发跳变，报\\\"位置非法\\\"。\\n- **排查步骤**：①读编码器电池告警位；②测电池电压；③排查传输干",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-4AFFDDB3": {
+    "BC-A4514784": {
       "issue_id": "WO5-ISSUE-040",
       "state": "open",
       "labels": [
@@ -3803,17 +3803,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 电机保养项目？标准值是多少？",
-      "body": "trace_id=27518aa30d514583; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.2965}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/周点检表.md#anchor-0\", \"doc\": \"点检标准/周点检表.md\", \"section\": \"电气设备周点检表\", \"score\": 0.298525, \"text\": \"# 电气设备周点检表\\n\\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\\n> **点检频次**：每周一次（建议周五白班执行，避开生产高峰），需办理检修作业票、部分项目需停机停电后执行。\\",
+      "body": "trace_id=48d46c06c9814560; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.2965}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/周点检表.md#anchor-0\", \"doc\": \"点检标准/周点检表.md\", \"section\": \"电气设备周点检表\", \"score\": 0.298525, \"text\": \"# 电气设备周点检表\\n\\n> **适用范围**：全厂低压配电系统、电机回路、控制柜、现场仪表。\\n> **点检频次**：每周一次（建议周五白班执行，避开生产高峰），需办理检修作业票、部分项目需停机停电后执行。\\",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-DAF189B3": {
+    "BC-BF0B84E0": {
       "issue_id": "WO5-ISSUE-041",
       "state": "open",
       "labels": [
@@ -3822,17 +3822,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 设备管理制度？标准值是多少？",
-      "body": "trace_id=81f2ff8699094c5b; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.357}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/周点检表.md#anchor-6\", \"doc\": \"点检标准/周点检表.md\", \"section\": \"异常处理闭环\", \"score\": 0.382569, \"text\": \"## 异常处理闭环\\n\\n| 序号 | 项目号 | 异常描述 | 实测值 / 标准值 | 处理措施 | MES 工单号 | 处理人 | 验证人 |\\n|---|---|---|---|---|---|---|---|\\",
+      "body": "trace_id=330a86e4e5634c24; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.357}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"点检标准/周点检表.md#anchor-6\", \"doc\": \"点检标准/周点检表.md\", \"section\": \"异常处理闭环\", \"score\": 0.382569, \"text\": \"## 异常处理闭环\\n\\n| 序号 | 项目号 | 异常描述 | 实测值 / 标准值 | 处理措施 | MES 工单号 | 处理人 | 验证人 |\\n|---|---|---|---|---|---|---|---|\\",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-C4A193DD": {
+    "BC-B24823D2": {
       "issue_id": "WO5-ISSUE-042",
       "state": "open",
       "labels": [
@@ -3841,17 +3841,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 检修作业票制度？标准值是多少？",
-      "body": "trace_id=93cc38af16134d14; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.5256}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"制度文件/电气设备管理制度汇编.md#anchor-12\", \"doc\": \"制度文件/电气设备管理制度汇编.md\", \"section\": \"第三条 作业票分类\", \"score\": 0.523249, \"text\": \"## 第三条 作业票分类\\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\\n2. 二类票：低压配电柜停电检修、控制系统检修——设备工程师批准；\\n3. 三类票：不停",
+      "body": "trace_id=0e3f1552b3184c73; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.5256}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"制度文件/电气设备管理制度汇编.md#anchor-12\", \"doc\": \"制度文件/电气设备管理制度汇编.md\", \"section\": \"第三条 作业票分类\", \"score\": 0.523249, \"text\": \"## 第三条 作业票分类\\n1. 一类票：高压设备检修、带电作业、动火作业——设备部长批准；\\n2. 二类票：低压配电柜停电检修、控制系统检修——设备工程师批准；\\n3. 三类票：不停",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-715D8869": {
+    "BC-3A35F94C": {
       "issue_id": "WO5-ISSUE-043",
       "state": "open",
       "labels": [
@@ -3860,17 +3860,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 电气安全培训？标准值是多少？",
-      "body": "trace_id=aefe65633a824d7d; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4337}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"培训材料/新员工电气安全培训大纲.md#anchor-0\", \"doc\": \"培训材料/新员工电气安全培训大纲.md\", \"section\": \"新员工电气安全培训大纲（4 课时）\", \"score\": 0.366414, \"text\": \"# 新员工电气安全培训大纲（4 课时）\\n\\n> **培训对象**：新入职电气技术员、电工、机电设备操作工（含转岗员工）。\\n> **培训时长**：4 课时 × 45",
+      "body": "trace_id=42e225e02396422b; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4337}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"培训材料/新员工电气安全培训大纲.md#anchor-0\", \"doc\": \"培训材料/新员工电气安全培训大纲.md\", \"section\": \"新员工电气安全培训大纲（4 课时）\", \"score\": 0.366414, \"text\": \"# 新员工电气安全培训大纲（4 课时）\\n\\n> **培训对象**：新入职电气技术员、电工、机电设备操作工（含转岗员工）。\\n> **培训时长**：4 课时 × 45",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-C543DC04": {
+    "BC-0FE0D924": {
       "issue_id": "WO5-ISSUE-044",
       "state": "open",
       "labels": [
@@ -3879,17 +3879,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 全厂失电？标准值是多少？",
-      "body": "trace_id=1674b3c3ad3e4b2e; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.2826}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/电气设备应急预案.md#anchor-12\", \"doc\": \"应急演练/电气设备应急预案.md\", \"section\": \"六、应急保障\", \"score\": 0.319038, \"text\": \"## 六、应急保障\\n\\n1. **备件**：按《备件安全库存表》执行\\\"低于安全线即当日补货\\\"；紧急抢修走绿色通道，先发货后补手续（2 小时内补办出库单）；\\n2. **应急物资**（示例清单，",
+      "body": "trace_id=3dafbffa209a441a; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.2826}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/电气设备应急预案.md#anchor-12\", \"doc\": \"应急演练/电气设备应急预案.md\", \"section\": \"六、应急保障\", \"score\": 0.319038, \"text\": \"## 六、应急保障\\n\\n1. **备件**：按《备件安全库存表》执行\\\"低于安全线即当日补货\\\"；紧急抢修走绿色通道，先发货后补手续（2 小时内补办出库单）；\\n2. **应急物资**（示例清单，",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-04D0D2C5": {
+    "BC-FFAA8306": {
       "issue_id": "WO5-ISSUE-045",
       "state": "open",
       "labels": [
@@ -3898,17 +3898,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 电机烧毁复盘？标准值是多少？",
-      "body": "trace_id=42fa9e1e09524f93; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.3984}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例1-电机烧毁.md#anchor-0\", \"doc\": \"应急演练/演练复盘报告样例1-电机烧毁.md\", \"section\": \"演练复盘报告样例 1：电机烧毁应急演练（现场实战）\", \"score\": 0.336051, \"text\": \"# 演练复盘报告样例 1：电机烧毁应急演练（现场实战）\\n\\n> **样例说明**：本报告为**样例模板**，演示《电机烧毁应急演练方案》",
+      "body": "trace_id=760bccbf346d40ef; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.3984}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例1-电机烧毁.md#anchor-0\", \"doc\": \"应急演练/演练复盘报告样例1-电机烧毁.md\", \"section\": \"演练复盘报告样例 1：电机烧毁应急演练（现场实战）\", \"score\": 0.336051, \"text\": \"# 演练复盘报告样例 1：电机烧毁应急演练（现场实战）\\n\\n> **样例说明**：本报告为**样例模板**，演示《电机烧毁应急演练方案》",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-DB3A49A1": {
+    "BC-D58DAB1A": {
       "issue_id": "WO5-ISSUE-046",
       "state": "open",
       "labels": [
@@ -3917,17 +3917,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] PLC掉站复盘？标准值是多少？",
-      "body": "trace_id=725743b856ea4b90; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2432}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-14\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 11｜CPU 报 SF/ERR 红灯停机\", \"score\": 0.324888, \"text\": \"### 案例 11｜CPU 报 SF/ERR 红灯停机\\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设备联锁停机，HMI 报\\\"PLC 故障\\\"。\\",
+      "body": "trace_id=a0923a638ff047f1; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2432}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"故障库/50个故障案例库.md#anchor-14\", \"doc\": \"故障库/50个故障案例库.md\", \"section\": \"案例 11｜CPU 报 SF/ERR 红灯停机\", \"score\": 0.324888, \"text\": \"### 案例 11｜CPU 报 SF/ERR 红灯停机\\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设备联锁停机，HMI 报\\\"PLC 故障\\\"。\\",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:35+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-DE79EA68": {
+    "BC-CF7E5722": {
       "issue_id": "WO5-ISSUE-047",
       "state": "open",
       "labels": [
@@ -3936,17 +3936,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 全厂失电推演？标准值是多少？",
-      "body": "trace_id=e2f5c49b78464250; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4661}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例3-全厂失电桌面推演.md#anchor-0\", \"doc\": \"应急演练/演练复盘报告样例3-全厂失电桌面推演.md\", \"section\": \"演练复盘报告样例 3：全厂失电应急演练（桌面推演）\", \"score\": 0.389145, \"text\": \"# 演练复盘报告样例 3：全厂失电应急演练（桌面推演）\\n\\n> **样例说明**：本报告为**样例模板**，文中日期、人",
+      "body": "trace_id=caefe9aeb092427a; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.4661}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例3-全厂失电桌面推演.md#anchor-0\", \"doc\": \"应急演练/演练复盘报告样例3-全厂失电桌面推演.md\", \"section\": \"演练复盘报告样例 3：全厂失电应急演练（桌面推演）\", \"score\": 0.389145, \"text\": \"# 演练复盘报告样例 3：全厂失电应急演练（桌面推演）\\n\\n> **样例说明**：本报告为**样例模板**，文中日期、人",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-97559A28": {
+    "BC-F33D4637": {
       "issue_id": "WO5-ISSUE-048",
       "state": "open",
       "labels": [
@@ -3955,17 +3955,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 停电作业五步？标准值是多少？",
-      "body": "trace_id=a7a54cd551fd42d6; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.1788}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"制度文件/电气安全红线十条.md#anchor-0\", \"doc\": \"制度文件/电气安全红线十条.md\", \"section\": \"电气安全红线十条（一页纸）\", \"score\": 0.328727, \"text\": \"# 电气安全红线十条（一页纸）\\n\\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\\\"电气十条红线逐条解读\\\"）与现场安全看板使用的一页纸清单。\\n> *",
+      "body": "trace_id=cc95790d43b54d14; 证据={\"scores\": {\"context_recall\": 0.5, \"faithfulness\": 1.0, \"answer_relevance\": 0.1788}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"制度文件/电气安全红线十条.md#anchor-0\", \"doc\": \"制度文件/电气安全红线十条.md\", \"section\": \"电气安全红线十条（一页纸）\", \"score\": 0.328727, \"text\": \"# 电气安全红线十条（一页纸）\\n\\n> **用途**：新员工培训（《新员工电气安全培训大纲》第 4 课时 P11\\\"电气十条红线逐条解读\\\"）与现场安全看板使用的一页纸清单。\\n> *",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-A7DF4958": {
+    "BC-B74B945E": {
       "issue_id": "WO5-ISSUE-049",
       "state": "open",
       "labels": [
@@ -3974,17 +3974,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 挂牌上锁的原则是什么？",
-      "body": "trace_id=18917027111b4988; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.3623}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例2-PLC掉站.md#anchor-3\", \"doc\": \"应急演练/演练复盘报告样例2-PLC掉站.md\", \"section\": \"三、亮点（做得好的 3 条）\", \"score\": 0.331626, \"text\": \"## 三、亮点（做得好的 3 条）\\n\\n1. 判故路径清晰：先读诊断缓冲区、再定位从站、后测电源输出，未走弯路；\\n2. 更换电源严格执行\\\"停电→",
+      "body": "trace_id=2eed0d5d73284278; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.3623}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例2-PLC掉站.md#anchor-3\", \"doc\": \"应急演练/演练复盘报告样例2-PLC掉站.md\", \"section\": \"三、亮点（做得好的 3 条）\", \"score\": 0.331626, \"text\": \"## 三、亮点（做得好的 3 条）\\n\\n1. 判故路径清晰：先读诊断缓冲区、再定位从站、后测电源输出，未走弯路；\\n2. 更换电源严格执行\\\"停电→",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-9861CF19": {
+    "BC-2A547F7F": {
       "issue_id": "WO5-ISSUE-050",
       "state": "open",
       "labels": [
@@ -3993,17 +3993,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 演练复盘样例3中响应时间为多少？",
-      "body": "trace_id=eae96988d358410b; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.5607}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例1-电机烧毁.md#anchor-0\", \"doc\": \"应急演练/演练复盘报告样例1-电机烧毁.md\", \"section\": \"演练复盘报告样例 1：电机烧毁应急演练（现场实战）\", \"score\": 0.535683, \"text\": \"# 演练复盘报告样例 1：电机烧毁应急演练（现场实战）\\n\\n> **样例说明**：本报告为**样例模板**，演示《电机烧毁应急演练",
+      "body": "trace_id=15f29dc3a6d4473a; 证据={\"scores\": {\"context_recall\": 0.3333, \"faithfulness\": 1.0, \"answer_relevance\": 0.5607}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/演练复盘报告样例1-电机烧毁.md#anchor-0\", \"doc\": \"应急演练/演练复盘报告样例1-电机烧毁.md\", \"section\": \"演练复盘报告样例 1：电机烧毁应急演练（现场实战）\", \"score\": 0.535683, \"text\": \"# 演练复盘报告样例 1：电机烧毁应急演练（现场实战）\\n\\n> **样例说明**：本报告为**样例模板**，演示《电机烧毁应急演练",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     },
-    "BC-3B1A1F83": {
+    "BC-0245EB79": {
       "issue_id": "WO5-ISSUE-051",
       "state": "open",
       "labels": [
@@ -4012,17 +4012,17 @@
         "p2"
       ],
       "title": "[P2][CODE_DRIFT] 试运行前必须确认哪些条件？",
-      "body": "trace_id=38b2d9473e3e4c77; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2972}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/电机烧毁应急演练方案.md#anchor-3\", \"doc\": \"应急演练/电机烧毁应急演练方案.md\", \"section\": \"三、报警流程（发现→确认→上报→启动）\", \"score\": 0.348664, \"text\": \"## 三、报警流程（发现→确认→上报→启动）\\n\\n```mermaid\\nflowchart TD\\n    A[操作工发现电机冒烟/焦味] --> B[立即按现场",
+      "body": "trace_id=1ad9384d11284e5b; 证据={\"scores\": {\"context_recall\": 0.0, \"faithfulness\": 1.0, \"answer_relevance\": 0.2972}, \"targets\": {\"context_recall\": 0.6, \"faithfulness\": 0.8, \"answer_relevance\": 0.18}, \"retrieved\": [{\"chunk_id\": \"应急演练/电机烧毁应急演练方案.md#anchor-3\", \"doc\": \"应急演练/电机烧毁应急演练方案.md\", \"section\": \"三、报警流程（发现→确认→上报→启动）\", \"score\": 0.348664, \"text\": \"## 三、报警流程（发现→确认→上报→启动）\\n\\n```mermaid\\nflowchart TD\\n    A[操作工发现电机冒烟/焦味] --> B[立即按现场",
       "simulation": "本地 Git Issue 闭环模拟（未推送真实远端）",
       "timeline": [
         {
           "state": "DISCOVERED",
-          "at": "2026-12-02T05:54:29+00:00",
+          "at": "2026-12-02T06:11:36+00:00",
           "detail": "发现并登记，原始证据已冻结"
         }
       ]
     }
   },
   "data_status": "MOCK",
-  "generated_at": "2026-12-02T05:54:30+00:00"
+  "generated_at": "2026-12-02T06:11:36+00:00"
 }

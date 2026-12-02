@@ -82,6 +82,17 @@ def _pipeline_ref() -> dict | None:
         return None
 
 
+def _llm_judge_ref() -> dict | None:
+    """可选 LLM 裁判摘要：仅作语义审计，不替代确定性主指标。"""
+    p = ART / "wo02_llm_judge.json"
+    if not p.exists():
+        return None
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def _load_eval() -> dict:
     """默认使用正式栈（bge-large + Milvus）结果；WO02_REPORT_SOURCE=hash 可切回快速基线。"""
     if _use_official():
@@ -259,6 +270,15 @@ def build_xlsx(data: dict) -> Path:
         ["黄金集标注修正", "高危及多表证据章节已逐条核对",
          "初版 30 条高危统一误标《红线十条》，修正后高危 Hit@3 0.30→0.67"],
     ]
+    lj = _llm_judge_ref()
+    if lj:
+        s_lj = lj["summary"]
+        metric_rows.append([
+            "LLM 裁判（可选）",
+            f'{s_lj["llm_hits"]}/{s_lj["dataset_size"]} = {s_lj["llm_hit3"]}',
+            f'DeepSeek {s_lj.get("judge_model", "")}；缺陷 {s_lj.get("defect_counts", {})}；'
+            "不替代确定性 doc 级主指标",
+        ])
     for row in metric_rows:
         _row(ws, row)
 
@@ -405,6 +425,15 @@ def build_pdf(data: dict) -> Path:
         ["真实 LLM", "DeepSeek deepseek-flash（29/512 tokens，4909ms）",
          "批量指标只评检索；LLM 证据单独归档"],
     ]
+    lj = _llm_judge_ref()
+    if lj:
+        s_lj = lj["summary"]
+        metric_rows.append([
+            "LLM 裁判（可选）",
+            f'{s_lj["llm_hits"]}/{s_lj["dataset_size"]} = {s_lj["llm_hit3"]}',
+            f'DeepSeek {s_lj.get("judge_model", "")}；缺陷 {s_lj.get("defect_counts", {})}；'
+            "不替代确定性 doc 级主指标",
+        ])
     story = [
         _p("现场排雷与通用 RAG 缺陷解剖分析报告", "title"),
         _p("工单02 · MVP 最小运行闭环搭建与测试 · 交付物 4/4 · 版本 V1.1（2026-12-02 按正式栈口径重生成）", "small"),
@@ -478,6 +507,13 @@ def build_pdf(data: dict) -> Path:
             _p("4) 白盒工作台可复现：5 个预设按钮 + 三类打标；打标记录写入 "
                "data/artifacts/badcases_pool.jsonl。", "body"),
         ]
+        if lj:
+            s_lj = lj["summary"]
+            story.append(_p(
+                f'5) LLM 裁判（可选，PDF F7）：{s_lj["llm_hits"]}/{s_lj["dataset_size"]} = '
+                f'{s_lj["llm_hit3"]}；缺陷 {s_lj.get("defect_counts", {})}；'
+                f'与确定性 doc 级一致率 {s_lj.get("agreement_with_deterministic")}/100；'
+                "不混入确定性主指标。", "body"))
     else:
         story += [
             _p("1) 母胎 78%±2% 基线已复现（77%，落在 76~80 区间）；此前的 66% 主要由黄金集 30 条高危题"

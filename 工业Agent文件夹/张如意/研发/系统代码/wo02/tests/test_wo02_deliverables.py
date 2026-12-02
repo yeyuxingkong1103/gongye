@@ -30,6 +30,8 @@ def test_golden_v1_has_100_and_corrected_safety_labels():
     # 修正前 30 条全部指向同一文件；修正后应覆盖多个真实证据来源
     assert len(docs) >= 5, docs
     assert all(x["ground_truth"].get("label_correction") for x in safety)
+    assert all("expected_spare_part_no" in x["ground_truth"] for x in items)
+    assert sum(1 for x in items if x["ground_truth"].get("expected_spare_part_no")) >= 20
 
 
 def test_mvp_rag_package_retrieves_top3_and_degrades_honestly():

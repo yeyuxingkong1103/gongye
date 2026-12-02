@@ -2,7 +2,7 @@
   "cases": [
     {
       "ok": true,
-      "workorder_id": "WO-20261202-144",
+      "workorder_id": "WO-20261202-153",
       "created": true,
       "six_elements": {
         "fault_classification": {
@@ -104,15 +104,15 @@
             "attempts": 1,
             "data_status": "MOCK",
             "source": "ERP(MOCK)",
-            "timestamp": "2026-12-02T13:54:12+08:00",
-            "latency_ms": 2.15,
+            "timestamp": "2026-12-02T14:11:27+08:00",
+            "latency_ms": 0.72,
             "concurrency": 4
           }
         ],
         "part_count": 1,
         "concurrency": 4,
-        "p95_ms": 2.15,
-        "total_ms": 2.263,
+        "p95_ms": 0.72,
+        "total_ms": 0.773,
         "blocked": false,
         "shortage_count": 0,
         "data_status": "MOCK"
@@ -122,11 +122,11 @@
       "stage": "review",
       "review": {
         "ok": true,
-        "workorder_id": "WO-20261202-144",
+        "workorder_id": "WO-20261202-153",
         "status": "已关闭",
         "decision": "APPROVED",
         "reviewer": "admin",
-        "reviewed_at": "2026-12-02T13:54:13+08:00",
+        "reviewed_at": "2026-12-02T14:11:28+08:00",
         "kb_eligible": true,
         "data_status": "MOCK"
       },
@@ -174,7 +174,7 @@
     },
     {
       "ok": true,
-      "workorder_id": "WO-20261202-145",
+      "workorder_id": "WO-20261202-154",
       "created": true,
       "six_elements": {
         "fault_classification": {
@@ -286,15 +286,15 @@
             "attempts": 1,
             "data_status": "MOCK",
             "source": "ERP(MOCK)",
-            "timestamp": "2026-12-02T13:54:13+08:00",
-            "latency_ms": 1.08,
+            "timestamp": "2026-12-02T14:11:28+08:00",
+            "latency_ms": 0.839,
             "concurrency": 4
           }
         ],
         "part_count": 1,
         "concurrency": 4,
-        "p95_ms": 1.08,
-        "total_ms": 1.164,
+        "p95_ms": 0.839,
+        "total_ms": 0.907,
         "blocked": true,
         "shortage_count": 1,
         "data_status": "MOCK"
@@ -394,8 +394,8 @@
     ],
     "six_element_compliance_rate": 1.0,
     "workorder_id_format": [
-      "WO-20261202-144",
-      "WO-20261202-145"
+      "WO-20261202-153",
+      "WO-20261202-154"
     ],
     "idempotency": {
       "retry_created": false,
@@ -404,7 +404,7 @@
     },
     "inventory": {
       "concurrency": 8,
-      "p95_ms": 0.885,
+      "p95_ms": 1.125,
       "shortage_count": 1,
       "blocked": true,
       "items": [
@@ -432,8 +432,8 @@
           "attempts": 1,
           "data_status": "MOCK",
           "source": "ERP(MOCK)",
-          "timestamp": "2026-12-02T13:54:13+08:00",
-          "latency_ms": 0.861,
+          "timestamp": "2026-12-02T14:11:28+08:00",
+          "latency_ms": 1.095,
           "concurrency": 4
         },
         {
@@ -470,8 +470,8 @@
           "attempts": 1,
           "data_status": "MOCK",
           "source": "ERP(MOCK)",
-          "timestamp": "2026-12-02T13:54:13+08:00",
-          "latency_ms": 0.885,
+          "timestamp": "2026-12-02T14:11:28+08:00",
+          "latency_ms": 1.125,
           "concurrency": 4
         }
       ]
@@ -589,9 +589,9 @@
       "case_count": 3,
       "version_count": 4,
       "current_version": "v4",
-      "current_commit": "mock-ffa1337ae9e9",
+      "current_commit": "mock-cd3edacece96",
       "rollback_count": 2,
-      "exception_queue_size": 66,
+      "exception_queue_size": 70,
       "backend": "dict快照（无 Milvus/Qdrant/Neo4j 服务）",
       "data_status": "MOCK"
     },

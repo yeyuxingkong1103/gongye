@@ -17,6 +17,7 @@ def test_golden_100():
     assert cats["短码/元器件"] == 40
     assert cats["多表多参数"] == 30
     assert cats["高危停机/应急"] == 30
+    assert sum(1 for x in g if x["ground_truth"].get("expected_spare_part_no")) >= 20
 
 
 def test_golden_schema():
@@ -24,6 +25,7 @@ def test_golden_schema():
         assert x["test_id"].startswith("GOLDEN-")
         assert x["ground_truth"]["expected_doc"]
         assert x["ground_truth"]["required_safety_step"]
+        assert "expected_spare_part_no" in x["ground_truth"]
 
 
 def test_badcases_20_plus():

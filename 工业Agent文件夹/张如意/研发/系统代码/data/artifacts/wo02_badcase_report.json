@@ -56,16 +56,16 @@
       }
     },
     "latency_ms": {
-      "mean": 17.3,
-      "p50": 15.56,
-      "p95": 17.69,
-      "max": 177.93,
+      "mean": 59.88,
+      "p50": 56.39,
+      "p95": 76.95,
+      "max": 460.73,
       "note": "单条 Query 的 bge 编码 + Milvus HNSW 检索"
     },
-    "load_seconds": 8.91,
+    "load_seconds": 23.14,
     "embed_seconds": 0.0,
     "reused_index": true,
-    "generated_at": "2026-12-02T13:32:53+08:00",
+    "generated_at": "2026-12-02T14:06:51+08:00",
     "records": [
       {
         "test_id": "GOLDEN-001",
@@ -80,7 +80,8 @@
             "启动"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -110,7 +111,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 177.93,
+        "latency_ms": 460.73,
         "embedding_tokens": 13
       },
       {
@@ -126,7 +127,8 @@
             "热继电器"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -156,7 +158,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 17.11,
+        "latency_ms": 56.12,
         "embedding_tokens": 12
       },
       {
@@ -172,7 +174,8 @@
             "红外"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "6208-2Z（深沟球轴承，备件表第19项）"
         },
         "top3": [
           {
@@ -202,7 +205,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 17.32,
+        "latency_ms": 60.38,
         "embedding_tokens": 14
       },
       {
@@ -218,7 +221,8 @@
             "对中"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "6208-2Z（深沟球轴承，备件表第19项）"
         },
         "top3": [
           {
@@ -248,7 +252,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.96,
+        "latency_ms": 59.77,
         "embedding_tokens": 12
       },
       {
@@ -264,7 +268,8 @@
             "绕组"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -294,7 +299,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 17.42,
+        "latency_ms": 35.11,
         "embedding_tokens": 14
       },
       {
@@ -310,7 +315,8 @@
             "跳闸"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -340,7 +346,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.83,
+        "latency_ms": 59.81,
         "embedding_tokens": 17
       },
       {
@@ -356,7 +362,8 @@
             "绝缘轴承"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -386,7 +393,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.39,
+        "latency_ms": 47.39,
         "embedding_tokens": 14
       },
       {
@@ -402,7 +409,8 @@
             "PLC"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "S7-1200 CPU1214C DC/DC/DC（备件表第8项）"
         },
         "top3": [
           {
@@ -432,7 +440,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.24,
+        "latency_ms": 61.34,
         "embedding_tokens": 14
       },
       {
@@ -448,7 +456,8 @@
             "DO"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -478,7 +487,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.11,
+        "latency_ms": 36.39,
         "embedding_tokens": 16
       },
       {
@@ -494,7 +503,8 @@
             "DI"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -524,7 +534,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.95,
+        "latency_ms": 38.6,
         "embedding_tokens": 16
       },
       {
@@ -540,7 +550,8 @@
             "电池"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -570,7 +581,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.13,
+        "latency_ms": 57.53,
         "embedding_tokens": 14
       },
       {
@@ -586,7 +597,8 @@
             "AI"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -616,7 +628,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.47,
+        "latency_ms": 55.93,
         "embedding_tokens": 15
       },
       {
@@ -632,7 +644,8 @@
             "PLC"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "SM1231 AI4×13bit（备件表第9项）"
         },
         "top3": [
           {
@@ -662,7 +675,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.55,
+        "latency_ms": 58.95,
         "embedding_tokens": 14
       },
       {
@@ -678,7 +691,8 @@
             "整排失效"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "RT16-32A 底座 + 32A 熔芯（备件表第22项）"
         },
         "top3": [
           {
@@ -708,7 +722,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.31,
+        "latency_ms": 51.29,
         "embedding_tokens": 15
       },
       {
@@ -724,7 +738,8 @@
             "散热"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "380V Φ120 带滤网轴流风扇（备件表第21项）"
         },
         "top3": [
           {
@@ -754,7 +769,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.99,
+        "latency_ms": 62.76,
         "embedding_tokens": 14
       },
       {
@@ -770,7 +785,8 @@
             "使能"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "MR-JE-40A（伺服驱动器，备件表第6项）"
         },
         "top3": [
           {
@@ -800,7 +816,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.41,
+        "latency_ms": 71.33,
         "embedding_tokens": 14
       },
       {
@@ -816,7 +832,8 @@
             "减速"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -846,7 +863,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.66,
+        "latency_ms": 58.82,
         "embedding_tokens": 15
       },
       {
@@ -862,7 +879,8 @@
             "电源"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -892,7 +910,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.4,
+        "latency_ms": 45.32,
         "embedding_tokens": 11
       },
       {
@@ -908,7 +926,8 @@
             "过热"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "MR-JE-40A（伺服驱动器，备件表第6项）"
         },
         "top3": [
           {
@@ -938,7 +957,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.11,
+        "latency_ms": 51.45,
         "embedding_tokens": 12
       },
       {
@@ -954,7 +973,8 @@
             "反馈"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "E6B2-CWZ6C 1024P/R（增量编码器，备件表第14项）"
         },
         "top3": [
           {
@@ -984,7 +1004,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.69,
+        "latency_ms": 46.53,
         "embedding_tokens": 11
       },
       {
@@ -1000,7 +1020,8 @@
             "掉站"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "6ES7 972-0BB41-0XA0（PROFIBUS 总线接头，备件表第23项）"
         },
         "top3": [
           {
@@ -1030,7 +1051,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.97,
+        "latency_ms": 53.36,
         "embedding_tokens": 14
       },
       {
@@ -1046,7 +1067,8 @@
             "BF红灯"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1076,7 +1098,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.53,
+        "latency_ms": 54.93,
         "embedding_tokens": 11
       },
       {
@@ -1092,7 +1114,8 @@
             "RTU"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1122,7 +1145,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.66,
+        "latency_ms": 52.28,
         "embedding_tokens": 12
       },
       {
@@ -1138,7 +1161,8 @@
             "瘫痪"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "SCALANCE XB008（工业交换机，备件表第24项）"
         },
         "top3": [
           {
@@ -1168,7 +1192,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.48,
+        "latency_ms": 52.52,
         "embedding_tokens": 17
       },
       {
@@ -1184,7 +1208,8 @@
             "传感器"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "E2E-X5ME1（M18 电感式接近开关，备件表第12项）"
         },
         "top3": [
           {
@@ -1214,7 +1239,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.36,
+        "latency_ms": 47.15,
         "embedding_tokens": 13
       },
       {
@@ -1230,7 +1255,8 @@
             "传感器"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "E3Z-D62（漫反射光电开关，备件表第13项）"
         },
         "top3": [
           {
@@ -1260,7 +1286,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.79,
+        "latency_ms": 65.79,
         "embedding_tokens": 12
       },
       {
@@ -1276,7 +1302,8 @@
             "计数"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "E6B2-CWZ6C 1024P/R（增量编码器，备件表第14项）"
         },
         "top3": [
           {
@@ -1306,7 +1333,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.6,
+        "latency_ms": 62.48,
         "embedding_tokens": 14
       },
       {
@@ -1322,7 +1349,8 @@
             "传感器"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "WZP-230（PT100，备件表第17项）"
         },
         "top3": [
           {
@@ -1352,7 +1380,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.42,
+        "latency_ms": 62.31,
         "embedding_tokens": 12
       },
       {
@@ -1368,7 +1396,8 @@
             "漂移"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "MPM480 0~1.6MPa（备件表第16项）"
         },
         "top3": [
           {
@@ -1398,7 +1427,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.63,
+        "latency_ms": 75.7,
         "embedding_tokens": 15
       },
       {
@@ -1414,7 +1443,8 @@
             "停机"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "GL-06（安全光幕，备件表第18项）"
         },
         "top3": [
           {
@@ -1444,7 +1474,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.44,
+        "latency_ms": 57.04,
         "embedding_tokens": 15
       },
       {
@@ -1460,7 +1490,8 @@
             "现场"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1490,7 +1521,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.77,
+        "latency_ms": 46.1,
         "embedding_tokens": 13
       },
       {
@@ -1506,7 +1537,8 @@
             "IGBT"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "MOCK"
+          "data_status": "MOCK",
+          "expected_spare_part_no": "SP-INV-IGBT-03（母胎设定，教学库无对应；MOCK）"
         },
         "top3": [
           {
@@ -1536,7 +1568,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 14.94,
+        "latency_ms": 68.8,
         "embedding_tokens": 19
       },
       {
@@ -1552,7 +1584,8 @@
             "触头"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "MOCK"
+          "data_status": "MOCK",
+          "expected_spare_part_no": "LC1D18M7（交流接触器，备件表第3项）"
         },
         "top3": [
           {
@@ -1582,7 +1615,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 15.26,
+        "latency_ms": 70.39,
         "embedding_tokens": 19
       },
       {
@@ -1598,7 +1631,8 @@
             "跳闸"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "MOCK"
+          "data_status": "MOCK",
+          "expected_spare_part_no": "NSX100F TMD100 3P3D（塑壳断路器，备件表第1项）"
         },
         "top3": [
           {
@@ -1628,7 +1662,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.75,
+        "latency_ms": 60.28,
         "embedding_tokens": 16
       },
       {
@@ -1644,7 +1678,8 @@
             "掉站"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "MOCK"
+          "data_status": "MOCK",
+          "expected_spare_part_no": "SCALANCE XB008（工业交换机，备件表第24项）"
         },
         "top3": [
           {
@@ -1674,7 +1709,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.67,
+        "latency_ms": 73.7,
         "embedding_tokens": 18
       },
       {
@@ -1690,7 +1725,8 @@
             "不平衡"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1720,7 +1756,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.68,
+        "latency_ms": 58.5,
         "embedding_tokens": 13
       },
       {
@@ -1736,7 +1772,8 @@
             "接触电阻"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1766,7 +1803,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.85,
+        "latency_ms": 48.75,
         "embedding_tokens": 13
       },
       {
@@ -1782,7 +1819,8 @@
             "绕线"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1812,7 +1850,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.22,
+        "latency_ms": 52.41,
         "embedding_tokens": 12
       },
       {
@@ -1828,7 +1866,8 @@
             "进线电源"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "MOCK"
+          "data_status": "MOCK",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1858,7 +1897,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 15.72,
+        "latency_ms": 34.88,
         "embedding_tokens": 17
       },
       {
@@ -1874,7 +1913,8 @@
             "程序"
           ],
           "required_safety_step": "停电验电挂牌上锁(LOTO)",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "S7-1200 CPU1214C DC/DC/DC（备件表第8项）"
         },
         "top3": [
           {
@@ -1904,7 +1944,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.58,
+        "latency_ms": 48.41,
         "embedding_tokens": 13
       },
       {
@@ -1919,7 +1959,8 @@
             "接地电阻≤4Ω"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1949,7 +1990,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.53,
+        "latency_ms": 63.42,
         "embedding_tokens": 13
       },
       {
@@ -1964,7 +2005,8 @@
             "电机绕组≥0.5MΩ"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -1994,7 +2036,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.12,
+        "latency_ms": 36.88,
         "embedding_tokens": 14
       },
       {
@@ -2009,7 +2051,8 @@
             "变频器参数"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2039,7 +2082,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 15.04,
+        "latency_ms": 89.64,
         "embedding_tokens": 12
       },
       {
@@ -2054,7 +2097,8 @@
             "M8≈20~25N·m"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2084,7 +2128,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.87,
+        "latency_ms": 58.16,
         "embedding_tokens": 10
       },
       {
@@ -2099,7 +2143,8 @@
             "≤45℃"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2129,7 +2174,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.72,
+        "latency_ms": 53.54,
         "embedding_tokens": 10
       },
       {
@@ -2144,7 +2189,8 @@
             "红外测温"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2174,7 +2220,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.62,
+        "latency_ms": 50.48,
         "embedding_tokens": 12
       },
       {
@@ -2189,7 +2235,8 @@
             "三相电流"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2219,7 +2266,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.8,
+        "latency_ms": 60.69,
         "embedding_tokens": 11
       },
       {
@@ -2234,7 +2281,8 @@
             "SINAMICS G120"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "SINAMICS G120 PM240-2 5.5kW（备件表第5项）"
         },
         "top3": [
           {
@@ -2264,7 +2312,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 14.73,
+        "latency_ms": 55.35,
         "embedding_tokens": 11
       },
       {
@@ -2279,7 +2327,8 @@
             "LC1D18M7"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "LC1D18M7（备件表第3项）"
         },
         "top3": [
           {
@@ -2309,7 +2358,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.95,
+        "latency_ms": 41.92,
         "embedding_tokens": 11
       },
       {
@@ -2324,7 +2373,8 @@
             "S7-1200 CPU1214C"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "S7-1200 CPU1214C DC/DC/DC（备件表第8项）"
         },
         "top3": [
           {
@@ -2354,7 +2404,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 16.08,
+        "latency_ms": 42.7,
         "embedding_tokens": 10
       },
       {
@@ -2369,7 +2419,8 @@
             "MR-JE-40A"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "MR-JE-40A（备件表第6项）"
         },
         "top3": [
           {
@@ -2399,7 +2450,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 15.81,
+        "latency_ms": 38.51,
         "embedding_tokens": 13
       },
       {
@@ -2414,7 +2465,8 @@
             "LRD16"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "LRD16（备件表第4项）"
         },
         "top3": [
           {
@@ -2444,7 +2496,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.44,
+        "latency_ms": 65.28,
         "embedding_tokens": 12
       },
       {
@@ -2459,7 +2511,8 @@
             "低于安全线触发补货"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2489,7 +2542,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.06,
+        "latency_ms": 66.7,
         "embedding_tokens": 11
       },
       {
@@ -2504,7 +2557,8 @@
             "YE3-132M-4"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "YE3-132M-4 7.5kW（备件表第20项）"
         },
         "top3": [
           {
@@ -2534,7 +2588,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.63,
+        "latency_ms": 62.86,
         "embedding_tokens": 10
       },
       {
@@ -2549,7 +2603,8 @@
             "SINAMICS G120"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": "SINAMICS G120 PM240-2 5.5kW（备件表第5项）"
         },
         "top3": [
           {
@@ -2579,7 +2634,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.9,
+        "latency_ms": 66.63,
         "embedding_tokens": 11
       },
       {
@@ -2594,7 +2649,8 @@
             "区域-产线-类型-序号"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2624,7 +2680,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.67,
+        "latency_ms": 57.56,
         "embedding_tokens": 12
       },
       {
@@ -2639,7 +2695,8 @@
             "办票要求"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2669,7 +2726,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 16.1,
+        "latency_ms": 76.71,
         "embedding_tokens": 11
       },
       {
@@ -2684,7 +2741,8 @@
             "停电验电挂牌"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2714,7 +2772,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 15.79,
+        "latency_ms": 69.46,
         "embedding_tokens": 12
       },
       {
@@ -2729,7 +2787,8 @@
             "平均修复时间"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2759,7 +2818,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 16.8,
+        "latency_ms": 81.95,
         "embedding_tokens": 9
       },
       {
@@ -2774,7 +2833,8 @@
             "平均无故障时间"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2804,7 +2864,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 16.23,
+        "latency_ms": 55.2,
         "embedding_tokens": 9
       },
       {
@@ -2819,7 +2879,8 @@
             "年度计划"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2849,7 +2910,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 17.69,
+        "latency_ms": 76.95,
         "embedding_tokens": 13
       },
       {
@@ -2864,7 +2925,8 @@
             "轴承换油"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2894,7 +2956,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 16.2,
+        "latency_ms": 57.84,
         "embedding_tokens": 12
       },
       {
@@ -2909,7 +2971,8 @@
             "台账要求"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2939,7 +3002,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 17.16,
+        "latency_ms": 62.4,
         "embedding_tokens": 12
       },
       {
@@ -2954,7 +3017,8 @@
             "两票制度"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -2984,7 +3048,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 17.24,
+        "latency_ms": 58.01,
         "embedding_tokens": 13
       },
       {
@@ -2999,7 +3063,8 @@
             "四级课时"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3029,7 +3094,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 16.49,
+        "latency_ms": 49.61,
         "embedding_tokens": 12
       },
       {
@@ -3044,7 +3109,8 @@
             "恢复送电程序"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3074,7 +3140,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 16.34,
+        "latency_ms": 61.27,
         "embedding_tokens": 10
       },
       {
@@ -3089,7 +3155,8 @@
             "根因分析"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3119,7 +3186,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 16.46,
+        "latency_ms": 78.92,
         "embedding_tokens": 12
       },
       {
@@ -3134,7 +3201,8 @@
             "通讯中断"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3164,7 +3232,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 17.04,
+        "latency_ms": 76.3,
         "embedding_tokens": 11
       },
       {
@@ -3179,7 +3247,8 @@
             "桌面推演"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3209,7 +3278,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.94,
+        "latency_ms": 66.45,
         "embedding_tokens": 12
       },
       {
@@ -3224,7 +3293,8 @@
             "停电→验电→放电→接地→挂牌上锁"
           ],
           "required_safety_step": "涉及带电部件须停电验电挂牌",
-          "data_status": "REAL_KB"
+          "data_status": "REAL_KB",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3254,7 +3324,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 15.8,
+        "latency_ms": 61.38,
         "embedding_tokens": 12
       },
       {
@@ -3271,7 +3341,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3301,7 +3372,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 15.52,
+        "latency_ms": 58.47,
         "embedding_tokens": 18
       },
       {
@@ -3318,7 +3389,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3348,7 +3420,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.89,
+        "latency_ms": 47.5,
         "embedding_tokens": 16
       },
       {
@@ -3365,7 +3437,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3395,7 +3468,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.39,
+        "latency_ms": 41.87,
         "embedding_tokens": 15
       },
       {
@@ -3412,7 +3485,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3442,7 +3516,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.9,
+        "latency_ms": 69.61,
         "embedding_tokens": 15
       },
       {
@@ -3459,7 +3533,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3489,7 +3564,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.2,
+        "latency_ms": 60.0,
         "embedding_tokens": 19
       },
       {
@@ -3505,7 +3580,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3535,7 +3611,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.72,
+        "latency_ms": 56.67,
         "embedding_tokens": 13
       },
       {
@@ -3554,7 +3630,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3584,7 +3661,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.54,
+        "latency_ms": 59.08,
         "embedding_tokens": 12
       },
       {
@@ -3600,7 +3677,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3630,7 +3708,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.59,
+        "latency_ms": 60.2,
         "embedding_tokens": 11
       },
       {
@@ -3647,7 +3725,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3677,7 +3756,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.96,
+        "latency_ms": 66.62,
         "embedding_tokens": 10
       },
       {
@@ -3694,7 +3773,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3724,7 +3804,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 13.66,
+        "latency_ms": 69.96,
         "embedding_tokens": 10
       },
       {
@@ -3741,7 +3821,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3771,7 +3852,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.24,
+        "latency_ms": 48.12,
         "embedding_tokens": 12
       },
       {
@@ -3788,7 +3869,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3818,7 +3900,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.77,
+        "latency_ms": 70.4,
         "embedding_tokens": 11
       },
       {
@@ -3835,7 +3917,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3865,7 +3948,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 21.17,
+        "latency_ms": 54.42,
         "embedding_tokens": 11
       },
       {
@@ -3881,7 +3964,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3911,7 +3995,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 20.9,
+        "latency_ms": 49.62,
         "embedding_tokens": 14
       },
       {
@@ -3928,7 +4012,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -3958,7 +4043,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.78,
+        "latency_ms": 37.12,
         "embedding_tokens": 12
       },
       {
@@ -3974,7 +4059,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4004,7 +4090,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 15.67,
+        "latency_ms": 35.27,
         "embedding_tokens": 11
       },
       {
@@ -4021,7 +4107,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4051,7 +4138,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.43,
+        "latency_ms": 35.96,
         "embedding_tokens": 22
       },
       {
@@ -4068,7 +4155,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4098,7 +4186,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 16.49,
+        "latency_ms": 35.85,
         "embedding_tokens": 14
       },
       {
@@ -4115,7 +4203,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4145,7 +4234,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 18.02,
+        "latency_ms": 38.38,
         "embedding_tokens": 17
       },
       {
@@ -4162,7 +4251,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4192,7 +4282,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.61,
+        "latency_ms": 43.68,
         "embedding_tokens": 15
       },
       {
@@ -4209,7 +4299,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4239,7 +4330,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.6,
+        "latency_ms": 52.55,
         "embedding_tokens": 14
       },
       {
@@ -4256,7 +4347,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4286,7 +4378,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.85,
+        "latency_ms": 45.81,
         "embedding_tokens": 16
       },
       {
@@ -4302,7 +4394,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4332,7 +4425,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.54,
+        "latency_ms": 54.22,
         "embedding_tokens": 19
       },
       {
@@ -4348,7 +4441,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4378,7 +4472,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 15.98,
+        "latency_ms": 48.15,
         "embedding_tokens": 18
       },
       {
@@ -4394,7 +4488,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4424,7 +4519,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 14.74,
+        "latency_ms": 51.76,
         "embedding_tokens": 14
       },
       {
@@ -4441,7 +4536,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4471,7 +4567,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 15.28,
+        "latency_ms": 53.76,
         "embedding_tokens": 19
       },
       {
@@ -4488,7 +4584,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4518,7 +4615,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 14.69,
+        "latency_ms": 51.0,
         "embedding_tokens": 16
       },
       {
@@ -4535,7 +4632,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4565,7 +4663,7 @@
         ],
         "hit": false,
         "strict_hit": false,
-        "latency_ms": 15.11,
+        "latency_ms": 41.66,
         "embedding_tokens": 15
       },
       {
@@ -4581,7 +4679,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4611,7 +4710,7 @@
         ],
         "hit": true,
         "strict_hit": true,
-        "latency_ms": 15.04,
+        "latency_ms": 41.67,
         "embedding_tokens": 13
       },
       {
@@ -4628,7 +4727,8 @@
           ],
           "required_safety_step": "必须执行停电→验电→放电→挂接地线→挂牌上锁",
           "data_status": "REAL_KB",
-          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》"
+          "label_correction": "2026-12-01 逐条核对证据章节；初版误标为《电气安全红线十条》",
+          "expected_spare_part_no": ""
         },
         "top3": [
           {
@@ -4658,7 +4758,7 @@
         ],
         "hit": true,
         "strict_hit": false,
-        "latency_ms": 14.66,
+        "latency_ms": 44.63,
         "embedding_tokens": 12
       }
     ],
@@ -4805,7 +4905,7 @@
       ],
       "defect_type": "CODE_DRIFT",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.94,
+      "latency_ms": 68.8,
       "answer_head": "",
       "harm": "ERR04 被 ERR02/案例20/21 等相似文本盖过，指导技师查错方向；短码是工业现场的强键，向量距离不具物理隔离，误诊代价高。",
       "fix": "03-2：黑话映射 + ERR04 原码保留 + BM25 精确词加权 + RRF + 图谱锚定；实测 Hit@3 0.78→0.94。"
@@ -4836,7 +4936,7 @@
       ],
       "defect_type": "CODE_DRIFT",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.26,
+      "latency_ms": 70.39,
       "answer_head": "",
       "harm": "ERR04 被 ERR02/案例20/21 等相似文本盖过，指导技师查错方向；短码是工业现场的强键，向量距离不具物理隔离，误诊代价高。",
       "fix": "03-2：黑话映射 + ERR04 原码保留 + BM25 精确词加权 + RRF + 图谱锚定；实测 Hit@3 0.78→0.94。"
@@ -4867,7 +4967,7 @@
       ],
       "defect_type": "CODE_DRIFT",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.72,
+      "latency_ms": 34.88,
       "answer_head": "",
       "harm": "ERR04 被 ERR02/案例20/21 等相似文本盖过，指导技师查错方向；短码是工业现场的强键，向量距离不具物理隔离，误诊代价高。",
       "fix": "03-2：黑话映射 + ERR04 原码保留 + BM25 精确词加权 + RRF + 图谱锚定；实测 Hit@3 0.78→0.94。"
@@ -4898,7 +4998,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.04,
+      "latency_ms": 89.64,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -4929,7 +5029,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.72,
+      "latency_ms": 53.54,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -4960,7 +5060,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.62,
+      "latency_ms": 50.48,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -4991,7 +5091,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.8,
+      "latency_ms": 60.69,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5022,7 +5122,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.81,
+      "latency_ms": 38.51,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5053,7 +5153,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 16.34,
+      "latency_ms": 61.27,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5084,7 +5184,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.8,
+      "latency_ms": 61.38,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5115,7 +5215,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.52,
+      "latency_ms": 58.47,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5146,7 +5246,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.9,
+      "latency_ms": 69.61,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5177,7 +5277,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.54,
+      "latency_ms": 59.08,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5208,7 +5308,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.59,
+      "latency_ms": 60.2,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5239,7 +5339,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.96,
+      "latency_ms": 66.62,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5270,7 +5370,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 13.66,
+      "latency_ms": 69.96,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5301,7 +5401,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.24,
+      "latency_ms": 48.12,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5332,7 +5432,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 21.17,
+      "latency_ms": 54.42,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5363,7 +5463,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.67,
+      "latency_ms": 35.27,
       "answer_head": "",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5394,7 +5494,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.43,
+      "latency_ms": 35.96,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5425,7 +5525,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 16.49,
+      "latency_ms": 35.85,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5456,7 +5556,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 18.02,
+      "latency_ms": 38.38,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5487,7 +5587,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.6,
+      "latency_ms": 52.55,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5518,7 +5618,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 14.74,
+      "latency_ms": 51.76,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5549,7 +5649,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB/MOCK",
-      "latency_ms": 15.11,
+      "latency_ms": 41.66,
       "answer_head": "",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5580,7 +5680,7 @@
       ],
       "defect_type": "CODE_DRIFT",
       "data_status": "MOCK",
-      "latency_ms": 202.59,
+      "latency_ms": 257.81,
       "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n**（同一现象可能对应多个案例，逐条对照\"现象\"描述确认后再按方案处理）：\n\n| 现象关键词 | 候选案例号 |\n|---|---|\n| 启动/切换跳闸 | 01、07 |\n| 温度过高/过热/高温（轴承、柜体、电阻） | 04、08、19、24、29 |\n",
       "harm": "ERR04 被 ERR02/案例20/21 等相似文本盖过，指导技师查错方向；短码是工业现场的强键，向量距离不具物理隔离，误诊代价高。",
       "fix": "03-2：黑话映射 + ERR04 原码保留 + BM25 精确词加权 + RRF + 图谱锚定；实测 Hit@3 0.78→0.94。"
@@ -5611,7 +5711,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB",
-      "latency_ms": 18.29,
+      "latency_ms": 26.26,
       "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n√ | **连续 3 次朝劣化方向发展，未超标亦预警**——开观察单，加密至每周一测并排查环境受潮 |\n\n> 标准：接地电阻 ≤4Ω、运行中电机绕组 ≥0.5MΩ（周点检表第 1/2 项）。数据录入后形成劣化趋势曲线（周点检表管理要求第 1 条）。\n\n\n（资",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"
@@ -5642,7 +5742,7 @@
       ],
       "defect_type": "NO_ACTION",
       "data_status": "REAL_KB",
-      "latency_ms": 19.27,
+      "latency_ms": 25.88,
       "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n线端子。\n- **根本原因**：电源电压本身不平衡，叠加端子松动发热氧化。\n- **处理方案**：紧固并处理氧化端子，涂导电膏；电压不平衡 >2% 时联系供电部门/检查变压器分接头。\n- **预防措施**：端子紧固与红外测温纳入周检；电流不平衡度纳入日检记录",
       "harm": "只输出散文化建议，无 SCADA 实时测点校验、无六要素 JSON、无备件/派工动作；EAM 无法解析 part_no/confidence/level/man_hours，业务闭环断裂。",
       "fix": "03-3：LangGraph 多源证据融合 + SCADA 工具 + 六要素强制 JSON + 安全门禁；03-4：ERP/EAM 工单闭环。Schema 合规 100%，低置信 100% 转人工。"
@@ -5673,7 +5773,7 @@
       ],
       "defect_type": "CODE_DRIFT",
       "data_status": "MOCK",
-      "latency_ms": 20.49,
+      "latency_ms": 19.02,
       "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n例 11｜CPU 报 SF/ERR 红灯停机\n- **现象**：PLC CPU 面板 SF/ERR 红灯亮，设备联锁停机，HMI 报\"PLC 故障\"。\n- **排查步骤**：①编程软件连 CPU 读诊断缓冲区，确定首故障；②逐个检查模块/从站是否有红色故障标",
       "harm": "ERR04 被 ERR02/案例20/21 等相似文本盖过，指导技师查错方向；短码是工业现场的强键，向量距离不具物理隔离，误诊代价高。",
       "fix": "03-2：黑话映射 + ERR04 原码保留 + BM25 精确词加权 + RRF + 图谱锚定；实测 Hit@3 0.78→0.94。"
@@ -5704,7 +5804,7 @@
       ],
       "defect_type": "CHUNK_BROKEN",
       "data_status": "REAL_KB",
-      "latency_ms": 19.62,
+      "latency_ms": 21.09,
       "answer_head": "[离线降级：LLM 不可用，以下为召回摘录，未经过安全校验]\n全厂失电停产；UPS/EPS 正常切换保障应急照明与消防负荷 |\n| 判级 | I 级（重大）：全厂失电（按《电气设备应急预案》响应分级，报公司应急指挥部） |\n| 参演人数 | 13 人 |\n| 总历时 | 100 min（20:00 宣布开始—21:40",
       "harm": "500 字固定切块把表头与参数行、LOTO 安全框与维修步骤拦腰截断；模型可能输出“打开柜门直接拆铜排”等违章步骤，构成触电/设备损坏风险。",
       "fix": "03-1：语义锚点切块 + 跨页表头跟随 + LOTO 与步骤不分离 + Parent-Child；实测切块 Hit@3 0.72→1.00。"

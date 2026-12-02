@@ -302,22 +302,22 @@
       "data_status": "MOCK",
       "summary": "主管审批派工 + 专家审核完工结果（全程留痕）",
       "evidence": {
-        "workorder_id": "WO-20261202-144",
+        "workorder_id": "WO-20261202-153",
         "approval_events": [
           {
             "event": "EXPERT_APPROVED",
             "operator": "admin",
-            "changed_at": "2026-12-02T13:54:13+08:00"
+            "changed_at": "2026-12-02T14:11:28+08:00"
           },
           {
             "event": "APPROVAL_DISPATCH",
             "operator": "supervisor",
-            "changed_at": "2026-12-02T13:54:13+08:00"
+            "changed_at": "2026-12-02T14:11:27+08:00"
           }
         ],
         "reviewer": "admin",
         "decision": "APPROVED",
-        "reviewed_at": "2026-12-02T13:54:13+08:00",
+        "reviewed_at": "2026-12-02T14:11:28+08:00",
         "kb_eligible": true,
         "source": "wo03-4/data/artifacts/wo03-4_state.json::state_logs"
       }
@@ -329,12 +329,12 @@
       "owner": "wo03-4/workflow",
       "status": "completed",
       "data_status": "MOCK",
-      "summary": "生成唯一工单 WO-20261202-144（幂等键+状态机）",
+      "summary": "生成唯一工单 WO-20261202-153（幂等键+状态机）",
       "evidence": {
-        "workorder_id": "WO-20261202-144",
+        "workorder_id": "WO-20261202-153",
         "id_format": [
-          "WO-20261202-144",
-          "WO-20261202-145"
+          "WO-20261202-153",
+          "WO-20261202-154"
         ],
         "retry_created": false,
         "retry_reason": "IDEMPOTENT_HIT",
@@ -363,7 +363,7 @@
         "version_count": 4,
         "current_version": "v4",
         "case_count": 3,
-        "exception_queue_size": 66,
+        "exception_queue_size": 70,
         "source": "wo03-4/data/artifacts/wo03-4_flywheel.json"
       }
     }
@@ -379,201 +379,201 @@
     }
   },
   "trace": {
-    "trace_id": "e334a5cd82e24160",
+    "trace_id": "2f0dab7451d548e7",
     "spans": [
       {
-        "span_id": "d605199b63c8",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "494a7647673b",
+        "trace_id": "2f0dab7451d548e7",
         "name": "01_fault_report",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-0",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "25ade800d839",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "c6698273bd3d",
+        "trace_id": "2f0dab7451d548e7",
         "name": "02_slang_rewrite",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-2/slang",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "4e4579ed094a",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "b3d053d662bc",
+        "trace_id": "2f0dab7451d548e7",
         "name": "03_knowledge_retrieve",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-2/hybrid",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "7f0dec14657f",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "ec34904f6307",
+        "trace_id": "2f0dab7451d548e7",
         "name": "04_graph_expand",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-1/graph",
           "data_status": "REAL_KB"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "aa8c1d030ae8",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "4cec0af0001e",
+        "trace_id": "2f0dab7451d548e7",
         "name": "05_scada_verify",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "common.tools",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "ece0d33da070",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "57f812dbfc82",
+        "trace_id": "2f0dab7451d548e7",
         "name": "06_evidence_fusion",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-3/confidence",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "11be417bd094",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "c8057ee5b0d3",
+        "trace_id": "2f0dab7451d548e7",
         "name": "07_diagnosis",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-3→wo03-4",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "bc51e74efeac",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "e54d6e4f8aed",
+        "trace_id": "2f0dab7451d548e7",
         "name": "08_safety_gate",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-3/safety",
           "data_status": "REAL_KB"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "d68dde1c84fe",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "31d4ab922c5e",
+        "trace_id": "2f0dab7451d548e7",
         "name": "09_json_output",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-3/schema",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "25d84d84ee5e",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "017a13bc2384",
+        "trace_id": "2f0dab7451d548e7",
         "name": "10_erp_spares",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "common.tools/erp",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "38f1fe9a9d21",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "18df77fb84b9",
+        "trace_id": "2f0dab7451d548e7",
         "name": "11_shortage_check",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-4/erp",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "e0c7fcdb515b",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "1dceeadb5add",
+        "trace_id": "2f0dab7451d548e7",
         "name": "12_dispatch",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-4/eam",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "21b5cfa54610",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "0b1a459253f9",
+        "trace_id": "2f0dab7451d548e7",
         "name": "13_approval",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-4/review",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "cf2d048daf63",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "c47374381ed6",
+        "trace_id": "2f0dab7451d548e7",
         "name": "14_workorder_create",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-4/workflow",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       },
       {
-        "span_id": "7e8b1565ad42",
-        "trace_id": "e334a5cd82e24160",
+        "span_id": "19896e409740",
+        "trace_id": "2f0dab7451d548e7",
         "name": "15_knowledge_deposit",
-        "start": 1796190856.1928089,
+        "start": 1796191889.6723726,
         "status": "ok",
         "attrs": {
           "module": "wo03-4/flywheel",
           "data_status": "MOCK"
         },
-        "end": 1796190856.1928089,
+        "end": 1796191889.6723726,
         "duration_ms": 0
       }
     ],
@@ -582,8 +582,8 @@
     "session_id": "wo03-0-err04-e2e"
   },
   "trace_files_read": {
-    "wo03-3_trace_lines": 440,
-    "wo03-4_trace_lines": 186
+    "wo03-3_trace_lines": 452,
+    "wo03-4_trace_lines": 189
   },
   "degradations": [
     "ERR04/IGBT/汇川/88℃ 等均为母胎 MOCK 设定，教学知识库对应词计数为 0（_CONVENTIONS §4.1）",

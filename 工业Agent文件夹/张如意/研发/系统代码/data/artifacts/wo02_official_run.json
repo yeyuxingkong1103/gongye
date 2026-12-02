@@ -64,10 +64,10 @@
       }
     },
     "latency_ms": {
-      "mean": 17.3,
-      "p50": 15.56,
-      "p95": 17.69,
-      "max": 177.93,
+      "mean": 59.88,
+      "p50": 56.39,
+      "p95": 76.95,
+      "max": 460.73,
       "note": "单条 Query 的 bge 编码 + Milvus HNSW 检索"
     },
     "embedding_model": "bge:D:\\zg6\\bge-large-zh-v1.5",
@@ -90,7 +90,7 @@
       "embed_seconds": 6.2,
       "source": "wo02 official MVP stack"
     },
-    "generated_at": "2026-12-02T13:32:53+08:00"
+    "generated_at": "2026-12-02T14:06:51+08:00"
   },
   "real_llm": {
     "model": "deepseek-flash",
@@ -104,6 +104,6 @@
     "wo02/docs/白盒工作台-正式栈截图.png"
   ],
   "note": "截图来自真实运行中的 Streamlit；回答为真实 DeepSeek 调用（非离线降级）。",
-  "revalidated_at": "2026-12-02T13:34:40+08:00",
-  "official_eval_note": "2026-12-02 短码黄金集修正后复测：Hit@3 0.78 保持，严格内容级 0.61，短码严格 37/40"
+  "revalidated_at": "2026-12-02T14:08:26+08:00",
+  "official_eval_note": "2026-12-02 补 expected_spare_part_no 后复测：Hit@3 0.78 保持，严格 0.61，短码严格 37/40；p50 56.39ms/p95 76.95ms（CPU 波动，多次复测 15.6~59.2ms）"
 }
