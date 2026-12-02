@@ -2,7 +2,7 @@
   "cases": [
     {
       "ok": true,
-      "workorder_id": "WO-20261202-133",
+      "workorder_id": "WO-20261202-144",
       "created": true,
       "six_elements": {
         "fault_classification": {
@@ -104,15 +104,15 @@
             "attempts": 1,
             "data_status": "MOCK",
             "source": "ERP(MOCK)",
-            "timestamp": "2026-12-02T13:48:16+08:00",
-            "latency_ms": 2.076,
+            "timestamp": "2026-12-02T13:54:12+08:00",
+            "latency_ms": 2.15,
             "concurrency": 4
           }
         ],
         "part_count": 1,
         "concurrency": 4,
-        "p95_ms": 2.076,
-        "total_ms": 2.201,
+        "p95_ms": 2.15,
+        "total_ms": 2.263,
         "blocked": false,
         "shortage_count": 0,
         "data_status": "MOCK"
@@ -122,11 +122,11 @@
       "stage": "review",
       "review": {
         "ok": true,
-        "workorder_id": "WO-20261202-133",
+        "workorder_id": "WO-20261202-144",
         "status": "已关闭",
         "decision": "APPROVED",
         "reviewer": "admin",
-        "reviewed_at": "2026-12-02T13:48:16+08:00",
+        "reviewed_at": "2026-12-02T13:54:13+08:00",
         "kb_eligible": true,
         "data_status": "MOCK"
       },
@@ -174,7 +174,7 @@
     },
     {
       "ok": true,
-      "workorder_id": "WO-20261202-134",
+      "workorder_id": "WO-20261202-145",
       "created": true,
       "six_elements": {
         "fault_classification": {
@@ -286,15 +286,15 @@
             "attempts": 1,
             "data_status": "MOCK",
             "source": "ERP(MOCK)",
-            "timestamp": "2026-12-02T13:48:16+08:00",
-            "latency_ms": 19.885,
+            "timestamp": "2026-12-02T13:54:13+08:00",
+            "latency_ms": 1.08,
             "concurrency": 4
           }
         ],
         "part_count": 1,
         "concurrency": 4,
-        "p95_ms": 19.885,
-        "total_ms": 19.973,
+        "p95_ms": 1.08,
+        "total_ms": 1.164,
         "blocked": true,
         "shortage_count": 1,
         "data_status": "MOCK"
@@ -307,6 +307,465 @@
     }
   ],
   "logs": [
+    {
+      "workorder_id": "WO-20261202-145",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"case-2-analysis-2-487e5879\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": "待审核",
+      "to_status": "待审核",
+      "operator": "admin",
+      "event": "EXPERT_REVIEW_LOG",
+      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"现场记录与诊断一致，准予入库（MOCK）\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:54:13+08:00\"}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": "待审核",
+      "to_status": "已关闭",
+      "operator": "admin",
+      "event": "EXPERT_APPROVED",
+      "detail": "{\"decision\": \"通过\"}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": "维修中",
+      "to_status": "待审核",
+      "operator": "zhang",
+      "event": "REPAIR_SUBMITTED",
+      "detail": "{\"actual_hours\": 3.5}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": "已派工",
+      "to_status": "维修中",
+      "operator": "zhang",
+      "event": "REPAIR_STARTED",
+      "detail": "{\"workorder_id\": \"WO-20261202-144\"}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": "待审批",
+      "to_status": "已派工",
+      "operator": "supervisor",
+      "event": "APPROVAL_DISPATCH",
+      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:13+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-144",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"case-0-analysis-0-487e5879\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": "待审核",
+      "to_status": "待审核",
+      "operator": "admin",
+      "event": "EXPERT_REVIEW_LOG",
+      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"专用测试审核通过\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:54:12+08:00\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": "待审核",
+      "to_status": "已关闭",
+      "operator": "admin",
+      "event": "EXPERT_APPROVED",
+      "detail": "{\"decision\": \"通过\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": "维修中",
+      "to_status": "待审核",
+      "operator": "zhang",
+      "event": "REPAIR_SUBMITTED",
+      "detail": "{\"actual_hours\": 1.0}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": "已派工",
+      "to_status": "维修中",
+      "operator": "zhang",
+      "event": "REPAIR_STARTED",
+      "detail": "{\"workorder_id\": \"WO-20261202-143\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": "待审批",
+      "to_status": "已派工",
+      "operator": "supervisor",
+      "event": "APPROVAL_DISPATCH",
+      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-143",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"2ce040297dc2301e\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": "待审核",
+      "to_status": "待审核",
+      "operator": "admin",
+      "event": "EXPERT_REVIEW_LOG",
+      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"现场记录与诊断一致，准予入库（MOCK）\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:54:12+08:00\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": "待审核",
+      "to_status": "已关闭",
+      "operator": "admin",
+      "event": "EXPERT_APPROVED",
+      "detail": "{\"decision\": \"通过\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": "维修中",
+      "to_status": "待审核",
+      "operator": "zhang",
+      "event": "REPAIR_SUBMITTED",
+      "detail": "{\"actual_hours\": 3.5}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": "已派工",
+      "to_status": "维修中",
+      "operator": "zhang",
+      "event": "REPAIR_STARTED",
+      "detail": "{\"workorder_id\": \"WO-20261202-142\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": "待审批",
+      "to_status": "已派工",
+      "operator": "supervisor",
+      "event": "APPROVAL_DISPATCH",
+      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-142",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"case-0-t09b-1d029fae\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": "待审核",
+      "to_status": "待审核",
+      "operator": "admin",
+      "event": "EXPERT_REVIEW_LOG",
+      "detail": "{\"decision\": \"补充\", \"normalized\": \"SUPPLEMENT\", \"comment\": \"需补充现场证据\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:54:12+08:00\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": "待审核",
+      "to_status": "维修中",
+      "operator": "admin",
+      "event": "EXPERT_SUPPLEMENT",
+      "detail": "{\"decision\": \"补充\", \"comment\": \"需补充现场证据\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": "维修中",
+      "to_status": "待审核",
+      "operator": "zhang",
+      "event": "REPAIR_SUBMITTED",
+      "detail": "{\"actual_hours\": 2.0}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": "已派工",
+      "to_status": "维修中",
+      "operator": "zhang",
+      "event": "REPAIR_STARTED",
+      "detail": "{\"workorder_id\": \"WO-20261202-141\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": "待审批",
+      "to_status": "已派工",
+      "operator": "supervisor",
+      "event": "APPROVAL_DISPATCH",
+      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-141",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"fa8d89b98ff7adea\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-140",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-140",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"ff9b87126ba3b324\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-139",
+      "from_status": "待审批",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "APPROVAL_BLOCKED_BY_ERP",
+      "detail": "{\"decision\": \"approved\", \"reason\": \"ERP库存未知或短缺\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-139",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-139",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"f91a9305659aa7d2\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "待审核",
+      "to_status": "待审核",
+      "operator": "admin",
+      "event": "EXPERT_REVIEW_LOG",
+      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"准予入库\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:54:12+08:00\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "待审核",
+      "to_status": "已关闭",
+      "operator": "admin",
+      "event": "EXPERT_APPROVED",
+      "detail": "{\"decision\": \"通过\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "维修中",
+      "to_status": "待审核",
+      "operator": "zhang",
+      "event": "REPAIR_SUBMITTED",
+      "detail": "{\"actual_hours\": 3.0}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "已派工",
+      "to_status": "维修中",
+      "operator": "zhang",
+      "event": "REPAIR_STARTED",
+      "detail": "{\"workorder_id\": \"WO-20261202-138\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "待审批",
+      "to_status": "已派工",
+      "operator": "supervisor",
+      "event": "APPROVAL_DISPATCH",
+      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "待审批",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "APPROVAL_REJECTED",
+      "detail": "{\"decision\": \"pending\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-138",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"4c387d16bd689ef8\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-137",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"t04-idem-e0faea9c\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:54:12+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-136",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"case-2-analysis-2-156a298e\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": "待审核",
+      "to_status": "待审核",
+      "operator": "admin",
+      "event": "EXPERT_REVIEW_LOG",
+      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"现场记录与诊断一致，准予入库（MOCK）\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:52:42+08:00\"}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": "待审核",
+      "to_status": "已关闭",
+      "operator": "admin",
+      "event": "EXPERT_APPROVED",
+      "detail": "{\"decision\": \"通过\"}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": "维修中",
+      "to_status": "待审核",
+      "operator": "zhang",
+      "event": "REPAIR_SUBMITTED",
+      "detail": "{\"actual_hours\": 3.5}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": "已派工",
+      "to_status": "维修中",
+      "operator": "zhang",
+      "event": "REPAIR_STARTED",
+      "detail": "{\"workorder_id\": \"WO-20261202-135\"}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": "待审批",
+      "to_status": "已派工",
+      "operator": "supervisor",
+      "event": "APPROVAL_DISPATCH",
+      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": "待创建",
+      "to_status": "待审批",
+      "operator": "supervisor",
+      "event": "DISPATCH_PREPARED",
+      "detail": "{\"candidates\": [\"T-001\"]}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
+    {
+      "workorder_id": "WO-20261202-135",
+      "from_status": null,
+      "to_status": "待创建",
+      "operator": "supervisor",
+      "event": "WORKORDER_CREATED",
+      "detail": "{\"idempotency_key\": \"case-0-analysis-0-156a298e\", \"source\": \"wo03-3\"}",
+      "changed_at": "2026-12-02T13:52:42+08:00"
+    },
     {
       "workorder_id": "WO-20261202-134",
       "from_status": null,
@@ -567,465 +1026,6 @@
       "event": "WORKORDER_CREATED",
       "detail": "{\"idempotency_key\": \"5c89a2a1b153dc75\", \"source\": \"wo03-3\"}",
       "changed_at": "2026-12-02T13:48:16+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-129",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:48:16+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-129",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"9423ccd9b96b6578\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:48:16+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-128",
-      "from_status": "待审批",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "APPROVAL_BLOCKED_BY_ERP",
-      "detail": "{\"decision\": \"approved\", \"reason\": \"ERP库存未知或短缺\"}",
-      "changed_at": "2026-12-02T13:48:16+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-128",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:48:16+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-128",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"a7ae969549d28160\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "待审核",
-      "to_status": "待审核",
-      "operator": "admin",
-      "event": "EXPERT_REVIEW_LOG",
-      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"准予入库\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:48:15+08:00\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "待审核",
-      "to_status": "已关闭",
-      "operator": "admin",
-      "event": "EXPERT_APPROVED",
-      "detail": "{\"decision\": \"通过\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "维修中",
-      "to_status": "待审核",
-      "operator": "zhang",
-      "event": "REPAIR_SUBMITTED",
-      "detail": "{\"actual_hours\": 3.0}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "已派工",
-      "to_status": "维修中",
-      "operator": "zhang",
-      "event": "REPAIR_STARTED",
-      "detail": "{\"workorder_id\": \"WO-20261202-127\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "待审批",
-      "to_status": "已派工",
-      "operator": "supervisor",
-      "event": "APPROVAL_DISPATCH",
-      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "待审批",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "APPROVAL_REJECTED",
-      "detail": "{\"decision\": \"pending\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-127",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"037b3bd0ecb89681\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-126",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"t04-idem-8badeb71\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:48:15+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-125",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"case-2-analysis-2-33f5597a\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": "待审核",
-      "to_status": "待审核",
-      "operator": "admin",
-      "event": "EXPERT_REVIEW_LOG",
-      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"现场记录与诊断一致，准予入库（MOCK）\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:46:47+08:00\"}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": "待审核",
-      "to_status": "已关闭",
-      "operator": "admin",
-      "event": "EXPERT_APPROVED",
-      "detail": "{\"decision\": \"通过\"}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": "维修中",
-      "to_status": "待审核",
-      "operator": "zhang",
-      "event": "REPAIR_SUBMITTED",
-      "detail": "{\"actual_hours\": 3.5}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": "已派工",
-      "to_status": "维修中",
-      "operator": "zhang",
-      "event": "REPAIR_STARTED",
-      "detail": "{\"workorder_id\": \"WO-20261202-124\"}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": "待审批",
-      "to_status": "已派工",
-      "operator": "supervisor",
-      "event": "APPROVAL_DISPATCH",
-      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-124",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"case-0-analysis-0-33f5597a\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:46:47+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-123",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"case-2-analysis-2-6c4d2232\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": "待审核",
-      "to_status": "待审核",
-      "operator": "admin",
-      "event": "EXPERT_REVIEW_LOG",
-      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"现场记录与诊断一致，准予入库（MOCK）\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:42:34+08:00\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": "待审核",
-      "to_status": "已关闭",
-      "operator": "admin",
-      "event": "EXPERT_APPROVED",
-      "detail": "{\"decision\": \"通过\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": "维修中",
-      "to_status": "待审核",
-      "operator": "zhang",
-      "event": "REPAIR_SUBMITTED",
-      "detail": "{\"actual_hours\": 3.5}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": "已派工",
-      "to_status": "维修中",
-      "operator": "zhang",
-      "event": "REPAIR_STARTED",
-      "detail": "{\"workorder_id\": \"WO-20261202-122\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": "待审批",
-      "to_status": "已派工",
-      "operator": "supervisor",
-      "event": "APPROVAL_DISPATCH",
-      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-122",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"case-0-analysis-0-6c4d2232\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": "待审核",
-      "to_status": "待审核",
-      "operator": "admin",
-      "event": "EXPERT_REVIEW_LOG",
-      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"专用测试审核通过\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:42:34+08:00\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": "待审核",
-      "to_status": "已关闭",
-      "operator": "admin",
-      "event": "EXPERT_APPROVED",
-      "detail": "{\"decision\": \"通过\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": "维修中",
-      "to_status": "待审核",
-      "operator": "zhang",
-      "event": "REPAIR_SUBMITTED",
-      "detail": "{\"actual_hours\": 1.0}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": "已派工",
-      "to_status": "维修中",
-      "operator": "zhang",
-      "event": "REPAIR_STARTED",
-      "detail": "{\"workorder_id\": \"WO-20261202-121\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": "待审批",
-      "to_status": "已派工",
-      "operator": "supervisor",
-      "event": "APPROVAL_DISPATCH",
-      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-121",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"ef5f638f237d8dd0\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": "待审核",
-      "to_status": "待审核",
-      "operator": "admin",
-      "event": "EXPERT_REVIEW_LOG",
-      "detail": "{\"decision\": \"通过\", \"normalized\": \"APPROVED\", \"comment\": \"现场记录与诊断一致，准予入库（MOCK）\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:42:34+08:00\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": "待审核",
-      "to_status": "已关闭",
-      "operator": "admin",
-      "event": "EXPERT_APPROVED",
-      "detail": "{\"decision\": \"通过\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": "维修中",
-      "to_status": "待审核",
-      "operator": "zhang",
-      "event": "REPAIR_SUBMITTED",
-      "detail": "{\"actual_hours\": 3.5}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": "已派工",
-      "to_status": "维修中",
-      "operator": "zhang",
-      "event": "REPAIR_STARTED",
-      "detail": "{\"workorder_id\": \"WO-20261202-120\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": "待审批",
-      "to_status": "已派工",
-      "operator": "supervisor",
-      "event": "APPROVAL_DISPATCH",
-      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-120",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"case-0-t09b-28993f2b\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": "待审核",
-      "to_status": "待审核",
-      "operator": "admin",
-      "event": "EXPERT_REVIEW_LOG",
-      "detail": "{\"decision\": \"补充\", \"normalized\": \"SUPPLEMENT\", \"comment\": \"需补充现场证据\", \"reviewer\": \"admin\", \"reviewed_at\": \"2026-12-02T13:42:34+08:00\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": "待审核",
-      "to_status": "维修中",
-      "operator": "admin",
-      "event": "EXPERT_SUPPLEMENT",
-      "detail": "{\"decision\": \"补充\", \"comment\": \"需补充现场证据\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": "维修中",
-      "to_status": "待审核",
-      "operator": "zhang",
-      "event": "REPAIR_SUBMITTED",
-      "detail": "{\"actual_hours\": 2.0}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": "已派工",
-      "to_status": "维修中",
-      "operator": "zhang",
-      "event": "REPAIR_STARTED",
-      "detail": "{\"workorder_id\": \"WO-20261202-119\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": "待审批",
-      "to_status": "已派工",
-      "operator": "supervisor",
-      "event": "APPROVAL_DISPATCH",
-      "detail": "{\"decision\": \"approved\", \"assignee_id\": \"T-001\", \"comment\": \"\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": "待创建",
-      "to_status": "待审批",
-      "operator": "supervisor",
-      "event": "DISPATCH_PREPARED",
-      "detail": "{\"candidates\": [\"T-001\"]}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
-    },
-    {
-      "workorder_id": "WO-20261202-119",
-      "from_status": null,
-      "to_status": "待创建",
-      "operator": "supervisor",
-      "event": "WORKORDER_CREATED",
-      "detail": "{\"idempotency_key\": \"bbfb34121b2ac166\", \"source\": \"wo03-3\"}",
-      "changed_at": "2026-12-02T13:42:34+08:00"
     }
   ]
 }
