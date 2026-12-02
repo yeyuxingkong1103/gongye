@@ -4,13 +4,13 @@
   "version_to": "v1",
   "snapshot_v1": {
     "label": "v1",
-    "commit": "5bcc32d5876c81fb525a308b724eb2b7d499595f",
-    "manifest_sha256": "33c064bf05e8d5a7547ea9cee92d74fbda9df3a686958774ea0437cb8f0b8e0c"
+    "commit": "local-pre-git",
+    "manifest_sha256": "33798a3183442440054f5feda98b2d0816365a918e0261cd24b7c29363358e51"
   },
   "snapshot_v2": {
     "label": "v2",
-    "commit": "5bcc32d5876c81fb525a308b724eb2b7d499595f",
-    "manifest_sha256": "2ffc2f2bff433f7d36300e0e55320b30856071032baeeff4ed6cbcf72d58f807"
+    "commit": "local-pre-git",
+    "manifest_sha256": "8186a0bdade16812a766dc7783b284a93fe16a2154f7249452508c8e093b4ff5"
   },
   "rollback": {
     "label": "v1",
@@ -18,14 +18,14 @@
     "restored": [
       {
         "name": "wo03-1_inventory.json",
-        "before_sha256": "a0a72073e7169b108c83b691ed881392c795bee204cf2e917edd8575b2730cf4",
-        "after_sha256": "a0a72073e7169b108c83b691ed881392c795bee204cf2e917edd8575b2730cf4",
+        "before_sha256": "2350fe5e2fb1703aa19aaac27f0f15c498cad62229182a6f6a8b148ad70288a2",
+        "after_sha256": "2350fe5e2fb1703aa19aaac27f0f15c498cad62229182a6f6a8b148ad70288a2",
         "match_snapshot": true
       },
       {
         "name": "wo03-1_chunk_compare.json",
-        "before_sha256": "254d380d82e6113c2d726f7d159d0372520d8180b2da65374283978e21ffebab",
-        "after_sha256": "217febc360db2135aa00c29a3af460eb1466728967ab27025b6ce4e31dd9def8",
+        "before_sha256": "33d1eb26172ff7df41d83606e939d9fbd79dfc9b065400129be5ae0b4030ffa6",
+        "after_sha256": "c9ed1b89a3f2fe9a489c1f792474540903a05baa8fe7e28d240a7d2403244305",
         "match_snapshot": true
       },
       {
@@ -47,7 +47,7 @@
         "match_snapshot": true
       }
     ],
-    "rolled_back_at": "2026-12-01T19:22:00+08:00"
+    "rolled_back_at": "2026-12-02T08:15:58+08:00"
   },
   "checks": {
     "simulated_increment_present_before_rollback": true,

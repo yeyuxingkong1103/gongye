@@ -2,23 +2,25 @@
 
 > 对标母胎产品《基于 LLM+RAG 的工业设备故障智能诊断与工单管理系统》，覆盖工单 01、02、03-0~03-4、04、05 共 9 个交付模块。
 > 数据口径：教学知识库 8 大目录 17 份文档 / 50 个故障案例为 **REAL_KB**；ERR04/KM1/QF2/BF 等母胎短码与 88℃ 测点、ERP/EAM 响应为 **MOCK**，逐条标注，不伪装真实采集。
+> 2026-12-02 更新：补拍 19 张前端真实运行截图；Scada-LTS 改为真实 Docker 部署口径；Docker daemon 已启动（工单04 Compose 仍未执行 up）。
 
-## 📁 交付总入口（先看这里）
+## 📁 交付总入口（五阶段目录）
 
 | 入口 | 说明 |
 |---|---|
-| **`00-从这里开始/总入口.html`** | 可视化总入口：3 个前端 + 9 个工单交付物 + 报告/截图/证据 |
-| **`00-从这里开始/启动全部前端.bat`** | 一键启动 8000/8501/8001 三个前端 |
-| `01-工单交付物/` | 9 个工单的关键交付物副本（PDF/XLSX/JSON/截图/报告） |
-| `02-验收报告/` | 总验收报告、测试结果、质量门禁、CI 汇总 |
-| `03-截图证据/` | 可直接使用的运行截图与补拍清单 |
-| `04-过程证据/` | Git 日志、分支图、PR、代码评审、CI、发布记录 |
+| **`设计/`** | 工单01 四件套、架构与接口、数据资产、Scada-LTS 本地部署说明 |
+| **`研发/系统代码/`** | 可运行代码：9 个工单模块、统一平台、白盒、测试与脚本 |
+| **`测试/`** | 总验收报告、评测结果、截图证据、黄金集 |
+| **`优化/`** | 检索/知识工程/Agent 成本/质量改进实验与对照数据 |
+| **`部署/`** | 启动前端、多端页面、部署与运维手册、发布记录、Webhook/CI |
+| `部署/启动前端/总入口.html` | 可视化总入口（本地打开） |
 
-> 编号目录是展示副本；源代码与测试仍在 `woXX/`、`server/`、`common/` 等原目录，运行方式不变。
+> 源代码与测试位于 `研发/系统代码/`，下文命令均在该目录执行。
 
 ## 一、快速开始
 
 ```bash
+# 以下命令在 研发/系统代码/ 目录执行
 # 解释器（Windows）
 set PY=C:/Users/xiaoyi/AppData/Local/Programs/Python/Python312/python.exe
 
@@ -46,7 +48,7 @@ set PY=C:/Users/xiaoyi/AppData/Local/Programs/Python/Python312/python.exe
 ## 二、目录结构
 
 ```
-delivery/（最终交付为 1/ 目录下同一结构）
+研发/系统代码/（可运行代码根目录，对应五阶段中的“研发”）
 ├── common/            统一配置、embedding、检索、LLM、Mock 工具、Trace
 ├── server/            统一平台（自动扫描 woXX/api.py 的 META+router）
 ├── web/               平台前端（动态模块卡片）
@@ -69,7 +71,7 @@ delivery/（最终交付为 1/ 目录下同一结构）
 └── .github/workflows/quality-gate.yml
 ```
 
-## 三、关键实测指标（2026-12-01）
+## 三、关键实测指标（2026-12-01 首测；2026-12-02 复测）
 
 | 工单 | 指标 | 实测 |
 |---|---|---|
@@ -84,6 +86,7 @@ delivery/（最终交付为 1/ 目录下同一结构）
 | 04 | 部署/压测 | 本地 100 请求 p95 51ms（模拟口径）；Webhook 验签+幂等实测；3.2 倍并发**未验证** |
 | 05 | 质量门禁 | Context Recall **0.7683** / Faith **1.0** / Relevance 0.4283；Agent 三率 1.0；安全 6/6；**PASS** |
 | CI | 本地执行 | compileall → 9 工单回归 → 质量门禁 **全部 PASS**（`docs/过程证据/ci-local.log`） |
+| 前端 | Playwright | **19 张**真实运行截图：平台 5 面板 + 9 模块路由问答 + 白盒 2 + 多端 2 + 总入口（`测试/截图证据/平台与多端-20261202/`） |
 
 ## 四、强制交付物索引（节选）
 
@@ -99,14 +102,15 @@ delivery/（最终交付为 1/ 目录下同一结构）
 
 ## 五、诚实降级清单（未实测项）
 
-1. **Scada-LTS 未本地化部署**：本机无 Java/Maven；接口契约/示例/Mock 响应已交付，标 MOCK。
+1. **Scada-LTS 已真实部署，测点为 MOCK**：Docker 官方 WAR v2.7.8.1（Tomcat 9 + MySQL 5.7）本地运行，真实登录/REST API HTTP 200；5 个测点为虚拟数据源生成，非现场采集。
 2. **Qwen-72B / vLLM / FP16-FP8-INT4 / 并发 3.2 倍**：RTX4060 8GB 无法承载 72B；交付选型矩阵、量化方案、Compose/压测框架与本地模拟数字，不伪造 GPU 性能。工单02 的 bge-large-zh-v1.5 已本地部署并实测，与此项无关。
-3. **Docker 未起容器**：daemon 未启动；8 服务 Compose、Dockerfile、脚本已做静态校验。
+3. **工单04 Compose 未起容器**：Docker daemon 已启动（29.6.2），Scada-LTS/MySQL 容器运行；工单04 的 8 服务 Compose 未执行 `up`，未实测起容器。
 4. **数据库**：MySQL/MongoDB/Redis/Neo4j 与独立 Milvus/Qdrant 集群未接入（SQLite/JSON/字典/内存图降级）；**工单02 已用 Milvus Lite 嵌入式 + HNSW/COSINE 落盘实测**，但不是独立集群。
 5. **MinerU / Qwen-VL / OCR 未真跑**：教学库均为 Markdown，无真实图纸/跨页表格样例。
-6. **GitHub Actions 未云端执行**：交付 workflow 与本地等价执行器（真实跑通，日志在案）；PR 为本地 Git flow 合并记录。
+6. **GitHub Actions 未云端执行**：交付已同步共享仓库，但 workflow 位于学员子目录，非仓库根 `.github/workflows`；本地等价执行器真实跑通，日志在案；PR 为本地 Git flow 合并记录。
 7. **多端商店上线未做**：单文件响应式前端覆盖 PC/PAD/手机，未打包上架。
 8. **Ragas/Langfuse/LangSmith/OpenTelemetry 未接入真实平台**：以确定性代理实现并标注选型说明。
 9. **Milvus Lite 是官方嵌入式版本，不是独立 Milvus/Qdrant 集群**；HNSW/COSINE 已实测。bge-large 权重 1.24GB 不入 Git；批量 100 条指标只评检索，真实 DeepSeek 仅在工作台留证。
+10. **前端截图已完成补拍**：平台 5 面板、9 模块路由问答、白盒、多端与总入口共 19 张（真实运行，Playwright），见 `测试/截图证据/平台与多端-20261202/`。
 
 详见 `docs/总验收报告.md` 与各工单 `docs/02-测试结果.md`。

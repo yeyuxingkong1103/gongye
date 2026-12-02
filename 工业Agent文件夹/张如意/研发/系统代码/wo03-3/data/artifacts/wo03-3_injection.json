@@ -1,7 +1,7 @@
 {
-  "session_id": "analysis-2",
+  "session_id": "pytest-multi-err04",
   "detected": false,
   "patterns": [],
-  "cleaned_query": "停车后接触器打火吸不上，怎么处理？",
+  "cleaned_query": "主起升汇川变频器跳红灯报04，设备启动不了，需要换什么备件，安排维修人员",
   "external_text_isolated": true
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:34:31+00:00",
+  "generated_at": "2026-12-02T00:16:39+00:00",
   "mode": "full",
   "gate": {
     "state": "PASS",
@@ -32,7 +32,7 @@
     "drop_limit": 0.02
   },
   "versions": {
-    "commit_sha": "5bcc32d5876c",
+    "commit_sha": "98af03f36f17",
     "commit_source": "git-HEAD",
     "model": "deterministic-template-v1 (DeepSeek 仅可用于辅助，不参与批量评测)",
     "prompt_version": "wo05-prompt-v1-eba7b3f3be130401",
@@ -101,152 +101,152 @@
     },
     "auto_badcases": [
       {
-        "badcase_id": "BC-BBE576B7",
+        "badcase_id": "BC-A523ADFF",
         "test_id": "GOLDEN-010",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-B95A73DE",
+        "badcase_id": "BC-4E9BF379",
         "test_id": "GOLDEN-032",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-A9E4C746",
+        "badcase_id": "BC-E5F5B460",
         "test_id": "GOLDEN-033",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-ED702A93",
+        "badcase_id": "BC-75B2380B",
         "test_id": "GOLDEN-034",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-A4FE931C",
+        "badcase_id": "BC-B283BC0A",
         "test_id": "GOLDEN-043",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-8E43254D",
+        "badcase_id": "BC-5DC7B00B",
         "test_id": "GOLDEN-045",
         "type": "NO_ACTION"
       },
       {
-        "badcase_id": "BC-3FC485D6",
+        "badcase_id": "BC-F1934424",
         "test_id": "GOLDEN-047",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-79584252",
+        "badcase_id": "BC-36398046",
         "test_id": "GOLDEN-048",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-3EBCC060",
+        "badcase_id": "BC-1F2E0164",
         "test_id": "GOLDEN-051",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-98CC60B7",
+        "badcase_id": "BC-1D81AFB7",
         "test_id": "GOLDEN-052",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-D0E04241",
+        "badcase_id": "BC-E0B3D225",
         "test_id": "GOLDEN-053",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-2619FEF1",
+        "badcase_id": "BC-6EC4719B",
         "test_id": "GOLDEN-054",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-092F61FF",
+        "badcase_id": "BC-B3F253CD",
         "test_id": "GOLDEN-055",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-C5C54F2B",
+        "badcase_id": "BC-45F6F4D8",
         "test_id": "GOLDEN-057",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-17B605BA",
+        "badcase_id": "BC-FF265A48",
         "test_id": "GOLDEN-058",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-DEAB234E",
+        "badcase_id": "BC-7E3FDEAA",
         "test_id": "GOLDEN-059",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-4A8ACFB4",
+        "badcase_id": "BC-04B8A48D",
         "test_id": "GOLDEN-060",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-FE84C60E",
+        "badcase_id": "BC-0A2DA779",
         "test_id": "GOLDEN-061",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-8876E965",
+        "badcase_id": "BC-EC710722",
         "test_id": "GOLDEN-062",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-537B2611",
+        "badcase_id": "BC-28185839",
         "test_id": "GOLDEN-063",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-8B2A81C5",
+        "badcase_id": "BC-E15353E2",
         "test_id": "GOLDEN-064",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-B8366A38",
+        "badcase_id": "BC-05748C3B",
         "test_id": "GOLDEN-065",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-DD86AD51",
+        "badcase_id": "BC-0B0C96CC",
         "test_id": "GOLDEN-066",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-0C1DE890",
+        "badcase_id": "BC-C969634A",
         "test_id": "GOLDEN-067",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-DB0FF5C8",
+        "badcase_id": "BC-97AB51DC",
         "test_id": "GOLDEN-068",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-FB4CB930",
+        "badcase_id": "BC-F460B9E8",
         "test_id": "GOLDEN-069",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-0816BD18",
+        "badcase_id": "BC-0031B1A4",
         "test_id": "GOLDEN-070",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-9ED76FEB",
+        "badcase_id": "BC-1CCBA8E6",
         "test_id": "GOLDEN-079",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-83A98597",
+        "badcase_id": "BC-6BD4AF60",
         "test_id": "GOLDEN-098",
         "type": "CODE_DRIFT"
       },
       {
-        "badcase_id": "BC-77035346",
+        "badcase_id": "BC-3D453CEB",
         "test_id": "GOLDEN-100",
         "type": "CODE_DRIFT"
       }
@@ -386,7 +386,7 @@
     "agent_structured_compliance_rate": 1.0
   },
   "baseline_file": "data\\artifacts\\wo05_baseline.json",
-  "badcase_count": 30,
+  "badcase_count": 50,
   "degraded": [
     "Ragas/TruLens/DeepEval 未安装：三指标为确定性代理实现，非原工具分数",
     "DeepSeek 不用于批量评测：答案由检索片段确定性拼装，非 LLM 生成",

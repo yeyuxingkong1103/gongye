@@ -271,3 +271,8 @@ def test_chat_turn_runs_trace_and_flags_safety():
     assert "安全校验失败" in r["answer"]
     assert len(r["trace"]["spans"]) == 8
     assert badcase.get_badcase(badcase.BADCASES[-1]["badcase_id"])["defect_type"] == "SAFETY_VIOLATION"
+    # 门禁类提问必须回答真实门禁结果，而非误跑诊断 Trace 并产生 Badcase
+    g = api.chat_turn("跑一次全量质量门禁，结果是什么？")
+    assert g["trace"]["kind"] == "quality_gate"
+    assert g["trace"]["state"] in eval_gate.STATES
+    assert "质量门禁" in g["answer"] and "确定性代理" in g["answer"]

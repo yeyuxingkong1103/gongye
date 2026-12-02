@@ -56,12 +56,12 @@
     "secrets_not_inline": true
   },
   "daemon_probe": {
-    "running": false,
-    "server_version": null,
-    "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified."
+    "running": true,
+    "server_version": "29.6.2",
+    "stderr": ""
   },
   "containers_started": false,
-  "status": "配置已生成，daemon未启动，未实测起容器",
+  "status": "配置已生成；本次仅做静态校验与 daemon 探测，未执行 compose up",
   "honesty_note": "Dockerfile/Compose/脚本均为静态交付，不代表容器已运行；离线部署验证未实测。",
   "expected_services": [
     "fastapi",

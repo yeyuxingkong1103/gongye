@@ -175,7 +175,7 @@
     "delta_selection_accuracy": 0.4286,
     "tool_count": 7,
     "write_tools_requiring_approval": 4,
-    "discovery_log_size": 112,
+    "discovery_log_size": 36,
     "rows": [
       {
         "query": "主起升变频器温度测点88度是多少",
@@ -264,7 +264,7 @@
         "eam_create_and_dispatch",
         "flywheel_publish_case"
       ],
-      "at": "2026-12-01T19:33:26+08:00"
+      "at": "2026-12-02T08:16:23+08:00"
     },
     {
       "event": "TOOLS_DISCOVERED",
@@ -278,7 +278,7 @@
         "eam_create_and_dispatch",
         "flywheel_publish_case"
       ],
-      "at": "2026-12-01T19:33:26+08:00"
+      "at": "2026-12-02T08:16:23+08:00"
     },
     {
       "event": "TOOLS_DISCOVERED",
@@ -292,22 +292,29 @@
         "eam_create_and_dispatch",
         "flywheel_publish_case"
       ],
-      "at": "2026-12-01T19:33:26+08:00"
+      "at": "2026-12-02T08:16:23+08:00"
     },
     {
       "event": "TOOL_SELECTED",
-      "query": "主起升变频器温度测点88度是多少",
+      "query": "查询SCADA温度测点",
       "tool": "scada_get_point",
       "scores": {
-        "scada_get_point": 2,
-        "scada_list_alarms": 0,
-        "erp_query_inventory": 0,
+        "scada_get_point": 4,
+        "scada_list_alarms": 2,
+        "erp_query_inventory": 1,
         "erp_deduct_inventory": 0,
         "erp_create_transfer": 0,
         "eam_create_and_dispatch": 0,
         "flywheel_publish_case": 0
       },
-      "at": "2026-12-01T19:33:26+08:00"
+      "at": "2026-12-02T08:16:23+08:00"
+    },
+    {
+      "event": "APPROVAL_GATE",
+      "tool": "erp_deduct_inventory",
+      "requiresApproval": true,
+      "approved": false,
+      "at": "2026-12-02T08:16:23+08:00"
     },
     {
       "event": "TOOLS_DISCOVERED",
@@ -321,22 +328,7 @@
         "eam_create_and_dispatch",
         "flywheel_publish_case"
       ],
-      "at": "2026-12-01T19:33:26+08:00"
-    },
-    {
-      "event": "TOOL_SELECTED",
-      "query": "查询IGBT模块本地和安全库存",
-      "tool": "erp_query_inventory",
-      "scores": {
-        "scada_get_point": 1,
-        "scada_list_alarms": 1,
-        "erp_query_inventory": 5,
-        "erp_deduct_inventory": 1,
-        "erp_create_transfer": 0,
-        "eam_create_and_dispatch": 0,
-        "flywheel_publish_case": 0
-      },
-      "at": "2026-12-01T19:33:26+08:00"
+      "at": "2026-12-02T08:16:23+08:00"
     }
   ],
   "injection_demo": {

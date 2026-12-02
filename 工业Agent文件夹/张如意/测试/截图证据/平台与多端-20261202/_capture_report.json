@@ -1,0 +1,118 @@
+{
+  "captured_at": "2026-12-02",
+  "base": "http://localhost:8000/ · http://localhost:8501/ · http://localhost:8001/",
+  "screenshots": [
+    {
+      "file": "01-平台总览.png",
+      "desc": "统一平台 · 总览（能力卡片 + 15 动作链路）"
+    },
+    {
+      "file": "02-平台工单中心.png",
+      "desc": "工单中心 Tab：六态状态机、六要素、ERP 备件、权限、MCP"
+    },
+    {
+      "file": "03-平台知识图谱.png",
+      "desc": "知识图谱 Tab：实体/关系、切块对比、图谱增强"
+    },
+    {
+      "file": "04-平台监控评测.png",
+      "desc": "监控评测 Tab：质量门禁、Badcase、Trace、评测"
+    },
+    {
+      "file": "05-平台部署验收.png",
+      "desc": "部署验收 Tab：8 服务编排、选型、压测、CI/CD"
+    },
+    {
+      "file": "06-模块wo01-产业认知.png",
+      "desc": "自动路由问答 · 期望/实际：产业认知 / 已路由 → 产业认知",
+      "route": "已路由 → 产业认知",
+      "failed": false
+    },
+    {
+      "file": "07-模块wo02-检索基线.png",
+      "desc": "自动路由问答 · 期望/实际：检索基线 / 已路由 → 检索基线",
+      "route": "已路由 → 检索基线",
+      "failed": false
+    },
+    {
+      "file": "08-模块wo03-0-综合验收.png",
+      "desc": "自动路由问答 · 期望/实际：综合验收 / 已路由 → 综合验收",
+      "route": "已路由 → 综合验收",
+      "failed": false
+    },
+    {
+      "file": "09-模块wo03-1-知识工程.png",
+      "desc": "自动路由问答 · 期望/实际：知识工程 / 已路由 → 知识工程",
+      "route": "已路由 → 知识工程",
+      "failed": false
+    },
+    {
+      "file": "10-模块wo03-2-混合检索.png",
+      "desc": "自动路由问答 · 期望/实际：混合检索 / 已路由 → 混合检索",
+      "route": "已路由 → 混合检索",
+      "failed": false
+    },
+    {
+      "file": "11-模块wo03-3-智能诊断.png",
+      "desc": "自动路由问答 · 期望/实际：智能诊断 / 已路由 → 智能诊断",
+      "route": "已路由 → 智能诊断",
+      "failed": false
+    },
+    {
+      "file": "12-模块wo03-4-工单中心.png",
+      "desc": "自动路由问答 · 期望/实际：工单中心 / 已路由 → 工单中心",
+      "route": "已路由 → 工单中心",
+      "failed": false
+    },
+    {
+      "file": "13-模块wo04-部署.png",
+      "desc": "自动路由问答 · 期望/实际：部署 / 已路由 → 部署",
+      "route": "已路由 → 部署",
+      "failed": false
+    },
+    {
+      "file": "14-模块wo05-监控评测.png",
+      "desc": "自动路由问答 · 期望/实际：监控评测 / 已路由 → 监控评测",
+      "route": "已路由 → 监控评测",
+      "failed": false
+    },
+    {
+      "file": "15-工单02白盒-初始页.png",
+      "desc": "工单02 白盒工作台 · 初始页（正式栈 bge-large + Milvus）"
+    },
+    {
+      "file": "16-工单02白盒-问答.png",
+      "desc": "工单02 白盒 · 真实提问与 Top-3 召回透视",
+      "llm_toggle": {
+        "found": true,
+        "was": true,
+        "now": false
+      }
+    },
+    {
+      "file": "17-工单04多端-PC.png",
+      "desc": "工单04 多端页面 · PC 视口 1600×1000"
+    },
+    {
+      "file": "18-工单04多端-手机.png",
+      "desc": "工单04 多端页面 · 手机视口 390×844（响应式）"
+    },
+    {
+      "file": "19-总入口.png",
+      "desc": "总入口页 · 三个前端与工单交付物导航"
+    }
+  ],
+  "route_mismatches": [],
+  "console_errors": [],
+  "environment": "Docker 29.6.2 running (Scada-LTS v2.7.8.1 containers up); platform :8000, whitebox :8501, multiterminal :8001; Playwright 1.62 / Chromium headless",
+  "retakes": [
+    "01-平台总览.png: 修正部署就绪卡片 daemon 文案后重拍",
+    "14-模块wo05-监控评测.png: 修复门禁问答后重拍"
+  ],
+  "notes": [
+    "白盒问答使用离线确定性模式（DeepSeek 开关关闭），未新增 LLM 调用",
+    "多端页为独立静态文件模式，平台接口不可用提示为预期降级",
+    "总入口页已更新为 2026-12-02 口径并重拍（Scada-LTS 已 Docker 部署；工单04 Compose 未执行 up）",
+    "总验收报告/系统说明/发布记录/启动清单已同步更新"
+  ]
+}

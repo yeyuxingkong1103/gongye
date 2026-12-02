@@ -1,38 +1,38 @@
 {
-  "session_id": "analysis-2",
+  "session_id": "t14-low",
   "tag": "interrupted",
   "status": "interrupted",
   "diagnosis_json": {
     "fault_classification": {
       "device_id": "EQ-PORT-CRANE-03",
-      "fault_type": "停车后交流接触器主触头烧蚀/线圈欠压，怎么处理？ [标准术语:交流接触器主触头烧蚀/线圈欠压]",
-      "fault_code": "KM1",
+      "fault_type": "设备运行有点异常，帮忙诊断一下",
+      "fault_code": "UNKNOWN",
       "root_cause": [
         {
-          "candidate": "### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n- **排查步骤**：①测驱动器三相进线电压及瞬间跌落；②检",
+          "candidate": "# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后",
           "status": "待现场检测确认",
           "data_status": "HISTORICAL_CASE",
-          "source": "故障库/50个故障案例库.md#案例 23｜伺服报欠压"
+          "source": "点检标准/日点检表.md#电气设备日点检表"
         },
         {
-          "candidate": "### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n- **排查步骤**：①总线诊断工具抓包统计 CRC 校验错误",
+          "candidate": "## 异常记录与闭环\n\n| 序号 | 发现时间 | 设备编号 | 异常描述 | 处理方式 | 上报工单号 | 处理人 | 确认人 |\n|---|---|---|---|---|--",
           "status": "待现场检测确认",
           "data_status": "HISTORICAL_CASE",
-          "source": "故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程"
+          "source": "点检标准/日点检表.md#异常记录与闭环"
         },
         {
-          "candidate": "### 案例 12｜PLC 数字量输出点不动作\n- **现象**：程序中输出线圈已置位，但现场接触器不吸合。\n- **排查步骤**：①万用表测输出端子对公共端电压（应有 24V/2",
+          "candidate": "## 一、应急组织机构与职责\n\n应急组织共 **13 人**（与《电机烧毁应急演练方案》分组完全一致），日常各司其职、应急时按组集结：\n\n| 组别 | 人数 | 组成 | 职责 |",
           "status": "待现场检测确认",
           "data_status": "HISTORICAL_CASE",
-          "source": "故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作"
+          "source": "应急演练/电气设备应急预案.md#一、应急组织机构与职责"
         }
       ]
     },
-    "confidence_score": 0.71,
+    "confidence_score": 0.7124,
     "evidence_sources": [
       {
-        "source": "故障库/50个故障案例库.md#案例 23｜伺服报欠压",
-        "section": "案例 23｜伺服报欠压",
+        "source": "点检标准/日点检表.md#电气设备日点检表",
+        "section": "电气设备日点检表",
         "data_status": "HISTORICAL_CASE",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -42,8 +42,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程",
-        "section": "案例 35｜总线传输模拟量偶发跳满量程",
+        "source": "点检标准/日点检表.md#异常记录与闭环",
+        "section": "异常记录与闭环",
         "data_status": "HISTORICAL_CASE",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -53,8 +53,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作",
-        "section": "案例 12｜PLC 数字量输出点不动作",
+        "source": "应急演练/电气设备应急预案.md#一、应急组织机构与职责",
+        "section": "一、应急组织机构与职责",
         "data_status": "HISTORICAL_CASE",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -64,8 +64,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 23",
-        "section": "案例23",
+        "source": "故障库/50个故障案例库.md#案例 02",
+        "section": "案例02",
         "data_status": "REAL_KB",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -75,8 +75,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 12",
-        "section": "案例12",
+        "source": "故障库/50个故障案例库.md#案例 20",
+        "section": "案例20",
         "data_status": "REAL_KB",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -86,8 +86,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 35",
-        "section": "案例35",
+        "source": "故障库/50个故障案例库.md#案例 45",
+        "section": "案例45",
         "data_status": "REAL_KB",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -164,7 +164,7 @@
       {
         "step_order": 2,
         "is_safety_warning": false,
-        "action": "核对设备台账与故障代码，对照案例排查：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n- **排查步骤**：①测驱动器三相进线电压及瞬间跌落；②检查主回路熔断器（含半熔：阻值增大）；③目视母线电解电容有无鼓包漏液；④核对伺服变压器容量与线径。\n- **根本原因**：主回路一相熔芯氧化\"",
+        "action": "核对设备台账与故障代码，对照案例排查：# 电气设备日点检表\n\n> **适用范围**：车间配电柜、三相异步电机（含变频电机）、PLC 控制柜、伺服驱动器、现场传感器五大类设备。\n> **点检频次**：每班一次（早班到岗后 30 分钟内完成），单台设备点检时间约 5～10 分钟。**覆盖口径**：在运设备按片区分组包干、每班全量点检；备用/封存设备每周轮检一次",
         "data_status": "HISTORICAL_CASE"
       },
       {
@@ -213,7 +213,7 @@
     "schema": "wo03-3-diagnosis-v1"
   },
   "confidence_detail": {
-    "score": 0.71,
+    "score": 0.7124,
     "weights": {
       "retrieval": 0.3,
       "graph": 0.2,
@@ -221,8 +221,8 @@
       "completeness": 0.2
     },
     "components": {
-      "retrieval": 0.5618,
-      "graph": 0.4071,
+      "retrieval": 0.5763,
+      "graph": 0.3976,
       "scada": 1.0,
       "completeness": 0.8
     },
@@ -231,7 +231,7 @@
       "bonus": 0.0
     },
     "formula": "0.30*retrieval + 0.20*graph + 0.30*scada + 0.20*completeness - penalty + code_bonus",
-    "basis": "检索=0.5618(Top3相关性加权), 图谱=0.4071(最强关联), SCADA=1.0(4好点/0降级/1告警), 完整性=0.8(确认/候选/待验/安全四覆盖), 故障码一致=[](+0.0), 惩罚=0.0",
+    "basis": "检索=0.5763(Top3相关性加权), 图谱=0.3976(最强关联), SCADA=1.0(4好点/0降级/1告警), 完整性=0.8(确认/候选/待验/安全四覆盖), 故障码一致=[](+0.0), 惩罚=0.0",
     "penalties": [],
     "threshold": 0.75,
     "requires_human_review": true,

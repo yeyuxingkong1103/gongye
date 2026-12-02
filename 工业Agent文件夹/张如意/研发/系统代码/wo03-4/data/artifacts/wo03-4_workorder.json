@@ -2,7 +2,7 @@
   "cases": [
     {
       "ok": true,
-      "workorder_id": "WO-20261201-079",
+      "workorder_id": "WO-20261202-113",
       "created": true,
       "six_elements": {
         "fault_classification": {
@@ -104,15 +104,15 @@
             "attempts": 1,
             "data_status": "MOCK",
             "source": "ERP(MOCK)",
-            "timestamp": "2026-12-01T19:34:34+08:00",
-            "latency_ms": 1.904,
+            "timestamp": "2026-12-02T08:16:23+08:00",
+            "latency_ms": 1.119,
             "concurrency": 4
           }
         ],
         "part_count": 1,
         "concurrency": 4,
-        "p95_ms": 1.904,
-        "total_ms": 2.004,
+        "p95_ms": 1.119,
+        "total_ms": 1.206,
         "blocked": false,
         "shortage_count": 0,
         "data_status": "MOCK"
@@ -122,11 +122,11 @@
       "stage": "review",
       "review": {
         "ok": true,
-        "workorder_id": "WO-20261201-079",
+        "workorder_id": "WO-20261202-113",
         "status": "已关闭",
         "decision": "APPROVED",
         "reviewer": "admin",
-        "reviewed_at": "2026-12-01T19:34:34+08:00",
+        "reviewed_at": "2026-12-02T08:16:23+08:00",
         "kb_eligible": true,
         "data_status": "MOCK"
       },
@@ -174,7 +174,7 @@
     },
     {
       "ok": true,
-      "workorder_id": "WO-20261201-080",
+      "workorder_id": "WO-20261202-114",
       "created": true,
       "six_elements": {
         "fault_classification": {
@@ -286,15 +286,15 @@
             "attempts": 1,
             "data_status": "MOCK",
             "source": "ERP(MOCK)",
-            "timestamp": "2026-12-01T19:34:34+08:00",
-            "latency_ms": 4.535,
+            "timestamp": "2026-12-02T08:16:23+08:00",
+            "latency_ms": 0.693,
             "concurrency": 4
           }
         ],
         "part_count": 1,
         "concurrency": 4,
-        "p95_ms": 4.535,
-        "total_ms": 4.676,
+        "p95_ms": 0.693,
+        "total_ms": 0.751,
         "blocked": true,
         "shortage_count": 1,
         "data_status": "MOCK"
@@ -394,8 +394,8 @@
     ],
     "six_element_compliance_rate": 1.0,
     "workorder_id_format": [
-      "WO-20261201-079",
-      "WO-20261201-080"
+      "WO-20261202-113",
+      "WO-20261202-114"
     ],
     "idempotency": {
       "retry_created": false,
@@ -404,7 +404,7 @@
     },
     "inventory": {
       "concurrency": 8,
-      "p95_ms": 5.455,
+      "p95_ms": 0.826,
       "shortage_count": 1,
       "blocked": true,
       "items": [
@@ -432,8 +432,8 @@
           "attempts": 1,
           "data_status": "MOCK",
           "source": "ERP(MOCK)",
-          "timestamp": "2026-12-01T19:34:34+08:00",
-          "latency_ms": 5.345,
+          "timestamp": "2026-12-02T08:16:23+08:00",
+          "latency_ms": 0.816,
           "concurrency": 4
         },
         {
@@ -470,8 +470,8 @@
           "attempts": 1,
           "data_status": "MOCK",
           "source": "ERP(MOCK)",
-          "timestamp": "2026-12-01T19:34:34+08:00",
-          "latency_ms": 5.455,
+          "timestamp": "2026-12-02T08:16:23+08:00",
+          "latency_ms": 0.826,
           "concurrency": 4
         }
       ]
@@ -494,7 +494,7 @@
       "viewer_deduct_reason": "ROLE_FORBIDDEN",
       "viewer_create_ok": false,
       "viewer_create_reason": "ROLE_FORBIDDEN",
-      "alert_count": 12
+      "alert_count": 8
     },
     "mcp": {
       "golden_cases": 7,
@@ -509,7 +509,7 @@
       "delta_selection_accuracy": 0.4286,
       "tool_count": 7,
       "write_tools_requiring_approval": 4,
-      "discovery_log_size": 112,
+      "discovery_log_size": 36,
       "rows": [
         {
           "query": "主起升变频器温度测点88度是多少",
@@ -587,11 +587,11 @@
     },
     "flywheel": {
       "case_count": 3,
-      "version_count": 6,
-      "current_version": "v6",
-      "current_commit": "mock-92e2f59abdbd",
-      "rollback_count": 0,
-      "exception_queue_size": 204,
+      "version_count": 4,
+      "current_version": "v4",
+      "current_commit": "mock-26bd679efbc7",
+      "rollback_count": 2,
+      "exception_queue_size": 52,
       "backend": "dict快照（无 Milvus/Qdrant/Neo4j 服务）",
       "data_status": "MOCK"
     },

@@ -22,9 +22,9 @@
   "target": 0.917,
   "target_met": true,
   "latency_ms": {
-    "samples": 0,
-    "p50": 0.0,
-    "p95": 0.0,
+    "samples": 30,
+    "p50": 30.22,
+    "p95": 33.75,
     "note": "30条单请求逐条测双路并发时延；已预热jieba，排除100路批处理排队效应"
   },
   "config_version": {

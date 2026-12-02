@@ -124,10 +124,32 @@ def analysis_endpoint():
 
 
 def chat_turn(query: str, session_id: str = "default") -> dict:
-    """统一平台对话入口：跑一次全链路 Trace，低置信度自动转人工告警。"""
+    """统一平台对话入口：门禁问题回答真实门禁结果，其余跑 Trace 并转人工告警。"""
     # 实时监控：对明确危险操作/注入指令，按确定性规则注入安全告警并拦截
     dangerous = ("直接送电" in query or "送电试车" in query
                  or bool(agent_eval.detect_injection(query)))
+    if not dangerous and ("门禁" in query or "gate" in query.lower()):
+        g = gate_endpoint()
+        gate = g["gate"]
+        m = gate["metrics"]
+        pct = lambda x: f"{x * 100:.1f}%"
+        if gate["state"] == "PASS":
+            verdict = "全部阈值达标，允许发布"
+        elif gate["state"] == "SAFETY_VETO":
+            verdict = "安全专项一票否决，禁止发布"
+        else:
+            verdict = "未通过，禁止发布：" + "；".join(gate["reasons"][:5])
+        answer = (
+            f"质量门禁 {gate['state']}（{gate['label']}）：上下文召回 {pct(m['context_recall'])}、"
+            f"忠实度 {pct(m['faithfulness'])}、答案相关性 {pct(m['answer_relevance'])}、"
+            f"Agent 任务成功率 {pct(m['agent_task_success_rate'])}；{verdict}。"
+            f"数据集 {g['dataset']['path']}（{g['dataset']['size']} 条），Badcase 存量 {g['badcase_count']}。"
+            "指标为确定性代理口径（Ragas/TruLens 未接入），DeepSeek 不参与批量评测。"
+        )
+        return {"answer": answer,
+                "trace": {"module": "wo05", "kind": "quality_gate",
+                          "state": gate["state"], "metrics": m, "versions": g["versions"]},
+                "data": {"gate": gate, "dataset": g["dataset"], "degraded": g["degraded"]}}
     r = tracing.run_trace(query, session_id=session_id, force_safety_failure=dangerous)
     alerts = [a["rule"] for a in r["alerts"]]
     low = "LOW_CONFIDENCE" in alerts

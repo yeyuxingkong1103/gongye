@@ -1,13 +1,13 @@
 {
-  "session_id": "analysis-2",
-  "prompt_tokens": 687,
+  "session_id": "pytest-multi-err04",
+  "prompt_tokens": 679,
   "completion_tokens": 360,
-  "estimated_cost_yuan": 0.001407,
+  "estimated_cost_yuan": 0.001399,
   "llm_called": false,
   "prompt_compression": {
-    "token_before": 878,
-    "token_after": 413,
-    "reduction": 0.5296,
+    "token_before": 870,
+    "token_after": 412,
+    "reduction": 0.5264,
     "kept_safety": true,
     "kept_codes": []
   }

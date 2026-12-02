@@ -11,7 +11,7 @@
   "delta_selection_accuracy": 0.4286,
   "tool_count": 7,
   "write_tools_requiring_approval": 4,
-  "discovery_log_size": 128,
+  "discovery_log_size": 51,
   "rows": [
     {
       "query": "主起升变频器温度测点88度是多少",

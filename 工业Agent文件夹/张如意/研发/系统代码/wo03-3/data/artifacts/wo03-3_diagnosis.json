@@ -1,38 +1,38 @@
 {
-  "session_id": "analysis-2",
-  "tag": "interrupted",
-  "status": "interrupted",
+  "session_id": "pytest-multi-err04",
+  "tag": "completed",
+  "status": "completed",
   "diagnosis_json": {
     "fault_classification": {
       "device_id": "EQ-PORT-CRANE-03",
-      "fault_type": "停车后交流接触器主触头烧蚀/线圈欠压，怎么处理？ [标准术语:交流接触器主触头烧蚀/线圈欠压]",
-      "fault_code": "KM1",
+      "fault_type": "主起升变频器加速运行过电流故障，设备启动不了，需要换什么备件，安排维修人员 [标准术语:变频器加速运行过电流故障/变频器加速运行过电流故障/变频器加速运行过电流",
+      "fault_code": "ERR04",
       "root_cause": [
         {
-          "candidate": "### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n- **排查步骤**：①测驱动器三相进线电压及瞬间跌落；②检",
+          "candidate": "### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波",
           "status": "待现场检测确认",
           "data_status": "HISTORICAL_CASE",
-          "source": "故障库/50个故障案例库.md#案例 23｜伺服报欠压"
+          "source": "故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作"
         },
         {
-          "candidate": "### 案例 35｜总线传输模拟量偶发跳满量程\n- **现象**：经总线传输的温度/压力值偶尔瞬间跳到满量程又恢复。\n- **排查步骤**：①总线诊断工具抓包统计 CRC 校验错误",
+          "candidate": "## 四、演练脚本（时间轴）\n\n| 时间 | 情景注入 | 处置动作（口令） | 责任人 |\n|---|---|---|---|\n| 14:00 | 总指挥宣布演练开始 | 各组到",
           "status": "待现场检测确认",
           "data_status": "HISTORICAL_CASE",
-          "source": "故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程"
+          "source": "应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）"
         },
         {
-          "candidate": "### 案例 12｜PLC 数字量输出点不动作\n- **现象**：程序中输出线圈已置位，但现场接触器不吸合。\n- **排查步骤**：①万用表测输出端子对公共端电压（应有 24V/2",
+          "candidate": "# 电气设备应急预案\n\n> **编制目的**：规范电气设备突发故障及人身触电、电气火灾、全厂失电等紧急事件的响应程序，明确\"谁来做、按什么顺序做、做到什么程度\"，把应急处置从\"靠吼",
           "status": "待现场检测确认",
           "data_status": "HISTORICAL_CASE",
-          "source": "故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作"
+          "source": "应急演练/电气设备应急预案.md#电气设备应急预案"
         }
       ]
     },
-    "confidence_score": 0.71,
+    "confidence_score": 0.8827,
     "evidence_sources": [
       {
-        "source": "故障库/50个故障案例库.md#案例 23｜伺服报欠压",
-        "section": "案例 23｜伺服报欠压",
+        "source": "故障库/50个故障案例库.md#案例 20｜变频器运行时 PLC 输入误动作",
+        "section": "案例 20｜变频器运行时 PLC 输入误动作",
         "data_status": "HISTORICAL_CASE",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -42,8 +42,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 35｜总线传输模拟量偶发跳满量程",
-        "section": "案例 35｜总线传输模拟量偶发跳满量程",
+        "source": "应急演练/电机烧毁应急演练方案.md#四、演练脚本（时间轴）",
+        "section": "四、演练脚本（时间轴）",
         "data_status": "HISTORICAL_CASE",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -53,8 +53,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 12｜PLC 数字量输出点不动作",
-        "section": "案例 12｜PLC 数字量输出点不动作",
+        "source": "应急演练/电气设备应急预案.md#电气设备应急预案",
+        "section": "电气设备应急预案",
         "data_status": "HISTORICAL_CASE",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -64,8 +64,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 23",
-        "section": "案例23",
+        "source": "故障库/50个故障案例库.md#案例 20",
+        "section": "案例20",
         "data_status": "REAL_KB",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -75,8 +75,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 12",
-        "section": "案例12",
+        "source": "故障库/50个故障案例库.md#案例 07",
+        "section": "案例07",
         "data_status": "REAL_KB",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -86,8 +86,8 @@
         "status": "candidate"
       },
       {
-        "source": "故障库/50个故障案例库.md#案例 35",
-        "section": "案例35",
+        "source": "故障库/50个故障案例库.md#案例 36",
+        "section": "案例36",
         "data_status": "REAL_KB",
         "source_type": "KNOWLEDGE",
         "metric": "",
@@ -164,7 +164,7 @@
       {
         "step_order": 2,
         "is_safety_warning": false,
-        "action": "核对设备台账与故障代码，对照案例排查：### 案例 23｜伺服报欠压\n- **现象**：伺服运行中报欠压（UV / A.410 类），偶发接触器吸合异常声。\n- **排查步骤**：①测驱动器三相进线电压及瞬间跌落；②检查主回路熔断器（含半熔：阻值增大）；③目视母线电解电容有无鼓包漏液；④核对伺服变压器容量与线径。\n- **根本原因**：主回路一相熔芯氧化\"",
+        "action": "核对设备台账与故障代码，对照案例排查：### 案例 20｜变频器运行时 PLC 输入误动作\n- **现象**：变频器一启动，PLC 部分输入点误动作、高速计数乱跳。\n- **排查步骤**：①示波器观察 24V 电源纹波（应 <5%）；②检查变频器输入侧是否装交流电抗器/EMI 滤波器；③检查接地系统连接与接地电阻；④检查双线制传感器剩余电流；⑤临时停变频器",
         "data_status": "HISTORICAL_CASE"
       },
       {
@@ -188,7 +188,15 @@
         "need_supervisor_approval": true
       }
     ],
-    "required_spares": [],
+    "required_spares": [
+      {
+        "part_no": "SP-INV-IGBT-03",
+        "quantity": 1,
+        "stock_status": "PENDING_CHECK",
+        "data_status": "MOCK",
+        "local_stock": 4
+      }
+    ],
     "estimated_hours_and_level": {
       "estimated_hours": 2.5,
       "urgency_level": "P1",
@@ -213,7 +221,7 @@
     "schema": "wo03-3-diagnosis-v1"
   },
   "confidence_detail": {
-    "score": 0.71,
+    "score": 0.8827,
     "weights": {
       "retrieval": 0.3,
       "graph": 0.2,
@@ -221,20 +229,22 @@
       "completeness": 0.2
     },
     "components": {
-      "retrieval": 0.5618,
-      "graph": 0.4071,
+      "retrieval": 0.4928,
+      "graph": 0.7741,
       "scada": 1.0,
       "completeness": 0.8
     },
     "code_consistency": {
-      "matched": [],
-      "bonus": 0.0
+      "matched": [
+        "ERR04"
+      ],
+      "bonus": 0.12
     },
     "formula": "0.30*retrieval + 0.20*graph + 0.30*scada + 0.20*completeness - penalty + code_bonus",
-    "basis": "检索=0.5618(Top3相关性加权), 图谱=0.4071(最强关联), SCADA=1.0(4好点/0降级/1告警), 完整性=0.8(确认/候选/待验/安全四覆盖), 故障码一致=[](+0.0), 惩罚=0.0",
+    "basis": "检索=0.4928(Top3相关性加权), 图谱=0.7741(最强关联), SCADA=1.0(4好点/0降级/1告警), 完整性=0.8(确认/候选/待验/安全四覆盖), 故障码一致=['ERR04'](+0.12), 惩罚=0.0",
     "penalties": [],
     "threshold": 0.75,
-    "requires_human_review": true,
+    "requires_human_review": false,
     "is_probability": false,
     "disclaimer": "规则加权分，非模型自报概率；须经黄金集校准"
   }
